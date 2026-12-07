@@ -362,13 +362,21 @@
             </div>
             <div class="pantry-view__summary kitchen-view__summary">
               <span id="kitchen-count">0</span>
-              <p>items in your kitchen</p>
+              <p>equipment types owned</p>
             </div>
           </header>
           <p class="kitchen-view__intro">
             Check off the cookware, appliances, and tools you own. We'll remember your selections for
             next time.
           </p>
+          <div class="kitchen-browse" id="kitchen-browse">
+            <div class="kitchen-browse__scope" role="group" aria-label="Equipment view">
+              <button type="button" data-kitchen-scope="everyday" aria-pressed="true">Everyday</button>
+              <button type="button" data-kitchen-scope="all" aria-pressed="false">All Equipment</button>
+            </div>
+            <div class="kitchen-browse__specialties" id="kitchen-specialties" role="group" aria-label="Equipment specialties" hidden></div>
+            <p class="kitchen-browse__status" id="kitchen-browse-status" role="status"></p>
+          </div>
           <ul class="kitchen-list" id="kitchen-list"></ul>
         </section>
         <section class="pantry-view" id="pantry-view" hidden>

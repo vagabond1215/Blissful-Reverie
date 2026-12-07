@@ -97,7 +97,7 @@ test('milk swaps require the right amount and are rechecked against actual atten
   });
   await page.reload();
   await nav(page, 'meals').click();
-  await expect(card(page, marsala)).toContainText('Ready with swaps');
+  await expect(card(page, marsala)).toContainText('Ingredients ready with swaps');
   await card(page, marsala).locator('summary').click();
   await expect(card(page, marsala).locator('.meal-card__substitution-list')).toContainText('Oat Milk');
   await expect(card(page, marsala).locator('.meal-card__substitution-list')).not.toContainText('Almond Milk');
