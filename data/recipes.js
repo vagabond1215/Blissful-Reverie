@@ -35701,5 +35701,1290 @@ window.BLISSFUL_RECIPES = [
       },
       "allergens": [],
       "sourceUrl": "https://www.bonappetit.com/story/mushroom-stock"
-    }
+    },
+  {
+    "id": "vanilla-glazed-yeast-doughnuts",
+    "admissionVersion": 1,
+    "name": "Vanilla-Glazed Yeast Doughnuts",
+    "category": "Dessert",
+    "description": "Light, raised ring donuts with a thin vanilla glaze. Makes 12 rings, plus the cutout holes.",
+    "baseServings": 12,
+    "ingredients": [
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk, divided",
+        "quantity": 1.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-yeast-active-dry",
+        "item": "active dry yeast",
+        "quantity": 2.25,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 3.5,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.75,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "oil-canola",
+        "item": "canola oil, for frying (not all absorbed)",
+        "quantity": 4,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 1.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Warm 1 cup milk to about 105°F (41°C). Stir in yeast and a pinch of the measured sugar; wait 5–10 minutes until foamy.",
+      "Mix in the remaining sugar, egg, butter, flour, and salt. Knead until smooth and slightly tacky, 6–8 minutes. Cover and let rise until doubled, 60–90 minutes.",
+      "Roll to 1/2 inch thick; cut 3-inch rings with a smaller cutter or glass for the centers. Cover and proof on parchment until puffy, 25–40 minutes.",
+      "In a deep, heavy pot, heat the oil to 350°F (177°C); the pot should be no more than one-third full. Fry 2 or 3 at a time for about 1 minute per side until golden and cooked through. Let the oil return to temperature between batches. Lift onto a rack with a slotted spoon.",
+      "Whisk powdered sugar and vanilla with 3 tablespoons of the remaining milk, adding the last tablespoon only if needed. Dip the warm rings and let the glaze set on the rack."
+    ],
+    "equipment": [
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "dutch-oven"
+      },
+      {
+        "token": "fryer-thermometer"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "rolling-pin"
+      },
+      {
+        "token": "slotted-spoon"
+      },
+      {
+        "token": "wire-rack"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Doughnuts",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 305,
+      "protein": 5,
+      "carbs": 48,
+      "fat": 10
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/yeast-raised-doughnuts-recipe"
+  },
+  {
+    "id": "cinnamon-sugar-doughnut-muffins",
+    "admissionVersion": 1,
+    "name": "Baked Cinnamon-Sugar Doughnut Muffins",
+    "category": "Dessert",
+    "description": "Tender cake donut-style muffins rolled in cinnamon sugar. No fryer or doughnut pan needed.",
+    "baseServings": 12,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1.75,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar, divided",
+        "quantity": 0.875,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "baking powder",
+        "quantity": 2,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon, divided",
+        "quantity": 2,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, melted and divided",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 375°F (190°C). Grease a 12-cup muffin tin with a little of the measured butter.",
+      "Whisk flour, 1/2 cup sugar, baking powder, salt, and 1/2 teaspoon cinnamon. Separately whisk milk, egg, 1/4 cup butter, and vanilla. Fold wet into dry just until combined.",
+      "Divide among the 12 cups. Bake 14–18 minutes, until the tops spring back and a toothpick comes out clean.",
+      "Mix the remaining 3/8 cup sugar and 1 1/2 teaspoons cinnamon. Once cool enough to handle, brush the muffins with remaining melted butter and roll the tops in cinnamon sugar."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "muffin-tin"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "pastry-brush"
+      },
+      {
+        "token": "toothpicks"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Doughnuts",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 208,
+      "protein": 3,
+      "carbs": 30,
+      "fat": 9
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "classic-vanilla-layer-cake",
+    "admissionVersion": 1,
+    "name": "Classic Vanilla Layer Cake",
+    "category": "Dessert",
+    "description": "Two buttery vanilla layers with fluffy vanilla buttercream.",
+    "baseServings": 12,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 2.5,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 1.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "baking powder",
+        "quantity": 2.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened and divided",
+        "quantity": 1.75,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 3,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract, divided",
+        "quantity": 4,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 3.5,
+        "unit": "cup"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 0.125,
+        "unit": "cup"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 350°F (177°C). Grease and line two 8-inch round pans. Whisk flour, baking powder, and salt.",
+      "Cream 3/4 cup butter with granulated sugar until fluffy. Beat in eggs individually and add 2 teaspoons vanilla. On low speed, alternate adding the flour mixture and milk, beginning and ending with flour.",
+      "Divide the batter between the pans. Bake 28–35 minutes, until a toothpick comes out clean. Cool 10 minutes in the pans, then turn onto a rack to cool completely.",
+      "Beat the remaining 1 cup butter with powdered sugar, remaining 2 teaspoons vanilla, and heavy cream until fluffy. Spread between and over the cooled layers."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "cake-pans"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "wire-rack"
+      },
+      {
+        "token": "toothpicks"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cakes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 608,
+      "protein": 5,
+      "carbs": 81,
+      "fat": 30
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "one-bowl-chocolate-snack-cake",
+    "admissionVersion": 1,
+    "name": "One-Bowl Chocolate Snack Cake",
+    "category": "Dessert",
+    "description": "An everyday 8-inch cocoa cake with a crackly top and no frosting needed.",
+    "baseServings": 9,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "unsweetened natural cocoa powder",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "baking powder",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "baking soda",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 2,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-buttermilk",
+        "item": "buttermilk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "oil-canola",
+        "item": "canola oil",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 350°F (177°C) and line an 8-inch square baking dish with parchment.",
+      "Whisk flour, cocoa, sugar, baking powder, baking soda, and salt in a bowl. Whisk in eggs, buttermilk, oil, and vanilla just until smooth.",
+      "Pour into the dish and bake 32–40 minutes, until the center springs back and a toothpick has only a few moist crumbs. Cool before slicing."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-dish"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "toothpicks"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cakes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 297,
+      "protein": 5,
+      "carbs": 40,
+      "fat": 14
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "lemon-glazed-pound-cake",
+    "admissionVersion": 1,
+    "name": "Lemon-Glazed Pound Cake",
+    "category": "Dessert",
+    "description": "A buttery lemon loaf finished with a tart powdered-sugar glaze.",
+    "baseServings": 10,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "baking powder",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 3,
+        "unit": "each"
+      },
+      {
+        "token": "fruit-lemon",
+        "item": "lemons, for zest and juice",
+        "quantity": 2,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-cream-cheese",
+        "item": "cream cheese, softened",
+        "quantity": 4,
+        "unit": "ounce"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 1,
+        "unit": "cup"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 325°F (163°C). Line a 9-by-5-inch loaf pan. Whisk flour, baking powder, and salt.",
+      "Rub zest from both lemons into the granulated sugar. Beat with butter and cream cheese until fluffy. Add eggs one at a time, then beat in 2 tablespoons lemon juice. Fold in the flour mixture.",
+      "Bake 55–70 minutes, until a skewer comes out clean. Cool 15 minutes in the pan, then cool fully on a rack.",
+      "Whisk powdered sugar with 1 1/2–2 tablespoons lemon juice and drizzle over the cooled loaf."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "loaf-pan"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "citrus-zester"
+      },
+      {
+        "token": "wire-rack"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cakes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 381,
+      "protein": 5,
+      "carbs": 48,
+      "fat": 19
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "chewy-chocolate-chip-cookies",
+    "admissionVersion": 1,
+    "name": "Chewy Chocolate Chip Cookies",
+    "category": "Dessert",
+    "description": "Classic cookies with crisp edges, chewy centers, and semisweet chips.",
+    "baseServings": 24,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 2.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "baking soda",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.75,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 2,
+        "unit": "each"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "baking-chocolate-chips",
+        "item": "semisweet chocolate chips",
+        "quantity": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "instructions": [
+      "Whisk flour, baking soda, and salt. Cream butter and both sugars, then beat in eggs one at a time and add vanilla.",
+      "Mix in the dry ingredients just until combined. Fold in chocolate chips and refrigerate the dough 30 minutes.",
+      "Heat oven to 350°F (177°C). Scoop 24 portions onto parchment-lined sheets, spaced about 2 inches apart. Bake one sheet at a time, 10–13 minutes, until the edges are lightly browned. Cool 5 minutes on the sheet."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cookies",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 210,
+      "protein": 2,
+      "carbs": 26,
+      "fat": 11
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "oatmeal-raisin-cookies",
+    "admissionVersion": 1,
+    "name": "Soft Oatmeal Raisin Cookies",
+    "category": "Dessert",
+    "description": "Cinnamon-spiced oatmeal cookies that stay soft in the middle.",
+    "baseServings": 24,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "baking soda",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 1.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "grain-oats",
+        "item": "old-fashioned rolled oats",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      {
+        "token": "fruit-raisins",
+        "item": "raisins",
+        "quantity": 0.75,
+        "unit": "cup"
+      }
+    ],
+    "instructions": [
+      "Whisk flour, soda, salt, and cinnamon. Cream butter and sugars, then beat in egg and vanilla.",
+      "Mix in flour mixture and fold in oats and raisins. Chill 30 minutes. Heat oven to 350°F (177°C).",
+      "Scoop 24 portions on parchment-lined sheets. Bake one sheet at a time for 11–14 minutes, until edges set and middles still look slightly soft. Cool on the sheet 5 minutes."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cookies",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 152,
+      "protein": 2,
+      "carbs": 22,
+      "fat": 6
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "vanilla-shortbread-cookies",
+    "admissionVersion": 1,
+    "name": "Vanilla Shortbread Cookies",
+    "category": "Dessert",
+    "description": "Slice-and-bake butter cookies with a crisp, sandy crumb.",
+    "baseServings": 24,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 0.625,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.25,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Beat butter, powdered sugar, salt, and vanilla until smooth. Mix in flour just until the dough holds together.",
+      "Divide into two logs about 1 1/2 inches wide and chill, wrapped, until firm, about an hour.",
+      "Heat oven to 325°F (163°C). Slice each log into 12 even rounds and bake on lined sheets 16–22 minutes, until the edges turn pale gold. Cool before moving."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "sharp-knife"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cookies",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 118,
+      "protein": 1,
+      "carbs": 11,
+      "fat": 8
+    },
+    "allergens": [
+      "gluten",
+      "dairy"
+    ]
+  },
+  {
+    "id": "flaky-apple-turnovers",
+    "admissionVersion": 1,
+    "name": "Flaky Apple Turnovers",
+    "category": "Dessert",
+    "description": "Puff pastry triangles filled with cinnamon apples.",
+    "baseServings": 8,
+    "ingredients": [
+      {
+        "token": "baked-puff-pastry",
+        "item": "puff pastry (two sheets), thawed but still cold",
+        "quantity": 17.3,
+        "unit": "ounce"
+      },
+      {
+        "token": "fruit-apple",
+        "item": "medium baking apple",
+        "quantity": 3,
+        "unit": "each"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 0.125,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "token": "fruit-lemon",
+        "item": "lemon, for 1 tablespoon juice",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg, for brushing",
+        "quantity": 1,
+        "unit": "each"
+      }
+    ],
+    "instructions": [
+      "Peel, core, and dice apples. Cook with butter, brown sugar, and cinnamon over medium heat for 5–7 minutes. Toss the apples with cornstarch and lemon juice and cook, stirring, 1 minute more. Cool completely.",
+      "Heat oven to 400°F (204°C). Cut each pastry sheet into four squares. Spoon filling onto one half of each square, leaving a border. Brush borders with beaten egg, fold into triangles, and crimp.",
+      "Brush the tops with egg and cut a small vent in each. Bake 18–23 minutes on a lined baking sheet, until puffed and deeply golden."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "chef-knife"
+      },
+      {
+        "token": "pastry-brush"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Pastries",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 445,
+      "protein": 5,
+      "carbs": 46,
+      "fat": 27
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "blueberry-cream-cheese-danish",
+    "admissionVersion": 1,
+    "name": "Blueberry Cream Cheese Danish",
+    "category": "Dessert",
+    "description": "Individual puff-pastry Danishes with lemon cream cheese and blueberries.",
+    "baseServings": 8,
+    "ingredients": [
+      {
+        "token": "baked-puff-pastry",
+        "item": "puff pastry (two sheets), thawed but still cold",
+        "quantity": 17.3,
+        "unit": "ounce"
+      },
+      {
+        "token": "dairy-cream-cheese",
+        "item": "cream cheese, softened",
+        "quantity": 8,
+        "unit": "ounce"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "fruit-lemon",
+        "item": "lemon, for zest",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "fruit-blueberry",
+        "item": "blueberries",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg, for brushing",
+        "quantity": 1,
+        "unit": "each"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 400°F (204°C) and line two baking sheets. Mix cream cheese, sugar, vanilla, and lemon zest.",
+      "Cut each pastry sheet into four squares. Score a border 1/2 inch from the edges without cutting through; prick the center with a fork.",
+      "Spread cream cheese in the centers and top with blueberries. Brush the exposed borders with beaten egg. Bake 17–22 minutes until golden and puffed. Cool on a rack."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "sharp-knife"
+      },
+      {
+        "token": "pastry-brush"
+      },
+      {
+        "token": "citrus-zester"
+      },
+      {
+        "token": "wire-rack"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Pastries",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 489,
+      "protein": 7,
+      "carbs": 39,
+      "fat": 34
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "vanilla-cream-puffs",
+    "admissionVersion": 1,
+    "name": "Vanilla Cream Puffs",
+    "category": "Dessert",
+    "description": "Crisp choux shells filled with softly sweetened vanilla whipped cream. Makes 12.",
+    "baseServings": 12,
+    "ingredients": [
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.25,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large eggs",
+        "quantity": 4,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy cream",
+        "quantity": 1.5,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 400°F (204°C). Bring milk, butter, and salt to a boil. Add flour all at once and stir vigorously over medium heat until a dough ball forms and leaves a film on the pan, 1–2 minutes.",
+      "Transfer to a bowl and stir for 3 minutes to release steam. Beat in eggs one at a time. Add the last egg gradually, stopping when the dough is glossy and drops from the spoon in a thick V.",
+      "Scoop or pipe 12 mounds onto a lined baking sheet. Bake 20 minutes without opening the oven; reduce to 350°F (177°C) and bake 12–18 minutes more, until deep golden and firm. Prick each shell to vent and cool fully.",
+      "Whip cold cream, powdered sugar, and vanilla to firm peaks. Split and fill the shells shortly before serving; refrigerate filled puffs if not serving right away."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Pastries",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 254,
+      "protein": 4,
+      "carbs": 12,
+      "fat": 21
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "double-crust-apple-pie",
+    "admissionVersion": 1,
+    "name": "Double-Crust Apple Pie",
+    "category": "Dessert",
+    "description": "Classic cinnamon apple pie with a homemade butter-and-cream-cheese crust.",
+    "baseServings": 8,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 2.5,
+        "unit": "cup"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "very cold unsalted butter, cubed",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-cream-cheese",
+        "item": "cold cream cheese, cubed",
+        "quantity": 6,
+        "unit": "ounce"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy cream, as needed",
+        "quantity": 0.125,
+        "unit": "cup"
+      },
+      {
+        "token": "fruit-apple",
+        "item": "medium firm baking apples",
+        "quantity": 7,
+        "unit": "each"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.625,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 1.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "fruit-lemon",
+        "item": "lemon, for 1 tablespoon juice",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 3,
+        "unit": "tablespoon"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg, for brushing",
+        "quantity": 1,
+        "unit": "each"
+      }
+    ],
+    "instructions": [
+      "Mix flour and salt. Rub the cold cream cheese into the flour until coarse crumbs form. Cut in the butter until mostly pea-sized. Sprinkle in 1 tablespoon cold cream, then add the remaining tablespoon only as needed until the dough holds when squeezed. Divide into two disks, wrap, and chill at least 1 hour.",
+      "Peel and thinly slice apples. Toss with sugar, cinnamon, lemon juice, and cornstarch. Roll one disk and line a 9-inch pie plate; add filling. Roll the second disk, lay it over the filling, then trim, crimp, and vent. Brush with beaten egg.",
+      "Set pie on a baking sheet and bake at 425°F (218°C) for 20 minutes. Reduce to 375°F (190°C) and bake 40–50 minutes more, until the crust is deep golden and filling bubbles through the vents. Cool at least 3 hours so the filling sets."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "pie-plate"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "rolling-pin"
+      },
+      {
+        "token": "chef-knife"
+      },
+      {
+        "token": "pastry-brush"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Pies & Tarts",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 601,
+      "protein": 7,
+      "carbs": 72,
+      "fat": 33
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.realbakingwithrose.com/month/2017/11/22/this-months-recipe-my-favorite-pie-crust-js52s"
+  }
 ];
