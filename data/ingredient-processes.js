@@ -384,6 +384,433 @@
         'Dry, portion, and freeze the kernels in a freezer-safe bag.',
       ],
     },
+      {
+        "id": "homemade-powdered-sugar",
+        "name": "Homemade Powdered Sugar (Confectioners’ Sugar)",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "sweetener-white-sugar",
+            "quantity": 1,
+            "unit": "cup"
+          },
+          {
+            "slug": "baking-cornstarch",
+            "quantity": 1,
+            "unit": "tbsp"
+          }
+        ],
+        "output": {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 1.75,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Blender or Food Processor",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Add the measured sugar and cornstarch to a dry blender or food processor. Blend until the sugar is a fine powder, pausing as needed to let the machine rest.",
+          "Wait for the dust to settle before opening. Sift if you need to remove coarse grains.",
+          "Measure by weight in a dough or batter. Use commercial powdered sugar if a satin-smooth icing is important."
+        ]
+      },
+      {
+        "id": "homemade-light-brown-sugar",
+        "name": "Homemade Light Brown Sugar",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "sweetener-white-sugar",
+            "quantity": 1,
+            "unit": "cup"
+          },
+          {
+            "slug": "sweetener-molasses",
+            "quantity": 2,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Put the sugar and molasses in a bowl. Press and mix them with a fork until the color is even and no dark clumps remain.",
+          "If a recipe calls for packed light brown sugar, pack this mixture in the measuring cup just as you would the packaged kind."
+        ]
+      },
+      {
+        "id": "homemade-cake-flour-substitute",
+        "name": "DIY Cake Flour Substitute",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "grain-wheat-flour-ap",
+            "quantity": 0.875,
+            "unit": "cup"
+          },
+          {
+            "slug": "baking-cornstarch",
+            "quantity": 2,
+            "unit": "tbsp"
+          }
+        ],
+        "output": {
+          "slug": "baking-cake-flour-substitute",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Whisk",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Measure ¾ cup plus 2 tablespoons of all-purpose flour (105 g) and add 2 tablespoons of cornstarch (14 g).",
+          "Whisk thoroughly to distribute the starch across the batch, or sift the two powders together.",
+          "Use in a baked recipe that tolerates a cake-flour blend. The texture and rise can differ from commercial cake flour, especially in delicate cakes. Do not taste the raw blend."
+        ]
+      },
+      {
+        "id": "homemade-bbq-sauce",
+        "name": "Quick Pantry Barbecue Sauce",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "condiment-ketchup",
+            "quantity": 0.5,
+            "unit": "cup"
+          },
+          {
+            "slug": "condiment-apple-cider-vinegar",
+            "quantity": 1,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "sweetener-brown-sugar",
+            "quantity": 1,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-smoked-paprika",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-garlic-powder",
+            "quantity": 0.25,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "condiment-bbq-sauce",
+          "quantity": 10,
+          "unit": "tbsp"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Whisk",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Whisk the ketchup and vinegar together. Stir in the brown sugar and spices until the sauce is smooth and the sugar is no longer gritty.",
+          "Taste before using it as a dipping or glazing sauce. Refrigerate leftovers; this is not a canning recipe."
+        ]
+      },
+      {
+        "id": "homemade-teriyaki-sauce",
+        "name": "Three-Ingredient Teriyaki Sauce",
+        "kind": "cook",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "condiment-soy-sauce",
+            "quantity": 3,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "condiment-mirin",
+            "quantity": 3,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "sweetener-white-sugar",
+            "quantity": 2,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "condiment-teriyaki-sauce",
+          "quantity": 5,
+          "unit": "tbsp"
+        },
+        "equipment": [
+          "Saucepan",
+          "Mixing Spoon",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Stir the soy sauce, mirin, and sugar in a small saucepan. Heat gently and stir until the sugar dissolves.",
+          "Simmer to about 5 tablespoons. Cool before measuring, and use as a cooking glaze or refrigerate."
+        ]
+      },
+      {
+        "id": "homemade-balsamic-vinaigrette",
+        "name": "Everyday Balsamic Vinaigrette",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "oil-olive-extra-virgin",
+            "quantity": 6,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "condiment-balsamic-vinegar",
+            "quantity": 2,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "condiment-dijon-mustard",
+            "quantity": 1,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "condiment-balsamic-vinaigrette",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Whisk",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Whisk the vinegar and mustard in a bowl. Drizzle in the oil gradually while whisking.",
+          "Use immediately, or refrigerate and whisk again before dressing a salad."
+        ]
+      },
+      {
+        "id": "homemade-ranch-dressing",
+        "name": "Homemade Buttermilk Ranch Dressing",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "condiment-mayonnaise",
+            "quantity": 0.25,
+            "unit": "cup"
+          },
+          {
+            "slug": "dairy-buttermilk",
+            "quantity": 0.5,
+            "unit": "cup"
+          },
+          {
+            "slug": "spice-dried-parsley",
+            "quantity": 1,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-garlic-powder",
+            "quantity": 1,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-onion-powder",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-kosher-salt",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-black-pepper",
+            "quantity": 0.25,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "condiment-ranch-dressing",
+          "quantity": 0.75,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Whisk",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Whisk the mayonnaise and seasonings in a small bowl. Gradually whisk in the cold buttermilk until smooth.",
+          "Cover and chill until serving. Return leftovers to the refrigerator promptly."
+        ]
+      },
+      {
+        "id": "homemade-taco-seasoning",
+        "name": "Homemade Mild Taco Seasoning",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "spice-chili-powder",
+            "quantity": 1,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-cumin",
+            "quantity": 1.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-paprika",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-garlic-powder",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-onion-powder",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-dried-oregano",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-kosher-salt",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-black-pepper",
+            "quantity": 1,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "spice-taco-seasoning",
+          "quantity": 7.25,
+          "unit": "tsp"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Measure the spices into a dry bowl and break up any lumps as you stir.",
+          "Season to taste rather than assuming a spoonful equals one commercial packet. Chili powders differ in heat and salt."
+        ]
+      },
+      {
+        "id": "homemade-italian-seasoning",
+        "name": "Homemade Italian Seasoning",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "spice-dried-basil",
+            "quantity": 2,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-dried-oregano",
+            "quantity": 2,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-dried-parsley",
+            "quantity": 2,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-dried-rosemary",
+            "quantity": 1,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-dried-thyme",
+            "quantity": 1,
+            "unit": "tbsp"
+          }
+        ],
+        "output": {
+          "slug": "spice-italian-seasoning",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Break up larger rosemary needles with your fingers. Combine the five dried herbs in a dry bowl.",
+          "Stir the blend again before measuring so the smaller flakes are evenly distributed."
+        ]
+      },
+      {
+        "id": "homemade-pumpkin-pie-spice",
+        "name": "Homemade Pumpkin Pie Spice",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "spice-cinnamon",
+            "quantity": 1,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-ginger-ground",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-clove-ground",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-nutmeg-ground",
+            "quantity": 0.25,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "spice-pumpkin-pie-spice",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Stir the four ground spices in a dry bowl, smoothing out any small clumps.",
+          "Stir again before measuring; use only the amount your recipe calls for."
+        ]
+      },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

@@ -35,28 +35,40 @@
     if (!target) return null;
     return (Array.isArray(recipes) ? recipes : []).find((recipe) => String(recipe?.id || '').trim() === target) || null;
   };
-  const buildPreviewModel = (recipe) => ({
-    id: String(recipe?.id || '').trim(),
-    name: String(recipe?.name || 'Recipe').trim(),
-    description: String(recipe?.description || '').trim(),
-    tags: Array.isArray(recipe?.tags) ? recipe.tags.map((tag) => String(tag || '').trim()).filter(Boolean) : [],
-    ingredients: Array.isArray(recipe?.ingredients) ? recipe.ingredients.map((ingredient) => ({
-      token: String(ingredient?.token || '').trim(),
-      quantity: ingredient?.quantity,
-      unit: String(ingredient?.unit || '').trim(),
-      item: String(ingredient?.item || '').trim(),
-    })) : [],
-    instructions: Array.isArray(recipe?.instructions) ? recipe.instructions.map((step) => String(step || '').trim()).filter(Boolean) : [],
-    equipment: Array.isArray(recipe?.equipment)
-      ? recipe.equipment
-          .map((item) => typeof equipmentModel.formatRequirement === 'function'
-            ? equipmentModel.formatRequirement(item, equipmentIndex)
-            : '')
-          .filter(Boolean)
-      : [],
-    allergens: Array.isArray(recipe?.allergens) ? recipe.allergens.map((item) => String(item || '').trim()).filter(Boolean) : [],
-    nutrition: recipe?.nutritionPerServing && typeof recipe.nutritionPerServing === 'object' ? { ...recipe.nutritionPerServing } : null,
-  });
+  const buildPreviewModel = (recipe, selection = null, catalog = []) => {
+    const effective = recipe?.id && selection?.recipe?.id === recipe.id ? selection.recipe : recipe;
+    const lookup = new Map((Array.isArray(catalog) ? catalog : []).map((item) => [item?.slug, item?.name]));
+    const swaps = effective === selection?.recipe && Array.isArray(selection?.swaps) ? selection.swaps : [];
+    const swapNotes = swaps.filter((swap) => swap?.requiredSlug && swap?.substituteSlug).map((swap) => {
+      const from = lookup.get(swap.requiredSlug) || recipe?.ingredients?.find((item) => item.token === swap.requiredSlug)?.item || swap.requiredSlug;
+      const to = lookup.get(swap.substituteSlug) || effective?.ingredients?.find((item) => item.token === swap.substituteSlug)?.item || swap.substituteSlug;
+      return `${from} → ${to}${swap.instruction ? `. ${swap.instruction}` : ''}`;
+    });
+    return {
+      id: String(recipe?.id || '').trim(),
+      name: String(recipe?.name || 'Recipe').trim(),
+      description: String(recipe?.description || '').trim(),
+      tags: Array.isArray(recipe?.tags) ? recipe.tags.map((tag) => String(tag || '').trim()).filter(Boolean) : [],
+      ingredients: Array.isArray(effective?.ingredients) ? effective.ingredients.map((ingredient) => ({
+        token: String(ingredient?.token || '').trim(),
+        quantity: ingredient?.quantity,
+        unit: String(ingredient?.unit || '').trim(),
+        item: String(ingredient?.item || '').trim(),
+      })) : [],
+      instructions: Array.isArray(recipe?.instructions) ? recipe.instructions.map((step) => String(step || '').trim()).filter(Boolean) : [],
+      equipment: Array.isArray(recipe?.equipment)
+        ? recipe.equipment
+            .map((item) => typeof equipmentModel.formatRequirement === 'function'
+              ? equipmentModel.formatRequirement(item, equipmentIndex)
+              : '')
+            .filter(Boolean)
+        : [],
+      allergens: Array.isArray(recipe?.allergens) ? recipe.allergens.map((item) => String(item || '').trim()).filter(Boolean) : [],
+      nutrition: recipe?.nutritionPerServing && typeof recipe.nutritionPerServing === 'object' ? { ...recipe.nutritionPerServing } : null,
+      makes: recipe?.makes || null,
+      swapNotes,
+    };
+  };
 
   const api = {
     normalizeRecipeName,
@@ -72,6 +84,7 @@
   if (typeof document === 'undefined') return;
 
   const recipes = Array.isArray(global.BLISSFUL_RECIPES) ? global.BLISSFUL_RECIPES : [];
+  const ingredients = Array.isArray(global.BLISSFUL_INGREDIENTS) ? global.BLISSFUL_INGREDIENTS : [];
   let previewReturnFocus = null;
 
   const formatQuantity = (quantity, unit) => {
@@ -126,7 +139,8 @@
   };
 
   const createPreviewCard = (recipe) => {
-    const model = buildPreviewModel(recipe);
+    const selection = global.BlissfulApp?.getEffectiveCookingRecipe?.(recipe.id);
+    const model = buildPreviewModel(recipe, selection, ingredients);
     const card = document.createElement('article');
     card.className = 'meal-card meal-card--preview';
     card.dataset.recipeId = model.id;
@@ -141,6 +155,11 @@
       const description = document.createElement('p');
       description.textContent = model.description;
       headingWrap.appendChild(description);
+    }
+    if (model.makes) {
+      const yields = document.createElement('p');
+      yields.textContent = `Makes ${formatQuantity(model.makes.quantity, model.makes.unit)}`;
+      headingWrap.appendChild(yields);
     }
     if (model.tags.length) {
       const tags = document.createElement('ul');
@@ -181,16 +200,20 @@
     });
     ingredientSection.appendChild(ingredientList);
     card.appendChild(ingredientSection);
+    if (model.swapNotes.length) {
+      card.appendChild(createListSection('Ingredient swaps for this version', model.swapNotes));
+    }
 
     card.appendChild(createListSection('Instructions', model.instructions, true));
     card.appendChild(createListSection('Equipment', model.equipment));
-    card.appendChild(createListSection('Allergens', model.allergens.length ? model.allergens : ['None']));
+    card.appendChild(createListSection(model.swapNotes.length ? 'Allergens in original recipe' : 'Allergens',
+      model.allergens.length ? model.allergens : ['None listed']));
 
     if (model.nutrition) {
       const nutrition = document.createElement('section');
       nutrition.className = 'meal-card__section nutrition';
       const heading = document.createElement('h4');
-      heading.textContent = 'Nutrition';
+      heading.textContent = model.swapNotes.length ? 'Nutrition as written (before swaps)' : 'Nutrition';
       nutrition.appendChild(heading);
       const grid = document.createElement('div');
       grid.className = 'nutrition-grid';
@@ -285,7 +308,7 @@
       ? event.target.closest('.productivity-dashboard__recipe-chip')
       : null;
     if (!(chip instanceof HTMLButtonElement)) return;
-    const recipe = getRecipeForChipLabel(recipes, chip.textContent);
+    const recipe = getRecipeById(recipes, chip.dataset.recipeId) || getRecipeForChipLabel(recipes, chip.textContent);
     if (!recipe) return;
     event.preventDefault();
     event.stopImmediatePropagation();

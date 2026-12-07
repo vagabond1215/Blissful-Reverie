@@ -7,6 +7,7 @@
     <title>Blissful Reverie Meal Planner</title>
     <link rel="stylesheet" href="styles/app.css" />
     <link rel="stylesheet" href="styles/family-dislikes.css" />
+    <link rel="stylesheet" href="styles/recipe-family-diet-mode.css" />
   </head>
   <body>
     <div class="app-shell" id="recipes-page">
@@ -352,6 +353,23 @@
           </details>
         </aside>
         <section class="content" id="meal-view">
+          <div
+            class="recipe-family-diet-mode"
+            id="family-diet-mode"
+            role="group"
+            aria-labelledby="family-diet-mode-label"
+            aria-describedby="family-diet-mode-help"
+            hidden
+          >
+            <span id="family-diet-mode-label">Family diet matches</span>
+            <div class="recipe-family-diet-mode__options">
+              <button type="button" data-family-diet-mode="as-written" aria-pressed="true">As written</button>
+              <button type="button" data-family-diet-mode="with-swaps" aria-pressed="false">Include reviewed swaps</button>
+            </div>
+            <p id="family-diet-mode-help">
+              Reviewed swaps can count even if you still need to buy them. Recorded allergies and dislikes still apply.
+            </p>
+          </div>
           <div class="meal-grid" id="meal-grid"></div>
         </section>
         <section class="pantry-view kitchen-view" id="kitchen-view" hidden>
@@ -509,6 +527,7 @@
     <script src="scripts/family-dislikes-picker.js" defer></script>
     <script src="scripts/inventory-units-core.js" defer></script>
     <script src="scripts/planner-stock.js" defer></script>
+    <script src="scripts/recipe-substitutions.js" defer></script>
     <script src="scripts/app.js" defer></script>
     <div class="meal-plan-day-modal" id="meal-plan-day-modal" hidden>
       <div class="meal-plan-day-modal__backdrop" id="meal-plan-day-modal-backdrop" aria-hidden="true"></div>

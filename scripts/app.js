@@ -1,6 +1,22 @@
 
 ;(function () {
   const recipes = Array.isArray(window.BLISSFUL_RECIPES) ? window.BLISSFUL_RECIPES : [];
+  const reviewedSubstitutions = window.BlissfulRecipeSubstitutions;
+  const normalizeFamilyDietMode = (value) => value === 'with-swaps' ? value : 'as-written';
+  const storedRecipeSwaps = (recipe, candidate) => {
+    if (!recipe || !Array.isArray(candidate) || !candidate.length) return [];
+    const reviewed = reviewedSubstitutions.getRecipeSwaps(recipe);
+    const seen = new Set();
+    const result = [];
+    for (const entry of candidate) {
+      const rule = reviewed.find((rule) => rule.requiredSlug === entry?.requiredSlug
+        && rule.substituteSlug === entry?.substituteSlug);
+      if (!rule || seen.has(rule.requiredSlug)) return [];
+      seen.add(rule.requiredSlug);
+      result.push(rule);
+    }
+    return result;
+  };
   const ingredients = Array.isArray(window.BLISSFUL_INGREDIENTS) ? window.BLISSFUL_INGREDIENTS : [];
   const equipmentCatalog = Array.isArray(window.BLISSFUL_EQUIPMENT) ? window.BLISSFUL_EQUIPMENT : [];
   const equipmentModel = window.BlissfulEquipmentModel || {};
@@ -1685,6 +1701,7 @@
   const AVAILABLE_VIEWS = ['meals', 'kitchen', 'pantry', 'family', 'meal-plan'];
   const MEAL_PLAN_ENTRY_TYPES = [
     { value: 'meal', label: 'Meal' },
+    { value: 'prep', label: 'Prep' },
     { value: 'drink', label: 'Drink' },
     { value: 'snack', label: 'Snack' },
   ];
@@ -2212,6 +2229,16 @@
           }
           if (recipeId) {
             cleanedEntry.recipeId = recipeId;
+            if (recipeLookupById.get(recipeId)?.makes) {
+              cleanedEntry.batches = Math.min(99, Math.max(1, parseNonNegativeInteger(entry.batches, 1)));
+            }
+            if (Array.isArray(entry.recipeSwaps) && entry.recipeSwaps.length) {
+              const known = storedRecipeSwaps(recipeLookupById.get(recipeId), entry.recipeSwaps);
+              if (known.length) cleanedEntry.recipeSwaps = known.map(({ requiredSlug, substituteSlug }) => ({ requiredSlug, substituteSlug }));
+              else cleanedEntry.swapReviewNeeded = true;
+            } else if (entry.swapReviewNeeded) {
+              cleanedEntry.swapReviewNeeded = true;
+            }
           }
           cleanedEntry.attendance = sanitizeMealPlanAttendance(
             entry.attendance ?? entry.servings,
@@ -2296,6 +2323,7 @@
     familyMembers: [],
     pantryOnly: false,
     substitutionsAllowed: false,
+    familyDietMode: 'as-written',
   });
 
   const getDefaultPantryFilters = () => ({
@@ -2517,6 +2545,7 @@
       familyMembers: sanitizeMealFilterFamilyMembers(value.familyMembers, members),
       pantryOnly: Boolean(value.pantryOnly),
       substitutionsAllowed: Boolean(value.substitutionsAllowed),
+      familyDietMode: normalizeFamilyDietMode(value.familyDietMode),
     };
   };
 
@@ -3376,177 +3405,17 @@
     ),
   );
 
-  const SUBSTITUTION_DEFINITIONS = [
-    {
-      id: 'dairy-milk-alternatives',
-      label: 'Milk & Dairy-Free Alternatives',
-      primary: ['dairy-milk-whole', 'dairy-milk-2', 'dairy-milk-skim', 'dairy-lactose-free-milk', 'dairy-goat-milk'],
-      alternatives: ['bev-coconut-milk', 'alt-milk-almond', 'alt-milk-oat', 'alt-milk-soy', 'alt-milk-pea'],
-      bidirectional: true,
-    },
-    {
-      id: 'dairy-butter-alternatives',
-      label: 'Butter & Plant Fats',
-      primary: ['dairy-butter-unsalted', 'dairy-butter-salted', 'dairy-ghee'],
-      alternatives: ['alt-butter-vegan', 'oil-coconut', 'oil-olive-extra-virgin', 'oil-avocado'],
-      bidirectional: true,
-    },
-    {
-      id: 'dairy-cream-alternatives',
-      label: 'Cream & Dairy-Free Alternatives',
-      primary: ['dairy-cream-heavy', 'dairy-cream-sour', 'dairy-half-and-half', 'dairy-yogurt-plain', 'dairy-yogurt-greek'],
-      alternatives: ['alt-cream-cashew', 'alt-yogurt-coconut', 'bev-coconut-milk'],
-      bidirectional: true,
-    },
-    {
-      id: 'dairy-cheese-alternatives',
-      label: 'Cheese & Vegan Alternatives',
-      primary: [
-        'dairy-cheese-cheddar',
-        'dairy-cheese-mozzarella',
-        'dairy-cheese-parmesan',
-        'dairy-cheese-ricotta',
-        'dairy-cheese-feta',
-        'dairy-cheese-monterey-jack',
-        'dairy-cheese-queso-fresco',
-      ],
-      alternatives: ['alt-cheese-vegan', 'alt-cream-cashew'],
-      bidirectional: true,
-    },
-    {
-      id: 'egg-alternatives',
-      label: 'Egg Substitutions',
-      primary: ['baking-egg'],
-      alternatives: ['alt-egg-flax', 'alt-egg-chia', 'alt-egg-applesauce', 'alt-egg-aquafaba'],
-    },
-    {
-      id: 'flour-alternatives',
-      label: 'Flour & Gluten-Free Alternatives',
-      primary: ['grain-wheat-flour-ap'],
-      alternatives: ['alt-flour-almond', 'alt-flour-coconut', 'alt-flour-cassava', 'grain-quinoa', 'grain-rice-basmati', 'grain-rice-brown', 'grain-oats-gf', 'veg-cauliflower-rice'],
-    },
-    {
-      id: 'pasta-alternatives',
-      label: 'Pasta & Grain Alternatives',
-      primary: [
-        'pasta-spaghetti',
-        'pasta-penne',
-        'pasta-fusilli',
-        'pasta-linguine',
-        'pasta-macaroni',
-        'pasta-egg-noodles',
-        'pasta-farfalle',
-        'pasta-lasagna-noodles',
-        'pasta-orzo',
-        'pasta-campanelle',
-        'pasta-bucatini',
-        'pasta-tagliatelle',
-        'pasta-gemelli',
-        'pasta-cavatappi',
-        'pasta-ditalini',
-        'pasta-rice-noodles',
-        'pasta-gluten-free-blend',
-        'pasta-chickpea',
-        'noodle-glass',
-        'noodle-udon',
-        'noodle-somen',
-      ],
-      alternatives: ['grain-quinoa', 'veg-cauliflower-rice', 'grain-rice-basmati', 'grain-rice-brown'],
-    },
-    {
-      id: 'soy-sauce-alternatives',
-      label: 'Soy Sauce Alternatives',
-      primary: ['condiment-soy-sauce', 'condiment-tamari-gf'],
-      alternatives: ['condiment-coconut-aminos', 'condiment-worcestershire'],
-    },
-    {
-      id: 'nut-seed-spreads',
-      label: 'Nut & Seed Spreads',
-      primary: ['nut-peanut', 'legume-peanut', 'nuts-cashew-butter', 'nuts-hazelnut-butter'],
-      alternatives: ['nuts-sunflower-butter', 'condiment-sunflower-seed-butter', 'seed-sunflower', 'seed-flax', 'seed-chia', 'nut-almond'],
-      bidirectional: true,
-    },
-    {
-      id: 'shellfish-alternatives',
-      label: 'Shellfish Alternatives',
-      primary: [
-        'seafood-shrimp',
-        'seafood-scallops',
-        'seafood-mussels',
-        'seafood-crab',
-        'seafood-lobster',
-        'seafood-clams',
-        'seafood-calamari',
-        'seafood-octopus',
-      ],
-      alternatives: ['seafood-cod', 'seafood-salmon', 'veg-hearts-of-palm', 'fruit-jackfruit-young', 'legume-chickpea'],
-    },
-    {
-      id: 'fish-alternatives',
-      label: 'Fish Alternatives',
-      primary: [
-        'seafood-salmon',
-        'seafood-tuna',
-        'seafood-halibut',
-        'seafood-tilapia',
-        'seafood-cod',
-        'seafood-arctic-char',
-        'seafood-rainbow-trout',
-        'seafood-barramundi',
-        'seafood-swordfish',
-        'seafood-monkfish',
-      ],
-      alternatives: ['veg-hearts-of-palm', 'fruit-jackfruit-young', 'legume-chickpea'],
-    },
-    {
-      id: 'soy-protein-alternatives',
-      label: 'Soy Proteins & Alternatives',
-      primary: ['legume-tofu-extra-firm', 'legume-tempeh', 'legume-textured-vegetable-protein'],
-      alternatives: ['legume-chickpea', 'legume-black-beans', 'fruit-jackfruit-young', 'veg-hearts-of-palm'],
-    },
-  ];
-
-  const substitutionGraph = (() => {
-    const graph = new Map();
-    SUBSTITUTION_DEFINITIONS.forEach(({ label, primary, alternatives, bidirectional }) => {
-      const validPrimary = (Array.isArray(primary) ? primary : [])
-        .map((slug) => (ingredientBySlug.has(slug) ? slug : null))
-        .filter(Boolean);
-      const validAlternatives = (Array.isArray(alternatives) ? alternatives : [])
-        .map((slug) => (ingredientBySlug.has(slug) ? slug : null))
-        .filter(Boolean);
-      if (!validPrimary.length || (validPrimary.length + validAlternatives.length) < 2) {
-        return;
-      }
-      const membersForPrimary = new Set([...validPrimary, ...validAlternatives]);
-      validPrimary.forEach((slug) => {
-        let entry = graph.get(slug);
-        if (!entry) {
-          entry = { label, members: new Set() };
-          graph.set(slug, entry);
-        }
-        membersForPrimary.forEach((member) => entry.members.add(member));
-        if (!entry.label && label) {
-          entry.label = label;
-        }
-      });
-      if (bidirectional && validAlternatives.length) {
-        const membersForAlternatives = new Set([...validAlternatives, ...validPrimary]);
-        validAlternatives.forEach((slug) => {
-          let entry = graph.get(slug);
-          if (!entry) {
-            entry = { label, members: new Set() };
-            graph.set(slug, entry);
-          }
-          membersForAlternatives.forEach((member) => entry.members.add(member));
-          if (!entry.label && label) {
-            entry.label = label;
-          }
-        });
-      }
-    });
-    return graph;
-  })();
+  // Only reviewed, recipe-specific pairs enter the stock engine. Being in
+  // the same broad ingredient category is not evidence of interchangeability.
+  const recipeSwapIndex = new Map(recipes.map((recipe) => [recipe.id, reviewedSubstitutions.getRecipeSwaps(recipe)]));
+  const substitutionGraph = new Map();
+  recipeSwapIndex.forEach((rules) => rules.forEach(({ requiredSlug, substituteSlug }) => {
+    if (!ingredientBySlug.has(requiredSlug) || !ingredientBySlug.has(substituteSlug)) return;
+    if (!substitutionGraph.has(requiredSlug)) {
+      substitutionGraph.set(requiredSlug, { label: 'Reviewed swap', members: new Set() });
+    }
+    substitutionGraph.get(requiredSlug).members.add(substituteSlug);
+  }));
 
   const generatedIngredientCoverage = ensureIngredientCoverage(
     recipes,
@@ -3672,24 +3541,87 @@
     return reasons;
   };
 
-  // Broad catalog families are not cooking instructions. Only these same-form
-  // liquid milk candidates may affect stock or shopping automatically for now.
-  const milkRequests = new Set(['dairy-milk-whole', 'dairy-milk-2', 'dairy-milk-skim', 'dairy-lactose-free-milk']);
-  const milkCandidates = new Set([...milkRequests, 'alt-milk-almond', 'alt-milk-oat', 'alt-milk-soy', 'alt-milk-pea']);
-  const canUseStockSubstitute = (required, candidate, constraints, excludedAllergens) => {
-    if (!milkRequests.has(required) || !milkCandidates.has(candidate)) return false;
-    const ingredient = ingredientBySlug.get(candidate);
-    if (!ingredient) return false;
+  const getUnmatchedMemberDiets = (recipe, constraints) => {
+    const recipeTags = new Set(recipe.tags || []);
+    const recipeAllergens = getRecipeAllergens(recipe);
+    return Array.from(new Set(constraints.flatMap((member) => member.diets || []))).filter((diet) => {
+      const tags = canonicalTagLookup.get(diet) || new Set([diet]);
+      if (diet === 'Dairy Free' && recipeAllergens.has('dairy')) return true;
+      if (diet === 'Gluten Free' && recipeAllergens.has('gluten')) return true;
+      if (diet === 'Vegan' && ['dairy', 'eggs', 'fish', 'shellfish'].some((value) => recipeAllergens.has(value))) return true;
+      return !Array.from(tags).some((tag) => recipeTags.has(tag));
+    });
+  };
+
+  const canUseReviewedCandidate = (rule, constraints, excludedAllergens = new Set()) => {
+    const ingredient = ingredientBySlug.get(rule.substituteSlug);
+    if (!ingredient || rule.ratio !== 1) return false;
     const allergens = new Set(deriveAllergensFromIngredients([ingredient]));
     if (Array.from(allergens).some((allergen) => excludedAllergens.has(allergen))) return false;
     return constraints.every((member) => {
       if ((member.allergies || []).some((value) => allergens.has(value.trim().toLowerCase()))) return false;
-      if ((member.diets || []).some((diet) => diet.toLowerCase() === 'vegan')
-        && !(ingredient.tags || []).includes('Vegan')) return false;
+      if (member.diets.includes('Dairy Free') && allergens.has('dairy')) return false;
+      if (member.diets.includes('Gluten Free') && allergens.has('gluten')) return false;
+      if (member.diets.includes('Vegan') && !(ingredient.tags || []).includes('Vegan')) return false;
       return !familyDislikes.recipeConflictsWithTokens({
-        recipeSlugs: [candidate], tokens: member.dislikeTokens, ingredientBySlug,
+        recipeSlugs: [rule.substituteSlug], tokens: member.dislikeTokens, ingredientBySlug,
       });
     });
+  };
+
+  const getRecipeDietPlan = (recipe, constraints, filters = ensureMealFilters()) => {
+    const missingDiets = getUnmatchedMemberDiets(recipe, constraints);
+    if (!missingDiets.length) return { ok: true, swaps: [], missingDiets };
+    if (normalizeFamilyDietMode(filters.familyDietMode) !== 'with-swaps') return { ok: false, swaps: [], missingDiets };
+    const rules = recipeSwapIndex.get(recipe.id) || [];
+    if (!rules.length) return { ok: false, swaps: [], missingDiets };
+    const excluded = getTriStateSets(filters, 'allergies').exclude;
+    const allowed = rules.filter((rule) => canUseReviewedCandidate(rule, constraints, excluded));
+    const stockedKeys = new Set();
+    const stockLines = getStockLines(recipe, (state.servingOverrides[recipe.id] || recipe.baseServings || 1)
+      / (recipe.baseServings || 1));
+    const profiles = readStockProfiles();
+    allowed.forEach((rule) => {
+      const lines = stockLines.filter(({ slug }) => slug === rule.requiredSlug)
+        .map((line) => ({ ...line, slug: rule.substituteSlug }));
+      if (lines.length && !assessPlannerStock([{ lines }], profiles)[0].missing.length) {
+        stockedKeys.add(`${rule.requiredSlug}:${rule.substituteSlug}`);
+      }
+    });
+    // Prefer a sufficient on-hand choice in a reviewed group. If none is
+    // stocked, the adapted recipe is still searchable and the choice is shoppable.
+    const adaptation = reviewedSubstitutions.findDietAdaptation(recipe, missingDiets, (rule) => {
+      const matches = allowed.filter(({ requiredSlug }) => requiredSlug === rule.requiredSlug);
+      return matches.some(({ substituteSlug }) => substituteSlug === rule.substituteSlug)
+        && (!matches.some(({ substituteSlug }) => stockedKeys.has(`${rule.requiredSlug}:${substituteSlug}`))
+          || stockedKeys.has(`${rule.requiredSlug}:${rule.substituteSlug}`));
+    });
+    return { ok: Boolean(adaptation), swaps: adaptation?.swaps || [], missingDiets };
+  };
+
+  const canUseSavedSwaps = (recipe, swaps, constraints) => {
+    if (!swaps.length || !swaps.every((rule) => canUseReviewedCandidate(rule, constraints))) return false;
+    const missingDiets = getUnmatchedMemberDiets(recipe, constraints);
+    if (!missingDiets.length) return true;
+    const plan = reviewedSubstitutions.findDietAdaptation(recipe, missingDiets, (rule) =>
+      swaps.some((saved) => saved.requiredSlug === rule.requiredSlug && saved.substituteSlug === rule.substituteSlug));
+    return Boolean(plan && plan.swaps.length === swaps.length);
+  };
+
+  const describeSwap = (rule) => `${ingredientBySlug.get(rule.requiredSlug)?.name || rule.requiredSlug} → ${ingredientBySlug.get(rule.substituteSlug)?.name || rule.substituteSlug}`;
+
+  const applyRecipeSwaps = (recipe, swaps) => {
+    if (!swaps.length) return recipe;
+    const byRequired = new Map(swaps.map((rule) => [rule.requiredSlug, rule]));
+    return {
+      ...recipe,
+      ingredients: recipe.ingredients.map((line) => {
+        const swap = byRequired.get(line.token);
+        if (!swap) return line;
+        const substitute = ingredientBySlug.get(swap.substituteSlug);
+        return { ...line, token: substitute.slug, item: substitute.name };
+      }),
+    };
   };
 
   const requirementCache = new Map();
@@ -3717,11 +3649,17 @@
     }));
   };
 
-  const makeStockRequest = (recipe, servings, constraints, allowSubstitutions, excludedAllergens = new Set()) => ({
-    lines: getStockLines(recipe, (servings || recipe.baseServings || 1) / (recipe.baseServings || 1)),
-    allowSubstitute: (required, candidate) => allowSubstitutions
-      && canUseStockSubstitute(required, candidate, constraints, excludedAllergens),
-  });
+  const makeStockRequest = (recipe, servings, constraints, allowSubstitutions, excludedAllergens = new Set(), forcedSwaps = []) => {
+    const required = new Map(forcedSwaps.map((rule) => [rule.requiredSlug, rule.substituteSlug]));
+    const rules = recipeSwapIndex.get(recipe.id) || [];
+    return {
+      lines: getStockLines(recipe, (servings || recipe.baseServings || 1) / (recipe.baseServings || 1))
+        .map((line) => required.has(line.slug) ? { ...line, slug: required.get(line.slug) } : line),
+      allowSubstitute: (from, to) => allowSubstitutions && rules.some((rule) =>
+        rule.requiredSlug === from && rule.substituteSlug === to
+        && canUseReviewedCandidate(rule, constraints, excludedAllergens)),
+    };
+  };
 
   const readStockProfiles = () => {
     try {
@@ -3930,7 +3868,8 @@
   const updateScheduleDislikeWarning = () => {
     const { currentRecipe, selectedMembers, dislikeWarning, submitButton } = scheduleDialogState;
     if (!currentRecipe || !dislikeWarning || !submitButton) return false;
-    const conflicts = getMemberConstraints(selectedMembers)
+    const constraints = getMemberConstraints(selectedMembers);
+    const conflicts = constraints
       .map((member) => ({ member, reasons: getRecipeConflicts(currentRecipe, member) }))
       .filter(({ reasons }) => reasons.length);
     const blocked = conflicts.length > 0;
@@ -3941,8 +3880,20 @@
     dislikeWarning.textContent = blocked
       ? `${hasAllergy ? 'Food' : 'Dislike'} conflict for ${names.join(', ')}. Remove the attendee or choose another meal.`
       : '';
-    submitButton.disabled = blocked;
-    return blocked;
+    const diet = getRecipeDietPlan(currentRecipe, constraints);
+    const { dietNote, requireDietAdaptation } = scheduleDialogState;
+    const invalidAdaptation = Boolean(requireDietAdaptation && !diet.ok);
+    scheduleDialogState.recipeSwaps = blocked || invalidAdaptation ? [] : diet.swaps;
+    if (dietNote) {
+      dietNote.hidden = blocked || (diet.ok && !diet.swaps.length);
+      dietNote.textContent = invalidAdaptation
+        ? 'No reviewed version meets all the selected attendees’ diets. Change attendance or choose another recipe.'
+        : diet.swaps.length
+          ? `This meal will use: ${diet.swaps.map(describeSwap).join('; ')}.`
+          : !diet.ok ? `Check the selected diets before cooking: ${diet.missingDiets.join(', ')}.` : '';
+    }
+    submitButton.disabled = blocked || invalidAdaptation;
+    return submitButton.disabled;
   };
 
   const renderScheduleDialogMembers = () => {
@@ -4014,8 +3965,10 @@
     const metadata = {
       recipeId: typeof currentRecipe.id === 'string' ? currentRecipe.id : undefined,
       attendance: { members, guests },
+      recipeSwaps: scheduleDialogState.recipeSwaps,
+      batches: currentRecipe.makes ? state.servingOverrides[currentRecipe.id] || 1 : undefined,
     };
-    const added = addMealPlanEntry(dateValue, 'meal', recipeTitle, timeValue, metadata);
+    const added = addMealPlanEntry(dateValue, currentRecipe.makes ? 'prep' : 'meal', recipeTitle, timeValue, metadata);
     if (!added) {
       return;
     }
@@ -4541,6 +4494,11 @@
     dislikeWarning.setAttribute('role', 'status');
     dislikeWarning.hidden = true;
     form.appendChild(dislikeWarning);
+    const dietNote = document.createElement('p');
+    dietNote.className = 'schedule-dialog__diet-note';
+    dietNote.setAttribute('aria-live', 'polite');
+    dietNote.hidden = true;
+    form.appendChild(dietNote);
     actions.appendChild(cancelButton);
     actions.appendChild(submitButton);
     form.appendChild(actions);
@@ -4571,6 +4529,7 @@
     scheduleDialogState.memberContainer = memberContainer;
     scheduleDialogState.guestInput = guestInput;
     scheduleDialogState.dislikeWarning = dislikeWarning;
+    scheduleDialogState.dietNote = dietNote;
     scheduleDialogState.submitButton = submitButton;
 
     return scheduleDialogState;
@@ -4582,6 +4541,8 @@
     }
     const dialog = ensureRecipeScheduleDialog();
     dialog.currentRecipe = recipe;
+    const filterMembers = getMealFilterSelectedFamilyMemberIds();
+    dialog.requireDietAdaptation = getRecipeDietPlan(recipe, getMemberConstraints(filterMembers)).swaps.length > 0;
     const recipeTitle = typeof recipe.name === 'string' ? recipe.name : 'Recipe';
     if (dialog.recipeLabel) {
       dialog.recipeLabel.textContent = recipeTitle;
@@ -4602,9 +4563,9 @@
     let defaultMembers = Array.isArray(scheduleDialogState.lastSelectedMembers)
       ? scheduleDialogState.lastSelectedMembers.filter((id) => availableIds.includes(id))
       : [];
-    if (!defaultMembers.length) {
-      defaultMembers = availableIds.slice();
-    }
+    if (filterMembers.length) defaultMembers = filterMembers.filter((id) => availableIds.includes(id));
+    if (!defaultMembers.length) defaultMembers = availableIds.slice();
+    if (recipe.makes) defaultMembers = [];
     scheduleDialogState.selectedMembers = new Set(defaultMembers);
     renderScheduleDialogMembers();
     updateScheduleDislikeWarning();
@@ -5118,6 +5079,7 @@
         ),
         pantryOnly: Boolean(mealFilters.pantryOnly),
         substitutionsAllowed: Boolean(mealFilters.substitutionsAllowed),
+        familyDietMode: normalizeFamilyDietMode(mealFilters.familyDietMode),
       },
       pantryFilters: {
         search: typeof pantryFilters.search === 'string' ? pantryFilters.search : '',
@@ -5589,7 +5551,8 @@
     });
     entries.forEach((entry) => {
       const recipe = getRecipeForEntry(entry);
-      if (!recipe || !recipe.nutritionPerServing) {
+      // Published nutrition is for the original recipe, not a changed dish or ingredient batch.
+      if (!recipe || !recipe.nutritionPerServing || recipe.makes || entry.recipeSwaps?.length || entry.swapReviewNeeded) {
         return;
       }
       const attendance = sanitizeMealPlanAttendance(entry.attendance ?? entry.servings);
@@ -5694,6 +5657,11 @@
       const { recipeId } = metadata;
       if (typeof recipeId === 'string' && recipeLookupById.has(recipeId)) {
         entry.recipeId = recipeId;
+        if (recipeLookupById.get(recipeId)?.makes) {
+          entry.batches = Math.min(99, Math.max(1, parseNonNegativeInteger(metadata.batches, 1)));
+        }
+        const swaps = storedRecipeSwaps(recipeLookupById.get(recipeId), metadata.recipeSwaps);
+        if (swaps.length) entry.recipeSwaps = swaps.map(({ requiredSlug, substituteSlug }) => ({ requiredSlug, substituteSlug }));
       }
     }
     let attendance = sanitizeMealPlanAttendance(metadata?.attendance ?? metadata?.servings);
@@ -5762,7 +5730,11 @@
         members.delete(memberId);
       } else {
         const member = state.familyMembers.find((candidate) => candidate.id === memberId);
-        if (!member || getRecipeConflicts(getRecipeForEntry(entry), member).length) return null;
+        const recipe = getRecipeForEntry(entry);
+        if (!member || getRecipeConflicts(recipe, member).length) return null;
+        if ((entry.recipeSwaps?.length || entry.swapReviewNeeded)
+          && !canUseSavedSwaps(recipe, storedRecipeSwaps(recipe, entry.recipeSwaps),
+            getMemberConstraints([...members, memberId]))) return null;
         members.add(memberId);
       }
       return { ...attendance, members: Array.from(members) };
@@ -6243,6 +6215,13 @@
 
   const renderRecipeFamilyFilter = () => {
     const container = elements.recipeFamilyFilter;
+    const dietMode = document.getElementById('family-diet-mode');
+    if (dietMode) {
+      dietMode.hidden = state.activeView !== 'meals' || !getRecipeFamilyFilterSelections().diets.size;
+      dietMode.querySelectorAll('[data-family-diet-mode]').forEach((button) => {
+        button.setAttribute('aria-pressed', String(button.dataset.familyDietMode === ensureMealFilters().familyDietMode));
+      });
+    }
     if (!container) return;
     const isMealsView = state.activeView === 'meals';
     const members = ensureFamilySanitized();
@@ -6533,8 +6512,8 @@
         );
         elements.substitutionToggle.setAttribute('aria-pressed', substitutionsAllowed ? 'true' : 'false');
         const substitutionTitle = substitutionsAllowed
-          ? 'Substitutions on: recipes may use pantry-friendly alternatives'
-          : 'Substitutions off: recipes must match pantry exactly';
+          ? 'Pantry swaps on: use measured, reviewed alternatives when stocked'
+          : 'Pantry swaps off: only apply swaps chosen by the family diet view';
         elements.substitutionToggle.setAttribute('title', substitutionTitle);
         elements.substitutionToggle.setAttribute('aria-label', substitutionTitle);
       } else {
@@ -6783,7 +6762,18 @@
     memberList.className = 'meal-plan-entry__members';
     const recipe = getRecipeForEntry(entry);
     const dislikes = readFamilyDislikes();
+    const savedSwaps = storedRecipeSwaps(recipe, entry.recipeSwaps);
     const conflictingAttendees = [];
+    if (entry.swapReviewNeeded || (savedSwaps.length && !canUseSavedSwaps(recipe, savedSwaps, getMemberConstraints(attendance.members)))) {
+      const note = document.createElement('p');
+      note.className = 'schedule-dialog__dislike-warning';
+      note.textContent = 'Review the saved swaps for the selected attendees before cooking.';
+      controls.appendChild(note);
+    } else if (savedSwaps.length) {
+      const note = document.createElement('p');
+      note.textContent = `Planned swaps: ${savedSwaps.map(describeSwap).join('; ')}.`;
+      controls.appendChild(note);
+    }
     state.familyMembers.forEach((member) => {
       if (!member || !member.id) {
         return;
@@ -6798,8 +6788,13 @@
       button.textContent = member.icon || '👤';
       const active = attendance.members.includes(member.id);
       const reasons = getRecipeConflicts(recipe, { ...member, dislikeTokens: getMemberDislikes(member, dislikes) });
+      if (!active && (savedSwaps.length || entry.swapReviewNeeded)
+        && !canUseSavedSwaps(recipe, savedSwaps, getMemberConstraints([...attendance.members, member.id]))) {
+        reasons.push('saved swap requires review');
+      }
       const conflict = reasons.length > 0;
-      const conflictType = reasons.some((reason) => reason.startsWith('allergy:')) ? 'allergy' : 'dislike';
+      const conflictType = reasons.some((reason) => reason.startsWith('allergy:')) ? 'allergy'
+        : reasons.includes('dislike') ? 'dislike' : 'swap';
       button.setAttribute('aria-label', conflict ? `${member.name} (${conflictType} conflict)` : member.name);
       button.setAttribute('aria-pressed', String(active));
       if (active) {
@@ -7689,18 +7684,18 @@
     renderMealPlan();
   };
 
-  const getRecipeStockFit = (recipe, filters, constraints, inventoryProfiles) => {
+  const getRecipeStockFit = (recipe, filters, constraints, inventoryProfiles, diet = getRecipeDietPlan(recipe, constraints, filters)) => {
     const excludedAllergens = new Set(Array.from(getTriStateSets(filters, 'allergies').exclude,
       (value) => value.trim().toLowerCase()));
     const request = makeStockRequest(
-      recipe, state.servingOverrides[recipe.id], constraints, Boolean(filters.substitutionsAllowed), excludedAllergens,
+      recipe, state.servingOverrides[recipe.id], constraints, Boolean(filters.substitutionsAllowed), excludedAllergens, diet.swaps,
     );
     const [fit] = assessPlannerStock([request], inventoryProfiles);
     const total = new Set(request.lines.map(({ slug }) => slug)).size;
-    const substitutions = fit.substitutions.map(({ requiredSlug, substituteSlug }) => ({
-      requiredSlug, substituteSlug, required: ingredientBySlug.get(requiredSlug),
-      substitute: ingredientBySlug.get(substituteSlug), familyLabel: substitutionGraph.get(requiredSlug)?.label,
-    }));
+    const optional = fit.substitutions.map(({ requiredSlug, substituteSlug }) =>
+      (recipeSwapIndex.get(recipe.id) || []).find((rule) => rule.requiredSlug === requiredSlug && rule.substituteSlug === substituteSlug))
+      .filter(Boolean);
+    const substitutions = [...diet.swaps, ...optional];
     const status = !total ? 'unknown' : fit.missing.length
       ? fit.missing.length <= 2 ? 'nearly-ready' : 'needs-shopping'
       : substitutions.length ? 'ready-with-substitutions' : 'ready';
@@ -7725,11 +7720,15 @@
         if (!recipe) return;
         const attendance = sanitizeMealPlanAttendance(entry.attendance ?? entry.servings);
         const constraints = getMemberConstraints(attendance.members);
-        const servings = constraints.length + attendance.guests
-          || state.servingOverrides[recipe.id] || recipe.baseServings;
+        const servings = recipe.makes ? entry.batches || 1
+          : constraints.length + attendance.guests || state.servingOverrides[recipe.id] || recipe.baseServings;
+        const swaps = storedRecipeSwaps(recipe, entry.recipeSwaps);
+        const foodConflict = constraints.some((member) => getRecipeConflicts(recipe, member).length);
+        const settled = swaps.length && !foodConflict && canUseSavedSwaps(recipe, swaps, constraints);
         candidates.push(recipe);
         requests.push(makeStockRequest(recipe, servings, constraints,
-          allowSubstitutions && !constraints.some((member) => getRecipeConflicts(recipe, member).length)));
+          allowSubstitutions && !foodConflict && !entry.recipeSwaps?.length && !entry.swapReviewNeeded,
+          new Set(), settled ? swaps : []));
       });
     });
     const missingBySlug = new Map();
@@ -7758,7 +7757,7 @@
     if (filters.search && !haystack.includes(filters.search.toLowerCase())) {
       return false;
     }
-    const { allergies: familyAllergies, diets: familyDiets } = getRecipeFamilyFilterSelections();
+    const { allergies: familyAllergies } = getRecipeFamilyFilterSelections();
     const selectedCategories = new Set(Array.isArray(filters.categories) ? filters.categories : []);
     if (selectedCategories.size) {
       const matchedIngredients = recipeIngredientMatches.get(recipe.id) || new Set();
@@ -7769,12 +7768,6 @@
       if (!hasSelectedCategory) return false;
     }
     const tagSelections = getTriStateSets(filters, 'tags');
-    if (familyDiets instanceof Set) {
-      familyDiets.forEach((diet) => {
-        tagSelections.include.add(diet);
-        tagSelections.exclude.delete(diet);
-      });
-    }
     if (tagSelections.include.size) {
       const recipeTags = Array.isArray(recipe.tags) ? recipe.tags : [];
       const hasAllTagSelections = Array.from(tagSelections.include).every((selected) => {
@@ -7884,41 +7877,56 @@
     body.dataset.recipeDetailsBuilt = 'true';
 
     const filters = ensureMealFilters();
-    const substitutionsAllowed = Boolean(filters.substitutionsAllowed);
-    const pantryEvaluation = substitutionsAllowed
-      ? getRecipeStockFit(recipe, filters, getMemberConstraints(getMealFilterSelectedFamilyMemberIds()))
-      : null;
+    const constraints = getMemberConstraints(getMealFilterSelectedFamilyMemberIds());
+    const effective = getEffectiveCookingRecipe(recipe.id);
+    const swaps = effective?.swaps || [];
+    const applied = new Set(swaps.map(({ requiredSlug }) => requiredSlug));
+    const excluded = getTriStateSets(filters, 'allergies').exclude;
+    const suggested = (recipeSwapIndex.get(recipe.id) || []).filter((rule) =>
+      !applied.has(rule.requiredSlug) && canUseReviewedCandidate(rule, constraints, excluded));
 
     const ingredientSection = document.createElement('section');
     ingredientSection.className = 'meal-card__section';
     const ingredientHeading = document.createElement('h4');
-    ingredientHeading.textContent = 'Ingredients';
+    ingredientHeading.textContent = recipe.makes
+      ? `Ingredients for ${currentServings} ${currentServings === 1 ? 'batch' : 'batches'}` : 'Ingredients';
     ingredientSection.appendChild(ingredientHeading);
-    if (substitutionsAllowed && pantryEvaluation && pantryEvaluation.substitutions.length) {
-      const substitutionNotice = document.createElement('div');
-      substitutionNotice.className = 'meal-card__substitution-notice';
-      const substitutionTitle = document.createElement('span');
-      substitutionTitle.className = 'meal-card__substitution-title';
-      substitutionTitle.textContent =
-        pantryEvaluation.substitutions.length === 1 ? 'Using a substitute' : 'Using substitutes';
-      substitutionNotice.appendChild(substitutionTitle);
-      const substitutionList = document.createElement('ul');
-      substitutionList.className = 'meal-card__substitution-list';
-      pantryEvaluation.substitutions.forEach((entry) => {
-        if (!entry) return;
-        const item = document.createElement('li');
-        const requiredName = entry.required?.name || entry.requiredSlug || 'Required ingredient';
-        const substituteName = entry.substitute?.name || entry.substituteSlug || 'Alternative';
-        const labelPrefix = entry.familyLabel ? `${entry.familyLabel}: ` : '';
-        item.textContent = `${labelPrefix}${requiredName} → ${substituteName}`;
-        substitutionList.appendChild(item);
-      });
-      substitutionNotice.appendChild(substitutionList);
-      ingredientSection.appendChild(substitutionNotice);
+    if (recipe.makes) {
+      const yieldLine = document.createElement('p');
+      yieldLine.textContent = `Makes ${formatQuantity(recipe.makes.quantity * scale)} ${recipe.makes.unit}.`;
+      ingredientSection.appendChild(yieldLine);
+      if (typeof recipe.sourceUrl === 'string' && recipe.sourceUrl.startsWith('https://')) {
+        const source = document.createElement('a');
+        source.href = recipe.sourceUrl;
+        source.textContent = 'Recipe reference';
+        source.target = '_blank';
+        source.rel = 'noopener noreferrer';
+        ingredientSection.appendChild(source);
+      }
     }
+    const appendSwaps = (title, list) => {
+      if (!list.length) return;
+      const section = document.createElement('section');
+      section.className = 'meal-card__substitution-notice';
+      const label = document.createElement('h5');
+      label.className = 'meal-card__substitution-title';
+      label.textContent = title;
+      section.appendChild(label);
+      const items = document.createElement('ul');
+      items.className = 'meal-card__substitution-list';
+      list.forEach((rule) => {
+        const item = document.createElement('li');
+        item.textContent = `${describeSwap(rule)}. ${rule.instruction}`;
+        items.appendChild(item);
+      });
+      section.appendChild(items);
+      ingredientSection.appendChild(section);
+    };
+    appendSwaps('Swaps applied to this recipe', swaps);
+    appendSwaps(swaps.length ? 'Other reviewed suggestions (not applied)' : 'Reviewed swap suggestions (not applied)', suggested);
     const ingredientList = document.createElement('ul');
     ingredientList.className = 'ingredient-list';
-    recipe.ingredients.forEach((ingredient) => {
+    (effective?.recipe || recipe).ingredients.forEach((ingredient) => {
       const item = document.createElement('li');
       const quantity = document.createElement('span');
       quantity.className = 'ingredient-quantity';
@@ -7970,7 +7978,7 @@
 
     const allergenBlock = document.createElement('div');
     const allergenHeading = document.createElement('h4');
-    allergenHeading.textContent = 'Allergens';
+    allergenHeading.textContent = swaps.length ? 'Allergens listed for the original recipe' : 'Allergens';
     allergenBlock.appendChild(allergenHeading);
     const allergenList = document.createElement('ul');
     allergenList.className = 'inline-list';
@@ -7989,7 +7997,7 @@
       const nutritionSection = document.createElement('section');
       nutritionSection.className = 'meal-card__section nutrition';
       const nutritionHeading = document.createElement('h4');
-      nutritionHeading.textContent = 'Nutrition';
+      nutritionHeading.textContent = recipe.makes ? 'Nutrition per batch (estimated)' : swaps.length ? 'Nutrition for the original recipe' : 'Nutrition';
       nutritionSection.appendChild(nutritionHeading);
       const grid = document.createElement('div');
       grid.className = 'nutrition-grid';
@@ -8000,7 +8008,7 @@
         label.textContent = key;
         const perServing = document.createElement('span');
         perServing.className = 'nutrition-value';
-        perServing.textContent = `${value} / serving`;
+        perServing.textContent = `${value} / ${recipe.makes ? 'batch' : 'serving'}`;
         const total = document.createElement('span');
         total.className = 'nutrition-total';
         total.textContent = `${Math.round(value * currentServings * 10) / 10} total`;
@@ -8163,7 +8171,7 @@
 
     const display = document.createElement('div');
     display.className = 'serving-controls__display';
-    display.textContent = `[${currentServings}] Servings`;
+    display.textContent = `[${currentServings}] ${recipe.makes ? 'Batches' : 'Servings'}`;
     controls.appendChild(display);
 
     const decreaseButton = document.createElement('button');
@@ -8373,13 +8381,18 @@
     const constraints = getMemberConstraints(ids);
     const tokens = familyDislikes.normalizeTokenList(constraints.flatMap(({ dislikeTokens }) => dislikeTokens));
     const inventoryProfiles = readStockProfiles();
+    const dietPlans = new Map();
+    const getDietPlan = (recipe) => {
+      if (!dietPlans.has(recipe.id)) dietPlans.set(recipe.id, getRecipeDietPlan(recipe, constraints, filters));
+      return dietPlans.get(recipe.id);
+    };
     const stockFitCache = new Map();
     const getStockFit = (recipe) => {
-      if (!stockFitCache.has(recipe.id)) stockFitCache.set(recipe.id, getRecipeStockFit(recipe, filters, constraints, inventoryProfiles));
+      if (!stockFitCache.has(recipe.id)) stockFitCache.set(recipe.id, getRecipeStockFit(recipe, filters, constraints, inventoryProfiles, getDietPlan(recipe)));
       return stockFitCache.get(recipe.id);
     };
     const familyRecipes = constraints.length
-      ? recipes.filter((recipe) => !constraints.some((member) => getRecipeConflicts(recipe, member).length))
+      ? recipes.filter((recipe) => !constraints.some((member) => getRecipeConflicts(recipe, member).length) && getDietPlan(recipe).ok)
       : recipes;
     const filteredRecipes = familyRecipes.filter((recipe) => matchesMealFilters(recipe, getStockFit));
     const nextFilterSignature = JSON.stringify([filters, tokens]);
@@ -8408,7 +8421,14 @@
     elements.mealGrid.dataset.pageSize = String(pagination.pageSize);
     if (pagination.items.length) {
       pagination.items.forEach((recipe) => {
-        elements.mealGrid.appendChild(createMealCard(recipe));
+        const card = createMealCard(recipe);
+        if (getDietPlan(recipe).swaps.length) {
+          const note = document.createElement('p');
+          note.className = 'meal-card__diet-adaptation';
+          note.textContent = `Meets selected diets with reviewed swaps: ${getDietPlan(recipe).swaps.map(describeSwap).join('; ')}.`;
+          card.appendChild(note);
+        }
+        elements.mealGrid.appendChild(card);
       });
     } else {
       const empty = document.createElement('div');
@@ -8718,8 +8738,19 @@
     return true;
   };
 
+  const getEffectiveCookingRecipe = (recipeId) => {
+    const recipe = recipeLookupById.get(recipeId);
+    if (!recipe) return null;
+    const filters = ensureMealFilters();
+    const constraints = getMemberConstraints(getMealFilterSelectedFamilyMemberIds());
+    const swaps = constraints.some((member) => getRecipeConflicts(recipe, member).length)
+      ? [] : getRecipeStockFit(recipe, filters, constraints).substitutions;
+    return { recipe: applyRecipeSwaps(recipe, swaps), swaps };
+  };
+
   window.BlissfulApp = Object.assign({}, window.BlissfulApp || {}, {
     applyStarterState,
+    getEffectiveCookingRecipe,
     removeMemberDislikes,
   });
 
@@ -8818,6 +8849,12 @@
   };
 
   const bindEvents = () => {
+    document.getElementById('family-diet-mode')?.addEventListener('click', (event) => {
+      const button = event.target instanceof Element ? event.target.closest('[data-family-diet-mode]') : null;
+      if (!button) return;
+      ensureMealFilters().familyDietMode = normalizeFamilyDietMode(button.dataset.familyDietMode);
+      renderApp();
+    });
     const refreshStockProfile = () => {
       refreshSmartShopping();
       if (state.activeView === 'meals') renderMeals();

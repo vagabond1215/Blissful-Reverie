@@ -5,6 +5,7 @@
   const USAGE_KEY = 'blissful-pantry-usage';
   const recipes = Array.isArray(global.BLISSFUL_RECIPES) ? global.BLISSFUL_RECIPES : [];
   const ingredients = Array.isArray(global.BLISSFUL_INGREDIENTS) ? global.BLISSFUL_INGREDIENTS : [];
+  const ingredientBySlug = new Map(ingredients.map((ingredient) => [ingredient?.slug, ingredient]));
   const recipeById = new Map(recipes.filter((recipe) => recipe?.id).map((recipe) => [String(recipe.id), recipe]));
 
   const isRecord = (value) => value && typeof value === 'object' && !Array.isArray(value);
@@ -28,11 +29,12 @@
   const commitInventory = (inventory) => {
     const state = getState();
     state.pantryInventory = isRecord(inventory) ? inventory : {};
-    writeJson(APP_STATE_KEY, state);
+    if (!writeJson(APP_STATE_KEY, state)) return false;
     if (typeof global.BlissfulApp?.applyStarterState === 'function') {
       try { global.BlissfulApp.applyStarterState(state); } catch (error) {}
     }
     global.dispatchEvent?.(new CustomEvent('blissful-inventory-change', { detail: { inventory: state.pantryInventory } }));
+    return true;
   };
 
   const recordUsage = (changes) => {
@@ -52,11 +54,18 @@
 
   const summarizeConsumption = (result) => {
     if (!result?.ok) {
+      if (result?.reason === 'unavailable-make-process') return 'This homemade batch cannot be added to Pantry. No quantities changed.';
+      if (result?.reason === 'unavailable-swap') return 'The shown swap cannot be applied to tracked Pantry stock. No quantities changed.';
       if (result?.reason === 'insufficient-stock') return 'Not enough tracked Pantry stock to apply this recipe.';
       if (result?.reason === 'incompatible-existing-unit' || result?.reason === 'incompatible-unit') {
         return 'A tracked Pantry item needs a compatible unit or package conversion first.';
       }
       return 'Pantry quantities were not changed.';
+    }
+    if (result.produced) {
+      const { slug, amount, unit } = result.produced;
+      const name = ingredientBySlug.get(slug)?.name || result.outputName || slug;
+      return `Made ${name}: added ${amount} ${unit} to Pantry and used the batch ingredients.`;
     }
     const changed = result.changes?.length || 0;
     const skipped = result.skipped?.length || 0;
@@ -66,19 +75,74 @@
       : `Used ${changed} tracked Pantry item${changed === 1 ? '' : 's'}.`;
   };
 
-  const cookRecipe = (recipe) => {
+  const getActionSelection = (authoredRecipe) => {
+    const selection = global.BlissfulApp?.getEffectiveCookingRecipe?.(authoredRecipe?.id);
+    if (authoredRecipe?.id && selection?.recipe?.id === authoredRecipe.id) {
+      return { recipe: selection.recipe, swaps: Array.isArray(selection.swaps) ? selection.swaps : [] };
+    }
+    return { recipe: authoredRecipe, swaps: [] };
+  };
+
+  const prepareMakeProcess = (recipe, processes, servingScale) => {
+    const requested = recipe?.makes;
+    const process = (Array.isArray(processes) ? processes : []).find((entry) => entry?.id === requested?.processId);
+    const normalizeUnit = core.normalizeUnit;
+    if (!requested || !process?.output || !Array.isArray(process.inputs) || !Array.isArray(recipe.ingredients)
+      || typeof normalizeUnit !== 'function'
+      || !normalizeUnit(requested.unit)
+      || process.output.slug !== requested.slug
+      || Number(process.output.quantity) !== Number(requested.quantity)
+      || normalizeUnit(process.output.unit) !== normalizeUnit(requested.unit)
+      || !Number.isFinite(servingScale) || servingScale <= 0) return null;
+    const inputKey = (slug, quantity, unit) => JSON.stringify([slug, Number(quantity), normalizeUnit(unit)]);
+    const recipeInputs = recipe.ingredients.map((item) => inputKey(item.token, item.quantity, item.unit)).sort();
+    const processInputs = process.inputs.map((item) => inputKey(item.slug, item.quantity, item.unit)).sort();
+    if (recipeInputs.length !== processInputs.length || recipeInputs.some((item, index) => item !== processInputs[index])) return null;
+    return {
+      ...process,
+      inputs: process.inputs.map((item) => ({ ...item, quantity: Number(item.quantity) * servingScale })),
+      output: { ...process.output, quantity: Number(process.output.quantity) * servingScale },
+    };
+  };
+
+  const executeRecipePantryAction = ({
+    inventory = {}, recipe, swaps = [], processes = [], ingredients: catalog = [], matching = {}, profiles = {}, servingScale = 1,
+  } = {}) => {
+    if (recipe?.makes) {
+      const process = !swaps.length && prepareMakeProcess(recipe, processes, servingScale);
+      if (!process || typeof core.executeProcess !== 'function') {
+        return { ok: false, reason: 'unavailable-make-process', inventory };
+      }
+      const result = core.executeProcess({ inventory, process, profiles });
+      return result?.ok ? { ...result, changes: result.consumed, outputName: process.name } : result;
+    }
+
+    const result = core.consumeRecipe?.({ inventory, recipe, ingredients: catalog, matching, profiles, servingScale });
+    if (!result?.ok || !swaps.length) return result;
+
+    // The legacy cook path may skip untracked lines. Never debit other items if
+    // a swap explicitly shown to the user would be skipped or be unverified.
+    const swappedSlugs = new Set(swaps.map((swap) => swap.substituteSlug));
+    const changedSlugs = new Set(result.changes.map((change) => change.slug));
+    if (result.skipped.some((item) => swappedSlugs.has(item.slug || item.entry?.token))
+      || [...swappedSlugs].some((slug) => !slug || !changedSlugs.has(slug))) {
+      return { ok: false, reason: 'unavailable-swap', inventory };
+    }
+    return result;
+  };
+
+  const cookRecipe = (authoredRecipe) => {
     const state = getState();
-    const result = core.consumeRecipe?.({
-      inventory: isRecord(state.pantryInventory) ? state.pantryInventory : {},
-      recipe,
-      ingredients,
-      matching: global.BlissfulMatching || {},
-      profiles: getProfiles(),
+    const { recipe, swaps } = getActionSelection(authoredRecipe);
+    const inventory = isRecord(state.pantryInventory) ? state.pantryInventory : {};
+    const result = executeRecipePantryAction({
+      inventory, recipe, swaps, processes: global.BLISSFUL_INGREDIENT_PROCESSES,
+      ingredients, matching: global.BlissfulMatching || {}, profiles: getProfiles(),
       servingScale: getServingScale(recipe, state),
     });
-    if (result?.ok && result.changes?.length) {
+    if (result?.ok && (result.changes?.length || result.produced)) {
+      if (!commitInventory(result.inventory)) return { ok: false, reason: 'storage-unavailable', inventory };
       recordUsage(result.changes);
-      commitInventory(result.inventory);
     }
     return result;
   };
@@ -92,23 +156,51 @@
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'recipe-inventory-action__button';
-    button.textContent = 'Cook & use Pantry';
-    button.title = 'Explicitly consume tracked Pantry quantities for this recipe. Planning a meal never consumes inventory.';
+    const selection = getActionSelection(recipe);
+    button.textContent = recipe.makes ? 'Make & add to Pantry'
+      : selection.swaps.length ? 'Cook with swaps & use Pantry' : 'Cook & use Pantry';
+    button.title = recipe.makes ? 'Use one batch of ingredients, scaled to the serving selection, and add the yield to Pantry.'
+      : selection.swaps.length
+        ? selection.swaps.map(({ requiredSlug, substituteSlug }) =>
+          `${ingredientBySlug.get(requiredSlug)?.name || requiredSlug} → ${ingredientBySlug.get(substituteSlug)?.name || substituteSlug}`).join('; ')
+        : 'Explicitly consume tracked Pantry quantities for this recipe. Planning a meal never consumes inventory.';
     const status = document.createElement('span');
     status.className = 'recipe-inventory-action__status';
     status.setAttribute('aria-live', 'polite');
     button.addEventListener('click', (event) => {
       event.preventDefault();
       event.stopPropagation();
+      const restoreFocus = document.activeElement === button;
       const result = cookRecipe(recipe);
-      status.textContent = summarizeConsumption(result);
+      const message = summarizeConsumption(result);
+      if (status.isConnected) {
+        status.textContent = message;
+        return;
+      }
+      const replacement = document.querySelector(`#meal-grid .meal-card[data-recipe-id="${CSS.escape(recipe.id)}"]`);
+      if (replacement instanceof HTMLElement) {
+        enhanceCard(replacement);
+        const replacementStatus = replacement.querySelector('.recipe-inventory-action__status');
+        if (replacementStatus) replacementStatus.textContent = message;
+        if (restoreFocus) replacement.querySelector('.recipe-inventory-action__button')?.focus({ preventScroll: true });
+      } else {
+        let notice = document.getElementById('recipe-inventory-global-status');
+        if (!notice) {
+          notice = document.createElement('p');
+          notice.id = 'recipe-inventory-global-status';
+          notice.className = 'recipe-inventory-action__status';
+          notice.setAttribute('role', 'status');
+          document.getElementById('meal-grid')?.before(notice);
+        }
+        notice.textContent = message;
+      }
     });
     wrapper.addEventListener('click', (event) => event.stopPropagation());
     wrapper.append(button, status);
     card.appendChild(wrapper);
   };
 
-  const api = { getServingScale, summarizeConsumption, cookRecipe };
+  const api = { getServingScale, getActionSelection, prepareMakeProcess, executeRecipePantryAction, summarizeConsumption, cookRecipe };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.BlissfulRecipeInventory = Object.assign({}, global.BlissfulRecipeInventory || {}, api);
   if (typeof document === 'undefined') return;

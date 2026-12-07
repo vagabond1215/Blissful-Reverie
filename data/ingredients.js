@@ -301,15 +301,15 @@ window.BLISSFUL_INGREDIENTS = [
   { slug: 'oil-sunflower', name: 'Sunflower Oil', category: 'Oil/Fat', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
 
   // Sweeteners
-  { slug: 'sweetener-brown-sugar', name: 'Brown Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
+  { slug: 'sweetener-brown-sugar', name: 'Brown Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'], aliases: ["Light Brown Sugar"] },
   { slug: 'sweetener-honey', name: 'Honey', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian'] }, // not vegan
   { slug: 'sweetener-maple-syrup', name: 'Maple Syrup', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
-  { slug: 'sweetener-white-sugar', name: 'White Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
+  { slug: 'sweetener-white-sugar', name: 'White Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'], aliases: ["White Granulated Sugar", "Granulated Sugar"] },
   { slug: 'sweetener-agave-nectar', name: 'Agave Nectar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'sweetener-coconut-sugar', name: 'Coconut Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'sweetener-date-syrup', name: 'Date Syrup', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'sweetener-molasses', name: 'Molasses', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
-  { slug: 'sweetener-powdered-sugar', name: 'Powdered Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
+  { slug: 'sweetener-powdered-sugar', name: 'Powdered Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'], aliases: ["Confectioners Sugar", "Confectioner's Sugar", "Confectioners’ Sugar", "Icing Sugar", "Powdered Confectioners Sugar"] },
 
   // Baking
   { slug: 'baking-baking-powder', name: 'Baking Powder', category: 'Baking', tags: ['Gluten-Free*', 'Vegetarian', 'Vegan'] }, // *many are GF; check brand
@@ -689,4 +689,13 @@ window.BLISSFUL_INGREDIENTS = [
     category: 'Fruit',
     tags: ['Gluten-Free', 'Vegetarian', 'Vegan'],
   },
+  {"slug": "baking-cake-flour-substitute", "admissionVersion": 1, "name": "Cake Flour Substitute (AP Flour & Cornstarch)", "category": "Baking", "tags": ["Contains Gluten", "Vegetarian", "Vegan"]},
+  {"slug": "condiment-balsamic-vinaigrette", "admissionVersion": 1, "name": "Balsamic Vinaigrette", "category": "Condiment/Sauce", "tags": ["Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-basil", "admissionVersion": 1, "name": "Basil (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-oregano", "admissionVersion": 1, "name": "Oregano (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-parsley", "admissionVersion": 1, "name": "Parsley (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-rosemary", "admissionVersion": 1, "name": "Rosemary (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-thyme", "admissionVersion": 1, "name": "Thyme (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-italian-seasoning", "admissionVersion": 1, "name": "Italian Seasoning", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-pumpkin-pie-spice", "admissionVersion": 1, "name": "Pumpkin Pie Spice", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
 ];
