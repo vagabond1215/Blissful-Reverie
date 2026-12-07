@@ -105,8 +105,8 @@ Current Family behavior includes:
 - The primary member row is avatar, name, calorie target, birthday month, and birthday day.
 - Diet, Allergies, and Dislikes are arranged as the secondary member fields.
 - Clicking a member avatar opens a matrix picker containing initials and the available avatar choices; it does not cycle icons.
-- Dislikes uses the ingredient catalog as clickable/searchable chips. Selected ingredient chips can be clicked again to remove them.
-- Family dislike state continues to participate in recipe/scheduling conflict behavior.
+- Each member’s Dislikes picker searches ingredient names and aliases, ingredient categories, meal categories, and meals. Selected entries appear as removable chips. Existing ingredient and category chips remain compatible with backups, and explicit legacy “Dislikes:” summaries can still supply recognized items. Other old preference notes are preserved as-is.
+- Selected family members exclude conflicting meals before recipe pagination and from discovery suggestions. Calendar scheduling and attendee edits use the same rules. Previously scheduled meals stay on the calendar and flag any current conflicts when opened.
 
 ## Top-bar conventions
 

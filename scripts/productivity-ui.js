@@ -153,7 +153,7 @@
 
   const enhanceVisibleCards = () => document.querySelectorAll('.meal-card').forEach(enhanceRecipeCard);
 
-  const buildDashboardItems = () => getRecipes()
+  const buildDashboardItems = () => (currentContext?.discoveryRecipes || getRecipes())
     .map((recipe) => ({ recipe, fit: getRecipeFit(recipe) }))
     .filter((entry) => entry.fit.total > 0)
     .sort((a, b) => String(a.recipe.name || '').localeCompare(String(b.recipe.name || '')));

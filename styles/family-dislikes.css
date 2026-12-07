@@ -1,6 +1,5 @@
 /* Structured Family dislike tokens and schedule-conflict feedback. */
 
-.family-dislikes__legacy-input { display: none !important; }
 .family-dislikes__heading {
   display: flex;
   align-items: center;
@@ -40,40 +39,33 @@
   font-size: 0.68rem;
   font-weight: 650;
 }
-.family-dislikes__token-remove {
-  width: 18px;
-  height: 18px;
-  display: inline-grid;
-  place-items: center;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: var(--text-muted, #626a74);
-  font: inherit;
-  line-height: 1;
-  cursor: pointer;
-}
-.family-dislikes__token-remove:hover,
-.family-dislikes__token-remove:focus-visible { background: var(--surface-muted, #eceff2); color: var(--text, #111); }
+.family-dislikes__token { cursor: pointer; }
+.family-dislikes__token:hover,
+.family-dislikes__token:focus-visible { background: var(--surface-muted, #eceff2); }
+.family-member-card__secondary-field--dislikes > [role="status"]:empty { display: none; }
 .family-dislikes__empty { color: var(--text-muted, #818892); font-size: 0.7rem; }
 
-body.family-dislikes-picker-open { overflow: hidden; }
-.family-dislikes-picker[hidden] { display: none !important; }
-.family-dislikes-picker { position: fixed; inset: 0; z-index: 13500; display: grid; place-items: center; padding: 12px; }
-.family-dislikes-picker__backdrop { position: absolute; inset: 0; background: rgb(0 0 0 / 0.54); backdrop-filter: blur(2px); }
-.family-dislikes-picker__panel {
-  position: relative;
-  width: min(92vw, 720px);
-  max-height: min(86vh, 780px);
-  display: grid;
-  grid-template-rows: auto auto minmax(0, 1fr);
+.family-dislikes-picker {
+  box-sizing: border-box;
+  width: min(calc(100% - 24px), 720px);
+  max-width: none;
+  max-height: min(calc(100dvh - 24px), 780px);
+  margin: auto;
+  padding: 0;
   overflow: hidden;
+  color: var(--text, #111);
   border: 1px solid var(--border, #cbd0d7);
   border-radius: 14px;
   background: var(--surface, #fff);
   box-shadow: 0 18px 60px rgb(0 0 0 / 24%);
 }
+.family-dislikes-picker::backdrop { background: rgb(0 0 0 / 54%); }
+.family-dislikes-picker__panel {
+  max-height: min(calc(100dvh - 26px), 778px);
+  display: grid;
+  grid-template-rows: auto auto auto minmax(0, 1fr);
+}
+.family-dislikes-picker__status { margin: 0; padding: 0 16px; font-size: 0.75rem; color: var(--text-muted, #606873); }
 .family-dislikes-picker__header { display: flex; align-items: start; justify-content: space-between; gap: 14px; padding: 14px 16px 10px; }
 .family-dislikes-picker__header h2 { margin: 0; font-size: 1.05rem; }
 .family-dislikes-picker__header p { margin: 3px 0 0; color: var(--text-muted, #68707a); font-size: 0.75rem; }
@@ -86,14 +78,16 @@ body.family-dislikes-picker-open { overflow: hidden; }
 .family-dislikes-picker__choice { min-height: 34px; padding: 5px 8px; border: 1px solid var(--border-subtle, #dfe3e8); border-radius: 8px; background: var(--surface, #fff); color: var(--text, #111); font: inherit; font-size: 0.72rem; font-weight: 650; text-align: left; cursor: pointer; }
 .family-dislikes-picker__choice:hover,
 .family-dislikes-picker__choice:focus-visible { background: var(--surface-muted, #eef1f4); }
-.family-dislikes-picker__choice:disabled { opacity: 0.45; cursor: default; }
+.family-dislikes-picker__choice[aria-pressed="true"] {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+.family-dislikes-picker__choice[aria-pressed="true"]::after { content: " ✓"; }
+.family-dislikes-picker__choice:focus-visible { outline: 2px auto; outline-offset: -2px; }
 
-.meal-card--family-disliked { display: none !important; }
 .schedule-dialog__dislike-warning { margin: 8px 0; padding: 8px 10px; border: 1px solid #e0b7b7; border-radius: 8px; background: #fff4f4; color: #8a2d2d; font-size: 0.76rem; font-weight: 650; }
 .schedule-dialog__dislike-warning[hidden] { display: none !important; }
 
 @media (max-width: 560px) {
-  .family-dislikes-picker { padding: 5px; }
-  .family-dislikes-picker__panel { width: calc(100vw - 10px); max-height: calc(100dvh - 10px); }
   .family-dislikes-picker__section { grid-template-columns: 1fr 1fr; }
 }

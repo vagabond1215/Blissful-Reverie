@@ -3605,6 +3605,43 @@
     ));
   }
 
+  const familyDislikes = window.BlissfulFamilyDislikes;
+  const dislikeCatalog = familyDislikes.buildDislikeCatalog(ingredients, recipes);
+  const readFamilyDislikes = () => familyDislikes.readState(window.localStorage);
+  const getMemberDislikes = (member, dislikes = readFamilyDislikes()) =>
+    familyDislikes.tokensForMember(dislikes, member, dislikeCatalog);
+  const getSelectedDislikes = (memberIds) => {
+    const dislikes = readFamilyDislikes();
+    const ids = new Set(memberIds || []);
+    return familyDislikes.normalizeTokenList(state.familyMembers.filter((member) => ids.has(member.id))
+      .flatMap((member) => getMemberDislikes(member, dislikes)));
+  };
+  const recipeConflictsWithDislikes = (recipe, tokens) =>
+    Boolean(recipe && tokens.length && familyDislikes.recipeConflictsWithTokens({
+      recipe,
+      recipeSlugs: recipeIngredientMatches.get(recipe.id),
+      tokens,
+      ingredientBySlug,
+    }));
+  const dislikePicker = window.BlissfulFamilyDislikesPicker.create({
+    catalog: dislikeCatalog,
+    getTokens: getMemberDislikes,
+    saveTokens(member, tokens) {
+      const dislikes = readFamilyDislikes();
+      dislikes.members = { ...dislikes.members, [member.id]: tokens };
+      if (!familyDislikes.writeState(window.localStorage, dislikes)) return false;
+      window.dispatchEvent(new CustomEvent('blissful-family-dislikes-change', { detail: { memberId: member.id } }));
+      return true;
+    },
+  });
+  const removeMemberDislikes = (memberId) => {
+    const dislikes = readFamilyDislikes();
+    if (Object.hasOwn(dislikes.members, memberId)) {
+      delete dislikes.members[memberId];
+      familyDislikes.writeState(window.localStorage, dislikes);
+    }
+  };
+
   const proteinOptionsByCategory = new Map();
   proteinFilterDefinitions
     .filter((definition) => ingredientUsage.get(definition.slug))
@@ -3796,6 +3833,21 @@
     }
   };
 
+  const updateScheduleDislikeWarning = () => {
+    const { currentRecipe, selectedMembers, dislikeWarning, submitButton } = scheduleDialogState;
+    if (!currentRecipe || !dislikeWarning || !submitButton) return false;
+    const dislikes = readFamilyDislikes();
+    const conflicts = state.familyMembers.filter((member) => selectedMembers?.has(member.id))
+      .filter((member) => recipeConflictsWithDislikes(currentRecipe, getMemberDislikes(member, dislikes)));
+    const blocked = conflicts.length > 0;
+    dislikeWarning.hidden = !blocked;
+    dislikeWarning.textContent = blocked
+      ? `Dislike conflict for ${conflicts.map((member) => member.name).join(', ')}. Remove the attendee or choose another meal.`
+      : '';
+    submitButton.disabled = blocked;
+    return blocked;
+  };
+
   const renderScheduleDialogMembers = () => {
     const container = scheduleDialogState.memberContainer;
     if (!container) {
@@ -3834,6 +3886,7 @@
       if (scheduleDialogState.selectedMembers instanceof Set && scheduleDialogState.selectedMembers.has(member.id)) {
         button.classList.add('schedule-dialog__member--active');
       }
+      button.setAttribute('aria-pressed', String(scheduleDialogState.selectedMembers?.has(member.id) ?? false));
       button.appendChild(icon);
       button.appendChild(name);
       container.appendChild(button);
@@ -3845,6 +3898,7 @@
     if (!currentRecipe || !dateInput || !timeInput) {
       return;
     }
+    if (updateScheduleDislikeWarning()) return;
     const dateValue = dateInput.value;
     if (!isValidISODateString(dateValue)) {
       dateInput.focus();
@@ -3883,6 +3937,7 @@
   const refreshScheduleDialogMembersIfOpen = () => {
     if (scheduleDialogState.root && scheduleDialogState.root.dataset.open === 'true') {
       renderScheduleDialogMembers();
+      updateScheduleDislikeWarning();
     }
   };
 
@@ -3890,6 +3945,7 @@
     if (!elements.familyMemberList) {
       return;
     }
+    dislikePicker.close();
     let focusState = null;
     const activeElement = document.activeElement;
     if (
@@ -4103,18 +4159,7 @@
       );
       fieldGrid.appendChild(allergiesField);
 
-      const preferencesField = document.createElement('label');
-      preferencesField.className = 'family-member-card__field family-member-card__field--textarea';
-      const preferencesLabel = document.createElement('span');
-      preferencesLabel.textContent = 'Preferences & notes';
-      const preferencesInput = document.createElement('textarea');
-      preferencesInput.rows = 2;
-      preferencesInput.placeholder = 'Favorite flavors, dislikes, or reminders';
-      preferencesInput.value = member.preferences || '';
-      preferencesInput.dataset.familyField = 'preferences';
-      preferencesField.appendChild(preferencesLabel);
-      preferencesField.appendChild(preferencesInput);
-      fieldGrid.appendChild(preferencesField);
+      fieldGrid.appendChild(dislikePicker.renderField(member));
 
       card.appendChild(fieldGrid);
       elements.familyMemberList.appendChild(card);
@@ -4232,6 +4277,7 @@
       renderFamily();
       return;
     }
+    removeMemberDislikes(memberId);
     if (Array.isArray(scheduleDialogState.lastSelectedMembers)) {
       scheduleDialogState.lastSelectedMembers = scheduleDialogState.lastSelectedMembers.filter(
         (id) => id !== memberId,
@@ -4373,6 +4419,8 @@
         scheduleDialogState.selectedMembers.add(scheduleMember);
         target.classList.add('schedule-dialog__member--active');
       }
+      target.setAttribute('aria-pressed', String(scheduleDialogState.selectedMembers.has(scheduleMember)));
+      updateScheduleDislikeWarning();
     });
 
     guestInput.addEventListener('input', () => {
@@ -4390,6 +4438,11 @@
     submitButton.type = 'submit';
     submitButton.className = 'schedule-dialog__button schedule-dialog__button--primary';
     submitButton.textContent = 'Add to calendar';
+    const dislikeWarning = document.createElement('p');
+    dislikeWarning.className = 'schedule-dialog__dislike-warning';
+    dislikeWarning.setAttribute('role', 'status');
+    dislikeWarning.hidden = true;
+    form.appendChild(dislikeWarning);
     actions.appendChild(cancelButton);
     actions.appendChild(submitButton);
     form.appendChild(actions);
@@ -4419,6 +4472,8 @@
     scheduleDialogState.timeInput = timeInput;
     scheduleDialogState.memberContainer = memberContainer;
     scheduleDialogState.guestInput = guestInput;
+    scheduleDialogState.dislikeWarning = dislikeWarning;
+    scheduleDialogState.submitButton = submitButton;
 
     return scheduleDialogState;
   };
@@ -4454,6 +4509,7 @@
     }
     scheduleDialogState.selectedMembers = new Set(defaultMembers);
     renderScheduleDialogMembers();
+    updateScheduleDislikeWarning();
     if (dialog.guestInput) {
       const lastGuests = Math.max(0, parseNonNegativeInteger(scheduleDialogState.lastGuestCount, 0));
       dialog.guestInput.value = String(lastGuests);
@@ -5541,7 +5597,7 @@
       }
     }
     let attendance = sanitizeMealPlanAttendance(metadata?.attendance ?? metadata?.servings);
-    if (!attendance.members.length && state.familyMembers.length) {
+    if (!metadata?.attendance && !metadata?.servings && state.familyMembers.length) {
       attendance = {
         ...attendance,
         members: state.familyMembers.map((member) => member.id).filter(Boolean),
@@ -5585,7 +5641,7 @@
       return;
     }
     const current = sanitizeMealPlanAttendance(target.attendance ?? target.servings);
-    const updated = updater({ members: current.members.slice(), guests: current.guests });
+    const updated = updater({ members: current.members.slice(), guests: current.guests }, target);
     if (!updated) {
       return;
     }
@@ -5600,11 +5656,13 @@
     if (typeof memberId !== 'string' || !memberId) {
       return;
     }
-    updateMealPlanEntryAttendance(isoDate, entryId, (attendance) => {
+    updateMealPlanEntryAttendance(isoDate, entryId, (attendance, entry) => {
       const members = new Set(attendance.members);
       if (members.has(memberId)) {
         members.delete(memberId);
       } else {
+        const member = state.familyMembers.find((candidate) => candidate.id === memberId);
+        if (!member || recipeConflictsWithDislikes(getRecipeForEntry(entry), getMemberDislikes(member))) return null;
         members.add(memberId);
       }
       return { ...attendance, members: Array.from(members) };
@@ -6623,6 +6681,9 @@
 
     const memberList = document.createElement('div');
     memberList.className = 'meal-plan-entry__members';
+    const recipe = getRecipeForEntry(entry);
+    const dislikes = readFamilyDislikes();
+    const conflictingAttendees = [];
     state.familyMembers.forEach((member) => {
       if (!member || !member.id) {
         return;
@@ -6635,8 +6696,16 @@
       button.dataset.entryMember = member.id;
       button.title = member.name;
       button.textContent = member.icon || '👤';
-      if (attendance.members.includes(member.id)) {
+      const active = attendance.members.includes(member.id);
+      const conflict = recipeConflictsWithDislikes(recipe, getMemberDislikes(member, dislikes));
+      button.setAttribute('aria-label', conflict ? `${member.name} (dislike conflict)` : member.name);
+      button.setAttribute('aria-pressed', String(active));
+      if (active) {
         button.classList.add('meal-plan-entry__member--active');
+        if (conflict) conflictingAttendees.push(member.name);
+      } else if (conflict) {
+        button.disabled = true;
+        button.title = `${member.name} has a dislike that matches this meal.`;
       }
       memberList.appendChild(button);
     });
@@ -6669,6 +6738,12 @@
     guestField.appendChild(guestInput);
     controls.appendChild(guestField);
 
+    if (conflictingAttendees.length) {
+      const warning = document.createElement('p');
+      warning.className = 'schedule-dialog__dislike-warning';
+      warning.textContent = `Dislike conflict for ${conflictingAttendees.join(', ')}.`;
+      controls.appendChild(warning);
+    }
     article.appendChild(controls);
   };
 
@@ -8179,8 +8254,12 @@
       return;
     }
     const filters = ensureMealFilters();
-    const filteredRecipes = recipes.filter((recipe) => matchesMealFilters(recipe));
-    const nextFilterSignature = JSON.stringify(filters);
+    const tokens = getSelectedDislikes(getMealFilterSelectedFamilyMemberIds());
+    const familyRecipes = tokens.length
+      ? recipes.filter((recipe) => !recipeConflictsWithDislikes(recipe, tokens))
+      : recipes;
+    const filteredRecipes = familyRecipes.filter((recipe) => matchesMealFilters(recipe));
+    const nextFilterSignature = JSON.stringify([filters, tokens]);
     if (recipeFilterSignature && recipeFilterSignature !== nextFilterSignature) {
       recipePage = 1;
       expandedRecipeIds.clear();
@@ -8243,6 +8322,7 @@
         : [];
       productivityUi.render({
         recipes,
+        discoveryRecipes: familyRecipes,
         plannedRecipes,
         recipeById: recipeLookupById,
         recipeIngredientMatches,
@@ -8520,6 +8600,7 @@
 
   window.BlissfulApp = Object.assign({}, window.BlissfulApp || {}, {
     applyStarterState,
+    removeMemberDislikes,
   });
 
   const enhanceRecipesHeader = () => {
@@ -8617,6 +8698,14 @@
   };
 
   const bindEvents = () => {
+    window.addEventListener('storage', (event) => {
+      if (event.key !== familyDislikes.STORAGE_KEY) return;
+      refreshScheduleDialogMembersIfOpen();
+      if (state.activeView === 'meals') renderMeals();
+      else if (state.activeView === 'family') renderFamily();
+      else if (state.activeView === 'meal-plan') renderMealPlan();
+    });
+
     elements.viewToggleButtons.forEach((button) => {
       button.addEventListener('click', () => {
         const target = button.dataset.viewTarget;

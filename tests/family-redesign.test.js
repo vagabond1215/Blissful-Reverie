@@ -62,7 +62,7 @@ const familyScript = read('scripts/family-redesign.js');
 assert(familyScript.includes("button.textContent = 'Manage Family'"));
 assert(familyScript.includes('All member data will be permanently lost'));
 assert(familyScript.includes("label.textContent = 'Birthday'"));
-assert(familyScript.includes("label.textContent = 'Dislikes'"));
+assert(familyScript.includes("secondary.appendChild(dislikes)"));
 assert(familyScript.includes("iconSelect.hidden = true"));
 assert(familyScript.includes("remove.hidden = true"));
 
