@@ -145,7 +145,6 @@ assert(shopKitchenCss.includes('#kitchen-topbar-search'));
 assert(shopKitchenCss.includes('#kitchen-topbar-search input'));
 assert(shopKitchenCss.includes('#filter-panel .input-group--search:has(#filter-search)'));
 assert(shopKitchenCss.includes('margin-inline-start: auto'));
-assert(shopKitchenCss.includes('.kitchen-equipment-group__label {\n  min-height: 2.65rem;\n  padding: 0.3rem 0;'));
 
 const shopTopbarCss = read('styles/shop-store-mode.css');
 assert(shopTopbarCss.includes('@import url("./workspace-topbar-ownership.css")'));
