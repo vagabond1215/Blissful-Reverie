@@ -91,6 +91,22 @@ assert.deepEqual(changedInputs.inventory, inputStock, 'Recipe and process must a
 const unsupported = runtime.executeRecipePantryAction({ inventory: inputStock, recipe: homemade, swaps, processes: [process] });
 assert.equal(unsupported.reason, 'unavailable-make-process', 'An authored process cannot debit a differently adapted batch');
 
+const water = { token: 'recipe-ingredient-water', item: 'Tap water', pantryExempt: true, quantity: 8, unit: 'cups' };
+const withWater = { ...homemade, ingredients: [...homemade.ingredients, water] };
+const stockBatch = runtime.executeRecipePantryAction({ inventory: inputStock, recipe: withWater, processes: [process] });
+assert.equal(stockBatch.ok, true, 'Measured tap water is never required from tracked stock.');
+assert.deepEqual(stockBatch.inventory, {
+  'sample-base': { quantity: 2, unit: 'cup' },
+  'sample-extra': { quantity: 6, unit: 'tsp' },
+  'sample-yield': { quantity: 2, unit: 'cup' },
+});
+for (const badLine of [{ ...water, token: 'sample-extra' }, { ...water, quantity: 0 }, { ...water, unit: 'pound' }]) {
+  const forgedRecipe = { ...homemade, ingredients: [...homemade.ingredients, badLine] };
+  const refused = runtime.executeRecipePantryAction({ inventory: inputStock, recipe: forgedRecipe, processes: [process] });
+  assert.equal(refused.reason, 'unavailable-make-process');
+  assert.deepEqual(refused.inventory, inputStock, 'An invalid exemption cannot credit output or consume inputs.');
+}
+
 global.BlissfulApp = { getEffectiveCookingRecipe: (id) => id === 'soup' ? { recipe, swaps } : null };
 assert.deepEqual(runtime.getActionSelection(original), { recipe, swaps });
 global.BlissfulApp = { getEffectiveCookingRecipe: () => ({ recipe: { ...recipe, id: 'other' }, swaps }) };

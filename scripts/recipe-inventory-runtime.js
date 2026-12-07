@@ -95,7 +95,9 @@
       || normalizeUnit(process.output.unit) !== normalizeUnit(requested.unit)
       || !Number.isFinite(servingScale) || servingScale <= 0) return null;
     const inputKey = (slug, quantity, unit) => JSON.stringify([slug, Number(quantity), normalizeUnit(unit)]);
-    const recipeInputs = recipe.ingredients.map((item) => inputKey(item.token, item.quantity, item.unit)).sort();
+    if (recipe.ingredients.some((item) => item.pantryExempt === true && !core.isPantryExemptRecipeLine(item))) return null;
+    const recipeInputs = recipe.ingredients.filter((item) => !core.isPantryExemptRecipeLine(item))
+      .map((item) => inputKey(item.token, item.quantity, item.unit)).sort();
     const processInputs = process.inputs.map((item) => inputKey(item.slug, item.quantity, item.unit)).sort();
     if (recipeInputs.length !== processInputs.length || recipeInputs.some((item, index) => item !== processInputs[index])) return null;
     return {

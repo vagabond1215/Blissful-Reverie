@@ -104,7 +104,7 @@ Recipe-card ingredient lines use a fixed measurement/name grid so ingredient nam
 
 ## Homemade ingredients
 
-Use the **Make It Yourself** tag to find Baking Basics, Homemade Sauces, Dressings and Seasoning Mixes. These are one-batch prep cards with measured yields and linked references. **Make & add to Pantry** checks all measured inputs before consuming them and crediting the output. Planning a batch never changes Pantry stock. Prep batches and saved swap plans do not contribute unverified meal macros.
+Use the **Make It Yourself** tag to find Baking Basics, Stocks & Broths, Homemade Sauces, Dressings, Seasoning Mixes, and Drink Mixers. These are one-batch prep cards with measured yields and linked references. **Make & add to Pantry** checks all tracked inputs before consuming them and crediting the canonical output. A few recipes explicitly measure tap water, which is not tracked or deducted. Stock should be made and measured to the recipe's target yield before recording it in Pantry; the card describes safe cooling and storage, not shelf-stable preservation. Planning a batch never changes Pantry stock. Prep batches and saved swap plans do not contribute unverified meal macros.
 
 ## Family
 

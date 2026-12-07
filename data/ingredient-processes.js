@@ -811,6 +811,501 @@
           "Stir again before measuring; use only the amount your recipe calls for."
         ]
       },
+    {
+      "id": "homemade-dry-breadcrumbs",
+      "name": "Homemade Plain Dry Breadcrumbs",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baked-sandwich-bread",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-breadcrumbs-plain",
+        "quantity": 65,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Oven",
+        "Baking Sheet",
+        "Food Processor",
+        "Digital Kitchen Scale"
+      ],
+      "instructions": [
+        "Heat the oven to 350°F (177°C). Tear stale, non-moldy bread into pieces and pulse it in a food processor to the crumb size you want.",
+        "Spread in a thin layer on a baking sheet. Toast until dry and lightly golden, stirring occasionally. Cool completely and freeze in a covered container if not using right away.",
+        "Weigh the cooled crumbs if the exact yield matters. These are plain crumbs, not coarse panko. Check your bread’s label for any additional allergens."
+      ]
+    },
+    {
+      "id": "homemade-oat-flour",
+      "name": "Homemade Oat Flour from Rolled Oats",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-oats",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "grain-oat-flour",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Blender",
+        "Digital Kitchen Scale"
+      ],
+      "instructions": [
+        "Weigh plain rolled oats and put them in a clean, dry blender. Blend until powdery, stopping to shake or scrape the container as needed.",
+        "Let the dust settle before opening the lid. Use in a recipe designed for oat flour and cook or bake before eating.",
+        "This Pantry output represents standard oats. For a gluten-free need, verify the oats’ labeling and use clean equipment; this card does not certify the result."
+      ]
+    },
+    {
+      "id": "homemade-self-rising-flour",
+      "name": "Homemade Self-Rising Flour",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "baking-self-rising-flour",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Cups",
+        "Measuring Spoons",
+        "Whisk"
+      ],
+      "instructions": [
+        "Measure the flour, baking powder, and fine table salt into a dry bowl. Whisk well so the leavener is evenly spread.",
+        "Use in a recipe that calls for self-rising flour; do not add a second portion of baking powder or salt for this blend. Do not taste raw flour."
+      ]
+    },
+    {
+      "id": "homemade-pizza-sauce",
+      "name": "Quick No-Cook Pizza Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "veg-tomato-crushed-canned",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 0.125,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "sauce-pizza",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Cups",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "If the crushed tomatoes are watery, strain off enough liquid to make them spreadable. Measure the thick tomatoes after draining.",
+        "Stir in the oregano, garlic powder and salt. Use a thin layer on pizza before baking. Refrigerate or freeze any unused sauce promptly; this is not a canning recipe."
+      ]
+    },
+    {
+      "id": "homemade-simple-syrup",
+      "name": "Simple Syrup (Equal Parts Sugar and Water)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 0.5,
+          "unit": "cup"
+        }
+      ],
+      "output": {
+        "slug": "sweetener-simple-syrup",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Measuring Cups",
+        "Liquid Measuring Cups",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Warm equal volumes of granulated sugar and water in a small saucepan while stirring, just until the sugar dissolves. Remove from the heat rather than boiling it down.",
+        "Let it cool briefly, then pour into a clean, covered container and refrigerate promptly. Use chilled for drinks or as a cake soak."
+      ]
+    },
+    {
+      "id": "homemade-tahini",
+      "name": "Homemade Tahini from Sesame Seeds",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "seed-sesame",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "slug": "oil-canola",
+          "quantity": 2,
+          "unit": "tbsp"
+        }
+      ],
+      "output": {
+        "slug": "condiment-tahini",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Skillet",
+        "Stovetop",
+        "Food Processor",
+        "Measuring Cups",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Stir the sesame seeds in a dry skillet over medium-low heat until lightly golden and fragrant. Transfer them to a plate to cool before grinding.",
+        "Process the cooled seeds to a paste. Add the oil and blend until smooth, scraping down the bowl as needed.",
+        "Transfer to a clean covered container and refrigerate promptly. Stir before use if the oil separates."
+      ]
+    },
+    {
+      "id": "homemade-lemon-vinaigrette",
+      "name": "Lemon Dijon Vinaigrette",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-lemon",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "oil-olive-extra-virgin",
+          "quantity": 4,
+          "unit": "tbsp"
+        },
+        {
+          "slug": "condiment-dijon-mustard",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "condiment-lemon-vinaigrette",
+        "quantity": 6,
+        "unit": "tbsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Whisk"
+      ],
+      "instructions": [
+        "Squeeze the lemon and measure 2 tablespoons of its juice. Whisk the juice and mustard, then add the olive oil in a thin stream while whisking.",
+        "Use immediately or refrigerate promptly in a covered container. Whisk again before serving. Check the mustard’s label for any additional ingredients."
+      ]
+    },
+    {
+      "id": "homemade-poultry-seasoning",
+      "name": "Homemade Poultry Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-sage",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-marjoram",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-rosemary",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-poultry-seasoning",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Rub the rosemary and any large herb flakes between your fingers before measuring. Mix the herbs and spices in a clean, dry bowl.",
+        "Stir again before measuring out the amount needed; this is an herb blend and does not replace a recipe’s salt."
+      ]
+    },
+      {
+        "id": "homemade-chicken-stock",
+        "name": "Homemade Chicken Stock",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "meat-chicken-wing",
+            "quantity": 2,
+            "unit": "lb"
+          },
+          {
+            "slug": "veg-onion-yellow",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-carrot",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-celery",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "spice-bay-leaf",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "output": {
+          "slug": "bev-chicken-stock",
+          "quantity": 6,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Stock Pot",
+          "Chef Knife",
+          "Cutting Board",
+          "Strainer",
+          "Liquid Measuring Cups",
+          "Mixing Bowls"
+        ],
+        "instructions": [
+          "Put the wings, onion, carrots, celery and bay leaf in a stockpot with the measured cold water. Bring just to a boil, then lower to a gentle simmer. Skim off foam.",
+          "Simmer gently with the lid ajar for about 2½ to 3 hours, adding a little hot water only if the solids are no longer mostly covered.",
+          "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+          "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+        ]
+      },
+      {
+        "id": "homemade-beef-stock",
+        "name": "Homemade Roasted Beef Stock",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "meat-beef-soup-bones",
+            "quantity": 3,
+            "unit": "lb"
+          },
+          {
+            "slug": "veg-onion-yellow",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-carrot",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-celery",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "spice-bay-leaf",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "output": {
+          "slug": "bev-beef-stock",
+          "quantity": 6,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Stock Pot",
+          "Chef Knife",
+          "Cutting Board",
+          "Strainer",
+          "Liquid Measuring Cups",
+          "Mixing Bowls",
+          "Roasting Pan"
+        ],
+        "instructions": [
+          "Heat the oven to 425°F (220°C). Spread the beef bones in a roasting pan and roast for 30 to 40 minutes, turning once, until well browned.",
+          "Move the bones to a stockpot. Carefully use some of the measured water to loosen the browned bits from the pan; add them and the remaining measured water to the pot. Bring just to a boil, skim, then reduce to a gentle simmer.",
+          "Simmer with the lid ajar for 4 to 5 hours. Add the onion, carrot, celery and bay leaf for the final hour. Add a little hot water during cooking only if needed to keep the bones mostly covered.",
+          "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+          "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+        ]
+      },
+      {
+        "id": "homemade-vegetable-stock",
+        "name": "Homemade Vegetable Stock",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "veg-onion-yellow",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-carrot",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-celery",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-garlic",
+            "quantity": 2,
+            "unit": "clove"
+          },
+          {
+            "slug": "spice-bay-leaf",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "output": {
+          "slug": "bev-vegetable-stock",
+          "quantity": 6,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Stock Pot",
+          "Chef Knife",
+          "Cutting Board",
+          "Strainer",
+          "Liquid Measuring Cups",
+          "Mixing Bowls"
+        ],
+        "instructions": [
+          "Wash and chop the vegetables. Put them in a stockpot with the garlic, bay leaf and measured cold water.",
+          "Bring to a boil, then cover partially and simmer gently for 45 to 60 minutes, until the vegetables have given the stock their flavor.",
+          "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+          "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+        ]
+      },
+      {
+        "id": "homemade-mushroom-stock",
+        "name": "Homemade Mushroom Stock",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "veg-mushroom-button",
+            "quantity": 1,
+            "unit": "lb"
+          },
+          {
+            "slug": "veg-onion-yellow",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-garlic",
+            "quantity": 2,
+            "unit": "clove"
+          },
+          {
+            "slug": "spice-bay-leaf",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "output": {
+          "slug": "bev-mushroom-stock",
+          "quantity": 4,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Stock Pot",
+          "Chef Knife",
+          "Cutting Board",
+          "Strainer",
+          "Liquid Measuring Cups",
+          "Mixing Bowls"
+        ],
+        "instructions": [
+          "Wipe the mushrooms clean and slice them, including the stems. Put the mushrooms, onion, garlic and bay leaf in a stockpot with the measured water.",
+          "Bring to a boil, then simmer gently with the lid ajar for 50 to 60 minutes. Press the mushrooms down if they float above the liquid.",
+          "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 4 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+          "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+        ]
+      },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

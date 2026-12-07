@@ -83,6 +83,24 @@ const validRecipe = admission.validateCuratedRecipe({
 }, { ingredients, matching });
 assert.deepEqual(validRecipe.errors, []);
 
+const measuredTapWater = { token: 'recipe-ingredient-water', item: 'Tap water', quantity: 8, unit: 'cups', pantryExempt: true };
+const batch = {
+  id: 'test-grain-broth', name: 'Test Grain Broth', baseServings: 1,
+  ingredients: [{ token: 'grain-test', item: 'test grain', quantity: 1, unit: 'cup' }, measuredTapWater],
+  instructions: ['Simmer and strain.'], equipment: [], tags: [], allergens: [],
+  makes: { processId: 'test-grain-broth', slug: 'test-broth', quantity: 6, unit: 'cup' },
+};
+assert.deepEqual(admission.validateCuratedRecipe(batch, { ingredients, matching }).errors, []);
+for (const invalidBatch of [
+  { ...batch, makes: undefined },
+  { ...batch, ingredients: [{ ...measuredTapWater, token: 'grain-test' }] },
+  { ...batch, ingredients: [{ ...measuredTapWater, unit: 'pound' }] },
+]) {
+  assert(admission.validateCuratedRecipe(invalidBatch, { ingredients, matching }).errors
+    .some((error) => error.includes('may only exempt measured tap water')));
+}
+
+
 const invalidRecipe = admission.validateCuratedRecipe({
   admissionVersion: 1,
   id: 'bad-recipe',
@@ -177,8 +195,8 @@ const currentGate = admission.validateCatalogGrowth({
   allowedCategories: allowedIngredientCategories,
 });
 assert.deepEqual(currentGate.errors, []);
-assert.equal(currentGate.admittedIngredients.length, 9);
-assert.equal(currentGate.admittedRecipes.length, 10);
+assert.equal(currentGate.admittedIngredients.length, 22);
+assert.equal(currentGate.admittedRecipes.length, 22);
 
 const newIngredient = {
   admissionVersion: 1,

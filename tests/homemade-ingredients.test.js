@@ -16,9 +16,9 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 10);
+assert.equal(recipes.length, 22);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
-  'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes',
+  'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers',
 ]));
 assert.equal(new Set(recipes.map(({ makes }) => makes.slug)).size, recipes.length, 'Each card makes a unique tracked output');
 for (const recipe of recipes) {
@@ -27,10 +27,11 @@ for (const recipe of recipes) {
   assert(process, `Missing Pantry process for ${recipe.id}`);
   assert.equal(recipe.baseServings, 1, `${recipe.id} starts as one batch`);
   assert.deepEqual(process.output, output, `Recipe and Pantry output mismatch for ${recipe.id}`);
-  assert.deepEqual(process.inputs, recipe.ingredients.map(({ token: slug, quantity, unit }) => ({ slug, quantity, unit })));
+  assert.deepEqual(process.inputs, recipe.ingredients.filter((entry) => !inventoryUnits.isPantryExemptRecipeLine(entry))
+    .map(({ token: slug, quantity, unit }) => ({ slug, quantity, unit })));
   assert.deepEqual(process.instructions, recipe.instructions);
   assert.deepEqual(inventoryUnits.validateProcess(process, new Set(canonical.keys())), []);
-  assert.deepEqual([...recipeIngredientMatches.get(recipe.id)], recipe.ingredients.map(({ token }) => token));
+  assert.deepEqual([...recipeIngredientMatches.get(recipe.id)], recipe.ingredients.filter((entry) => !inventoryUnits.isPantryExemptRecipeLine(entry)).map(({ token }) => token));
   assert(recipe.equipment.every((item) => equipmentModel.getRequirementTokens(item, equipmentIndex).length));
   assert.match(recipe.sourceUrl, /^https:\/\//);
 
@@ -71,4 +72,4 @@ for (const [legacy, tracked] of [
   assert(mealInputs.some(({ token }) => token === tracked));
   assert(!mealInputs.some(({ token }) => token === legacy));
 }
-console.log('Verified ten homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+console.log('Verified all 22 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

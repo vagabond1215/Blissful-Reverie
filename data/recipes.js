@@ -5409,7 +5409,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pound"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cups"
@@ -6182,7 +6182,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 1,
         "unit": "can (14.5 ounces)"
@@ -7986,7 +7986,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 1,
         "unit": "cup"
@@ -8278,7 +8278,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "teaspoon"
       },
       {
-        "token": "recipe-ingredient-self-rising-flour",
+        "token": "baking-self-rising-flour",
         "item": "self-rising flour",
         "quantity": 1.5,
         "unit": "cups"
@@ -11616,7 +11616,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cups"
@@ -13106,7 +13106,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 3,
         "unit": "cups"
@@ -13777,7 +13777,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cups"
@@ -17922,7 +17922,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cups"
@@ -26884,7 +26884,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cans (14.5 ounces)"
@@ -27447,7 +27447,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pound"
       },
       {
-        "token": "condiment-hot-sauce",
+        "token": "sauce-pizza",
         "item": "pizza sauce",
         "quantity": 1,
         "unit": "cup"
@@ -27527,7 +27527,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pound"
       },
       {
-        "token": "condiment-hot-sauce",
+        "token": "sauce-pizza",
         "item": "pizza sauce",
         "quantity": 1,
         "unit": "cup"
@@ -27619,7 +27619,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pound"
       },
       {
-        "token": "condiment-hot-sauce",
+        "token": "sauce-pizza",
         "item": "pizza sauce",
         "quantity": 1,
         "unit": "cup"
@@ -34801,5 +34801,905 @@ window.BLISSFUL_RECIPES = [
       },
       "allergens": [],
       "sourceUrl": "https://www.mccormick.com/blogs/recipes/signature-pumpkin-pie-recipe"
+    },
+    {
+      "id": "homemade-dry-breadcrumbs",
+      "admissionVersion": 1,
+      "name": "Homemade Plain Dry Breadcrumbs",
+      "category": "Baking Basics",
+      "description": "Turn stale, non-moldy plain sandwich bread into fine crumbs for toppings or breading. Yield varies with the bread’s moisture.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-dry-breadcrumbs",
+        "slug": "baking-breadcrumbs-plain",
+        "quantity": 65,
+        "unit": "gram"
+      },
+      "ingredients": [
+        {
+          "token": "baked-sandwich-bread",
+          "item": "plain sandwich bread",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        "Heat the oven to 350°F (177°C). Tear stale, non-moldy bread into pieces and pulse it in a food processor to the crumb size you want.",
+        "Spread in a thin layer on a baking sheet. Toast until dry and lightly golden, stirring occasionally. Cool completely and freeze in a covered container if not using right away.",
+        "Weigh the cooled crumbs if the exact yield matters. These are plain crumbs, not coarse panko. Check your bread’s label for any additional allergens."
+      ],
+      "equipment": [
+        {
+          "token": "oven"
+        },
+        {
+          "token": "baking-sheet"
+        },
+        {
+          "token": "food-processor"
+        },
+        {
+          "token": "kitchen-scale"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Baking Basics"
+      ],
+      "nutritionPerServing": {
+        "calories": 260,
+        "protein": 9,
+        "carbs": 49,
+        "fat": 3
+      },
+      "allergens": [
+        "wheat",
+        "gluten"
+      ],
+      "sourceUrl": "https://extension.usu.edu/nutrition/recipes/homemade-breadcrumbs"
+    },
+    {
+      "id": "homemade-oat-flour",
+      "admissionVersion": 1,
+      "name": "Homemade Oat Flour from Rolled Oats",
+      "category": "Baking Basics",
+      "description": "Grind old-fashioned rolled oats into a flour for recipes that call for oat flour. Not an automatic one-for-one swap for wheat flour.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-oat-flour",
+        "slug": "grain-oat-flour",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      "ingredients": [
+        {
+          "token": "grain-oats",
+          "item": "plain old-fashioned rolled oats (not steel-cut or instant)",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        "Weigh plain rolled oats and put them in a clean, dry blender. Blend until powdery, stopping to shake or scrape the container as needed.",
+        "Let the dust settle before opening the lid. Use in a recipe designed for oat flour and cook or bake before eating.",
+        "This Pantry output represents standard oats. For a gluten-free need, verify the oats’ labeling and use clean equipment; this card does not certify the result."
+      ],
+      "equipment": [
+        {
+          "token": "blender"
+        },
+        {
+          "token": "kitchen-scale"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Baking Basics",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 380,
+        "protein": 13,
+        "carbs": 67,
+        "fat": 7
+      },
+      "allergens": [
+        "gluten"
+      ],
+      "sourceUrl": "https://www.quakeroats.com/cooking-and-recipes/how-to-prepare-oats"
+    },
+    {
+      "id": "homemade-self-rising-flour",
+      "admissionVersion": 1,
+      "name": "Homemade Self-Rising Flour",
+      "category": "Baking Basics",
+      "description": "A small batch of all-purpose flour with baking powder and fine salt, for recipes that already specify self-rising flour.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-self-rising-flour",
+        "slug": "baking-self-rising-flour",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "grain-wheat-flour-ap",
+          "item": "all-purpose wheat flour",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "token": "baking-baking-powder",
+          "item": "baking powder",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-table-salt",
+          "item": "fine table salt",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Measure the flour, baking powder, and fine table salt into a dry bowl. Whisk well so the leavener is evenly spread.",
+        "Use in a recipe that calls for self-rising flour; do not add a second portion of baking powder or salt for this blend. Do not taste raw flour."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        },
+        {
+          "token": "whisk"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Baking Basics",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 445,
+        "protein": 12,
+        "carbs": 95,
+        "fat": 1
+      },
+      "allergens": [
+        "wheat",
+        "gluten"
+      ],
+      "sourceUrl": "https://www.kingarthurbaking.com/recipes/homemade-self-rising-flour-recipe"
+    },
+    {
+      "id": "homemade-pizza-sauce",
+      "admissionVersion": 1,
+      "name": "Quick No-Cook Pizza Sauce",
+      "category": "Homemade Sauces",
+      "description": "A thick crushed-tomato sauce for spreading on pizza before baking.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-pizza-sauce",
+        "slug": "sauce-pizza",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "veg-tomato-crushed-canned",
+          "item": "canned crushed tomatoes",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "token": "spice-dried-oregano",
+          "item": "dried oregano",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-garlic-powder",
+          "item": "garlic powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-table-salt",
+          "item": "fine table salt",
+          "quantity": 0.125,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "If the crushed tomatoes are watery, strain off enough liquid to make them spreadable. Measure the thick tomatoes after draining.",
+        "Stir in the oregano, garlic powder and salt. Use a thin layer on pizza before baking. Refrigerate or freeze any unused sauce promptly; this is not a canning recipe."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        },
+        {
+          "token": "mixing-spoon"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Homemade Sauces",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 90,
+        "protein": 4,
+        "carbs": 19,
+        "fat": 1
+      },
+      "allergens": [],
+      "sourceUrl": "https://www.kingarthurbaking.com/blog/2023/05/22/how-to-make-south-shore-bar-pizza"
+    },
+    {
+      "id": "homemade-simple-syrup",
+      "admissionVersion": 1,
+      "name": "Simple Syrup (Equal Parts Sugar and Water)",
+      "category": "Drink Mixers",
+      "description": "A small batch of dissolved white sugar for iced coffee, lemonade, or brushing onto cakes.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-simple-syrup",
+        "slug": "sweetener-simple-syrup",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "sweetener-white-sugar",
+          "item": "white granulated sugar",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "tap water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Warm equal volumes of granulated sugar and water in a small saucepan while stirring, just until the sugar dissolves. Remove from the heat rather than boiling it down.",
+        "Let it cool briefly, then pour into a clean, covered container and refrigerate promptly. Use chilled for drinks or as a cake soak."
+      ],
+      "equipment": [
+        {
+          "token": "saucepan"
+        },
+        {
+          "token": "stovetop"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-spoon"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Drink Mixers",
+        "Vegetarian"
+      ],
+      "nutritionPerServing": {
+        "calories": 390,
+        "protein": 0,
+        "carbs": 100,
+        "fat": 0
+      },
+      "allergens": [],
+      "sourceUrl": "https://extension.umaine.edu/food-health/2025/05/15/drinks-from-the-garden-using-fresh-fruit-vegetables-and-herbs-in-drinks/"
+    },
+    {
+      "id": "homemade-tahini",
+      "admissionVersion": 1,
+      "name": "Homemade Tahini from Sesame Seeds",
+      "category": "Homemade Sauces",
+      "description": "Toasted sesame paste for hummus, dressings and sauces. Contains sesame.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-tahini",
+        "slug": "condiment-tahini",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "seed-sesame",
+          "item": "hulled sesame seeds",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "token": "oil-canola",
+          "item": "canola oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        }
+      ],
+      "instructions": [
+        "Stir the sesame seeds in a dry skillet over medium-low heat until lightly golden and fragrant. Transfer them to a plate to cool before grinding.",
+        "Process the cooled seeds to a paste. Add the oil and blend until smooth, scraping down the bowl as needed.",
+        "Transfer to a clean covered container and refrigerate promptly. Stir before use if the oil separates."
+      ],
+      "equipment": [
+        {
+          "token": "skillet"
+        },
+        {
+          "token": "stovetop"
+        },
+        {
+          "token": "food-processor"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Homemade Sauces",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 1060,
+        "protein": 26,
+        "carbs": 33,
+        "fat": 96
+      },
+      "allergens": [
+        "sesame"
+      ],
+      "sourceUrl": "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2023-06-16-elevate-your-hummus-creamy-tahini"
+    },
+    {
+      "id": "homemade-lemon-vinaigrette",
+      "admissionVersion": 1,
+      "name": "Lemon Dijon Vinaigrette",
+      "category": "Dressings",
+      "description": "A bright salad dressing with fresh lemon juice, olive oil and Dijon mustard.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-lemon-vinaigrette",
+        "slug": "condiment-lemon-vinaigrette",
+        "quantity": 6,
+        "unit": "tbsp"
+      },
+      "ingredients": [
+        {
+          "token": "fruit-lemon",
+          "item": "large lemon, for 2 tablespoons juice",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "oil-olive-extra-virgin",
+          "item": "extra-virgin olive oil",
+          "quantity": 4,
+          "unit": "tbsp"
+        },
+        {
+          "token": "condiment-dijon-mustard",
+          "item": "Dijon mustard",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Squeeze the lemon and measure 2 tablespoons of its juice. Whisk the juice and mustard, then add the olive oil in a thin stream while whisking.",
+        "Use immediately or refrigerate promptly in a covered container. Whisk again before serving. Check the mustard’s label for any additional ingredients."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-spoons"
+        },
+        {
+          "token": "whisk"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Dressings",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 490,
+        "protein": 0,
+        "carbs": 3,
+        "fat": 54
+      },
+      "allergens": [
+        "mustard"
+      ],
+      "sourceUrl": "https://hr.umich.edu/benefits-wellness/health/mhealthy/physical-well-being/nutrition/mhealthy-recipes/herbalicious-mixed-green-salad"
+    },
+    {
+      "id": "homemade-poultry-seasoning",
+      "admissionVersion": 1,
+      "name": "Homemade Poultry Seasoning",
+      "category": "Seasoning Mixes",
+      "description": "A sage-forward dry herb mix for stuffing, roast vegetables or poultry.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-poultry-seasoning",
+        "slug": "spice-poultry-seasoning",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      "ingredients": [
+        {
+          "token": "spice-dried-sage",
+          "item": "dried rubbed sage",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-dried-thyme",
+          "item": "dried thyme",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-dried-marjoram",
+          "item": "dried marjoram",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-dried-rosemary",
+          "item": "dried rosemary",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-black-pepper",
+          "item": "ground black pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-nutmeg-ground",
+          "item": "ground nutmeg",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Rub the rosemary and any large herb flakes between your fingers before measuring. Mix the herbs and spices in a clean, dry bowl.",
+        "Stir again before measuring out the amount needed; this is an herb blend and does not replace a recipe’s salt."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-spoons"
+        },
+        {
+          "token": "mixing-spoon"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Seasoning Mixes",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 17,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 0.5
+      },
+      "allergens": [],
+      "sourceUrl": "https://www.mccormick.com/products/mccormick-r-poultry-seasoning-0-65-oz"
+    },
+    {
+      "id": "homemade-chicken-stock",
+      "admissionVersion": 1,
+      "name": "Homemade Chicken Stock",
+      "category": "Stocks & Broths",
+      "description": "A light, unsalted chicken stock for soups, grains and pan sauces. Contains celery. Targets 6 cups. If a dish calls for seasoned broth, adjust seasoning in the finished dish; this is not a labeled low-sodium product.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-chicken-stock",
+        "slug": "bev-chicken-stock",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "meat-chicken-wing",
+          "item": "plain raw chicken wings",
+          "quantity": 2,
+          "unit": "lb"
+        },
+        {
+          "token": "veg-onion-yellow",
+          "item": "yellow onion, quartered",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "veg-carrot",
+          "item": "carrots, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "veg-celery",
+          "item": "celery stalks, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "spice-bay-leaf",
+          "item": "dried bay leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "cold tap water",
+          "quantity": 8,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Put the wings, onion, carrots, celery and bay leaf in a stockpot with the measured cold water. Bring just to a boil, then lower to a gentle simmer. Skim off foam.",
+        "Simmer gently with the lid ajar for about 2½ to 3 hours, adding a little hot water only if the solids are no longer mostly covered.",
+        "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+        "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+      ],
+      "equipment": [
+        {
+          "token": "stock-pot"
+        },
+        {
+          "token": "chef-knife"
+        },
+        {
+          "token": "cutting-board"
+        },
+        {
+          "token": "strainer"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-bowls"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Stocks & Broths",
+        "Gluten Free",
+        "Dairy Free"
+      ],
+      "nutritionPerServing": {
+        "calories": 230,
+        "protein": 27,
+        "carbs": 8,
+        "fat": 10
+      },
+      "allergens": ["celery"],
+      "sourceUrl": "https://www.ciafoodies.com/a-no-rules-guide-for-rich-chicken-stock/"
+    },
+    {
+      "id": "homemade-beef-stock",
+      "admissionVersion": 1,
+      "name": "Homemade Roasted Beef Stock",
+      "category": "Stocks & Broths",
+      "description": "An unsalted roasted bone stock for gravy, braises and soups. Contains celery. Targets 6 cups. Taste before using instead of seasoned broth; salt and richness vary.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-beef-stock",
+        "slug": "bev-beef-stock",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "meat-beef-soup-bones",
+          "item": "meaty beef soup bones",
+          "quantity": 3,
+          "unit": "lb"
+        },
+        {
+          "token": "veg-onion-yellow",
+          "item": "yellow onion, quartered",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "veg-carrot",
+          "item": "carrots, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "veg-celery",
+          "item": "celery stalks, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "spice-bay-leaf",
+          "item": "dried bay leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "cold tap water",
+          "quantity": 10,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Heat the oven to 425°F (220°C). Spread the beef bones in a roasting pan and roast for 30 to 40 minutes, turning once, until well browned.",
+        "Move the bones to a stockpot. Carefully use some of the measured water to loosen the browned bits from the pan; add them and the remaining measured water to the pot. Bring just to a boil, skim, then reduce to a gentle simmer.",
+        "Simmer with the lid ajar for 4 to 5 hours. Add the onion, carrot, celery and bay leaf for the final hour. Add a little hot water during cooking only if needed to keep the bones mostly covered.",
+        "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+        "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+      ],
+      "equipment": [
+        {
+          "token": "stock-pot"
+        },
+        {
+          "token": "chef-knife"
+        },
+        {
+          "token": "cutting-board"
+        },
+        {
+          "token": "strainer"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "roasting-pan"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Stocks & Broths",
+        "Gluten Free",
+        "Dairy Free"
+      ],
+      "nutritionPerServing": {
+        "calories": 260,
+        "protein": 30,
+        "carbs": 8,
+        "fat": 12
+      },
+      "allergens": ["celery"],
+      "sourceUrl": "https://www.bonappetit.com/recipe/roast-beef-stock"
+    },
+    {
+      "id": "homemade-vegetable-stock",
+      "admissionVersion": 1,
+      "name": "Homemade Vegetable Stock",
+      "category": "Stocks & Broths",
+      "description": "An unsalted everyday vegetable stock for soups, risotto and beans. Contains celery. Targets 6 cups; season the finished dish to taste.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-vegetable-stock",
+        "slug": "bev-vegetable-stock",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "veg-onion-yellow",
+          "item": "yellow onion, quartered",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "veg-carrot",
+          "item": "carrots, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "veg-celery",
+          "item": "celery stalks, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "veg-garlic",
+          "item": "garlic cloves, lightly crushed",
+          "quantity": 2,
+          "unit": "clove"
+        },
+        {
+          "token": "spice-bay-leaf",
+          "item": "dried bay leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "cold tap water",
+          "quantity": 8,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Wash and chop the vegetables. Put them in a stockpot with the garlic, bay leaf and measured cold water.",
+        "Bring to a boil, then cover partially and simmer gently for 45 to 60 minutes, until the vegetables have given the stock their flavor.",
+        "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+        "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+      ],
+      "equipment": [
+        {
+          "token": "stock-pot"
+        },
+        {
+          "token": "chef-knife"
+        },
+        {
+          "token": "cutting-board"
+        },
+        {
+          "token": "strainer"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-bowls"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Stocks & Broths",
+        "Gluten Free",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 55,
+        "protein": 2,
+        "carbs": 11,
+        "fat": 0
+      },
+      "allergens": ["celery"],
+      "sourceUrl": "https://foodhero.org/recipes/kitchen-scraps-vegetable-broth"
+    },
+    {
+      "id": "homemade-mushroom-stock",
+      "admissionVersion": 1,
+      "name": "Homemade Mushroom Stock",
+      "category": "Stocks & Broths",
+      "description": "A savory, unsalted stock made with fresh mushrooms, useful for risotto, gravy and soup. Targets 4 cups.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-mushroom-stock",
+        "slug": "bev-mushroom-stock",
+        "quantity": 4,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "veg-mushroom-button",
+          "item": "button mushrooms, sliced",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "token": "veg-onion-yellow",
+          "item": "yellow onion, roughly chopped",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "veg-garlic",
+          "item": "garlic cloves, lightly crushed",
+          "quantity": 2,
+          "unit": "clove"
+        },
+        {
+          "token": "spice-bay-leaf",
+          "item": "dried bay leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "cold tap water",
+          "quantity": 6,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Wipe the mushrooms clean and slice them, including the stems. Put the mushrooms, onion, garlic and bay leaf in a stockpot with the measured water.",
+        "Bring to a boil, then simmer gently with the lid ajar for 50 to 60 minutes. Press the mushrooms down if they float above the liquid.",
+        "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 4 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+        "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+      ],
+      "equipment": [
+        {
+          "token": "stock-pot"
+        },
+        {
+          "token": "chef-knife"
+        },
+        {
+          "token": "cutting-board"
+        },
+        {
+          "token": "strainer"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-bowls"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Stocks & Broths",
+        "Gluten Free",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 70,
+        "protein": 4,
+        "carbs": 12,
+        "fat": 1
+      },
+      "allergens": [],
+      "sourceUrl": "https://www.bonappetit.com/story/mushroom-stock"
     }
 ];

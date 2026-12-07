@@ -387,6 +387,8 @@
         if (value.includes('shellfish')) allergens.add('shellfish');
         if (value === 'fish' || value.includes('contains fish')) allergens.add('fish');
         if (value === 'sesame' || value.includes('contains sesame')) allergens.add('sesame');
+        if (value === 'contains celery' || value === 'may contain celery') allergens.add('celery');
+        if (value === 'contains mustard' || value === 'may contain mustard') allergens.add('mustard');
       });
     });
     return Array.from(allergens);
@@ -3253,7 +3255,7 @@
   const tagOptions = rawTagOptions.filter((tag) => !excludedTags.has(tag));
   const mealTagGroups = createTagGroups(tagOptions);
 
-  const allergyDefaults = ['dairy', 'gluten', 'eggs', 'nuts', 'soy', 'fish', 'shellfish'];
+  const allergyDefaults = ['celery', 'dairy', 'gluten', 'eggs', 'mustard', 'nuts', 'soy', 'fish', 'shellfish'];
   const allergyOptions = Array.from(
     new Set([
       ...allergyDefaults,
