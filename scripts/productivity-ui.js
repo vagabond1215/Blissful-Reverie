@@ -1,6 +1,5 @@
 ;(function (global) {
   const MEAL_PLAN_STORAGE_KEY = 'blissful-meal-plan';
-  const SHOPPING_ITEM_LIMIT = 18;
   const COPY_RESET_DELAY_MS = 2200;
 
   const isIsoDateKey = (value) => /^\d{4}-\d{2}-\d{2}$/.test(String(value || ''));
@@ -51,12 +50,11 @@
 
   let currentContext = null;
   let copyFeedbackTimer = null;
+  let shoppingSignature = '';
   let previewReturnFocus = null;
 
   const getRecipes = () => (Array.isArray(currentContext?.recipes) ? currentContext.recipes : []);
-  const getPlannedRecipes = () => (Array.isArray(currentContext?.plannedRecipes) ? currentContext.plannedRecipes.filter(Boolean) : []);
   const getRecipeMatches = () => (currentContext?.recipeIngredientMatches instanceof Map ? currentContext.recipeIngredientMatches : new Map());
-  const getIngredientBySlug = () => (currentContext?.ingredientBySlug instanceof Map ? currentContext.ingredientBySlug : new Map());
   const getSubstitutionGraph = () => (currentContext?.substitutionGraph instanceof Map ? currentContext.substitutionGraph : new Map());
   const getPantryInventory = () => (currentContext?.pantryInventory && typeof currentContext.pantryInventory === 'object' ? currentContext.pantryInventory : {});
   const getSubstitutionsAllowed = () => Boolean(currentContext?.substitutionsAllowed);
@@ -122,7 +120,7 @@
       : `${available} of ${total} matched ingredients are in your pantry.`;
   };
 
-  const getRecipeFit = (recipe) => tools.analyzeRecipePantryFit({
+  const getRecipeFit = (recipe) => currentContext?.getRecipeFit?.(recipe) ?? tools.analyzeRecipePantryFit({
     recipe,
     pantryInventory: getPantryInventory(),
     recipeIngredientMatches: getRecipeMatches().get(recipe.id),
@@ -301,26 +299,14 @@
     }
   };
 
-  const createShoppingPanel = () => {
-    const plannedRecipes = getPlannedRecipes();
-    const recommendationSlugs = collectPlannedIngredientSlugs(plannedRecipes, getRecipeMatches());
-    const shoppingItems = typeof tools.buildShoppingList === 'function'
-      ? tools.buildShoppingList({
-          recipes: plannedRecipes,
-          pantryInventory: getPantryInventory(),
-          recipeMatchesById: getRecipeMatches(),
-          ingredientBySlug: getIngredientBySlug(),
-          substitutionGraph: getSubstitutionGraph(),
-          substitutionsAllowed: getSubstitutionsAllowed(),
-        }).slice(0, SHOPPING_ITEM_LIMIT)
-      : [];
-
+  const createShoppingPanel = ({ plannedRecipes, plannedIngredientSlugs, shoppingItems }) => {
     const panel = document.createElement('section');
-    panel.className = 'productivity-shopping productivity-shopping--meal-plan-only';
+    panel.id = 'pantry-smart-shopping';
+    panel.className = 'productivity-shopping productivity-shopping--meal-plan-only productivity-shopping--pantry';
     panel.setAttribute('aria-label', 'Missing or Low Meal Plan Ingredients');
     panel.dataset.source = 'meal-plan';
     panel.dataset.shoppingRecommendationScope = 'meal-plan';
-    panel.dataset.shoppingRecommendationSlugs = JSON.stringify(recommendationSlugs);
+    panel.dataset.shoppingRecommendationSlugs = JSON.stringify(plannedIngredientSlugs);
     panel.dataset.compactShoppingSummary = 'true';
 
     const header = document.createElement('header');
@@ -372,6 +358,7 @@
       group.items.forEach((item) => {
         const row = document.createElement('li');
         row.className = 'productivity-shopping__item';
+        if (item.slug) row.dataset.shoppingSlug = item.slug;
         const name = document.createElement('span');
         name.className = 'productivity-shopping__item-name';
         name.textContent = item.name;
@@ -392,6 +379,20 @@
     return panel;
   };
 
+  const renderShopping = ({ plannedRecipes = [], plannedIngredientSlugs = [], shoppingItems = [] } = {}) => {
+    const existing = document.getElementById('pantry-smart-shopping');
+    const grid = document.getElementById('pantry-grid');
+    if (!existing && !grid?.parentElement) return;
+    const nextSignature = JSON.stringify([plannedRecipes.length > 0, plannedIngredientSlugs, shoppingItems]);
+    if (existing && nextSignature === shoppingSignature) return;
+    shoppingSignature = nextSignature;
+    // A new panel refreshes consumer caches keyed by its DOM node. Preserve its
+    // live location when the Shop tab has already moved it out of Pantry.
+    const panel = createShoppingPanel({ plannedRecipes, plannedIngredientSlugs, shoppingItems });
+    if (existing) existing.replaceWith(panel);
+    else grid.before(panel);
+  };
+
   const renderDashboard = () => {
     const mealView = document.getElementById('meal-view');
     const mealGrid = document.getElementById('meal-grid');
@@ -403,12 +404,11 @@
     const dashboard = document.createElement('section');
     dashboard.className = 'productivity-dashboard productivity-dashboard--discovery';
     dashboard.id = 'productivity-dashboard';
-    dashboard.setAttribute('aria-label', 'Recipe discovery and meal-plan shopping');
+    dashboard.setAttribute('aria-label', 'Recipe discovery');
     const groups = document.createElement('div');
     groups.className = 'productivity-dashboard__groups productivity-dashboard__groups--discovery';
     groups.appendChild(createDiscoveryGroup(discoveries));
     dashboard.appendChild(groups);
-    dashboard.appendChild(createShoppingPanel());
     mealView.insertBefore(dashboard, mealGrid);
   };
 
@@ -423,7 +423,7 @@
     refreshProductivityUi();
   };
 
-  global.BlissfulProductivityUI = Object.assign({}, global.BlissfulProductivityUI || {}, { render });
+  global.BlissfulProductivityUI = Object.assign({}, global.BlissfulProductivityUI || {}, { render, renderShopping });
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && !document.getElementById('recipe-preview-dialog')?.hidden) closeRecipePreview();
   });

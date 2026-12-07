@@ -31,36 +31,13 @@
   global.BlissfulUiPolish = Object.assign({}, global.BlissfulUiPolish || {}, api);
   if (typeof document === 'undefined') return;
 
-  const getLiveShoppingPanel = () => document.getElementById('pantry-smart-shopping')
-    || document.querySelector('#productivity-dashboard .productivity-shopping');
+  const getLiveShoppingPanel = () => document.getElementById('pantry-smart-shopping');
 
   const getSmartSignature = (panel) => {
     if (!(panel instanceof HTMLElement)) return '';
     const source = String(panel.dataset.source || '').trim();
     const text = String(panel.textContent || '').replace(/\s+/g, ' ').trim();
     return `${source}|${getShoppingItemCount(panel)}|${text}`;
-  };
-
-  const relocateSmartShopping = () => {
-    const pantry = document.getElementById('pantry-view');
-    const grid = document.getElementById('pantry-grid');
-    const candidate = document.querySelector('#productivity-dashboard .productivity-shopping');
-    if (!(pantry instanceof HTMLElement) || !(grid instanceof HTMLElement)) return false;
-    if (candidate instanceof HTMLElement) {
-      const existing = document.getElementById('pantry-smart-shopping');
-      if (existing instanceof HTMLElement && existing !== candidate) existing.remove();
-      candidate.id = 'pantry-smart-shopping';
-      candidate.classList.add('productivity-shopping--pantry');
-      if (candidate.parentElement !== pantry || candidate.nextSibling !== grid) {
-        pantry.insertBefore(candidate, grid);
-      }
-      return true;
-    }
-    const existing = document.getElementById('pantry-smart-shopping');
-    if (existing instanceof HTMLElement && (existing.parentElement !== pantry || existing.nextSibling !== grid)) {
-      pantry.insertBefore(existing, grid);
-    }
-    return existing instanceof HTMLElement;
   };
 
   const polishListClose = () => {
@@ -184,7 +161,6 @@
   };
 
   const sync = () => {
-    relocateSmartShopping();
     polishListClose();
     polishFamilyTrash();
     ensureSmartEntry();

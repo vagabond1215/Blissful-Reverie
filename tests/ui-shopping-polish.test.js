@@ -24,8 +24,10 @@ assert(!restock.includes('hideLegacyKitchenView'));
 assert(!restock.includes('data-view-target="kitchen"'));
 
 const runtimePolish = read('scripts/ui-polish.js');
-assert(runtimePolish.includes("document.querySelector('#productivity-dashboard .productivity-shopping')"));
-assert(runtimePolish.includes("candidate.id = 'pantry-smart-shopping'"));
+assert(runtimePolish.includes("document.getElementById('pantry-smart-shopping')"));
+const productivity = read('scripts/productivity-ui.js');
+assert(productivity.includes("panel.id = 'pantry-smart-shopping'"));
+assert(productivity.includes('{ render, renderShopping }'));
 assert(runtimePolish.includes("name.textContent = 'Smart Shopping'"));
 assert(runtimePolish.includes('pantry-lists-editor--smart'));
 assert(runtimePolish.includes('pantry-lists-dialog__close'));

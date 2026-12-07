@@ -152,6 +152,24 @@ const catalogIngredients = global.BLISSFUL_INGREDIENTS || [];
 const catalogRecipes = global.BLISSFUL_RECIPES || [];
 const catalogMatching = global.BlissfulMatching || {};
 
+const cheeseIngredients = new Map([
+  ['turkey-and-ricotta-gnocchi-bake', 'dairy-cheese-ricotta'],
+  ['lemon-ricotta-olive-oil-cake', 'dairy-cheese-ricotta'],
+  ['fried-mozzarella-sticks', 'dairy-cheese-mozzarella'],
+]);
+const cheeseRecipes = catalogRecipes.filter(({ id }) => cheeseIngredients.has(id));
+assert.equal(cheeseRecipes.length, cheeseIngredients.size);
+const { recipeIngredientMatches: cheeseRecipeMatches } = catalogMatching.mapRecipesToIngredientMatches(
+  cheeseRecipes,
+  catalogMatching.createIngredientMatcherIndex(catalogIngredients),
+);
+cheeseIngredients.forEach((slug, recipeId) => {
+  const recipeMatches = cheeseRecipeMatches.get(recipeId);
+  assert(recipeMatches.has(slug), `${recipeId} must list its cheese in Smart Shopping`);
+  assert(!recipeMatches.has('dairy-milk-whole'), `${recipeId} does not call for whole milk`);
+});
+
+
 const currentGate = admission.validateCatalogGrowth({
   ingredients: catalogIngredients,
   recipes: catalogRecipes,

@@ -13130,7 +13130,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "teaspoon"
       },
       {
-        "token": "dairy-milk-whole",
+        "token": "dairy-cheese-ricotta",
         "item": "whole milk ricotta",
         "quantity": 1,
         "unit": "cup"
@@ -20686,7 +20686,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "eggs"
       },
       {
-        "token": "dairy-milk-whole",
+        "token": "dairy-cheese-ricotta",
         "item": "whole milk ricotta",
         "quantity": 1,
         "unit": "cup"
@@ -31121,7 +31121,7 @@ window.BLISSFUL_RECIPES = [
     "baseServings": 6,
     "ingredients": [
       {
-        "token": "dairy-milk-whole",
+        "token": "dairy-cheese-mozzarella",
         "item": "whole milk mozzarella sticks",
         "quantity": 12,
         "unit": "sticks"
