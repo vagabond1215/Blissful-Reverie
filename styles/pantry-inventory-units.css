@@ -139,3 +139,15 @@
   font-size: 0.72rem;
   opacity: 0.78;
 }
+
+.recipe-inventory-action--prep {
+  min-width: 0;
+  margin-block: 0.35rem;
+}
+.recipe-inventory-action--prep .recipe-inventory-action__button {
+  min-height: 2rem;
+  white-space: normal;
+}
+.recipe-inventory-action--prep .recipe-inventory-action__status:empty {
+  min-height: 0;
+}

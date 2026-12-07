@@ -197,7 +197,15 @@
     });
     wrapper.addEventListener('click', (event) => event.stopPropagation());
     wrapper.append(button, status);
-    card.appendChild(wrapper);
+    // Put the primary prep action with the title, rather than below a tall
+    // recipe card. It remains reachable before details on narrow screens.
+    const heading = recipe.makes && card.querySelector('.meal-card__header h3');
+    if (heading) {
+      wrapper.classList.add('recipe-inventory-action--prep');
+      heading.after(wrapper);
+    } else {
+      card.appendChild(wrapper);
+    }
   };
 
   const api = { getServingScale, getActionSelection, prepareMakeProcess, executeRecipePantryAction, summarizeConsumption, cookRecipe };
