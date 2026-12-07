@@ -9,8 +9,6 @@ const read = (relativePath) => fs
 
 const pantry = require('../scripts/pantry-topbar-controls.js');
 const familyManage = require('../scripts/family-manage-fix.js');
-const dislikes = require('../scripts/family-dislikes.js');
-const dislikesFix = require('../scripts/family-dislikes-click-fix.js');
 const recipeActions = require('../scripts/recipe-page-actions.js');
 const kitchenSearch = require('../scripts/kitchen-topbar-search.js');
 
@@ -43,29 +41,10 @@ assert.deepEqual(familyManage.removeMemberFromState(familyState, 'a'), {
   mealPlanMemberFilter: ['b'],
 });
 
-const token = { kind: 'ingredient', key: 'fruit-lemon', label: 'Lemon' };
-let dislikeState = dislikesFix.toggleTokenInState(
-  { members: { a: [] } },
-  'a',
-  token,
-  dislikes.normalizeState,
-  dislikes.normalizeTokenList,
-);
-assert.deepEqual(dislikeState.members.a, [token]);
-dislikeState = dislikesFix.toggleTokenInState(
-  dislikeState,
-  'a',
-  token,
-  dislikes.normalizeState,
-  dislikes.normalizeTokenList,
-);
-assert.deepEqual(dislikeState.members.a, []);
-
 const loader = read('scripts/productivity-settings.js');
 assert(loader.includes('styles/topbar-consistency.css'));
 assert(loader.includes('scripts/pantry-topbar-controls.js'));
 assert(loader.includes('scripts/family-manage-fix.js'));
-assert(loader.includes('scripts/family-dislikes-click-fix.js'));
 assert(loader.includes('styles/workspace-flow-fix.css'));
 assert(loader.includes('scripts/kitchen-topbar-search.js'));
 assert(loader.indexOf('ensureWorkspaceFlowAssets();') > loader.indexOf('ensureRestockAssets();'));
@@ -99,11 +78,6 @@ assert(familyScript.includes('All member data will be permanently lost'));
 assert(familyScript.includes('app.applyStarterState(next)'));
 assert(familyScript.includes('if (!memberId) {\n      syncMemberIds();'));
 
-const dislikesScript = read('scripts/family-dislikes-click-fix.js');
-assert(dislikesScript.includes("event.target.closest('.family-dislikes__add')"));
-assert(dislikesScript.includes('renderChoices(root)'));
-assert(dislikesScript.includes('event.stopImmediatePropagation()'));
-assert(dislikesScript.includes('toggleTokenInState'));
 
 const restockNav = read('scripts/restock-pantry-nav.js');
 assert(restockNav.includes("target.dataset.viewTarget = KITCHEN_VIEW"));

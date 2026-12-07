@@ -49,8 +49,10 @@ assert.equal(recipeActions.formatResultCount(19), '19');
 const loader = read('scripts/productivity-settings.js');
 assert(loader.includes('styles/recipe-page-actions.css'));
 assert(loader.includes('scripts/recipe-page-actions.js'));
-assert(loader.includes('styles/family-dislikes.css'));
-assert(loader.includes('scripts/family-dislikes.js'));
+const html = read('index.html');
+assert(html.includes('styles/family-dislikes.css'));
+assert(html.indexOf('scripts/family-dislikes.js') < html.indexOf('scripts/family-dislikes-picker.js'));
+assert(html.indexOf('scripts/family-dislikes-picker.js') < html.indexOf('scripts/app.js'));
 
 const recipeScript = read('scripts/recipe-page-actions.js');
 assert(recipeScript.includes("document.getElementById('recipe-action-chip')"));
@@ -66,18 +68,9 @@ assert(recipeCss.includes('height: 38px !important'));
 assert(recipeCss.includes('html.recipes-view-active #filter-panel .input-group--search'));
 assert(recipeCss.includes('#page-action-bar #reset-filters'));
 
-const familyScript = read('scripts/family-dislikes.js');
-assert(familyScript.includes("add.textContent = 'Add'"));
-assert(familyScript.includes("textarea.hidden = true"));
-assert(familyScript.includes('blissful-family-dislikes'));
-assert(familyScript.includes('schedule-dialog__member.schedule-dialog__member--active'));
-assert(familyScript.includes("warning.id = 'schedule-dialog-dislike-warning'"));
-assert(familyScript.includes('BlissfulPersistenceRegistry'));
-
 const familyCss = read('styles/family-dislikes.css');
 assert(familyCss.includes('.family-dislikes__tokens'));
 assert(familyCss.includes('.family-dislikes-picker__choice'));
-assert(familyCss.includes('.meal-card--family-disliked'));
 assert(familyCss.includes('.schedule-dialog__dislike-warning'));
 
 console.log('Recipes and Family action/dislike tests passed.');

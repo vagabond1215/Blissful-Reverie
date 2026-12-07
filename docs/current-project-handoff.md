@@ -67,8 +67,9 @@ The separate-thread screenshot included additional primary tabs and bell/profile
 Smart Shopping is a Pantry-owned, meal-plan-specific surface.
 
 - Label: `Missing or Low Meal Plan Ingredients`.
-- Missing ingredients come from currently planned recipes.
-- Allowed substitutions already on hand do not count as missing when substitutions are enabled.
+- Smart Shopping works on a direct Pantry load. It includes all outstanding ingredients for today and future meals, not calendar history, and the copy action includes the same items.
+- Repeated upcoming meals consume shared quantities for planning only; guests and selected family members scale the ingredients, and zero stock never counts. This does not deduct pantry stock.
+- Only supported, measured milk swaps can clear a shopping item. The substitute needs enough stock in a compatible unit and cannot conflict with the assigned family members. Unsupported swaps or unverified amounts do not clear an item.
 - Usage-based low-stock recommendations are retained only when the ingredient belongs to the current meal plan.
 - Unrelated general pantry restock recommendations are filtered out of Smart Shopping.
 - The old Shopping source selector and `Closest recipes` source are removed.
@@ -84,7 +85,7 @@ Current discovery surface:
 - Label: `Discover new meals:`.
 - It is always on; there is no Off / 1 ingredient / 2 ingredients threshold control.
 - A recipe qualifies only when its substitution-aware pantry fit has zero missing ingredients.
-- When substitutions are enabled, an allowed substitute already on hand counts as coverage.
+- When substitutions are enabled, only supported measured milk swaps with sufficient compatible stock count as coverage. Other catalog swap families are not assumed interchangeable.
 - A recipe is treated as previously made when it appears on a past-dated meal-plan entry.
 - Today/future meal-plan entries do not count as made yet.
 - Previously made recipes are excluded from Discover new meals.
@@ -105,8 +106,8 @@ Current Family behavior includes:
 - The primary member row is avatar, name, calorie target, birthday month, and birthday day.
 - Diet, Allergies, and Dislikes are arranged as the secondary member fields.
 - Clicking a member avatar opens a matrix picker containing initials and the available avatar choices; it does not cycle icons.
-- Dislikes uses the ingredient catalog as clickable/searchable chips. Selected ingredient chips can be clicked again to remove them.
-- Family dislike state continues to participate in recipe/scheduling conflict behavior.
+- Each member’s Dislikes picker searches ingredient names and aliases, ingredient categories, meal categories, and meals. Selected entries appear as removable chips. Existing ingredient and category chips remain compatible with backups, and explicit legacy “Dislikes:” summaries can still supply recognized items. Other old preference notes are preserved as-is.
+- Recipes, discovery, scheduling, and attendee edits share the per-member rules for recorded allergies and dislikes. The planner checks the allergen metadata it has, not product labels or cross-contact. Previously scheduled meals stay on the calendar and flag any current conflicts when opened.
 
 ## Top-bar conventions
 

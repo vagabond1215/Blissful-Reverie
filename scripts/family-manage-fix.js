@@ -57,6 +57,7 @@
     } else {
       try { global.localStorage?.setItem?.(APP_STATE_STORAGE_KEY, JSON.stringify(next)); } catch (error) {}
     }
+    app?.removeMemberDislikes?.(memberId);
     global.requestAnimationFrame(() => {
       syncMemberIds();
       global.dispatchEvent(new Event('blissful-family-dislikes-change'));

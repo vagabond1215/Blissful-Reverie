@@ -423,24 +423,20 @@
     }
     const diets = findFieldByLabel(card, 'Diets');
     const allergies = findFieldByLabel(card, 'Allergies');
-    const preferencesInput = card.querySelector('textarea[data-family-field="preferences"]');
-    const preferences = preferencesInput?.closest('.family-member-card__field') || null;
-    if (diets) {
+    const dislikes = card.querySelector('.family-member-card__secondary-field--dislikes');
+    if (diets && diets.parentElement !== secondary) {
       diets.querySelector(':scope > span').textContent = 'Diet';
       diets.classList.add('family-member-card__secondary-field');
       secondary.appendChild(diets);
     }
-    if (allergies) {
+    if (allergies && allergies.parentElement !== secondary) {
       allergies.classList.add('family-member-card__secondary-field');
       secondary.appendChild(allergies);
     }
-    if (preferences) {
-      const label = preferences.querySelector(':scope > span');
-      if (label) label.textContent = 'Dislikes';
-      preferencesInput.placeholder = 'Foods or flavors to avoid';
-      preferencesInput.rows = 2;
-      preferences.classList.add('family-member-card__secondary-field', 'family-member-card__secondary-field--dislikes');
-      secondary.appendChild(preferences);
+    // Reparent once; moving focused controls on every observation drops keyboard focus.
+    if (dislikes && dislikes.parentElement !== secondary) {
+      dislikes.classList.add('family-member-card__secondary-field');
+      secondary.appendChild(dislikes);
     }
     syncAvatar(card);
   };

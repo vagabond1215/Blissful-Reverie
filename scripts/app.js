@@ -367,6 +367,8 @@
         if (value.includes('contains soy')) allergens.add('soy');
         if (value.includes('contains eggs')) allergens.add('eggs');
         if (value.includes('shellfish')) allergens.add('shellfish');
+        if (value === 'fish' || value.includes('contains fish')) allergens.add('fish');
+        if (value === 'sesame' || value.includes('contains sesame')) allergens.add('sesame');
       });
     });
     return Array.from(allergens);
@@ -3605,6 +3607,135 @@
     ));
   }
 
+  const familyDislikes = window.BlissfulFamilyDislikes;
+  const dislikeCatalog = familyDislikes.buildDislikeCatalog(ingredients, recipes);
+  const readFamilyDislikes = () => familyDislikes.readState(window.localStorage);
+  const getMemberDislikes = (member, dislikes = readFamilyDislikes()) =>
+    familyDislikes.tokensForMember(dislikes, member, dislikeCatalog);
+  const recipeConflictsWithDislikes = (recipe, tokens) =>
+    Boolean(recipe && tokens.length && familyDislikes.recipeConflictsWithTokens({
+      recipe,
+      recipeSlugs: recipeIngredientMatches.get(recipe.id),
+      tokens,
+      ingredientBySlug,
+    }));
+  const dislikePicker = window.BlissfulFamilyDislikesPicker.create({
+    catalog: dislikeCatalog,
+    getTokens: getMemberDislikes,
+    saveTokens(member, tokens) {
+      const dislikes = readFamilyDislikes();
+      dislikes.members = { ...dislikes.members, [member.id]: tokens };
+      if (!familyDislikes.writeState(window.localStorage, dislikes)) return false;
+      window.dispatchEvent(new CustomEvent('blissful-family-dislikes-change', { detail: { memberId: member.id } }));
+      refreshSmartShopping();
+      return true;
+    },
+  });
+  const removeMemberDislikes = (memberId) => {
+    const dislikes = readFamilyDislikes();
+    if (Object.hasOwn(dislikes.members, memberId)) {
+      delete dislikes.members[memberId];
+      familyDislikes.writeState(window.localStorage, dislikes);
+    }
+  };
+
+  const recipeAllergenCache = new Map();
+  const getRecipeAllergens = (recipe) => {
+    if (!recipe) return new Set();
+    if (!recipeAllergenCache.has(recipe.id)) {
+      const ingredientRecords = Array.from(recipeIngredientMatches.get(recipe.id) || [])
+        .map((slug) => ingredientBySlug.get(slug));
+      recipeAllergenCache.set(recipe.id, new Set([
+        ...(recipe.allergens || []).map((value) => value.trim().toLowerCase()),
+        ...deriveAllergensFromIngredients(ingredientRecords),
+      ]));
+    }
+    return recipeAllergenCache.get(recipe.id);
+  };
+
+  const getMemberConstraints = (ids) => {
+    const dislikes = readFamilyDislikes();
+    const members = new Set(ids || []);
+    return state.familyMembers.filter((member) => members.has(member.id)).map((member) => ({
+      ...member, dislikeTokens: getMemberDislikes(member, dislikes),
+    }));
+  };
+
+  const getRecipeConflicts = (recipe, member) => {
+    if (!recipe || !member) return [];
+    const allergens = getRecipeAllergens(recipe);
+    const reasons = (member.allergies || []).filter((value) => allergens.has(value.trim().toLowerCase()))
+      .map((value) => `allergy: ${formatAllergenLabel(value)}`);
+    if (recipeConflictsWithDislikes(recipe, member.dislikeTokens || getMemberDislikes(member))) {
+      reasons.push('dislike');
+    }
+    return reasons;
+  };
+
+  // Broad catalog families are not cooking instructions. Only these same-form
+  // liquid milk candidates may affect stock or shopping automatically for now.
+  const milkRequests = new Set(['dairy-milk-whole', 'dairy-milk-2', 'dairy-milk-skim', 'dairy-lactose-free-milk']);
+  const milkCandidates = new Set([...milkRequests, 'alt-milk-almond', 'alt-milk-oat', 'alt-milk-soy', 'alt-milk-pea']);
+  const canUseStockSubstitute = (required, candidate, constraints, excludedAllergens) => {
+    if (!milkRequests.has(required) || !milkCandidates.has(candidate)) return false;
+    const ingredient = ingredientBySlug.get(candidate);
+    if (!ingredient) return false;
+    const allergens = new Set(deriveAllergensFromIngredients([ingredient]));
+    if (Array.from(allergens).some((allergen) => excludedAllergens.has(allergen))) return false;
+    return constraints.every((member) => {
+      if ((member.allergies || []).some((value) => allergens.has(value.trim().toLowerCase()))) return false;
+      if ((member.diets || []).some((diet) => diet.toLowerCase() === 'vegan')
+        && !(ingredient.tags || []).includes('Vegan')) return false;
+      return !familyDislikes.recipeConflictsWithTokens({
+        recipeSlugs: [candidate], tokens: member.dislikeTokens, ingredientBySlug,
+      });
+    });
+  };
+
+  const requirementCache = new Map();
+  const getStockLines = (recipe, scale) => {
+    if (!requirementCache.has(recipe.id)) {
+      const matched = recipeIngredientMatches.get(recipe.id) || new Set();
+      const lines = [];
+      const covered = new Set();
+      (recipe.ingredients || []).forEach((line) => {
+        if (!line?.token || !matched.has(line.token) || !ingredientBySlug.has(line.token)) return;
+        lines.push({ slug: line.token, quantity: line.quantity, unit: line.unit });
+        covered.add(line.token);
+      });
+      // Preserve legacy text-based matches even if they couldn't be attached to a
+      // measured line. They can check exact stock, but cannot generate a swap.
+      matched.forEach((slug) => {
+        if (!covered.has(slug) && ingredientBySlug.has(slug)) lines.push({ slug });
+      });
+      requirementCache.set(recipe.id, lines);
+    }
+    const lines = requirementCache.get(recipe.id);
+    if (scale === 1) return lines;
+    return lines.map((line) => ({
+      ...line, quantity: typeof line.quantity === 'number' ? line.quantity * scale : line.quantity,
+    }));
+  };
+
+  const makeStockRequest = (recipe, servings, constraints, allowSubstitutions, excludedAllergens = new Set()) => ({
+    lines: getStockLines(recipe, (servings || recipe.baseServings || 1) / (recipe.baseServings || 1)),
+    allowSubstitute: (required, candidate) => allowSubstitutions
+      && canUseStockSubstitute(required, candidate, constraints, excludedAllergens),
+  });
+
+  const readStockProfiles = () => {
+    try {
+      const units = window.BlissfulInventoryUnits;
+      return units.normalizeProfiles(JSON.parse(localStorage.getItem(units.PROFILE_STORAGE_KEY)));
+    } catch (error) {
+      return {};
+    }
+  };
+
+  const assessPlannerStock = (requests, inventoryProfiles = readStockProfiles()) => window.BlissfulPlannerStock.assessStock({
+    requests, pantryInventory: state.pantryInventory, substitutionGraph, inventoryProfiles,
+  });
+
   const proteinOptionsByCategory = new Map();
   proteinFilterDefinitions
     .filter((definition) => ingredientUsage.get(definition.slug))
@@ -3796,6 +3927,24 @@
     }
   };
 
+  const updateScheduleDislikeWarning = () => {
+    const { currentRecipe, selectedMembers, dislikeWarning, submitButton } = scheduleDialogState;
+    if (!currentRecipe || !dislikeWarning || !submitButton) return false;
+    const conflicts = getMemberConstraints(selectedMembers)
+      .map((member) => ({ member, reasons: getRecipeConflicts(currentRecipe, member) }))
+      .filter(({ reasons }) => reasons.length);
+    const blocked = conflicts.length > 0;
+    const hasAllergy = conflicts.some(({ reasons }) => reasons.some((reason) => reason.startsWith('allergy:')));
+    dislikeWarning.hidden = !blocked;
+    const names = conflicts.map(({ member, reasons }) => hasAllergy
+      ? `${member.name} (${reasons.join(', ')})` : member.name);
+    dislikeWarning.textContent = blocked
+      ? `${hasAllergy ? 'Food' : 'Dislike'} conflict for ${names.join(', ')}. Remove the attendee or choose another meal.`
+      : '';
+    submitButton.disabled = blocked;
+    return blocked;
+  };
+
   const renderScheduleDialogMembers = () => {
     const container = scheduleDialogState.memberContainer;
     if (!container) {
@@ -3834,6 +3983,7 @@
       if (scheduleDialogState.selectedMembers instanceof Set && scheduleDialogState.selectedMembers.has(member.id)) {
         button.classList.add('schedule-dialog__member--active');
       }
+      button.setAttribute('aria-pressed', String(scheduleDialogState.selectedMembers?.has(member.id) ?? false));
       button.appendChild(icon);
       button.appendChild(name);
       container.appendChild(button);
@@ -3845,6 +3995,7 @@
     if (!currentRecipe || !dateInput || !timeInput) {
       return;
     }
+    if (updateScheduleDislikeWarning()) return;
     const dateValue = dateInput.value;
     if (!isValidISODateString(dateValue)) {
       dateInput.focus();
@@ -3883,6 +4034,7 @@
   const refreshScheduleDialogMembersIfOpen = () => {
     if (scheduleDialogState.root && scheduleDialogState.root.dataset.open === 'true') {
       renderScheduleDialogMembers();
+      updateScheduleDislikeWarning();
     }
   };
 
@@ -3890,6 +4042,7 @@
     if (!elements.familyMemberList) {
       return;
     }
+    dislikePicker.close();
     let focusState = null;
     const activeElement = document.activeElement;
     if (
@@ -4103,18 +4256,7 @@
       );
       fieldGrid.appendChild(allergiesField);
 
-      const preferencesField = document.createElement('label');
-      preferencesField.className = 'family-member-card__field family-member-card__field--textarea';
-      const preferencesLabel = document.createElement('span');
-      preferencesLabel.textContent = 'Preferences & notes';
-      const preferencesInput = document.createElement('textarea');
-      preferencesInput.rows = 2;
-      preferencesInput.placeholder = 'Favorite flavors, dislikes, or reminders';
-      preferencesInput.value = member.preferences || '';
-      preferencesInput.dataset.familyField = 'preferences';
-      preferencesField.appendChild(preferencesLabel);
-      preferencesField.appendChild(preferencesInput);
-      fieldGrid.appendChild(preferencesField);
+      fieldGrid.appendChild(dislikePicker.renderField(member));
 
       card.appendChild(fieldGrid);
       elements.familyMemberList.appendChild(card);
@@ -4162,6 +4304,7 @@
       persistAppState();
     }
     refreshScheduleDialogMembersIfOpen();
+    refreshSmartShopping();
     return afterMembers !== beforeMembers || afterFilter !== beforeFilter || selectionChanged;
   };
 
@@ -4232,6 +4375,7 @@
       renderFamily();
       return;
     }
+    removeMemberDislikes(memberId);
     if (Array.isArray(scheduleDialogState.lastSelectedMembers)) {
       scheduleDialogState.lastSelectedMembers = scheduleDialogState.lastSelectedMembers.filter(
         (id) => id !== memberId,
@@ -4373,6 +4517,8 @@
         scheduleDialogState.selectedMembers.add(scheduleMember);
         target.classList.add('schedule-dialog__member--active');
       }
+      target.setAttribute('aria-pressed', String(scheduleDialogState.selectedMembers.has(scheduleMember)));
+      updateScheduleDislikeWarning();
     });
 
     guestInput.addEventListener('input', () => {
@@ -4390,6 +4536,11 @@
     submitButton.type = 'submit';
     submitButton.className = 'schedule-dialog__button schedule-dialog__button--primary';
     submitButton.textContent = 'Add to calendar';
+    const dislikeWarning = document.createElement('p');
+    dislikeWarning.className = 'schedule-dialog__dislike-warning';
+    dislikeWarning.setAttribute('role', 'status');
+    dislikeWarning.hidden = true;
+    form.appendChild(dislikeWarning);
     actions.appendChild(cancelButton);
     actions.appendChild(submitButton);
     form.appendChild(actions);
@@ -4419,6 +4570,8 @@
     scheduleDialogState.timeInput = timeInput;
     scheduleDialogState.memberContainer = memberContainer;
     scheduleDialogState.guestInput = guestInput;
+    scheduleDialogState.dislikeWarning = dislikeWarning;
+    scheduleDialogState.submitButton = submitButton;
 
     return scheduleDialogState;
   };
@@ -4454,6 +4607,7 @@
     }
     scheduleDialogState.selectedMembers = new Set(defaultMembers);
     renderScheduleDialogMembers();
+    updateScheduleDislikeWarning();
     if (dialog.guestInput) {
       const lastGuests = Math.max(0, parseNonNegativeInteger(scheduleDialogState.lastGuestCount, 0));
       dialog.guestInput.value = String(lastGuests);
@@ -5068,6 +5222,7 @@
     } catch (error) {
       console.warn('Unable to persist meal plan entries.', error);
     }
+    refreshSmartShopping();
   };
 
   const persistFavoriteRecipeIds = () => {
@@ -5379,6 +5534,7 @@
       };
     }
     persistAppState();
+    refreshSmartShopping();
   };
 
   const getRecipeForEntry = (entry) => {
@@ -5541,7 +5697,7 @@
       }
     }
     let attendance = sanitizeMealPlanAttendance(metadata?.attendance ?? metadata?.servings);
-    if (!attendance.members.length && state.familyMembers.length) {
+    if (!metadata?.attendance && !metadata?.servings && state.familyMembers.length) {
       attendance = {
         ...attendance,
         members: state.familyMembers.map((member) => member.id).filter(Boolean),
@@ -5585,7 +5741,7 @@
       return;
     }
     const current = sanitizeMealPlanAttendance(target.attendance ?? target.servings);
-    const updated = updater({ members: current.members.slice(), guests: current.guests });
+    const updated = updater({ members: current.members.slice(), guests: current.guests }, target);
     if (!updated) {
       return;
     }
@@ -5600,11 +5756,13 @@
     if (typeof memberId !== 'string' || !memberId) {
       return;
     }
-    updateMealPlanEntryAttendance(isoDate, entryId, (attendance) => {
+    updateMealPlanEntryAttendance(isoDate, entryId, (attendance, entry) => {
       const members = new Set(attendance.members);
       if (members.has(memberId)) {
         members.delete(memberId);
       } else {
+        const member = state.familyMembers.find((candidate) => candidate.id === memberId);
+        if (!member || getRecipeConflicts(getRecipeForEntry(entry), member).length) return null;
         members.add(memberId);
       }
       return { ...attendance, members: Array.from(members) };
@@ -6623,6 +6781,9 @@
 
     const memberList = document.createElement('div');
     memberList.className = 'meal-plan-entry__members';
+    const recipe = getRecipeForEntry(entry);
+    const dislikes = readFamilyDislikes();
+    const conflictingAttendees = [];
     state.familyMembers.forEach((member) => {
       if (!member || !member.id) {
         return;
@@ -6635,8 +6796,18 @@
       button.dataset.entryMember = member.id;
       button.title = member.name;
       button.textContent = member.icon || '👤';
-      if (attendance.members.includes(member.id)) {
+      const active = attendance.members.includes(member.id);
+      const reasons = getRecipeConflicts(recipe, { ...member, dislikeTokens: getMemberDislikes(member, dislikes) });
+      const conflict = reasons.length > 0;
+      const conflictType = reasons.some((reason) => reason.startsWith('allergy:')) ? 'allergy' : 'dislike';
+      button.setAttribute('aria-label', conflict ? `${member.name} (${conflictType} conflict)` : member.name);
+      button.setAttribute('aria-pressed', String(active));
+      if (active) {
         button.classList.add('meal-plan-entry__member--active');
+        if (conflict) conflictingAttendees.push({ name: member.name, reasons, conflictType });
+      } else if (conflict) {
+        button.disabled = true;
+        button.title = `${member.name}: ${reasons.join(', ')}`;
       }
       memberList.appendChild(button);
     });
@@ -6669,6 +6840,14 @@
     guestField.appendChild(guestInput);
     controls.appendChild(guestField);
 
+    if (conflictingAttendees.length) {
+      const warning = document.createElement('p');
+      warning.className = 'schedule-dialog__dislike-warning';
+      const allergy = conflictingAttendees.some(({ conflictType }) => conflictType === 'allergy');
+      const names = conflictingAttendees.map(({ name, reasons }) => allergy ? `${name} (${reasons.join(', ')})` : name);
+      warning.textContent = `${allergy ? 'Food' : 'Dislike'} conflict for ${names.join(', ')}.`;
+      controls.appendChild(warning);
+    }
     article.appendChild(controls);
   };
 
@@ -7510,59 +7689,70 @@
     renderMealPlan();
   };
 
-  const evaluatePantryMatch = (recipe, { allowSubstitutions = false } = {}) => {
-    const result = { satisfied: false, missing: [], substitutions: [] };
-    if (!recipe || !recipe.id) {
-      return result;
-    }
-    const matchedSlugs = recipeIngredientMatches.get(recipe.id);
-    if (!(matchedSlugs instanceof Set) || matchedSlugs.size === 0) {
-      return result;
-    }
-    const inventory = state.pantryInventory || {};
-    const missing = [];
-    const substitutions = [];
-    matchedSlugs.forEach((slug) => {
-      if (inventory[slug]) {
-        return;
-      }
-      if (allowSubstitutions) {
-        const family = substitutionGraph.get(slug);
-        if (family && family.members instanceof Set) {
-          const alternativeSlug = Array.from(family.members).find((candidate) => {
-            if (candidate === slug) {
-              return false;
-            }
-            return Boolean(inventory[candidate]);
-          });
-          if (alternativeSlug) {
-            substitutions.push({
-              requiredSlug: slug,
-              substituteSlug: alternativeSlug,
-              required: ingredientBySlug.get(slug) || { name: slug },
-              substitute: ingredientBySlug.get(alternativeSlug) || { name: alternativeSlug },
-              familyLabel: family.label,
-            });
-            return;
-          }
-        }
-      }
-      missing.push(slug);
+  const getRecipeStockFit = (recipe, filters, constraints, inventoryProfiles) => {
+    const excludedAllergens = new Set(Array.from(getTriStateSets(filters, 'allergies').exclude,
+      (value) => value.trim().toLowerCase()));
+    const request = makeStockRequest(
+      recipe, state.servingOverrides[recipe.id], constraints, Boolean(filters.substitutionsAllowed), excludedAllergens,
+    );
+    const [fit] = assessPlannerStock([request], inventoryProfiles);
+    const total = new Set(request.lines.map(({ slug }) => slug)).size;
+    const substitutions = fit.substitutions.map(({ requiredSlug, substituteSlug }) => ({
+      requiredSlug, substituteSlug, required: ingredientBySlug.get(requiredSlug),
+      substitute: ingredientBySlug.get(substituteSlug), familyLabel: substitutionGraph.get(requiredSlug)?.label,
+    }));
+    const status = !total ? 'unknown' : fit.missing.length
+      ? fit.missing.length <= 2 ? 'nearly-ready' : 'needs-shopping'
+      : substitutions.length ? 'ready-with-substitutions' : 'ready';
+    return {
+      ...fit, recipeId: recipe.id, total, available: total - fit.missing.length, status, substitutions,
+      substituted: substitutions.map(({ requiredSlug, substituteSlug }) => ({ requested: requiredSlug, substitute: substituteSlug })),
+    };
+  };
+
+  let lastShoppingContextSignature = '';
+  const refreshSmartShopping = () => {
+    const ui = window.BlissfulProductivityUI;
+    if (typeof ui?.renderShopping !== 'function') return;
+    const candidates = [];
+    const requests = [];
+    const allowSubstitutions = Boolean(state.mealFilters?.substitutionsAllowed);
+    const today = getTodayIsoDate();
+    Object.keys(state.mealPlan).sort().forEach((date) => {
+      if (date < today) return;
+      getMealPlanEntries(date).forEach((entry) => {
+        const recipe = getRecipeForEntry(entry);
+        if (!recipe) return;
+        const attendance = sanitizeMealPlanAttendance(entry.attendance ?? entry.servings);
+        const constraints = getMemberConstraints(attendance.members);
+        const servings = constraints.length + attendance.guests
+          || state.servingOverrides[recipe.id] || recipe.baseServings;
+        candidates.push(recipe);
+        requests.push(makeStockRequest(recipe, servings, constraints,
+          allowSubstitutions && !constraints.some((member) => getRecipeConflicts(recipe, member).length)));
+      });
     });
-    return { satisfied: missing.length === 0, missing, substitutions };
+    const missingBySlug = new Map();
+    assessPlannerStock(requests).forEach(({ missing }, index) => {
+      missing.forEach((slug) => {
+        const ingredient = ingredientBySlug.get(slug);
+        if (!missingBySlug.has(slug)) {
+          missingBySlug.set(slug, { slug, name: ingredient?.name || slug, category: ingredient?.category || 'Other', recipes: [] });
+        }
+        const names = missingBySlug.get(slug).recipes;
+        if (!names.includes(candidates[index].name)) names.push(candidates[index].name);
+      });
+    });
+    const shoppingItems = Array.from(missingBySlug.values()).sort((a, b) =>
+      a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
+    const plannedIngredientSlugs = Array.from(new Set(requests.flatMap(({ lines }) => lines.map(({ slug }) => slug))));
+    const signature = JSON.stringify([shoppingItems, plannedIngredientSlugs, candidates.map(({ id }) => id)]);
+    if (signature === lastShoppingContextSignature) return;
+    ui.renderShopping({ shoppingItems, plannedIngredientSlugs, plannedRecipes: candidates });
+    lastShoppingContextSignature = signature;
   };
 
-  const canMakeRecipeFromPantry = (recipe) => {
-    if (!recipe || !recipe.id) {
-      return false;
-    }
-    const filters = ensureMealFilters();
-    const allowSubstitutions = Boolean(filters.substitutionsAllowed);
-    const evaluation = evaluatePantryMatch(recipe, { allowSubstitutions });
-    return evaluation.satisfied;
-  };
-
-  const matchesMealFilters = (recipe) => {
+  const matchesMealFilters = (recipe, getStockFit) => {
     const filters = ensureMealFilters();
     const haystack = `${recipe.name} ${recipe.description} ${(recipe.tags || []).join(' ')} ${recipe.category}`.toLowerCase();
     if (filters.search && !haystack.includes(filters.search.toLowerCase())) {
@@ -7615,15 +7805,15 @@
       });
     }
     if (allergySelections.include.size) {
-      const recipeAllergens = Array.isArray(recipe.allergens) ? recipe.allergens : [];
-      const hasAllIncluded = Array.from(allergySelections.include).every((allergen) => recipeAllergens.includes(allergen));
+      const recipeAllergens = getRecipeAllergens(recipe);
+      const hasAllIncluded = Array.from(allergySelections.include).every((allergen) => recipeAllergens.has(allergen));
       if (!hasAllIncluded) {
         return false;
       }
     }
     if (
       allergySelections.exclude.size
-      && (recipe.allergens || []).some((allergen) => allergySelections.exclude.has(allergen))
+      && Array.from(getRecipeAllergens(recipe)).some((allergen) => allergySelections.exclude.has(allergen))
     ) {
       return false;
     }
@@ -7644,7 +7834,7 @@
     if (filters.favoritesOnly && !state.favoriteRecipes.has(recipe.id)) {
       return false;
     }
-    if (filters.pantryOnly && !canMakeRecipeFromPantry(recipe)) {
+    if (filters.pantryOnly && !['ready', 'ready-with-substitutions'].includes(getStockFit(recipe).status)) {
       return false;
     }
     return true;
@@ -7696,7 +7886,7 @@
     const filters = ensureMealFilters();
     const substitutionsAllowed = Boolean(filters.substitutionsAllowed);
     const pantryEvaluation = substitutionsAllowed
-      ? evaluatePantryMatch(recipe, { allowSubstitutions: true })
+      ? getRecipeStockFit(recipe, filters, getMemberConstraints(getMealFilterSelectedFamilyMemberIds()))
       : null;
 
     const ingredientSection = document.createElement('section');
@@ -7784,11 +7974,11 @@
     allergenBlock.appendChild(allergenHeading);
     const allergenList = document.createElement('ul');
     allergenList.className = 'inline-list';
-    const allergens = Array.isArray(recipe.allergens) ? recipe.allergens : [];
-    (allergens.length ? allergens : ['None']).forEach((allergen) => {
+    const allergens = Array.from(getRecipeAllergens(recipe));
+    (allergens.length ? allergens : ['None listed']).forEach((allergen) => {
       const item = document.createElement('li');
       item.className = 'badge badge-soft';
-      item.textContent = allergen === 'None' ? allergen : formatAllergenLabel(allergen);
+      item.textContent = allergen === 'None listed' ? allergen : formatAllergenLabel(allergen);
       allergenList.appendChild(item);
     });
     allergenBlock.appendChild(allergenList);
@@ -8179,8 +8369,20 @@
       return;
     }
     const filters = ensureMealFilters();
-    const filteredRecipes = recipes.filter((recipe) => matchesMealFilters(recipe));
-    const nextFilterSignature = JSON.stringify(filters);
+    const ids = getMealFilterSelectedFamilyMemberIds();
+    const constraints = getMemberConstraints(ids);
+    const tokens = familyDislikes.normalizeTokenList(constraints.flatMap(({ dislikeTokens }) => dislikeTokens));
+    const inventoryProfiles = readStockProfiles();
+    const stockFitCache = new Map();
+    const getStockFit = (recipe) => {
+      if (!stockFitCache.has(recipe.id)) stockFitCache.set(recipe.id, getRecipeStockFit(recipe, filters, constraints, inventoryProfiles));
+      return stockFitCache.get(recipe.id);
+    };
+    const familyRecipes = constraints.length
+      ? recipes.filter((recipe) => !constraints.some((member) => getRecipeConflicts(recipe, member).length))
+      : recipes;
+    const filteredRecipes = familyRecipes.filter((recipe) => matchesMealFilters(recipe, getStockFit));
+    const nextFilterSignature = JSON.stringify([filters, tokens]);
     if (recipeFilterSignature && recipeFilterSignature !== nextFilterSignature) {
       recipePage = 1;
       expandedRecipeIds.clear();
@@ -8237,13 +8439,10 @@
 
     const productivityUi = window.BlissfulProductivityUI;
     if (productivityUi && typeof productivityUi.render === 'function') {
-      const productivityTools = window.BlissfulProductivity || {};
-      const plannedRecipes = typeof productivityTools.resolvePlannedRecipes === 'function'
-        ? productivityTools.resolvePlannedRecipes(state.mealPlan, recipeLookupById)
-        : [];
       productivityUi.render({
         recipes,
-        plannedRecipes,
+        discoveryRecipes: familyRecipes,
+        getRecipeFit: getStockFit,
         recipeById: recipeLookupById,
         recipeIngredientMatches,
         ingredientBySlug,
@@ -8483,6 +8682,7 @@
     }
     updateView();
     persistAppState();
+    refreshSmartShopping();
   };
 
   const applyStarterState = (starterState) => {
@@ -8520,6 +8720,7 @@
 
   window.BlissfulApp = Object.assign({}, window.BlissfulApp || {}, {
     applyStarterState,
+    removeMemberDislikes,
   });
 
   const enhanceRecipesHeader = () => {
@@ -8617,6 +8818,24 @@
   };
 
   const bindEvents = () => {
+    const refreshStockProfile = () => {
+      refreshSmartShopping();
+      if (state.activeView === 'meals') renderMeals();
+    };
+    window.addEventListener('blissful-inventory-unit-profile-change', refreshStockProfile);
+    window.addEventListener('storage', (event) => {
+      if (event.key === window.BlissfulInventoryUnits.PROFILE_STORAGE_KEY) {
+        refreshStockProfile();
+        return;
+      }
+      if (event.key !== familyDislikes.STORAGE_KEY) return;
+      refreshScheduleDialogMembersIfOpen();
+      refreshSmartShopping();
+      if (state.activeView === 'meals') renderMeals();
+      else if (state.activeView === 'family') renderFamily();
+      else if (state.activeView === 'meal-plan') renderMealPlan();
+    });
+
     elements.viewToggleButtons.forEach((button) => {
       button.addEventListener('click', () => {
         const target = button.dataset.viewTarget;

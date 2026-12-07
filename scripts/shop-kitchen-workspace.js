@@ -197,21 +197,17 @@
 
   const homeShoppingPanel = () => {
     const host = document.getElementById('shop-shopping-host');
-    if (!(host instanceof HTMLElement)) return false;
-    const outside = Array.from(document.querySelectorAll('.productivity-shopping'))
-      .find((panel) => panel instanceof HTMLElement && !host.contains(panel));
-    if (outside instanceof HTMLElement) {
-      host.replaceChildren(outside);
-      return true;
-    }
-    if (host.querySelector('.productivity-shopping')) return true;
-    return false;
+    const live = document.getElementById('pantry-smart-shopping');
+    if (!(host instanceof HTMLElement) || !(live instanceof HTMLElement)) return false;
+    // Pantry Lists mirrors this panel. Never move the mirror into the Shop tab.
+    if (live.parentElement !== host) host.replaceChildren(live);
+    return true;
   };
 
   function activateShop() {
     ensureShopTab();
     ensureShopView();
-    if (!document.querySelector('.productivity-shopping')) {
+    if (!document.getElementById('pantry-smart-shopping')) {
       const recipes = document.querySelector('#primary-nav [data-view-target="meals"]');
       if (recipes instanceof HTMLButtonElement) recipes.click();
     }

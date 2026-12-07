@@ -111,11 +111,6 @@
     ensureStylesheet('styles/recipe-pagination.css');
     ensureStylesheet('styles/recipe-page-actions.css');
     ensureScript('scripts/recipe-page-actions.js');
-    ensureStylesheet('styles/family-dislikes.css');
-    ensureScript('scripts/family-dislikes-preferences-safety.js');
-    ensureScript('scripts/family-dislikes.js');
-    ensureScript('scripts/family-dislikes-click-fix.js');
-    ensureScript('scripts/family-pagination-integration.js');
   };
 
   const ensureTopbarInteractionAssets = () => {
