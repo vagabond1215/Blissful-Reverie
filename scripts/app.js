@@ -20,6 +20,8 @@
   const ingredients = Array.isArray(window.BLISSFUL_INGREDIENTS) ? window.BLISSFUL_INGREDIENTS : [];
   const equipmentCatalog = Array.isArray(window.BLISSFUL_EQUIPMENT) ? window.BLISSFUL_EQUIPMENT : [];
   const equipmentModel = window.BlissfulEquipmentModel || {};
+  const kitchenSpecialties = Array.from(new Set(equipmentCatalog.flatMap((item) => item.specialties || [])))
+    .sort((a, b) => a.localeCompare(b));
   const equipmentIndex =
     typeof equipmentModel.createIndex === 'function'
       ? equipmentModel.createIndex(equipmentCatalog)
@@ -2336,6 +2338,8 @@
   const getDefaultKitchenFilters = () => ({
     search: '',
     categories: [],
+    scope: 'everyday',
+    specialty: '',
   });
 
   const toUniqueStringArray = (value) => {
@@ -2570,6 +2574,8 @@
     return {
       search: typeof value.search === 'string' ? value.search : defaults.search,
       categories: toUniqueStringArray(value.categories),
+      scope: value.scope === 'all' ? 'all' : defaults.scope,
+      specialty: kitchenSpecialties.includes(value.specialty) ? value.specialty : '',
     };
   };
 
@@ -3017,19 +3023,7 @@
     });
   });
   const kitchenItems = equipmentCatalog
-    .map((item) => ({
-      id: item.token,
-      token: item.token,
-      name: item.name,
-      category: item.category,
-      count: equipmentUsageCounts.get(item.token) || 0,
-      searchText: [
-        item.name,
-        item.category,
-        ...(Array.isArray(item.aliases) ? item.aliases : []),
-        ...(Array.isArray(item.variants) ? item.variants.map((variant) => variant?.label) : []),
-      ].map((value) => String(value || '').toLowerCase()).join(' '),
-    }))
+    .map((item) => ({ ...item, id: item.token, count: equipmentUsageCounts.get(item.token) || 0 }))
     .sort((a, b) => a.name.localeCompare(b.name));
 
   const TAG_SYNONYM_DEFINITIONS = [
@@ -7819,7 +7813,7 @@
       }
     }
     if (equipmentSelections.exclude.size) {
-      const hasExcludedEquipment = Array.from(equipmentSelections.exclude).some((item) => recipeEquipment.has(item));
+      const hasExcludedEquipment = equipmentModel.hasExcludedRecipeRequirement(recipe, equipmentSelections.exclude, equipmentIndex);
       if (hasExcludedEquipment) {
         return false;
       }
@@ -8381,6 +8375,19 @@
     const constraints = getMemberConstraints(ids);
     const tokens = familyDislikes.normalizeTokenList(constraints.flatMap(({ dislikeTokens }) => dislikeTokens));
     const inventoryProfiles = readStockProfiles();
+    const ownedGear = equipmentModel.getOwnedEquipmentTokens(ensureKitchenInventory(), equipmentIndex);
+    const excludedGear = getTriStateSets(filters, 'equipment').exclude;
+    const eligibleGear = new Set(Array.from(ownedGear).filter((token) => !excludedGear.has(token)));
+    const getEquipmentFit = (recipe) => {
+      const missing = equipmentModel.getMissingRecipeRequirements(recipe, eligibleGear, equipmentIndex);
+      return {
+        status: !missing.length ? 'ready' : ownedGear.size ? 'missing' : 'unchecked',
+        missingLabels: missing.map((requirement) => getEquipmentRequirementTokens(requirement)
+          .filter((token) => !excludedGear.has(token))
+          .map((token) => equipmentIndex.byToken.get(token).name).join(' or ')
+          || formatEquipmentRequirement(requirement) || 'Unlisted equipment'),
+      };
+    };
     const dietPlans = new Map();
     const getDietPlan = (recipe) => {
       if (!dietPlans.has(recipe.id)) dietPlans.set(recipe.id, getRecipeDietPlan(recipe, constraints, filters));
@@ -8463,6 +8470,7 @@
         recipes,
         discoveryRecipes: familyRecipes,
         getRecipeFit: getStockFit,
+        getEquipmentFit,
         recipeById: recipeLookupById,
         recipeIngredientMatches,
         ingredientBySlug,
@@ -8473,50 +8481,89 @@
     }
   };
 
+  // Keep category disclosure separate from persistent ownership and browse filters.
+  const kitchenCategoryDisclosure = new Map();
+  const defaultOpenKitchenCategories = new Set(['Cookware', 'Prep & Measuring']);
+
   const setKitchenItemOwned = (itemId, owned) => {
-    const normalized = typeof itemId === 'string' ? itemId.trim() : '';
-    if (!normalized) {
-      return;
-    }
+    if (!equipmentIndex.byToken.has(itemId)) return;
     const inventory = ensureKitchenInventory();
-    const hasItem = inventory.has(normalized);
-    if (owned && !hasItem) {
-      inventory.add(normalized);
-    } else if (!owned && hasItem) {
-      inventory.delete(normalized);
-    } else {
-      return;
-    }
+    if (owned) inventory.add(itemId);
+    else inventory.delete(itemId);
     persistAppState();
     renderKitchen();
+    const replacement = elements.kitchenList.querySelector(`[data-kitchen-id="${CSS.escape(itemId)}"]`);
+    (replacement || document.querySelector('#kitchen-browse [aria-pressed="true"]'))?.focus({ preventScroll: true });
+  };
+
+  const setKitchenInventory = (next) => {
+    state.kitchenInventory = sanitizeKitchenInventory(next);
+    persistAppState();
+    if (state.activeView === 'kitchen') renderKitchen();
+    else if (state.activeView === 'meals') renderMeals();
+  };
+
+  const createKitchenItemRow = (item, owned) => {
+    const li = document.createElement('li');
+    li.className = 'kitchen-list__item';
+    const label = document.createElement('label');
+    label.className = 'kitchen-list__label';
+    if (owned) label.dataset.owned = 'true';
+    const input = document.createElement('input');
+    input.type = 'checkbox';
+    input.className = 'kitchen-list__checkbox';
+    input.dataset.kitchenId = item.id;
+    input.checked = owned;
+    input.value = item.id;
+    const name = document.createElement('span');
+    name.className = 'kitchen-list__name';
+    name.textContent = item.name;
+    const usage = document.createElement('span');
+    usage.className = 'kitchen-list__usage';
+    usage.textContent = item.count
+      ? `Listed by ${item.count.toLocaleString()} ${item.count === 1 ? 'recipe' : 'recipes'}` : '';
+    label.append(input, name, usage);
+    li.appendChild(label);
+    return li;
   };
 
   const renderKitchen = () => {
-    if (!elements.kitchenList || !elements.kitchenCount) {
-      return;
-    }
+    if (!elements.kitchenList || !elements.kitchenCount) return;
     const filters = ensureKitchenFilters();
-    const query = filters.search.trim().toLowerCase();
-    const selectedCategories = new Set(Array.isArray(filters.categories) ? filters.categories : []);
+    const query = filters.search.trim();
+    const isSearching = Boolean(equipmentModel.normalizeEquipmentSearch(query));
+    const all = filters.scope === 'all';
+    const owned = equipmentModel.getOwnedEquipmentTokens(ensureKitchenInventory(), equipmentIndex);
+    const selectedCategories = new Set(filters.categories);
     const filteredItems = kitchenItems.filter((item) => {
+      // Search spans scopes and specialty/category filters so a known item is findable.
+      if (isSearching) return equipmentModel.matchesEquipmentSearch(item, query);
       if (selectedCategories.size && !selectedCategories.has(item.category)) return false;
-      if (!query) return true;
-      return item.searchText.includes(query);
+      if (!all) return Boolean(item.everyday || owned.has(item.id));
+      return !filters.specialty || (item.specialties || []).includes(filters.specialty);
     });
 
-    const inventory = ensureKitchenInventory();
-    const ownedCount = filteredItems.reduce(
-      (total, item) => (inventory.has(item.id) ? total + 1 : total),
-      0,
-    );
+    const browse = document.getElementById('kitchen-browse');
+    browse?.querySelectorAll('[data-kitchen-scope]').forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.kitchenScope === filters.scope));
+    });
+    const specialties = document.getElementById('kitchen-specialties');
+    if (specialties) {
+      specialties.hidden = !all || isSearching;
+      specialties.querySelectorAll('[data-kitchen-specialty]').forEach((button) => {
+        button.setAttribute('aria-pressed', String(button.dataset.kitchenSpecialty === filters.specialty));
+      });
+    }
+    const status = document.getElementById('kitchen-browse-status');
+    if (status) {
+      status.textContent = isSearching
+        ? `Searching all equipment · ${filteredItems.length} results`
+        : `${filteredItems.length} shown${all ? '' : ' · Everyday tools plus what you own'}`;
+    }
 
-    elements.kitchenCount.textContent = ownedCount.toLocaleString();
-    elements.kitchenCount.setAttribute(
-      'aria-label',
-      `${ownedCount.toLocaleString()} of ${filteredItems.length.toLocaleString()} items selected`,
-    );
-    elements.kitchenCount.title = `${ownedCount.toLocaleString()} of ${filteredItems.length.toLocaleString()} items selected`;
-    elements.kitchenList.innerHTML = '';
+    elements.kitchenCount.textContent = owned.size.toLocaleString();
+    elements.kitchenCount.setAttribute('aria-label', `${owned.size.toLocaleString()} equipment types marked owned`);
+    elements.kitchenList.replaceChildren();
 
     if (!filteredItems.length) {
       const empty = document.createElement('li');
@@ -8524,48 +8571,69 @@
       const heading = document.createElement('h3');
       heading.textContent = 'No kitchen tools found';
       const paragraph = document.createElement('p');
-      paragraph.textContent = 'Try refining your search or explore recipes for more equipment ideas.';
-      empty.appendChild(heading);
-      empty.appendChild(paragraph);
-      elements.kitchenList.appendChild(empty);
+      paragraph.textContent = 'Try another search or clear the filters.';
+      empty.append(heading, paragraph);
+      elements.kitchenList.append(empty);
       return;
     }
 
-    filteredItems.forEach((item) => {
-      const owned = inventory.has(item.id);
-      const listItem = document.createElement('li');
-      listItem.className = 'kitchen-list__item';
+    const byCategory = new Map(equipmentCategoryOptions.map((category) => [category, []]));
+    filteredItems.forEach((item) => byCategory.get(item.category)?.push(item));
+    const fragment = document.createDocumentFragment();
+    for (const [category, items] of byCategory) {
+      if (!items.length) continue;
+      const group = document.createElement('li');
+      group.className = 'kitchen-category';
+      const details = document.createElement('details');
+      details.className = 'kitchen-category__details';
+      const forcedOpen = isSearching || Boolean(all && filters.specialty) || selectedCategories.size > 0;
+      const initialOpen = forcedOpen || (kitchenCategoryDisclosure.get(category)
+        ?? (defaultOpenKitchenCategories.has(category) || items.some((item) => owned.has(item.id))));
+      details.open = initialOpen;
+      const summary = document.createElement('summary');
+      summary.className = 'kitchen-category__summary';
+      summary.textContent = category;
+      const count = document.createElement('span');
+      count.className = 'kitchen-category__count';
+      count.textContent = `${items.filter((item) => owned.has(item.id)).length} / ${items.length} owned`;
+      summary.append(count);
+      const rows = document.createElement('ul');
+      rows.className = 'kitchen-category__items';
+      items.forEach((item) => rows.append(createKitchenItemRow(item, owned.has(item.id))));
+      details.append(summary, rows);
+      summary.addEventListener('click', () => {
+        if (!forcedOpen) kitchenCategoryDisclosure.set(category, !details.open);
+      });
+      group.append(details);
+      fragment.append(group);
+    }
+    elements.kitchenList.append(fragment);
+  };
 
-      const label = document.createElement('label');
-      label.className = 'kitchen-list__label';
-      if (owned) {
-        label.dataset.owned = 'true';
+  const bindKitchenBrowse = () => {
+    const browse = document.getElementById('kitchen-browse');
+    const specialties = document.getElementById('kitchen-specialties');
+    if (!browse || !specialties) return;
+    ['', ...kitchenSpecialties].forEach((value) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.kitchenSpecialty = value;
+      button.textContent = value || 'All specialties';
+      specialties.append(button);
+    });
+    browse.addEventListener('click', (event) => {
+      const button = event.target instanceof Element
+        ? event.target.closest('[data-kitchen-scope], [data-kitchen-specialty]')
+        : null;
+      if (!button) return;
+      const filters = ensureKitchenFilters();
+      if (button.hasAttribute('data-kitchen-scope')) {
+        filters.scope = button.dataset.kitchenScope === 'all' ? 'all' : 'everyday';
       } else {
-        delete label.dataset.owned;
+        filters.specialty = button.dataset.kitchenSpecialty;
       }
-
-      const checkbox = document.createElement('input');
-      checkbox.type = 'checkbox';
-      checkbox.className = 'kitchen-list__checkbox';
-      checkbox.dataset.kitchenId = item.id;
-      checkbox.checked = owned;
-      checkbox.value = item.id;
-
-      const name = document.createElement('span');
-      name.className = 'kitchen-list__name';
-      name.textContent = item.name;
-
-      const usage = document.createElement('span');
-      usage.className = 'kitchen-list__usage';
-      const count = Number(item.count) || 0;
-      usage.textContent =
-        count === 1 ? 'Used in 1 recipe' : `Used in ${count.toLocaleString()} recipes`;
-
-      label.appendChild(checkbox);
-      label.appendChild(name);
-      label.appendChild(usage);
-      listItem.appendChild(label);
-      elements.kitchenList.appendChild(listItem);
+      renderKitchen();
+      persistAppState();
     });
   };
 
@@ -8750,6 +8818,7 @@
 
   window.BlissfulApp = Object.assign({}, window.BlissfulApp || {}, {
     applyStarterState,
+    setKitchenInventory,
     getEffectiveCookingRecipe,
     removeMemberDislikes,
   });
@@ -8849,6 +8918,7 @@
   };
 
   const bindEvents = () => {
+    bindKitchenBrowse();
     document.getElementById('family-diet-mode')?.addEventListener('click', (event) => {
       const button = event.target instanceof Element ? event.target.closest('[data-family-diet-mode]') : null;
       if (!button) return;

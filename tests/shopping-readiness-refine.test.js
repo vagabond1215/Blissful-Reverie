@@ -37,6 +37,26 @@ assert.deepEqual(
   ['ready-new', 'ready-swap'],
 );
 
+const badgeState = productivityUi.getRecipeBadgeState;
+const ready = { total: 3, status: 'ready' };
+const swaps = { total: 3, status: 'ready-with-substitutions' };
+assert.deepEqual(badgeState(ready, { status: 'ready' }), { pantryText: 'Ready to cook' });
+assert.deepEqual(badgeState(swaps, { status: 'ready' }), { pantryText: 'Ready with swaps' });
+assert.deepEqual(badgeState(ready, { status: 'unchecked' }), {
+  pantryText: 'Ingredients ready',
+  equipmentText: 'Check equipment',
+  equipmentDetails: 'Review the required equipment before cooking.',
+});
+assert.deepEqual(badgeState(swaps, { status: 'missing', missingLabels: ['Baking Sheet or Pizza Stone', 'Oven'] }), {
+  pantryText: 'Ingredients ready with swaps',
+  equipmentText: 'Equipment not marked owned',
+  equipmentDetails: 'Required equipment not marked owned: Baking Sheet or Pizza Stone; Oven.',
+});
+assert.deepEqual(badgeState({ total: 3, status: 'nearly-ready', missing: ['milk'] }, { status: 'missing' }), {
+  pantryText: 'Missing 1 item',
+});
+assert.deepEqual(badgeState({ total: 0, status: 'unknown' }, { status: 'ready' }), { pantryText: 'Pantry unknown' });
+
 const planned = [{ id: 'a' }, { id: 'b' }];
 const matches = new Map([
   ['a', new Set(['olive-oil', 'egg'])],
@@ -85,7 +105,7 @@ const fakePreviewButton = {
 assert.equal(previewActions.getRecipeIdFromPreviewButton(fakePreviewButton), 'recipe-42');
 
 const productivityScript = read('scripts/productivity-ui.js');
-assert(productivityScript.includes("heading.textContent = 'Discover new meals:'"));
+assert(productivityScript.includes("heading.textContent = 'Discover new meals with ingredients on hand:'"));
 assert(productivityScript.includes('collectPastMealPlanRecipeIds'));
 assert(productivityScript.includes("const MEAL_PLAN_STORAGE_KEY = 'blissful-meal-plan'"));
 assert(productivityScript.includes("title.textContent = 'Missing or Low Meal Plan Ingredients'"));

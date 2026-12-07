@@ -40,6 +40,13 @@ Kitchen is a real destination and must remain independently navigable. Restock i
 
 Do not add mock-only navigation destinations, account controls, notification controls, or other decorative screenshot elements unless they have defined Blissful Reverie behavior.
 
+## Kitchen workspace
+
+- **Everyday** is the default. It lists common household equipment and any specialty equipment already marked owned. **All Equipment** shows the broader home-use catalog, with optional specialty filters.
+- Both views use collapsible categories. Search looks through the entire catalog, including names, synonyms and sizes (e.g. `13 x 18` and `13 × 18`).
+- Catalog selections remain browser-local. Existing equipment and variant IDs are unchanged; owning a size variant satisfies the generic requirement for that tool, not separate tools or appliances.
+- Recipes only label a meal ready to cook when pantry coverage and marked equipment both satisfy the listed requirements. Discovery is ingredient-based and calls out equipment that still needs checking. A recipe's explicit equipment alternatives still work when one option is excluded.
+
 ## Pantry workspace
 
 PR #175 / issue #174 reconciled the Pantry mockup from a separate project thread into the actual repository.
@@ -82,7 +89,7 @@ The old `Cook now`, `Shopping candidates`, and missing-count `Almost ready` dash
 
 Current discovery surface:
 
-- Label: `Discover new meals:`.
+- Label: `Discover new meals with ingredients on hand:`.
 - It is always on; there is no Off / 1 ingredient / 2 ingredients threshold control.
 - A recipe qualifies only when its substitution-aware pantry fit has zero missing ingredients.
 - With pantry swaps enabled, only recipe-specific reviewed options with sufficient compatible stock count as coverage. Family diet filtering can include an adaptation before the replacement is stocked; this does not make a meal pantry-ready.

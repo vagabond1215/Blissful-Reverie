@@ -118,6 +118,10 @@
   const readKitchenInventory = () => toInventorySet(readAppState().kitchenInventory);
 
   const writeKitchenInventory = (inventory) => {
+    if (typeof global.BlissfulApp?.setKitchenInventory === 'function') {
+      global.BlissfulApp.setKitchenInventory(inventory);
+      return;
+    }
     const state = readAppState();
     state.kitchenInventory = Array.from(toInventorySet(inventory));
     try {
@@ -219,16 +223,18 @@
   const matchingKitchenItems = (list, group) => {
     const token = String(group?.key || '').trim();
     if (!token) return [];
-    return Array.from(list.querySelectorAll(':scope > .kitchen-list__item')).filter((item) => {
+    return Array.from(list.querySelectorAll('.kitchen-list__item')).filter((item) => {
       const input = item.querySelector('input[data-kitchen-id]');
       return input instanceof HTMLInputElement && input.dataset.kitchenId === token;
     });
   };
 
-  const makeGroupRow = (group, legacyIds) => {
+  const makeGroupRow = (group, legacyIds, query) => {
     const effective = { ...group, legacyIds };
     const inventory = readKitchenInventory();
     const selection = getGroupSelection(inventory, effective);
+    const isOpen = openGroups.has(group.key) || Boolean(query && group.variants.some((variant) =>
+      global.BlissfulEquipmentModel?.matchesEquipmentSearch?.({ name: variant.label }, query)));
     const row = document.createElement('li');
     row.className = 'kitchen-equipment-group';
     row.dataset.kitchenGroup = group.key;
@@ -258,15 +264,15 @@
     toggle.dataset.kitchenGroupToggle = group.key;
     const childId = `kitchen-equipment-group-${group.key}`;
     toggle.setAttribute('aria-controls', childId);
-    toggle.setAttribute('aria-expanded', openGroups.has(group.key) ? 'true' : 'false');
-    toggle.setAttribute('aria-label', `${openGroups.has(group.key) ? 'Collapse' : 'Expand'} ${group.label}`);
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    toggle.setAttribute('aria-label', `${isOpen ? 'Collapse' : 'Expand'} ${group.label}`);
     toggle.textContent = '⌄';
     head.append(label, toggle);
 
     const children = document.createElement('div');
     children.id = childId;
     children.className = 'kitchen-equipment-group__children';
-    children.hidden = !openGroups.has(group.key);
+    children.hidden = !isOpen;
     const selected = new Set(selection.selectedIds);
     group.variants.forEach((variant) => {
       const childLabel = document.createElement('label');
@@ -288,40 +294,24 @@
     return row;
   };
 
-  const getKitchenRowLabel = (row) => row.querySelector('.kitchen-list__name')?.textContent
-    || row.querySelector('.kitchen-equipment-group__name')?.textContent
-    || '';
-
-  const insertKitchenGroupRow = (list, row, label) => {
-    const target = normalizeLabel(label);
-    const before = Array.from(list.children).find((child) => {
-      if (!(child instanceof HTMLElement) || child.classList.contains('kitchen-list__empty')) return false;
-      const current = normalizeLabel(getKitchenRowLabel(child));
-      return Boolean(current) && current.localeCompare(target) > 0;
-    });
-    if (before) list.insertBefore(row, before);
-    else list.appendChild(row);
-  };
-
   const enhanceKitchenGroups = () => {
     const list = document.getElementById('kitchen-list');
     if (!(list instanceof HTMLElement)) return;
-    const query = normalizeLabel(readAppState().kitchenFilters?.search || '');
+    const query = String(readAppState().kitchenFilters?.search || '').trim();
     GROUP_DEFINITIONS.forEach((group) => {
-      if (list.querySelector(`:scope > [data-kitchen-group="${group.key}"]`)) return;
+      if (list.querySelector(`[data-kitchen-group="${group.key}"]`)) return;
       const originals = matchingKitchenItems(list, group);
-      if (!originals.length || !groupMatchesSearch(group, query)) return;
+      if (!originals.length) return;
       const legacyIds = Array.from(new Set([
         ...groupLegacyIds(group),
         ...originals
           .map((item) => item.querySelector('input[data-kitchen-id]')?.dataset.kitchenId || '')
           .filter(Boolean),
       ]));
-      const row = makeGroupRow(group, legacyIds);
+      const row = makeGroupRow(group, legacyIds, query);
       originals[0].insertAdjacentElement('beforebegin', row);
       originals.forEach((item) => item.remove());
     });
-    updateKitchenCount(list);
   };
 
   const effectiveGroupFromRow = (row, key) => {
@@ -330,25 +320,6 @@
     let legacyIds = [];
     try { legacyIds = JSON.parse(row?.dataset?.legacyIds || '[]'); } catch (error) {}
     return { ...definition, legacyIds: Array.isArray(legacyIds) ? legacyIds : [] };
-  };
-
-  const updateKitchenCount = (list) => {
-    const count = document.getElementById('kitchen-count');
-    if (!(count instanceof HTMLElement)) return;
-    const inventory = readKitchenInventory();
-    let selected = 0;
-    list.querySelectorAll(':scope > .kitchen-list__item input[data-kitchen-id]').forEach((input) => {
-      if (input instanceof HTMLInputElement && input.checked) selected += 1;
-    });
-    list.querySelectorAll(':scope > .kitchen-equipment-group').forEach((row) => {
-      const key = row.dataset.kitchenGroup || '';
-      const group = effectiveGroupFromRow(row, key);
-      if (!group) return;
-      selected += getGroupSelection(inventory, group).selectedCount;
-    });
-    count.textContent = selected.toLocaleString();
-    count.setAttribute('aria-label', `${selected.toLocaleString()} equipment options selected`);
-    count.title = `${selected.toLocaleString()} equipment options selected`;
   };
 
   const handleKitchenChange = (event) => {
@@ -365,7 +336,15 @@
     const next = target.dataset.kitchenGroupKey
       ? setGroupOwned(inventory, group, target.checked)
       : setVariantOwned(inventory, group, target.dataset.kitchenVariantId || '', target.checked);
+    const selector = target.dataset.kitchenGroupKey
+      ? `[data-kitchen-group-key="${CSS.escape(groupKey)}"]`
+      : `[data-kitchen-variant-id="${CSS.escape(target.dataset.kitchenVariantId)}"]`;
     writeKitchenInventory(next);
+    global.requestAnimationFrame(() => {
+      enhanceKitchenGroups();
+      (document.querySelector(selector) || document.querySelector('#kitchen-browse [aria-pressed="true"]'))
+        ?.focus({ preventScroll: true });
+    });
   };
 
   const handleKitchenToggle = (event) => {
@@ -377,7 +356,7 @@
     const row = button.closest('.kitchen-equipment-group');
     const children = row?.querySelector('.kitchen-equipment-group__children');
     if (!(children instanceof HTMLElement)) return;
-    const open = !openGroups.has(key);
+    const open = children.hidden;
     if (open) openGroups.add(key);
     else openGroups.delete(key);
     children.hidden = !open;
