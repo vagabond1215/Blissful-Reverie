@@ -24,15 +24,29 @@ python -m http.server 8000
 
 Then open `http://localhost:8000`.
 
-The repository has no production dependencies and does not require `npm install`.
+The app has no production dependencies. Opening it does not require an npm install. Node 24 is the development and CI baseline (see `.nvmrc`).
 
 ## Checks
 
-Run the complete validation and test suite:
+Run the catalog and Node regression suite:
 
 ```powershell
 npm test
 ```
+
+Run the browser checks against the actual app with fresh, isolated storage:
+
+```shell
+npm ci
+npx playwright install chromium
+npm run test:browser
+```
+
+The browser suite starts the app on loopback and checks Kitchen equipment disclosures
+and the recipe → Meal Plan → Smart Shopping flow at desktop and mobile widths.
+On Linux runners without browser libraries, use `npx playwright install --with-deps chromium`.
+The `Validate` workflow runs both suites. The manual browser checklist still covers
+flows outside these automated checks.
 
 Run only catalog validation:
 

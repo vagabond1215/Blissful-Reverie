@@ -16,6 +16,16 @@ This is the repository-level continuation note for future Blissful Reverie proje
 - Run the focused regression test plus full `npm test`; broad changes require PR Validate and merged-main Validate.
 - Preserve existing local-first state and compatibility unless a product request explicitly changes the data model.
 
+## December 2026 stabilization pass
+
+Validation now targets Node 24 with a locked, development-only Playwright dependency.
+The Chromium suite exercises Kitchen group expand/collapse and the recipe-to-shopping
+path, including a reload, on desktop and mobile. It replaces the old assertion that
+matched exact Kitchen row CSS. Browser checks use fresh contexts and synthetic plans;
+the deployed app, catalogs, and storage schema are unchanged. See the README for
+commands. Keep the existing manual smoke checklist for backup/restore, both themes,
+and the other flows not covered by this first automated pass.
+
 ## Primary application destinations
 
 The live primary navigation remains:
@@ -137,6 +147,11 @@ The final 1440/375 light/dark matrix was completed on the integrated branch:
 
 ## Immediate next step
 
-Publish the integration branch as a draft PR, require its `Validate` check to pass, and review the combined diff before marking it ready. Re-run the browser smoke matrix after any review-driven UI change.
+Require the stabilization PR's `Validate` check before merging. The mobile Chromium
+pass found the sticky top bar can intercept the Pantry overflow trigger at 412 CSS
+px; use the separate Lists button in the top bar for Smart Shopping. The new tests
+cover that route, not the overflow defect. Triage the layout separately, and add a
+populated historical backup/restore fixture before extracting planner or shopping
+logic. Re-run the browser smoke matrix after any UI change.
 
 Generated `Ingredient Spotlight` / `Spotlight Skillet` entries still share the runtime recipe catalog path. Separating generated ideas from the trusted curated catalog remains a follow-up because that change affects planning, matching, and shopping behavior beyond this render-scale integration.
