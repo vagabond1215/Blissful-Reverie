@@ -40891,5 +40891,623 @@ window.BLISSFUL_RECIPES = [
       "eggs"
     ],
     "sourceUrl": "https://bakingathome.com/recipe/marshmallow-frosting/"
+  },
+  {
+    "id": "homemade-berbere",
+    "admissionVersion": 1,
+    "name": "Homemade Berbere Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Ethiopian-style ground spice adaptation with chili heat and warm aromatics; not a claim of a single traditional formula. Approximate batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-berbere",
+      "slug": "spice-berbere",
+      "quantity": 17.75,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 9,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-fenugreek-ground",
+        "item": "ground fenugreek",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cardamom-ground",
+        "item": "ground cardamom",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-turmeric",
+        "item": "ground turmeric",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir together the measured ground spices until evenly distributed in a dry mixing bowl.",
+      "Store in a labeled, airtight jar in a cool dark cupboard; use within 3 months for best aroma. Check spice labels for allergens and season the dish separately."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 116,
+      "protein": 5,
+      "carbs": 22,
+      "fat": 5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.daringgourmet.com/berbere-ethiopian-spice-blend"
+  },
+  {
+    "id": "homemade-tandoori-masala",
+    "admissionVersion": 1,
+    "name": "Homemade Tandoori Masala",
+    "category": "Seasoning Mixes",
+    "description": "Salt-free ground spice blend for tandoori-style marinades; dried mango powder adds tartness without food coloring. Approximate batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-tandoori-masala",
+      "slug": "spice-tandoori-masala",
+      "quantity": 21.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-amchur",
+        "item": "amchur powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-turmeric",
+        "item": "ground turmeric",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cardamom-ground",
+        "item": "ground cardamom",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir together the measured ground spices until evenly distributed in a dry mixing bowl.",
+      "Store in a labeled, airtight jar in a cool dark cupboard; use within 3 months for best aroma. Check spice labels for allergens and season the dish separately."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 133,
+      "protein": 6,
+      "carbs": 24,
+      "fat": 5
+    },
+    "allergens": [],
+    "sourceUrl": "https://greatcurryrecipes.net/2012/02/17/how-to-make-tandoori-masala/"
+  },
+  {
+    "id": "homemade-jamaican-curry-powder",
+    "admissionVersion": 1,
+    "name": "Homemade Jamaican-Style Curry Powder",
+    "category": "Seasoning Mixes",
+    "description": "Turmeric-forward Caribbean curry blend with Jamaican pimento (allspice) and mustard; distinct from the existing mild curry powder. Approximate batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-jamaican-curry-powder",
+      "slug": "spice-jamaican-curry-powder",
+      "quantity": 21.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-turmeric",
+        "item": "ground turmeric",
+        "quantity": 9,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-fenugreek-ground",
+        "item": "ground fenugreek",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-mustard-powder",
+        "item": "dry mustard powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir together the measured ground spices until evenly distributed in a dry mixing bowl.",
+      "Store in a labeled, airtight jar in a cool dark cupboard; use within 3 months for best aroma. Check spice labels for allergens and season the dish separately."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 141,
+      "protein": 6,
+      "carbs": 26,
+      "fat": 5
+    },
+    "allergens": [
+      "mustard"
+    ],
+    "sourceUrl": "https://www.thegraciouspantry.com/jamaican-curry-powder-recipe/"
+  },
+  {
+    "id": "homemade-marshmallow-fondant",
+    "admissionVersion": 1,
+    "name": "Homemade Marshmallow Fondant",
+    "category": "Frostings & Glazes",
+    "description": "Soft white fondant for cake coverings and simple decorations; select plain gelatin-based marshmallows and verify their allergen labels. Contains animal gelatin. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-marshmallow-fondant",
+      "slug": "baking-marshmallow-fondant",
+      "quantity": 700,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-mini-marshmallows",
+        "item": "plain white mini marshmallows (gelatin-based)",
+        "quantity": 227,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar, sifted",
+        "quantity": 454,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vegetable-shortening",
+        "item": "solid vegetable shortening",
+        "quantity": 20,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Set aside a small portion of the measured shortening for kneading. Microwave the marshmallows and measured water in a large microwave-safe bowl in 20-second bursts, stirring between bursts until smooth. Let the hot mixture cool enough to handle safely.",
+      "Work in most of the sifted sugar with a spatula, then knead on a clean surface lightly greased with the reserved shortening. Incorporate the remaining measured sugar gradually until pliable. Wrap tightly and rest overnight before rolling.",
+      "Store tightly wrapped in a clean airtight container at cool room temperature for up to a week; refrigerate for longer storage and let soften before kneading. Keep decorated cakes refrigerated if their fillings require it.",
+      "Weigh the recovered batch before adding to Pantry. If you adjust water, sugar or other ingredients, or if the recovered weight differs materially, record the actual quantities manually instead of the fixed-yield action."
+    ],
+    "equipment": [
+      {
+        "token": "microwave"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "rubber-spatula"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes"
+    ],
+    "nutritionPerServing": {
+      "calories": 2600,
+      "protein": 4,
+      "carbs": 606,
+      "fat": 20
+    },
+    "allergens": [],
+    "sourceUrl": "https://wilton.com/easy-homemade-marshmallow-fondant/wlrecip-242/"
+  },
+  {
+    "id": "homemade-rolled-fondant",
+    "admissionVersion": 1,
+    "name": "Homemade Traditional Rolled Fondant",
+    "category": "Frostings & Glazes",
+    "description": "Gelatin-and-syrup fondant for smoother cake coverings and molded decorations; use only food-grade vegetable glycerin. Contains animal gelatin. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-rolled-fondant",
+      "slug": "baking-rolled-fondant",
+      "quantity": 610,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-gelatin-powder",
+        "item": "unflavored powdered animal gelatin",
+        "quantity": 7,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "sweetener-light-corn-syrup",
+        "item": "light corn syrup",
+        "quantity": 80,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vegetable-shortening",
+        "item": "solid vegetable shortening",
+        "quantity": 14,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-food-grade-glycerin",
+        "item": "food-grade vegetable glycerin",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar, sifted",
+        "quantity": 475,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Sprinkle gelatin over the measured cold water and let hydrate for 5 minutes. Warm gently in a heatproof bowl over simmering water until dissolved; avoid boiling.",
+      "Mix the corn syrup and shortening into the gelatin, then remove from the heat and add glycerin and vanilla. Let cool to lukewarm. Gradually incorporate the sifted sugar, using a small amount of the measured sugar to dust the work surface as you knead until smooth.",
+      "Wrap tightly to prevent drying and allow to rest before rolling. Keep in an airtight container at cool room temperature for up to a week; refrigerate for longer storage and bring to room temperature before kneading. Do not freeze.",
+      "Weigh the recovered batch before adding to Pantry. If you adjust water, sugar or other ingredients, or if the recovered weight differs materially, record the actual quantities manually instead of the fixed-yield action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes"
+    ],
+    "nutritionPerServing": {
+      "calories": 2240,
+      "protein": 6,
+      "carbs": 524,
+      "fat": 14
+    },
+    "allergens": [],
+    "sourceUrl": "https://wilton.com/rolled-fondant/wlrecip-212/"
+  },
+  {
+    "id": "homemade-white-chocolate-mirror-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade White Chocolate Mirror Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Uncolored ivory mirror glaze for frozen mousse cakes and entremets. Use white baking chocolate containing milk and soy lecithin; do not substitute candy coating. Contains animal gelatin. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-white-chocolate-mirror-glaze",
+      "slug": "baking-white-chocolate-mirror-glaze",
+      "quantity": 640,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-gelatin-powder",
+        "item": "unflavored powdered animal gelatin",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 7,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-light-corn-syrup",
+        "item": "light corn syrup",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-sweetened-condensed-milk",
+        "item": "sweetened condensed milk",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-white-chocolate-soy",
+        "item": "white baking chocolate with milk and soy lecithin, chopped",
+        "quantity": 150,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Use 3 tablespoons of the measured cold tap water to bloom the gelatin for 5–10 minutes. Combine the remaining 4 tablespoons with sugar and corn syrup in a saucepan. Heat to 217°F (103°C), using a thermometer rated for hot syrup.",
+      "Remove from the heat, stir in condensed milk and hydrated gelatin, and pour over the chopped chocolate. Let stand briefly; blend with an immersion blender held below the surface to minimize air bubbles. Strain into a clean container.",
+      "Cool to about 90–95°F (32–35°C), then pour over a fully frozen smooth cake set on a rack. This is the prepared glaze yield, not the amount retained on the cake. Do not return used glaze or cake-contact drips to Pantry.",
+      "If not using immediately, cool promptly and refrigerate covered within 2 hours for up to 3 days. Rewarm gently and check the pouring temperature before use; keep glazed perishable cakes refrigerated.",
+      "Weigh the recovered batch before adding to Pantry. If you adjust water, sugar or other ingredients, or if the recovered weight differs materially, record the actual quantities manually instead of the fixed-yield action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "immersion-blender"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes"
+    ],
+    "nutritionPerServing": {
+      "calories": 2200,
+      "protein": 20,
+      "carbs": 430,
+      "fat": 53
+    },
+    "allergens": [
+      "dairy",
+      "soy"
+    ],
+    "sourceUrl": "https://biancolievito.it/en/colored-mirror-glaze/"
   }
 ];
