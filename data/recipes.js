@@ -40286,8 +40286,8 @@ window.BLISSFUL_RECIPES = [
       {
         "token": "recipe-ingredient-water",
         "item": "tap water",
-        "quantity": 14,
-        "unit": "gram",
+        "quantity": 1,
+        "unit": "tbsp",
         "pantryExempt": true
       },
       {
