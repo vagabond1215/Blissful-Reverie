@@ -2184,6 +2184,297 @@
         "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-creole-seasoning",
+      "name": "Homemade Creole Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 2.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-creole-seasoning",
+        "quantity": 10,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Combine the measured dry ingredients in a bowl and mix thoroughly.",
+        "Keep in a labeled airtight container in a cool, dry cupboard. Check packaged ingredient labels for allergens and cross-contact. Use to taste."
+      ]
+    },
+    {
+      "id": "homemade-everything-bagel-seasoning",
+      "name": "Homemade Everything Bagel Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "seed-sesame",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "nuts-black-sesame",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "seed-poppy",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-garlic-flakes",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-onion-flakes",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-everything-bagel-seasoning",
+        "quantity": 10,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Combine the measured dry ingredients in a bowl and mix thoroughly.",
+        "Keep in a labeled airtight container in a cool, dry cupboard. Check packaged ingredient labels for allergens and cross-contact. Use to taste."
+      ]
+    },
+    {
+      "id": "homemade-herbes-de-provence",
+      "name": "Homemade Herbes de Provence",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-rosemary",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-marjoram",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-savory",
+          "quantity": 2,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-herbes-de-provence",
+        "quantity": 8,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Combine the measured dry ingredients in a bowl and mix thoroughly.",
+        "Keep in a labeled airtight container in a cool, dry cupboard. Check packaged ingredient labels for allergens and cross-contact. Use to taste."
+      ]
+    },
+    {
+      "id": "homemade-swiss-meringue-buttercream",
+      "name": "Homemade Swiss Meringue Buttercream",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-egg-whites-pasteurized",
+          "quantity": 70,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 165,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-swiss-meringue-buttercream",
+        "quantity": 530,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Stovetop",
+        "Saucepan",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Instant-Read Thermometer",
+        "Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Whisk the egg whites and sugar together in a clean heatproof bowl. Set it over gently simmering water in a saucepan without letting the bowl touch the water.",
+        "Whisk constantly until the sugar dissolves and the mixture reaches 161°F (72°C) on an instant-read thermometer. Do not skip the temperature check.",
+        "Remove from heat. Whip with the stand mixer until stiff and cooled to room temperature. Gradually beat in softened butter, then vanilla. Whip until smooth.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as appropriate.",
+        "If extra ingredients were added or recovered weight differs materially from the estimated yield, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-ermine-frosting",
+      "name": "Homemade Ermine Frosting",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 149,
+          "unit": "gram"
+        },
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 227,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 170,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 8,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-ermine-frosting",
+        "quantity": 560,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Stovetop",
+        "Saucepan",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Whisk",
+        "Instant-Read Thermometer",
+        "Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Mix sugar and flour in a saucepan, whisk in milk and cook over medium heat while whisking until it boils and becomes thick.",
+        "Transfer to a clean mixing bowl and cool promptly to below 80°F (27°C), stirring to prevent a skin. Beat until smooth.",
+        "Gradually beat in softened butter with the mixer, add vanilla, then whip until fluffy.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as appropriate.",
+        "If extra ingredients were added or recovered weight differs materially from the estimated yield, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-lemon-sugar-glaze",
+      "name": "Homemade Lemon Sugar Glaze",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 25,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-lemon-sugar-glaze",
+        "quantity": 145,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Whisk powdered sugar with measured lemon juice until smooth. Drizzle onto cooled baked goods and allow to set.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as appropriate.",
+        "If extra ingredients were added or recovered weight differs materially from the estimated yield, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
