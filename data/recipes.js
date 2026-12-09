@@ -4530,7 +4530,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-ras-el-hanout-spice-blend",
+        "token": "spice-ras-el-hanout",
         "item": "ras el hanout spice blend",
         "quantity": 1.5,
         "unit": "tablespoons"
@@ -6288,7 +6288,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pounds"
       },
       {
-        "token": "recipe-ingredient-shawarma-spice-blend",
+        "token": "spice-shawarma-seasoning",
         "item": "shawarma spice blend",
         "quantity": 2,
         "unit": "tablespoons"
@@ -11217,7 +11217,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pepper"
       },
       {
-        "token": "recipe-ingredient-jerk-seasoning",
+        "token": "spice-jerk-seasoning",
         "item": "jerk seasoning",
         "quantity": 2,
         "unit": "tablespoons"
@@ -37387,5 +37387,524 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/three-easy-doughnut-glazes-recipe"
+  },
+  {
+    "id": "homemade-shawarma-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Shawarma Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Warm, salt-free shawarma-style blend. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-shawarma-seasoning",
+      "slug": "spice-shawarma-seasoning",
+      "quantity": 8,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-turmeric",
+        "item": "turmeric",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured spices in a dry bowl until evenly distributed.",
+      "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients. Season dishes to taste; commercial blends differ."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 51,
+      "protein": 2,
+      "carbs": 9,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.mccormick.com/blogs/recipes/shawarma-seasoning"
+  },
+  {
+    "id": "homemade-ras-el-hanout",
+    "admissionVersion": 1,
+    "name": "Homemade Ras el Hanout",
+    "category": "Seasoning Mixes",
+    "description": "Salt-free Moroccan-style warming spice mix. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-ras-el-hanout",
+      "slug": "spice-ras-el-hanout",
+      "quantity": 8.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-turmeric",
+        "item": "turmeric",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured spices in a dry bowl until evenly distributed.",
+      "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients. Season dishes to taste; commercial blends differ."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 49,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 1.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/ras-el-hanout-13176087"
+  },
+  {
+    "id": "homemade-jerk-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Jerk Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Jamaican-style dry rub with allspice, thyme and cayenne rather than fresh Scotch bonnet; not a wet marinade. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-jerk-seasoning",
+      "slug": "spice-jerk-seasoning",
+      "quantity": 7.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured spices in a dry bowl until evenly distributed.",
+      "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients. Season dishes to taste; commercial blends differ."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 48,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 1.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://themodernproper.com/homemade-jamaican-jerk-seasoning-blend"
+  },
+  {
+    "id": "homemade-chocolate-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Buttercream Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Cocoa-based American buttercream for spreading and piping. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-buttercream",
+      "slug": "baking-chocolate-buttercream",
+      "quantity": 403,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "unsweetened cocoa powder",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the butter until smooth. Combine the powdered sugar and cocoa separately.",
+      "Gradually beat the dry mixture into the butter on low speed. Add the measured milk and vanilla, then whip until smooth.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "If additional ingredients were added or the recovered weight differs materially from the estimate, record actual quantities manually instead of using the fixed-yield action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1800,
+      "protein": 9,
+      "carbs": 246,
+      "fat": 97
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/chocolate-buttercream-recipe"
+  },
+  {
+    "id": "homemade-maple-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Maple Buttercream Frosting",
+    "category": "Frostings & Glazes",
+    "description": "American-style buttercream flavored with real maple syrup. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-maple-buttercream",
+      "slug": "baking-maple-buttercream",
+      "quantity": 381,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-maple-syrup",
+        "item": "pure maple syrup",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened butter until smooth. Gradually mix in the powdered sugar on low speed.",
+      "Add the maple syrup and vanilla and beat until light.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "If additional ingredients were added or the recovered weight differs materially from the estimate, record actual quantities manually instead of using the fixed-yield action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1815,
+      "protein": 1,
+      "carbs": 254,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/maple-buttercream-frosting-recipe"
+  },
+  {
+    "id": "homemade-chocolate-sugar-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Sugar Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Cocoa and powdered sugar glaze for doughnuts and loaf cakes. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-sugar-glaze",
+      "slug": "baking-chocolate-sugar-glaze",
+      "quantity": 167,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "unsweetened cocoa powder",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk the powdered sugar and cocoa together to remove lumps.",
+      "Stir in the measured milk and vanilla until smooth; drizzle over cooled baked goods.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "If additional ingredients were added or the recovered weight differs materially from the estimate, record actual quantities manually instead of using the fixed-yield action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 525,
+      "protein": 4,
+      "carbs": 130,
+      "fat": 3
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/chocolate-glaze-51157030"
   }
 ];

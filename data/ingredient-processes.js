@@ -1555,6 +1555,339 @@
         "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-shawarma-seasoning",
+      "name": "Homemade Shawarma Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cumin",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-turmeric",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-shawarma-seasoning",
+        "quantity": 8,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix all measured spices in a dry bowl until evenly distributed.",
+        "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients. Season dishes to taste; commercial blends differ."
+      ]
+    },
+    {
+      "id": "homemade-ras-el-hanout",
+      "name": "Homemade Ras el Hanout",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-turmeric",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-ras-el-hanout",
+        "quantity": 8.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix all measured spices in a dry bowl until evenly distributed.",
+        "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients. Season dishes to taste; commercial blends differ."
+      ]
+    },
+    {
+      "id": "homemade-jerk-seasoning",
+      "name": "Homemade Jerk Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-jerk-seasoning",
+        "quantity": 7.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix all measured spices in a dry bowl until evenly distributed.",
+        "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients. Season dishes to taste; commercial blends differ."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-buttercream",
+      "name": "Homemade Chocolate Buttercream Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 226,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-buttercream",
+        "quantity": 403,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat the butter until smooth. Combine the powdered sugar and cocoa separately.",
+        "Gradually beat the dry mixture into the butter on low speed. Add the measured milk and vanilla, then whip until smooth.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+        "If additional ingredients were added or the recovered weight differs materially from the estimate, record actual quantities manually instead of using the fixed-yield action."
+      ]
+    },
+    {
+      "id": "homemade-maple-buttercream",
+      "name": "Homemade Maple Buttercream Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 226,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-maple-syrup",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-maple-buttercream",
+        "quantity": 381,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened butter until smooth. Gradually mix in the powdered sugar on low speed.",
+        "Add the maple syrup and vanilla and beat until light.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+        "If additional ingredients were added or the recovered weight differs materially from the estimate, record actual quantities manually instead of using the fixed-yield action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-sugar-glaze",
+      "name": "Homemade Chocolate Sugar Glaze",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-sugar-glaze",
+        "quantity": 167,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Whisk the powdered sugar and cocoa together to remove lumps.",
+        "Stir in the measured milk and vanilla until smooth; drizzle over cooled baked goods.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+        "If additional ingredients were added or the recovered weight differs materially from the estimate, record actual quantities manually instead of using the fixed-yield action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

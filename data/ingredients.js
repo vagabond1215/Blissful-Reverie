@@ -715,4 +715,12 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"baking-vanilla-buttercream","admissionVersion":1,"name":"Vanilla Buttercream Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
   {"slug":"baking-cream-cheese-frosting","admissionVersion":1,"name":"Cream Cheese Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
   {"slug":"baking-vanilla-glaze","admissionVersion":1,"name":"Vanilla Sugar Glaze","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"spice-coriander-ground","admissionVersion":1,"name":"Coriander (Ground)","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Ground Coriander"]},
+  {"slug":"spice-allspice-ground","admissionVersion":1,"name":"Allspice (Ground)","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Ground Allspice"]},
+  {"slug":"spice-shawarma-seasoning","admissionVersion":1,"name":"Shawarma Seasoning","category":"Spice","tags":["Vegetarian","Vegan","Nightshade"]},
+  {"slug":"spice-ras-el-hanout","admissionVersion":1,"name":"Ras el Hanout","category":"Spice","tags":["Vegetarian","Vegan","Nightshade"]},
+  {"slug":"spice-jerk-seasoning","admissionVersion":1,"name":"Jerk Seasoning","category":"Spice","tags":["Vegetarian","Vegan","Nightshade","Allium"]},
+  {"slug":"baking-chocolate-buttercream","admissionVersion":1,"name":"Chocolate Buttercream Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-maple-buttercream","admissionVersion":1,"name":"Maple Buttercream Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-chocolate-sugar-glaze","admissionVersion":1,"name":"Chocolate Sugar Glaze","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
 ];
