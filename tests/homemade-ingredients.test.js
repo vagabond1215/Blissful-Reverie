@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 33);
+assert.equal(recipes.length, 39);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -49,7 +49,7 @@ for (const recipe of recipes) {
   assert.equal(failed.ok, false);
   assert.deepEqual(failed.inventory, exhausted, 'A missing ingredient must not consume or produce anything');
 }
-for (const id of ['homemade-vanilla-buttercream', 'homemade-cream-cheese-frosting', 'homemade-vanilla-glaze', 'homemade-chocolate-buttercream', 'homemade-maple-buttercream', 'homemade-chocolate-sugar-glaze']) {
+for (const id of ['homemade-vanilla-buttercream', 'homemade-cream-cheese-frosting', 'homemade-vanilla-glaze', 'homemade-chocolate-buttercream', 'homemade-maple-buttercream', 'homemade-chocolate-sugar-glaze', 'homemade-chocolate-cream-cheese-frosting', 'homemade-maple-sugar-glaze', 'homemade-semisweet-ganache']) {
   const frosting = recipes.find((recipe) => recipe.id === id);
   assert(frosting, id);
   assert.deepEqual(frosting.allergens, ['dairy']);
@@ -75,6 +75,7 @@ for (const [legacy, tracked] of [
   ['recipe-ingredient-shawarma-spice-blend', 'spice-shawarma-seasoning'],
   ['recipe-ingredient-ras-el-hanout-spice-blend', 'spice-ras-el-hanout'],
   ['recipe-ingredient-jerk-seasoning', 'spice-jerk-seasoning'],
+  ['recipe-ingredient-curry-powder', 'spice-curry-powder'],
   ['recipe-ingredient-fajita-seasoning', 'spice-fajita-seasoning'],
   ['recipe-ingredient-balsamic-vinaigrette', 'condiment-balsamic-vinaigrette'],
   ['recipe-ingredient-italian-seasoning', 'spice-italian-seasoning'],
@@ -84,4 +85,4 @@ for (const [legacy, tracked] of [
   assert(mealInputs.some(({ token }) => token === tracked));
   assert(!mealInputs.some(({ token }) => token === legacy));
 }
-console.log('Verified all 33 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+console.log('Verified all 39 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
