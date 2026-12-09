@@ -45861,5 +45861,1069 @@ window.BLISSFUL_RECIPES = [
       "tree nuts"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/frangipane-almond-cream-recipe"
+  },
+  {
+    "id": "homemade-harissa-dry-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Harissa Dry Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "North African-inspired dry chile blend; distinct from prepared harissa paste. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-harissa-dry-seasoning",
+      "slug": "spice-harissa-dry-seasoning",
+      "quantity": 14,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "coriander ground",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "cumin",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+      "Start with 1 tsp per pound of meat or vegetables. For a sauce, mix with oil or water immediately before use; do not store the hydrated mixture at room temperature.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 95,
+      "protein": 4,
+      "carbs": 17,
+      "fat": 4
+    },
+    "allergens": [],
+    "sourceUrl": "https://thenoshery.com/harissa-powder/"
+  },
+  {
+    "id": "homemade-peri-peri-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Peri-Peri Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Portuguese-African-inspired hot, citrusy seasoning using cayenne in place of piri-piri chiles. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-peri-peri-seasoning",
+      "slug": "spice-peri-peri-seasoning",
+      "quantity": 16.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "lemon peel dried",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ginger ground",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "coriander ground",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+      "Start with 1 tsp per pound of poultry or vegetables; cook poultry to 165°F (74°C).",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 94,
+      "protein": 3,
+      "carbs": 19,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.sprinklesandsprouts.com/wprm_print/homemade-peri-peri-seasoning/"
+  },
+  {
+    "id": "homemade-chaat-masala",
+    "admissionVersion": 1,
+    "name": "Homemade Chaat Masala",
+    "category": "Seasoning Mixes",
+    "description": "Tangy South Asian finishing spice blend with dried mango and kala namak; simplified ground-spice formulation. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chaat-masala",
+      "slug": "spice-chaat-masala",
+      "quantity": 15.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cumin",
+        "item": "cumin",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-amchur",
+        "item": "amchur",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-salt",
+        "item": "black salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "coriander ground",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ginger ground",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-mint",
+        "item": "dried mint",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+      "Sprinkle a small pinch over fruit, chickpeas, potatoes or yogurt just before serving. Kala namak contributes sodium; do not treat this blend as salt-free.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 90,
+      "protein": 3,
+      "carbs": 18,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.yummefy.com/chaat-masala-recipe-homemade-chat-masala-powder.html"
+  },
+  {
+    "id": "homemade-chinese-salt-pepper-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Chinese Salt and Pepper Seasoning (Jiao Yan)",
+    "category": "Seasoning Mixes",
+    "description": "Simplified ground Sichuan pepper and salt finishing blend for fried foods. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chinese-salt-pepper-seasoning",
+      "slug": "spice-chinese-salt-pepper-seasoning",
+      "quantity": 8,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-sichuan-peppercorn-ground",
+        "item": "sichuan peppercorn ground",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 4,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+      "Sprinkle sparingly over fried tofu, chicken or potatoes. Sichuan pepper has a characteristic tingling sensation; adjust to taste.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 25,
+      "protein": 1,
+      "carbs": 5,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://redhousespice.com/salt-and-pepper-tofu/comment-page-1/"
+  },
+  {
+    "id": "homemade-shichimi-togarashi",
+    "admissionVersion": 1,
+    "name": "Homemade Shichimi Togarashi (Japanese Seven Spice)",
+    "category": "Seasoning Mixes",
+    "description": "Seven-ingredient Japanese-style chile finishing blend with sansho and seaweed. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-shichimi-togarashi",
+      "slug": "spice-shichimi-togarashi",
+      "quantity": 12,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-crushed-red-pepper",
+        "item": "crushed red pepper",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-sansho-ground",
+        "item": "sansho ground",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "seed-sesame",
+        "item": "white sesame seeds",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "nuts-black-sesame",
+        "item": "black sesame seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-orange-peel-dried",
+        "item": "orange peel dried",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "seaweed-nori-plain",
+        "item": "plain dried nori flakes",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "seed-poppy",
+        "item": "poppy seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+      "Use small pinches on noodles, rice or grilled foods. Use unseasoned plain nori, not seaweed snacks with additional oils or allergens; sesame is present.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 100,
+      "protein": 3,
+      "carbs": 10,
+      "fat": 6
+    },
+    "allergens": [
+      "sesame"
+    ],
+    "sourceUrl": "https://www.justonecookbook.com/shichimi-togarashi/"
+  },
+  {
+    "id": "homemade-korean-bbq-dry-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Korean BBQ Dry Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Korean-inspired gochugaru, sesame, garlic and ginger dry rub; no liquid soy sauce in the stored mix. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-korean-bbq-dry-seasoning",
+      "slug": "spice-korean-bbq-dry-seasoning",
+      "quantity": 18,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-gochugaru",
+        "item": "gochugaru",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "brown sugar",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ginger ground",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "seed-sesame",
+        "item": "sesame seeds",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+      "Start with 1 to 2 tsp per pound of meat or vegetables. The sugar may scorch over high heat; use moderate heat. Contains sesame.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 132,
+      "protein": 3,
+      "carbs": 24,
+      "fat": 4
+    },
+    "allergens": [
+      "sesame"
+    ],
+    "sourceUrl": "https://whitneybond.com/korean-bbq-seasoning/"
+  },
+  {
+    "id": "homemade-chimichurri-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Argentine-Style Chimichurri Dry Mix",
+    "category": "Seasoning Mixes",
+    "description": "Dried parsley, oregano and chile seasoning for meat or freshly mixed chimichurri sauce. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chimichurri-dry-mix",
+      "slug": "spice-chimichurri-dry-mix",
+      "quantity": 14,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-crushed-red-pepper",
+        "item": "crushed red pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+      "To make a sauce, combine a portion with vinegar, water and olive oil immediately before serving. Refrigerate any hydrated mixture promptly and use within 3 days; do not store garlic-in-oil mixtures at room temperature.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 70,
+      "protein": 3,
+      "carbs": 14,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/dry-chimichurri-rub-240753"
+  },
+  {
+    "id": "homemade-pistachio-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Pistachio Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Vanilla buttercream flavored with unsweetened 100% pistachio paste; contains tree nuts. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-pistachio-buttercream",
+      "slug": "baking-pistachio-buttercream",
+      "quantity": 418,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-pistachio-paste-pure",
+        "item": "pure unsweetened pistachio paste",
+        "quantity": 60,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened vanilla buttercream until smooth. Gradually beat in measured pistachio paste until evenly blended. Use on cooled cakes.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 2020,
+      "protein": 14,
+      "carbs": 247,
+      "fat": 123
+    },
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://sweetlycakes.com/en/pistachio-buttercream/"
+  },
+  {
+    "id": "homemade-lemon-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Bright lemon-flavored American buttercream using prepared vanilla buttercream. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-buttercream",
+      "slug": "baking-lemon-buttercream",
+      "quantity": 361,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-lemon-extract",
+        "item": "food-grade lemon extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened prepared vanilla buttercream until smooth; blend in measured lemon extract and whip briefly. Use on cooled baked goods.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1730,
+      "protein": 2,
+      "carbs": 236,
+      "fat": 93
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/lemon-buttercream-frosting-recipe"
+  },
+  {
+    "id": "homemade-white-chocolate-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade White Chocolate Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Vanilla buttercream enriched with white baking chocolate containing milk and soy lecithin. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-white-chocolate-buttercream",
+      "slug": "baking-white-chocolate-buttercream",
+      "quantity": 443,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-white-chocolate-soy",
+        "item": "white baking chocolate with milk and soy",
+        "quantity": 85,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Melt chopped chocolate in a microwave-safe bowl in 15-second intervals, stirring between each. Cool until barely warm and still fluid; do not add hot chocolate to buttercream.",
+      "Beat softened buttercream and slowly incorporate chocolate until smooth. Use on cooled desserts.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "microwave"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 2190,
+      "protein": 7,
+      "carbs": 285,
+      "fat": 120
+    },
+    "allergens": [
+      "dairy",
+      "soy"
+    ],
+    "sourceUrl": "https://sallysbakingaddiction.com/white-chocolate-buttercream-frosting/"
+  },
+  {
+    "id": "homemade-chocolate-cremeux",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Crémeux",
+    "category": "Frostings & Glazes",
+    "description": "Silky custard-based semisweet chocolate filling, using prepared crème anglaise rather than duplicating its preparation. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-cremeux",
+      "slug": "baking-chocolate-cremeux",
+      "quantity": 515,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-creme-anglaise",
+        "item": "prepared crème anglaise",
+        "quantity": 345,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-chocolate-semisweet-milk-soy-free",
+        "item": "finely chopped semisweet baking chocolate (milk- and soy-free)",
+        "quantity": 170,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm the prepared crème anglaise gently until steaming (about 160–170°F/71–77°C); stir constantly and do not boil. Pour over chopped chocolate in a heatproof bowl and let stand briefly.",
+      "Stir gently from the center until smooth; blend briefly with an immersion blender held under the surface. Pour into a clean shallow container, cover and refrigerate within 2 hours. Chill until set, at least 4 hours.",
+      "Use within 3 days or the remaining storage life of the crème anglaise, whichever is shorter. Keep filled desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "immersion-blender"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1650,
+      "protein": 24,
+      "carbs": 155,
+      "fat": 110
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.abakingjourney.com/chocolate-cremeux-cremeux-au-chocolat/"
+  },
+  {
+    "id": "homemade-peanut-butter-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Peanut Butter Ganache",
+    "category": "Frostings & Glazes",
+    "description": "Semisweet ganache enriched with smooth peanut butter for soft fillings and drips. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-peanut-butter-ganache",
+      "slug": "baking-peanut-butter-ganache",
+      "quantity": 276,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-semisweet-ganache",
+        "item": "prepared semisweet chocolate ganache",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "condiment-peanut-butter-smooth",
+        "item": "smooth peanut butter",
+        "quantity": 50,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Gently warm the measured ganache until fluid but not hot. Stir in smooth peanut butter until emulsified. Use warm for drips or cool for fillings.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1270,
+      "protein": 19,
+      "carbs": 72,
+      "fat": 104
+    },
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ],
+    "sourceUrl": "https://www.craftybaking.com/recipes/chocolate-peanut-butter-ganache/"
+  },
+  {
+    "id": "homemade-coconut-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Coconut Pastry Cream",
+    "category": "Frostings & Glazes",
+    "description": "Cooked custard filling with unsweetened canned coconut milk; contains coconut, dairy and eggs. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-coconut-pastry-cream",
+      "slug": "baking-coconut-pastry-cream",
+      "quantity": 430,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "bev-coconut-milk",
+        "item": "unsweetened full-fat canned coconut milk, stirred smooth",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks",
+        "quantity": 54,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 28,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-coconut-extract",
+        "item": "coconut extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm coconut milk until steaming. Separately whisk yolks, sugar and cornstarch until smooth; gradually whisk in some hot coconut milk to temper, then return to the saucepan.",
+      "Whisk over medium heat until the custard bubbles in the center, then continue whisking for 1 minute and verify 190–200°F (88–93°C). Remove from heat, stir in butter and coconut extract, and strain.",
+      "Cool promptly in a shallow container over an ice bath, cover the surface and refrigerate within 2 hours. Use within 3 days. Contains coconut; do not serve to anyone with a coconut allergy.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1250,
+      "protein": 16,
+      "carbs": 95,
+      "fat": 94
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.craftybaking.com/recipes/coconut-pastry-cream/"
   }
 ];
