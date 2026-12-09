@@ -1851,7 +1851,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "medium"
       },
       {
-        "token": "recipe-ingredient-fajita-seasoning",
+        "token": "spice-fajita-seasoning",
         "item": "fajita seasoning",
         "quantity": 2,
         "unit": "tablespoons"
@@ -36986,5 +36986,181 @@ window.BLISSFUL_RECIPES = [
       "eggs"
     ],
     "sourceUrl": "https://www.realbakingwithrose.com/month/2017/11/22/this-months-recipe-my-favorite-pie-crust-js52s"
+  },
+  {
+    "id": "homemade-cajun-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Cajun Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Paprika-forward Louisiana-style blend with moderate heat and a little added salt. Approximate yield: 8.5 teaspoons.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cajun-seasoning",
+      "slug": "spice-cajun-seasoning",
+      "quantity": 8.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+      "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+      "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 48,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 1.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.budgetbytes.com/homemade-cajun-seasoning/"
+  },
+  {
+    "id": "homemade-fajita-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Fajita Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Cumin-forward blend for skillet fajitas with a smoky paprika note. Approximate yield: 9 teaspoons.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-fajita-seasoning",
+      "slug": "spice-fajita-seasoning",
+      "quantity": 9,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-chili-powder",
+        "item": "chili powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+      "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+      "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 58,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.budgetbytes.com/homemade-fajita-seasoning/"
   }
 ];
