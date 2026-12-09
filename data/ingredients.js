@@ -742,4 +742,12 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"baking-swiss-meringue-buttercream","admissionVersion":1,"name":"Swiss Meringue Buttercream","category":"Baking","tags":["Contains Dairy","Contains Eggs","Vegetarian"]},
   {"slug":"baking-ermine-frosting","admissionVersion":1,"name":"Ermine Frosting","category":"Baking","tags":["Contains Dairy","Contains Gluten","Vegetarian"]},
   {"slug":"baking-lemon-sugar-glaze","admissionVersion":1,"name":"Lemon Sugar Glaze","category":"Baking","tags":["Vegetarian","Vegan"]},
+  {"slug":"dairy-cheese-mascarpone","admissionVersion":1,"name":"Mascarpone Cheese","category":"Dairy","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"dairy-sweetened-condensed-milk","admissionVersion":1,"name":"Sweetened Condensed Milk","category":"Dairy","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"spice-barbecue-dry-rub","admissionVersion":1,"name":"Sweet Smoky Barbecue Dry Rub","category":"Spice","tags":["Vegetarian","Vegan","Nightshade","Allium"]},
+  {"slug":"spice-blackening-seasoning","admissionVersion":1,"name":"Blackening Seasoning","category":"Spice","tags":["Vegetarian","Vegan","Nightshade","Allium"]},
+  {"slug":"spice-seasoned-salt","admissionVersion":1,"name":"Seasoned Salt","category":"Spice","tags":["Vegetarian","Vegan","Nightshade","Allium"]},
+  {"slug":"baking-royal-icing","admissionVersion":1,"name":"Royal Icing (Pasteurized Egg White)","category":"Baking","tags":["Contains Eggs","Vegetarian"]},
+  {"slug":"baking-russian-buttercream","admissionVersion":1,"name":"Russian Buttercream","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-mascarpone-whipped-frosting","admissionVersion":1,"name":"Mascarpone-Stabilized Whipped Cream Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
 ];
