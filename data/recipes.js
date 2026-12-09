@@ -46925,5 +46925,1233 @@ window.BLISSFUL_RECIPES = [
       "eggs"
     ],
     "sourceUrl": "https://www.craftybaking.com/recipes/coconut-pastry-cream/"
+  },
+  {
+    "id": "homemade-kansas-city-bbq-rub",
+    "admissionVersion": 1,
+    "name": "Homemade Kansas City-Style BBQ Rub",
+    "category": "Seasoning Mixes",
+    "description": "Sweet paprika and brown sugar forward, with mustard and celery seed distinguishing this adaptation from the general sweet smoky rub. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-kansas-city-bbq-rub",
+      "slug": "spice-kansas-city-bbq-rub",
+      "quantity": 19.75,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 8,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-mustard-powder",
+        "item": "mustard powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-celery-seed-ground",
+        "item": "celery seed ground",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine measured dry ingredients in a clean dry bowl; break up sugar lumps if present.",
+      "Start with 2 to 3 tsp per pound of ribs or pork shoulder. Use indirect heat to avoid scorching the sugar.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Use within 3 months for best flavor or sooner if an ingredient label requires it. Do not return seasoning that contacted raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 205,
+      "protein": 4,
+      "carbs": 44,
+      "fat": 4
+    },
+    "allergens": [
+      "mustard",
+      "celery"
+    ],
+    "sourceUrl": "https://www.meatidentifier.com/blog/regional-spice-rubs-memphis-texas-carolina-kansas-city"
+  },
+  {
+    "id": "homemade-memphis-bbq-rub",
+    "admissionVersion": 1,
+    "name": "Homemade Memphis-Style BBQ Rub",
+    "category": "Seasoning Mixes",
+    "description": "Paprika-forward rib rub with a lower sugar proportion and dried herbs. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-memphis-bbq-rub",
+      "slug": "spice-memphis-bbq-rub",
+      "quantity": 17.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine measured dry ingredients in a clean dry bowl; break up sugar lumps if present.",
+      "Start with 2 to 3 tsp per pound of ribs and cook with indirect heat. Reserve a clean portion for a finishing sprinkle if desired.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Use within 3 months for best flavor or sooner if an ingredient label requires it. Do not return seasoning that contacted raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 120,
+      "protein": 4,
+      "carbs": 25,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.meatidentifier.com/blog/regional-spice-rubs-memphis-texas-carolina-kansas-city"
+  },
+  {
+    "id": "homemade-texas-brisket-rub",
+    "admissionVersion": 1,
+    "name": "Homemade Texas-Style Brisket Rub",
+    "category": "Seasoning Mixes",
+    "description": "Simple salt and coarse black pepper rub with optional-style garlic included in this measured formulation. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-texas-brisket-rub",
+      "slug": "spice-texas-brisket-rub",
+      "quantity": 13,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "coarsely ground black pepper",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine measured dry ingredients in a clean dry bowl; break up sugar lumps if present.",
+      "Apply sparingly to brisket, starting at 1 to 2 tsp per pound; salt crystal sizes vary, so adjust to taste and account for any pre-salting.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Use within 3 months for best flavor or sooner if an ingredient label requires it. Do not return seasoning that contacted raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 45,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.meatidentifier.com/blog/regional-spice-rubs-memphis-texas-carolina-kansas-city"
+  },
+  {
+    "id": "homemade-carolina-bbq-rub",
+    "admissionVersion": 1,
+    "name": "Homemade South Carolina-Style Mustard BBQ Rub",
+    "category": "Seasoning Mixes",
+    "description": "Mustard-forward dry pork seasoning inspired by South Carolina barbecue; not a vinegar-based finishing sauce. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-carolina-bbq-rub",
+      "slug": "spice-carolina-bbq-rub",
+      "quantity": 18.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-mustard-powder",
+        "item": "mustard powder",
+        "quantity": 5,
+        "unit": "tsp"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine measured dry ingredients in a clean dry bowl; break up sugar lumps if present.",
+      "Start with 2 tsp per pound of pork. Use indirect heat for sugar-containing rub; add vinegar or mustard sauce separately if desired.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Use within 3 months for best flavor or sooner if an ingredient label requires it. Do not return seasoning that contacted raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 155,
+      "protein": 6,
+      "carbs": 30,
+      "fat": 5
+    },
+    "allergens": [
+      "mustard"
+    ],
+    "sourceUrl": "https://www.meatidentifier.com/blog/regional-spice-rubs-memphis-texas-carolina-kansas-city"
+  },
+  {
+    "id": "homemade-blackened-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Blackened Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Herb-forward paprika and cayenne blend for blackened fish or chicken. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-blackened-seasoning",
+      "slug": "spice-blackened-seasoning",
+      "quantity": 17.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine measured dry ingredients in a clean dry bowl; break up sugar lumps if present.",
+      "Start with 1 to 2 tsp per pound of fish or chicken. Cook in a well-ventilated kitchen using suitable oil and avoid burning the spices. Cook fish to 145°F and poultry to 165°F.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Use within 3 months for best flavor or sooner if an ingredient label requires it. Do not return seasoning that contacted raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 102,
+      "protein": 4,
+      "carbs": 20,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.thekitchn.com/blackened-seasoning-23725596"
+  },
+  {
+    "id": "homemade-mediterranean-lamb-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Mediterranean Lamb Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Rosemary and cumin-forward lamb rub with mint and sumac; distinct from the existing oregano-forward Greek herb blend. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mediterranean-lamb-seasoning",
+      "slug": "spice-mediterranean-lamb-seasoning",
+      "quantity": 15,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-rosemary",
+        "item": "crushed dried rosemary",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "cumin",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "coriander ground",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-mint",
+        "item": "dried mint",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-sumac",
+        "item": "sumac",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine measured dry ingredients in a clean dry bowl; break up sugar lumps if present.",
+      "Start with 1 to 2 tsp per pound of lamb. Cook whole lamb cuts to at least 145°F with a 3-minute rest and ground lamb to 160°F.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Use within 3 months for best flavor or sooner if an ingredient label requires it. Do not return seasoning that contacted raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 80,
+      "protein": 3,
+      "carbs": 15,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.simplyscratch.com/homemade-greek-seasoning-blend/"
+  },
+  {
+    "id": "homemade-orange-curd",
+    "admissionVersion": 1,
+    "name": "Homemade Orange Curd",
+    "category": "Frostings & Glazes",
+    "description": "Mild citrus custard with orange and lemon juice for tarts and cakes. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-orange-curd",
+      "slug": "baking-orange-curd",
+      "quantity": 295,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks, weighed out of shell",
+        "quantity": 72,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 90,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-orange-juice",
+        "item": "unsweetened orange juice",
+        "quantity": 75,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, cubed",
+        "quantity": 56,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk yolks, sugar and the measured juice or purée together in a heatproof bowl over gently simmering water; do not let the bowl touch the water.",
+      "Whisk constantly until thickened enough to coat a spoon and the mixture reaches 170°F (77°C). Do not boil. Remove from heat, strain into a clean bowl, then whisk in the butter until smooth.",
+      "Cool promptly in a shallow container over an ice bath, cover the surface and refrigerate within 2 hours. Use within 3 days. This is not a shelf-stable or home-canning recipe.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1030,
+      "protein": 12,
+      "carbs": 104,
+      "fat": 65
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.canadianliving.com/food/baking-and-desserts/recipe/orange-curd"
+  },
+  {
+    "id": "homemade-lime-curd",
+    "admissionVersion": 1,
+    "name": "Homemade Lime Curd",
+    "category": "Frostings & Glazes",
+    "description": "Tart lime custard for pies, pastries and cake layers. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lime-curd",
+      "slug": "baking-lime-curd",
+      "quantity": 295,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks, weighed out of shell",
+        "quantity": 72,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lime-juice",
+        "item": "lime juice",
+        "quantity": 80,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, cubed",
+        "quantity": 56,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk yolks, sugar and the measured juice or purée together in a heatproof bowl over gently simmering water; do not let the bowl touch the water.",
+      "Whisk constantly until thickened enough to coat a spoon and the mixture reaches 170°F (77°C). Do not boil. Remove from heat, strain into a clean bowl, then whisk in the butter until smooth.",
+      "Cool promptly in a shallow container over an ice bath, cover the surface and refrigerate within 2 hours. Use within 3 days. This is not a shelf-stable or home-canning recipe.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1050,
+      "protein": 12,
+      "carbs": 105,
+      "fat": 65
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.bonappetit.com/recipe/lime-curd"
+  },
+  {
+    "id": "homemade-passion-fruit-curd",
+    "admissionVersion": 1,
+    "name": "Homemade Passion Fruit Curd",
+    "category": "Frostings & Glazes",
+    "description": "Tropical custard made from unsweetened seedless passion fruit purée. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-passion-fruit-curd",
+      "slug": "baking-passion-fruit-curd",
+      "quantity": 305,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks, weighed out of shell",
+        "quantity": 72,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 95,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-passion-fruit-puree",
+        "item": "unsweetened seedless passion fruit purée",
+        "quantity": 90,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, cubed",
+        "quantity": 56,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk yolks, sugar and the measured juice or purée together in a heatproof bowl over gently simmering water; do not let the bowl touch the water.",
+      "Whisk constantly until thickened enough to coat a spoon and the mixture reaches 170°F (77°C). Do not boil. Remove from heat, strain into a clean bowl, then whisk in the butter until smooth.",
+      "Cool promptly in a shallow container over an ice bath, cover the surface and refrigerate within 2 hours. Use within 3 days. This is not a shelf-stable or home-canning recipe.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1080,
+      "protein": 13,
+      "carbs": 113,
+      "fat": 65
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/passion-fruit-curd-390205"
+  },
+  {
+    "id": "homemade-raspberry-curd",
+    "admissionVersion": 1,
+    "name": "Homemade Raspberry Curd",
+    "category": "Frostings & Glazes",
+    "description": "Smooth berry custard, strained to remove seeds and used as a chilled pastry filling. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-raspberry-curd",
+      "slug": "baking-raspberry-curd",
+      "quantity": 300,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-raspberry",
+        "item": "raspberries",
+        "quantity": 160,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks, weighed out of shell",
+        "quantity": 72,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 90,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, cubed",
+        "quantity": 56,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Mash raspberries and press through a fine sieve into a bowl; discard seeds. Use the recovered purée from the measured berries.",
+      "Whisk yolks, sugar and the recovered raspberry purée and measured lemon juice together in a heatproof bowl over gently simmering water; do not let the bowl touch the water.",
+      "Whisk constantly until thickened enough to coat a spoon and the mixture reaches 170°F (77°C). Do not boil. Remove from heat, strain into a clean bowl, then whisk in the butter until smooth.",
+      "Cool promptly in a shallow container over an ice bath, cover the surface and refrigerate within 2 hours. Use within 3 days. This is not a shelf-stable or home-canning recipe.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1060,
+      "protein": 13,
+      "carbs": 112,
+      "fat": 66
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.bushelandberry.com/recipebox/raspberry-curd"
+  },
+  {
+    "id": "homemade-chocolate-hazelnut-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Hazelnut Ganache",
+    "category": "Frostings & Glazes",
+    "description": "Chocolate ganache enriched with pure hazelnut butter; contains tree nuts. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-hazelnut-ganache",
+      "slug": "baking-chocolate-hazelnut-ganache",
+      "quantity": 276,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-semisweet-ganache",
+        "item": "prepared semisweet ganache",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "nuts-hazelnut-butter",
+        "item": "unsweetened 100% hazelnut butter",
+        "quantity": 50,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Gently warm ganache until fluid, then stir in the measured smooth hazelnut butter until emulsified. Use warm for drips or cool for filling.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 3 days or the shortest remaining life of any prepared ingredient; keep filled desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1290,
+      "protein": 15,
+      "carbs": 66,
+      "fat": 110
+    },
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/chocolate-hazelnut-ganache-382409"
+  },
+  {
+    "id": "homemade-white-chocolate-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade White Chocolate Ganache",
+    "category": "Frostings & Glazes",
+    "description": "Firm-setting 3:1 white chocolate to cream ganache; use white chocolate with milk and soy lecithin. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-white-chocolate-ganache",
+      "slug": "baking-white-chocolate-ganache",
+      "quantity": 240,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-white-chocolate-soy",
+        "item": "finely chopped white baking chocolate with milk and soy",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 60,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Heat cream until steaming; do not boil. Pour over chopped white chocolate, let stand briefly, then stir gently until smooth. Warm gently if needed to melt remaining pieces.",
+      "Use warm as a coating or allow to cool until spreadable. Check the chocolate label for other allergens.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 3 days or the shortest remaining life of any prepared ingredient; keep filled desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1175,
+      "protein": 12,
+      "carbs": 109,
+      "fat": 78
+    },
+    "allergens": [
+      "dairy",
+      "soy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/blog/2019/02/13/how-to-make-ganache"
+  },
+  {
+    "id": "homemade-caramel-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Caramel Pastry Cream",
+    "category": "Frostings & Glazes",
+    "description": "Caramel-flavored cooked custard using existing vanilla pastry cream and salted caramel sauce. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-caramel-pastry-cream",
+      "slug": "baking-caramel-pastry-cream",
+      "quantity": 545,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-pastry-cream",
+        "item": "prepared chilled vanilla pastry cream",
+        "quantity": 465,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-salted-caramel-sauce",
+        "item": "prepared cooled salted caramel sauce",
+        "quantity": 80,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk the pastry cream briefly until smooth. Gradually whisk in the cool, pourable caramel sauce until evenly blended. Do not heat unnecessarily; use immediately in chilled pastries.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 3 days or the shortest remaining life of any prepared ingredient; keep filled desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1430,
+      "protein": 19,
+      "carbs": 143,
+      "fat": 87
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://definitelynotachef.com/caramel-pastry-cream/"
+  },
+  {
+    "id": "homemade-marshmallow-creme",
+    "admissionVersion": 1,
+    "name": "Homemade Marshmallow Creme (Egg-Based)",
+    "category": "Frostings & Glazes",
+    "description": "Homemade gelatin-free marshmallow spread; uses the existing canonical marshmallow creme ingredient required by marshmallow frosting. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-marshmallow-creme",
+      "slug": "baking-marshmallow-creme",
+      "quantity": 350,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-egg-whites-pasteurized",
+        "item": "pasteurized egg whites suitable for whipping",
+        "quantity": 90,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-light-corn-syrup",
+        "item": "light corn syrup",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 3,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "baking-cream-of-tartar",
+        "item": "cream of tartar",
+        "quantity": 1.5,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Use only pasteurized egg whites suitable for whipping; hot syrup alone does not guarantee that raw egg whites reach a safe temperature. Combine sugar, corn syrup and measured water in a saucepan and heat until dissolved.",
+      "When syrup reaches about 225°F, beat the pasteurized whites with cream of tartar to soft peaks. Heat the syrup to 240°F (116°C), then remove from heat. With the stand mixer running at low speed, slowly stream the syrup down the side of the bowl, avoiding the whisk and skin.",
+      "Increase speed and whip until thick, glossy and cool enough to handle; mix in vanilla. Transfer to a clean covered container. Refrigerate within 2 hours and use within 3 days. This homemade egg-based spread is not shelf-stable.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "stand-mixer"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1000,
+      "protein": 10,
+      "carbs": 250,
+      "fat": 0
+    },
+    "allergens": [
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/homemade-marshmallow-spread-recipe"
   }
 ];
