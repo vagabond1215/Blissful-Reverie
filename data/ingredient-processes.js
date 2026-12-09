@@ -4108,6 +4108,323 @@
         "Weigh the recovered batch before adding to Pantry. If you adjust water, sugar or other ingredients, or if the recovered weight differs materially, record the actual quantities manually instead of the fixed-yield action."
       ]
     },
+    {
+      "id": "homemade-pickling-spice",
+      "name": "Homemade Pickling Spice",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-mustard-seed-yellow",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-seed-whole",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-allspice-whole",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-peppercorn-whole",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cloves-whole",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dill-seed",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-crushed-red-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-pickling-spice",
+        "quantity": 15,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Mix the measured whole spices in a dry bowl. Stir before each use, as different-sized spices settle.",
+        "For cooking, place in a spice bag or strain out whole spices before eating. For shelf-stable canning, follow a separately tested recipe exactly; this blend provides flavor only and does not replace required vinegar, salt, processing or other safety controls.",
+        "Store in a labeled airtight container away from heat and moisture; use within 3 months for best flavor or sooner if an ingredient's label requires it."
+      ]
+    },
+    {
+      "id": "homemade-onion-soup-mix",
+      "name": "Homemade Dry Onion Soup Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-onion-flakes",
+          "quantity": 8,
+          "unit": "tsp"
+        },
+        {
+          "slug": "bev-beef-bouillon",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-celery-seed",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-onion-soup-mix",
+        "quantity": 12,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Mix the dry ingredients thoroughly, using granulated bouillon rather than paste or cubes. Check the bouillon label for allergens and sodium; if the formulation differs from the declared ingredients, do not rely on this card for allergy safety.",
+        "For au jus, start with half the batch in 4 cups of broth and add the rest to taste; simmer until the onion flakes soften. One 12-tsp batch is an approximate substitute for a dry soup mix envelope.",
+        "Store in a labeled airtight container away from heat and moisture; use within 3 months for best flavor or sooner if an ingredient's label requires it."
+      ]
+    },
+    {
+      "id": "homemade-garlic-herb-bread-seasoning",
+      "name": "Homemade Garlic Herb Bread Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-basil",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-garlic-herb-bread-seasoning",
+        "quantity": 15.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Combine the measured dry herbs and spices. For garlic bread, stir 1–2 tsp into 4 tbsp softened butter or olive oil and season with salt to taste, then spread on bread and toast.",
+        "Store the dry mix separately; do not store homemade garlic-in-oil mixtures at room temperature.",
+        "Store in a labeled airtight container away from heat and moisture; use within 3 months for best flavor or sooner if an ingredient's label requires it."
+      ]
+    },
+    {
+      "id": "homemade-bavarian-cream",
+      "name": "Homemade Vanilla Bavarian Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-egg-yolks",
+          "quantity": 54,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-gelatin-powder",
+          "quantity": 7,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 200,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-bavarian-cream",
+        "quantity": 540,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Measuring Spoons",
+        "Whisk",
+        "Strainer",
+        "Instant-Read Thermometer",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Sprinkle gelatin over the cold measured water and let hydrate for 5 minutes. Warm milk until steaming; separately whisk yolks with sugar.",
+        "Gradually temper the yolks with warm milk, return to the saucepan and stir over low heat until the custard coats a spoon and reaches 170–175°F (77–79°C). Do not boil. Remove from heat, stir in gelatin until dissolved, strain and add vanilla.",
+        "Cool the custard in an ice bath, stirring until cool and starting to thicken but still fluid. Whip the cold cream to soft peaks and gently fold into the custard. Transfer to a mold or supported cake ring; refrigerate promptly and chill at least 4 hours.",
+        "Refrigerate within 2 hours and use within 3 days. Keep assembled desserts chilled.",
+        "Weigh the recovered batch. If extra ingredients were added or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-mousse-filling",
+      "name": "Homemade Chocolate Mousse Filling",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-semisweet-ganache",
+          "quantity": 226,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 200,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-mousse-filling",
+        "quantity": 426,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Saucepan",
+        "Stovetop",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Gently warm prepared ganache just until fluid, then cool until barely warm and still pourable. If using chilled ganache, warm only the measured amount needed.",
+        "Whip the cold cream to medium peaks. Stir a small portion into the ganache to lighten it, then gently fold in the remaining whipped cream. Use in a cake ring or within a buttercream dam before it sets.",
+        "Refrigerate within 2 hours and chill at least 4 hours before slicing. Use within 3 days or the remaining storage life of the original ganache, whichever is shorter. Keep filled cakes refrigerated.",
+        "Weigh the recovered batch. If extra ingredients were added or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-strawberry-pastry-filling",
+      "name": "Homemade Strawberry Pastry Filling",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-strawberry",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 12,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-strawberry-pastry-filling",
+        "quantity": 320,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Measuring Spoons",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Combine strawberries, sugar and lemon juice in a saucepan. Cook over medium heat until juicy and softened, stirring occasionally.",
+        "Mix cornstarch with the measured cold water until smooth. Stir into the fruit and bring to a gentle boil; stir until thickened and glossy, about 1 minute. Cook further as needed to reach a thick filling consistency.",
+        "Cool promptly in a shallow covered container and refrigerate within 2 hours. Use chilled within 4 days. Use a buttercream dam for layer cakes and keep filled desserts refrigerated; this is not a canning recipe.",
+        "Weigh the recovered batch. If extra ingredients were added or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
