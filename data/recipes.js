@@ -18340,7 +18340,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-mascarpone-cheese",
+        "token": "dairy-cheese-mascarpone",
         "item": "mascarpone cheese",
         "quantity": 16,
         "unit": "ounces"
@@ -19334,7 +19334,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-sweetened-condensed-milk",
+        "token": "dairy-sweetened-condensed-milk",
         "item": "sweetened condensed milk",
         "quantity": 14,
         "unit": "ounces"
@@ -19474,7 +19474,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-sweetened-condensed-milk",
+        "token": "dairy-sweetened-condensed-milk",
         "item": "sweetened condensed milk",
         "quantity": 14,
         "unit": "ounces"
@@ -21351,7 +21351,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "can (13.5 ounces)"
       },
       {
-        "token": "recipe-ingredient-sweetened-condensed-milk",
+        "token": "dairy-sweetened-condensed-milk",
         "item": "sweetened condensed milk",
         "quantity": 1,
         "unit": "can (14 ounces)"
@@ -38861,5 +38861,503 @@ window.BLISSFUL_RECIPES = [
     },
     "allergens": [],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/quick-and-easy-icing-recipe"
+  },
+  {
+    "id": "homemade-barbecue-dry-rub",
+    "admissionVersion": 1,
+    "name": "Homemade Sweet Smoky Barbecue Dry Rub",
+    "category": "Seasoning Mixes",
+    "description": "Sweet-smoky dry rub for roasting and indirect-heat barbecue. Sugar can scorch over high direct heat. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-barbecue-dry-rub",
+      "slug": "spice-barbecue-dry-rub",
+      "quantity": 12.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-chili-powder",
+        "item": "chili powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Break up any lumps and mix the measured ingredients in a dry bowl.",
+      "Store in a labeled airtight container in a cool dry cupboard. Use clean dry utensils; check packaged ingredients for allergen cross-contact."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 117,
+      "protein": 2,
+      "carbs": 26,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://suebeehomemaker.com/best-dry-rub-seasoning/"
+  },
+  {
+    "id": "homemade-blackening-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Blackening Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Paprika and herb blend for blackened fish, poultry or vegetables. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-blackening-seasoning",
+      "slug": "spice-blackening-seasoning",
+      "quantity": 8.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Break up any lumps and mix the measured ingredients in a dry bowl.",
+      "Store in a labeled airtight container in a cool dry cupboard. Use clean dry utensils; check packaged ingredients for allergen cross-contact."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 53,
+      "protein": 2,
+      "carbs": 11,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.thekitchn.com/blackened-seasoning-23725596"
+  },
+  {
+    "id": "homemade-seasoned-salt",
+    "admissionVersion": 1,
+    "name": "Homemade Seasoned Salt",
+    "category": "Seasoning Mixes",
+    "description": "Salt-forward pantry blend; use in place of a portion of plain salt, not in addition to it. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-seasoned-salt",
+      "slug": "spice-seasoned-salt",
+      "quantity": 9.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-turmeric",
+        "item": "ground turmeric",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Break up any lumps and mix the measured ingredients in a dry bowl.",
+      "Store in a labeled airtight container in a cool dry cupboard. Use clean dry utensils; check packaged ingredients for allergen cross-contact."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 32,
+      "protein": 0.5,
+      "carbs": 7,
+      "fat": 0.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.culinaryhill.com/lawrys-seasoned-salt-recipe/"
+  },
+  {
+    "id": "homemade-royal-icing",
+    "admissionVersion": 1,
+    "name": "Homemade Royal Icing (Pasteurized Egg White)",
+    "category": "Frostings & Glazes",
+    "description": "Firm-setting decorating icing for cookies and gingerbread. Use pasteurized whites suitable for whipping; do not substitute raw unpasteurized eggs. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-royal-icing",
+      "slug": "baking-royal-icing",
+      "quantity": 205.75,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-egg-whites-pasteurized",
+        "item": "pasteurized egg whites suitable for whipping",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar, sifted",
+        "quantity": 170,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.75,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the pasteurized whites, sifted sugar, lemon juice and salt in a clean grease-free bowl until the icing holds firm peaks.",
+      "Cover the surface to prevent drying. Pipe onto cookies or gingerbread; the decoration hardens as it dries.",
+      "Refrigerate unused wet icing promptly in a sealed container and use within 2 days.",
+      "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 664,
+      "protein": 3.3,
+      "carbs": 170,
+      "fat": 0
+    },
+    "allergens": [
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/royal-icing-recipe"
+  },
+  {
+    "id": "homemade-russian-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Russian Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Sweetened condensed milk buttercream with a smooth, creamy texture. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-russian-buttercream",
+      "slug": "baking-russian-buttercream",
+      "quantity": 317,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-sweetened-condensed-milk",
+        "item": "sweetened condensed milk",
+        "quantity": 198,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whip softened butter until pale and airy. Mix in salt and vanilla.",
+      "With the mixer running at medium speed, add the condensed milk gradually in several additions. Continue beating until the emulsion is smooth.",
+      "Use immediately or refrigerate covered within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days.",
+      "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1458,
+      "protein": 17,
+      "carbs": 109,
+      "fat": 109
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.erinjeannemcdowell.com/recipes/russian-buttercream"
+  },
+  {
+    "id": "homemade-mascarpone-whipped-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Mascarpone-Stabilized Whipped Cream Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Light chilled frosting stabilized by mascarpone rather than gelatin. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mascarpone-whipped-frosting",
+      "slug": "baking-mascarpone-whipped-frosting",
+      "quantity": 265,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cheese-mascarpone",
+        "item": "cold mascarpone cheese",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy whipping cream",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Chill the mixing bowl and keep the cream and mascarpone cold. Briefly mix the mascarpone until smooth.",
+      "Gradually incorporate cream, then add sugar and vanilla. Whip just until firm peaks form; stop before the mixture becomes grainy.",
+      "Use on cooled cakes or desserts. Keep refrigerated, including finished desserts, and use within 3 days.",
+      "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1000,
+      "protein": 9,
+      "carbs": 39,
+      "fat": 88
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://lanebakery.com/mascarpone-whipped-cream-frosting/"
   }
 ];
