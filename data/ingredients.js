@@ -711,4 +711,5 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"spice-dried-sage","admissionVersion":1,"name":"Sage (Dried)","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Dried Sage","Rubbed Sage"]},
   {"slug":"spice-dried-marjoram","admissionVersion":1,"name":"Marjoram (Dried)","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Dried Marjoram"]},
   {"slug":"spice-poultry-seasoning","admissionVersion":1,"name":"Poultry Seasoning","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Poultry Herb Blend"]},
+  {"slug":"spice-fajita-seasoning","admissionVersion":1,"name":"Fajita Seasoning","category":"Spice","tags":["Vegetarian","Vegan","Nightshade","Allium"],"aliases":["Fajita Spice Mix"]},
 ];
