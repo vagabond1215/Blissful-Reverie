@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 63);
+assert.equal(recipes.length, 69);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -79,6 +79,7 @@ for (const [legacy, tracked] of [
   ['recipe-ingredient-mascarpone-cheese', 'dairy-cheese-mascarpone'],
   ['recipe-ingredient-sweetened-condensed-milk', 'dairy-sweetened-condensed-milk'],
   ['recipe-ingredient-za-atar-seasoning', 'spice-zaatar'],
+  ['recipe-ingredient-old-bay-seasoning', 'spice-seafood-seasoning'],
   ['recipe-ingredient-fajita-seasoning', 'spice-fajita-seasoning'],
   ['recipe-ingredient-balsamic-vinaigrette', 'condiment-balsamic-vinaigrette'],
   ['recipe-ingredient-italian-seasoning', 'spice-italian-seasoning'],
@@ -177,4 +178,27 @@ assert.deepEqual(caramel.allergens, ['dairy']);
 assert(caramel.ingredients.some((line) => inventoryUnits.isPantryExemptRecipeLine(line)));
 assert(!processById.get(caramel.makes.processId).inputs.some((line) => line.slug === 'recipe-ingredient-water'));
 
-console.log('Verified all 63 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const seafoodMix = recipes.find((entry) => entry.id === 'homemade-seafood-seasoning');
+assert.deepEqual(seafoodMix.allergens, ['celery', 'mustard']);
+assert(canonical.get(seafoodMix.makes.slug).tags.includes('Contains Celery'));
+assert(canonical.get(seafoodMix.makes.slug).tags.includes('Contains Mustard'));
+for (const id of ["mini-crab-cakes-remoulade","shrimp-cocktail-platter","fried-calamari-marinara","lobster-mac-cheese-bites","deviled-crab-dip"]) {
+  const meal = global.BLISSFUL_RECIPES.find((entry) => entry.id === id);
+  assert(meal.ingredients.some((line) => line.token === 'spice-seafood-seasoning'));
+  assert(meal.allergens.includes('celery') && meal.allergens.includes('mustard'));
+}
+const stabilized = recipes.find((entry) => entry.id === 'homemade-gelatin-stabilized-whipped-cream');
+assert.deepEqual(stabilized.allergens, ['dairy']);
+assert(!stabilized.tags.includes('Vegetarian') && !stabilized.tags.includes('Vegan'));
+assert(canonical.get(stabilized.makes.slug).tags.includes('Contains Gelatin'));
+assert(stabilized.ingredients.some((line) => inventoryUnits.isPantryExemptRecipeLine(line)));
+const almondCream = recipes.find((entry) => entry.id === 'homemade-frangipane');
+assert.deepEqual(almondCream.allergens, ['dairy', 'eggs', 'tree nuts']);
+assert(canonical.get(almondCream.makes.slug).tags.includes('Contains Nuts'));
+assert(almondCream.instructions.some((step) => step.includes('160°F')));
+const whiteGanache = recipes.find((entry) => entry.id === 'homemade-white-chocolate-ganache');
+assert.deepEqual(whiteGanache.allergens, ['dairy']);
+assert.equal(whiteGanache.makes.quantity, 240);
+
+console.log('Verified all 69 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
