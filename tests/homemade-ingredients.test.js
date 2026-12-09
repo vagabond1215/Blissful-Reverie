@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 69);
+assert.equal(recipes.length, 75);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -260,4 +260,80 @@ assert(recipes.find((entry) => entry.id === 'homemade-marshmallow-frosting').ing
 assert(canonical.get('baking-marshmallow-creme').tags.includes('Contains Eggs'));
 assert(recipes.find((entry) => entry.id === 'homemade-sazon-seasoning').ingredients.some((line) => line.token === 'spice-annatto-ground'));
 
-console.log('Verified all 69 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const wave9 = [
+  {
+    "id": "homemade-berbere",
+    "slug": "spice-berbere",
+    "quantity": 17.75,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-tandoori-masala",
+    "slug": "spice-tandoori-masala",
+    "quantity": 21.25,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-jamaican-curry-powder",
+    "slug": "spice-jamaican-curry-powder",
+    "quantity": 21.5,
+    "unit": "tsp",
+    "allergens": [
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-marshmallow-fondant",
+    "slug": "baking-marshmallow-fondant",
+    "quantity": 700,
+    "unit": "gram",
+    "allergens": []
+  },
+  {
+    "id": "homemade-rolled-fondant",
+    "slug": "baking-rolled-fondant",
+    "quantity": 610,
+    "unit": "gram",
+    "allergens": []
+  },
+  {
+    "id": "homemade-white-chocolate-mirror-glaze",
+    "slug": "baking-white-chocolate-mirror-glaze",
+    "quantity": 640,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "soy"
+    ]
+  }
+];
+for (const expected of wave9) {
+  const recipe = recipes.find((entry) => entry.id === expected.id);
+  assert(recipe, expected.id);
+  assert.equal(recipe.makes.slug, expected.slug);
+  assert.equal(recipe.makes.quantity, expected.quantity);
+  assert.equal(recipe.makes.unit, expected.unit);
+  assert.deepEqual(recipe.allergens, expected.allergens);
+  if (recipe.category === 'Seasoning Mixes') {
+    assert.equal(recipe.makes.quantity, recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0));
+  } else {
+    assert(canonical.get(expected.slug).tags.includes('Contains Gelatin'));
+    assert(!recipe.tags.includes('Vegetarian') && !recipe.tags.includes('Vegan'));
+    assert.equal(recipe.ingredients.filter(inventoryUnits.isPantryExemptRecipeLine).length, 1);
+    assert(!processById.get(recipe.id).inputs.some((line) => line.slug === 'recipe-ingredient-water'));
+  }
+}
+assert(canonical.get('spice-jamaican-curry-powder').tags.includes('Contains Mustard'));
+assert(recipes.find((entry) => entry.id === 'homemade-jamaican-curry-powder').ingredients.some((line) => line.token === 'spice-mustard-powder'));
+assert(recipes.find((entry) => entry.id === 'homemade-marshmallow-fondant').ingredients.some((line) => line.token === 'baking-mini-marshmallows'));
+assert(recipes.find((entry) => entry.id === 'homemade-rolled-fondant').ingredients.some((line) => line.token === 'baking-food-grade-glycerin'));
+const mirror = recipes.find((entry) => entry.id === 'homemade-white-chocolate-mirror-glaze');
+assert(canonical.get(mirror.makes.slug).tags.includes('Contains Dairy'));
+assert(canonical.get(mirror.makes.slug).tags.includes('Contains Soy'));
+assert(mirror.ingredients.some((line) => line.token === 'baking-white-chocolate-soy'));
+assert(mirror.instructions.some((step) => step.includes('90–95°F')));
+
+console.log('Verified all 75 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
