@@ -140,4 +140,24 @@ for (const id of ['homemade-german-buttercream', 'homemade-diplomat-cream']) {
   assert(recipes.find((entry) => entry.id === id).ingredients.some((line) => line.token === 'baking-vanilla-pastry-cream'));
 }
 
+// A prepared batch can supply two explicit downstream crafting actions without double counting.
+const pastryProcess = processById.get('homemade-vanilla-pastry-cream');
+const germanProcess = processById.get('homemade-german-buttercream');
+const diplomatProcess = processById.get('homemade-diplomat-cream');
+const rawStock = Object.fromEntries(pastryProcess.inputs.map(({ slug, quantity, unit }) => [slug, { quantity, unit }]));
+rawStock['dairy-butter-unsalted'].quantity += 170;
+rawStock['dairy-cream-heavy'] = { quantity: 100, unit: 'gram' };
+const madePastry = inventoryUnits.executeProcess({ inventory: rawStock, process: pastryProcess });
+assert(madePastry.ok, 'Pastry cream must be craftable from raw stock');
+const madeGerman = inventoryUnits.executeProcess({ inventory: madePastry.inventory, process: germanProcess });
+assert(madeGerman.ok, 'German buttercream must consume prepared pastry cream');
+const madeDiplomat = inventoryUnits.executeProcess({ inventory: madeGerman.inventory, process: diplomatProcess });
+assert(madeDiplomat.ok, 'Diplomat cream must consume the remaining prepared pastry cream');
+assert.deepEqual(madeDiplomat.inventory['baking-vanilla-pastry-cream'], { quantity: 65, unit: 'gram' });
+assert.deepEqual(madeDiplomat.inventory['baking-german-buttercream'], { quantity: 370, unit: 'gram' });
+assert.deepEqual(madeDiplomat.inventory['baking-diplomat-cream'], { quantity: 300, unit: 'gram' });
+const insufficient = inventoryUnits.executeProcess({ inventory: madeDiplomat.inventory, process: germanProcess });
+assert.equal(insufficient.ok, false, 'Do not produce another batch from insufficient stock');
+assert.deepEqual(insufficient.inventory, madeDiplomat.inventory);
+
 console.log('Verified all 57 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
