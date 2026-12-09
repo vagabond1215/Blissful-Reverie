@@ -6013,6 +6013,672 @@
         "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-nashville-hot-chicken-seasoning",
+      "name": "Homemade Nashville Hot Chicken Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cayenne",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-nashville-hot-chicken-seasoning",
+        "quantity": 17,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+        "Start with 1 tsp per pound of poultry; increase cautiously for heat. For Nashville-style finishing, mix a measured portion with warm cooking oil immediately before serving. Cook poultry to 165°F (74°C).",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-buffalo-wing-dry-seasoning",
+      "name": "Homemade Buffalo Wing Dry Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-vinegar-powder",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-buffalo-wing-dry-seasoning",
+        "quantity": 14,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+        "Use food-grade white vinegar powder with a corn-based carrier and check the label for additional allergens. Start with 1 to 2 tsp per pound of wings, cook poultry to 165°F (74°C), and toss cooked wings with more clean seasoning if desired.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-mediterranean-herb-seasoning",
+      "name": "Homemade Greek-Style Mediterranean Herb Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-mint",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-lemon-peel-dried",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-mediterranean-herb-seasoning",
+        "quantity": 15,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+        "Start with 1 to 2 tsp per pound of vegetables or meat. Add salt separately.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-pizza-seasoning",
+      "name": "Homemade Pizza Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-basil",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-fennel-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-crushed-red-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-pizza-seasoning",
+        "quantity": 13.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+        "Sprinkle 1 to 2 tsp over pizza or stir into a cup of tomato sauce; salt separately.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-salt-vinegar-seasoning",
+      "name": "Homemade Salt and Vinegar Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-vinegar-powder",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-salt-vinegar-seasoning",
+        "quantity": 8.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+        "Use commercially prepared food-grade white vinegar powder with a corn-based carrier. Start with 1/2 tsp per four cups of popcorn or a pound of cooked potatoes; adjust to taste.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-honey-mustard-dry-seasoning",
+      "name": "Homemade Honey Mustard Dry Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-honey-powder",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-mustard-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-vinegar-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-honey-mustard-dry-seasoning",
+        "quantity": 12.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+        "Check the powder labels for carriers and other allergens. Sprinkle lightly on pretzels, potatoes or cooked poultry. Never substitute liquid honey into the stored mix; honey-containing food is not for infants under 12 months.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-cinnamon-buttercream",
+      "name": "Homemade Cinnamon Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-buttercream",
+          "quantity": 358,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 5,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cinnamon-buttercream",
+        "quantity": 363,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened buttercream briefly until smooth, sift in cinnamon and beat until evenly blended. Use on cooled cakes or buns.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-brown-butter-frosting",
+      "name": "Homemade Brown Butter Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 220,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-brown-butter-frosting",
+        "quantity": 338,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator",
+        "Saucepan",
+        "Stovetop"
+      ],
+      "instructions": [
+        "Melt butter in a light-colored saucepan over medium heat, stirring until the milk solids turn golden brown and smell toasted. Pour into a heatproof bowl immediately, including browned solids.",
+        "Cool until soft but no longer liquid. Beat in powdered sugar, cream and vanilla until spreadable.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-orange-buttercream",
+      "name": "Homemade Orange Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-buttercream",
+          "quantity": 358,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-orange-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-orange-buttercream",
+        "quantity": 361,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened vanilla buttercream until smooth and blend in measured orange extract. Use on cooled baked goods.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-raspberry-buttercream",
+      "name": "Homemade Raspberry Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-buttercream",
+          "quantity": 358,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-raspberry-freeze-dried-powder",
+          "quantity": 17,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-raspberry-buttercream",
+        "quantity": 375,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Sift raspberry powder to remove large lumps, then beat it into the softened vanilla buttercream until uniform. Use immediately for piping or spreading.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-fudge-frosting",
+      "name": "Homemade Cooked Chocolate Fudge Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 56.5,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 10.5,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-yogurt-plain",
+          "quantity": 42.5,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 227,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-fudge-frosting",
+        "quantity": 330,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Kitchen Scale",
+        "Mixing Bowls",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Melt butter in a saucepan, whisk in cocoa and yogurt and heat until just bubbling. Reduce heat to low; whisk in sifted powdered sugar and vanilla until smooth.",
+        "Use while warm and pourable over cooled cake; it firms as it cools. Cool unused frosting promptly before refrigeration.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-apricot-pastry-glaze",
+      "name": "Homemade Apricot Pastry Glaze",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "condiment-apricot-preserves",
+          "quantity": 125,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-apricot-pastry-glaze",
+        "quantity": 125,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Kitchen Scale",
+        "Mixing Bowls",
+        "Whisk",
+        "Refrigerator",
+        "Measuring Spoons",
+        "Strainer"
+      ],
+      "instructions": [
+        "Warm preserves with the measured water over low heat until fluid. Strain through a fine sieve, discarding solids. Brush a thin layer on cooled tarts or pastries.",
+        "Refrigerate clean unused glaze within 2 hours and use within 4 days. Do not return glaze that touched fruit or pastry to the storage container. Not shelf-stable.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-neutral-fruit-tart-glaze",
+      "name": "Homemade Neutral Fruit Tart Glaze",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 90,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-pectin-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 16,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-neutral-fruit-tart-glaze",
+        "quantity": 280,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Kitchen Scale",
+        "Mixing Bowls",
+        "Whisk",
+        "Refrigerator",
+        "Measuring Spoons",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Dry-blend sugar and pure pectin. Warm measured water to about 113°F (45°C), whisk in the sugar-pectin mixture, and boil gently for 3 minutes while stirring.",
+        "Remove from heat and stir in lemon juice. Cool to around 95°F (35°C) and brush thinly over fruit. Pectin formulations vary; do not substitute a premixed jam-setting product without adjusting and recording actual yield.",
+        "Refrigerate unused clean glaze within 2 hours and use within 4 days. Rewarm gently once if needed; this is not a canning or shelf-stable recipe.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-almond-cream-frangipane",
+      "name": "Homemade Almond Cream (Frangipane, Unbaked)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 85,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 99,
+          "unit": "gram"
+        },
+        {
+          "slug": "alt-flour-almond",
+          "quantity": 96,
+          "unit": "gram"
+        },
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 23,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-egg",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1.5,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-almond-cream-frangipane",
+        "quantity": 350,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened butter, sugar and salt until fluffy. Beat in the egg and vanilla, then mix in the almond flour and wheat flour until smooth.",
+        "Use immediately in a tart shell or pastry and bake until fully set and cooked through; the center must reach at least 160°F (71°C) and the flour must be fully cooked. Never taste or serve this raw mixture.",
+        "Refrigerate the raw filling immediately if not baking straight away and bake within 24 hours. Wash utensils and surfaces after contact with raw egg and flour.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
