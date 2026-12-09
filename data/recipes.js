@@ -31400,7 +31400,7 @@ window.BLISSFUL_RECIPES = [
     "id": "mini-crab-cakes-remoulade",
     "name": "Mini Crab Cakes with Remoulade",
     "category": "Appetizers",
-    "description": "Seared mini crab cakes with Old Bay seasoning served with zesty remoulade sauce.",
+    "description": "Seared mini crab cakes with Old Bay-style seasoning seasoning served with zesty remoulade sauce.",
     "baseServings": 6,
     "ingredients": [
       {
@@ -31434,8 +31434,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoon"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-seafood-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 2,
         "unit": "teaspoons"
       },
@@ -31465,7 +31465,7 @@ window.BLISSFUL_RECIPES = [
       }
     ],
     "instructions": [
-      "Gently combine crab meat with breadcrumbs, egg, mayonnaise, mustard, Old Bay, parsley, lemon juice, salt, and pepper.",
+      "Gently combine crab meat with breadcrumbs, egg, mayonnaise, mustard, Old Bay-style seasoning, parsley, lemon juice, salt, and pepper.",
       "Form into 16 mini patties.",
       "Sear in oil over medium heat 3 minutes per side until golden.",
       "Serve with remoulade sauce for dipping."
@@ -31498,7 +31498,9 @@ window.BLISSFUL_RECIPES = [
     "allergens": [
       "shellfish",
       "gluten",
-      "eggs"
+      "eggs",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -31515,8 +31517,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "pounds"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-seafood-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 1,
         "unit": "tablespoon"
       },
@@ -31564,7 +31566,7 @@ window.BLISSFUL_RECIPES = [
       }
     ],
     "instructions": [
-      "Bring a pot of salted water to a boil with Old Bay, bay leaves, and peppercorns.",
+      "Bring a pot of salted water to a boil with Old Bay-style seasoning, bay leaves, and peppercorns.",
       "Add shrimp and cook 2 minutes until pink; transfer to an ice bath to cool.",
       "Whisk ketchup, horseradish, Worcestershire, and lemon juice for cocktail sauce.",
       "Serve chilled shrimp with sauce and lemon wedges."
@@ -31595,7 +31597,9 @@ window.BLISSFUL_RECIPES = [
       "sodium": 860
     },
     "allergens": [
-      "shellfish"
+      "shellfish",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -31911,8 +31915,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-seafood-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 1,
         "unit": "teaspoon"
       },
@@ -31943,7 +31947,7 @@ window.BLISSFUL_RECIPES = [
     ],
     "instructions": [
       "Soak squid in buttermilk for 30 minutes.",
-      "Combine flour, cornmeal, Old Bay, salt, and pepper in a shallow bowl.",
+      "Combine flour, cornmeal, Old Bay-style seasoning, salt, and pepper in a shallow bowl.",
       "Dredge squid in seasoned flour and fry at 360°F (182°C) until golden.",
       "Serve immediately with marinara and lemon wedges."
     ],
@@ -31975,7 +31979,9 @@ window.BLISSFUL_RECIPES = [
     "allergens": [
       "gluten",
       "shellfish",
-      "dairy"
+      "dairy",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -32325,8 +32331,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-seafood-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 1,
         "unit": "teaspoon"
       },
@@ -32351,7 +32357,7 @@ window.BLISSFUL_RECIPES = [
     ],
     "instructions": [
       "Cook macaroni until al dente and drain.",
-      "Make cheese sauce by whisking butter and flour into a roux, then adding milk, cheddar, gruyere, Old Bay, salt, and pepper.",
+      "Make cheese sauce by whisking butter and flour into a roux, then adding milk, cheddar, gruyere, Old Bay-style seasoning, salt, and pepper.",
       "Fold in macaroni and lobster; chill mixture until firm.",
       "Scoop into balls, coat in beaten eggs and breadcrumbs, then fry at 350°F (177°C) until crisp."
     ],
@@ -32384,7 +32390,9 @@ window.BLISSFUL_RECIPES = [
       "gluten",
       "dairy",
       "eggs",
-      "shellfish"
+      "shellfish",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -32816,7 +32824,7 @@ window.BLISSFUL_RECIPES = [
     "id": "deviled-crab-dip",
     "name": "Hot Deviled Crab Dip",
     "category": "Appetizers",
-    "description": "Bubbly crab dip with cream cheese, Old Bay, cheddar, and a buttery cracker topping.",
+    "description": "Bubbly crab dip with cream cheese, Old Bay-style seasoning, cheddar, and a buttery cracker topping.",
     "baseServings": 8,
     "ingredients": [
       {
@@ -32850,8 +32858,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-seafood-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 1.5,
         "unit": "teaspoons"
       },
@@ -32887,7 +32895,7 @@ window.BLISSFUL_RECIPES = [
       }
     ],
     "instructions": [
-      "Combine cream cheese, mayonnaise, sour cream, cheddar, Old Bay, Worcestershire, lemon juice, hot sauce, salt, and pepper.",
+      "Combine cream cheese, mayonnaise, sour cream, cheddar, Old Bay-style seasoning, Worcestershire, lemon juice, hot sauce, salt, and pepper.",
       "Fold in crab meat gently.",
       "Spread mixture into a baking dish and top with crushed crackers mixed with melted butter.",
       "Bake at 375°F (191°C) for 20 minutes until golden and bubbling."
@@ -32917,7 +32925,9 @@ window.BLISSFUL_RECIPES = [
     "allergens": [
       "shellfish",
       "dairy",
-      "gluten"
+      "gluten",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -40353,5 +40363,493 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/caramel-sauce-recipe"
+  },
+  {
+    "id": "homemade-seafood-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Old Bay-Style Seafood Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Celery and paprika-forward seafood seasoning inspired by Maryland-style blends; not an exact branded formulation. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-seafood-seasoning",
+      "slug": "spice-seafood-seasoning",
+      "quantity": 9.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-celery-salt",
+        "item": "celery salt",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-mustard-powder",
+        "item": "dry mustard powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured dry ingredients thoroughly in a dry bowl.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Check packaged ingredient labels for allergens and cross-contact; use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 36,
+      "protein": 1.5,
+      "carbs": 6,
+      "fat": 1.4
+    },
+    "allergens": [
+      "celery",
+      "mustard"
+    ],
+    "sourceUrl": "https://themodernproper.com/homemade-old-bay-seasoning-blend"
+  },
+  {
+    "id": "homemade-apple-pie-spice",
+    "admissionVersion": 1,
+    "name": "Homemade Apple Pie Spice",
+    "category": "Seasoning Mixes",
+    "description": "Cinnamon-forward sweet baking spice for apples, oatmeal and pies. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-apple-pie-spice",
+      "slug": "spice-apple-pie-spice",
+      "quantity": 8,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured dry ingredients thoroughly in a dry bowl.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Check packaged ingredient labels for allergens and cross-contact; use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 48,
+      "protein": 0.8,
+      "carbs": 13,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://marisamoore.com/homemade-apple-pie-spice/"
+  },
+  {
+    "id": "homemade-salt-free-all-purpose-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade No-Added-Salt All-Purpose Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Herb, garlic and citrus seasoning without added salt; check individual ingredient labels if limiting sodium. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-salt-free-all-purpose-seasoning",
+      "slug": "spice-salt-free-all-purpose-seasoning",
+      "quantity": 10,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "dried lemon peel",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured dry ingredients thoroughly in a dry bowl.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Check packaged ingredient labels for allergens and cross-contact; use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 40,
+      "protein": 1.5,
+      "carbs": 9,
+      "fat": 0.8
+    },
+    "allergens": [],
+    "sourceUrl": "https://pantryhand.com/recipes/salt-free-herb-seasoning-blend/"
+  },
+  {
+    "id": "homemade-white-chocolate-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade White Chocolate Ganache",
+    "category": "Frostings & Glazes",
+    "description": "Firm 3:1 white chocolate-to-cream ganache for filling and covering cakes. Use actual cocoa-butter white chocolate, not candy coating. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-white-chocolate-ganache",
+      "slug": "baking-white-chocolate-ganache",
+      "quantity": 240,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-white-chocolate-soy-free",
+        "item": "white baking chocolate, soy-free formulation",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 60,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Finely chop the white chocolate into a dry heatproof bowl. Check packaging for milk, soy and cross-contact.",
+      "Warm cream until steaming but not boiling. Pour over chocolate, let stand briefly, then stir gently until smooth. If necessary, warm gently over a water bath without allowing water into the ganache.",
+      "Cool to spreading consistency, refrigerate promptly and use within 3 days. Keep filled cakes refrigerated.",
+      "If extra ingredients were used or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1175,
+      "protein": 12,
+      "carbs": 108,
+      "fat": 78
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://emmascakestudio.com/cakes/white-chocolate-ganache-filling/"
+  },
+  {
+    "id": "homemade-gelatin-stabilized-whipped-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Gelatin-Stabilized Whipped Cream",
+    "category": "Frostings & Glazes",
+    "description": "Whipped cream stabilized with unflavored mammalian gelatin. Not vegetarian or vegan. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-gelatin-stabilized-whipped-cream",
+      "slug": "baking-gelatin-stabilized-whipped-cream",
+      "quantity": 290,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy whipping cream",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-gelatin-mammalian",
+        "item": "unflavored mammalian powdered gelatin",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Sprinkle gelatin over cold water and let bloom for several minutes. Warm gently in a microwave-safe bowl until just dissolved; do not boil. Let cool slightly while still fluid.",
+      "Whip cold cream with sugar and vanilla to soft peaks. With mixer running, slowly drizzle in the still-liquid gelatin mixture and whip to firm peaks.",
+      "Use immediately for piping or filling. Refrigerate finished desserts and use within 2 days.",
+      "If extra ingredients were used or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "microwave"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes"
+    ],
+    "nutritionPerServing": {
+      "calories": 900,
+      "protein": 8,
+      "carbs": 27,
+      "fat": 87
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.americastestkitchen.com/articles/4110-yes-you-can-make-whipped-cream-way-ahead"
+  },
+  {
+    "id": "homemade-frangipane",
+    "admissionVersion": 1,
+    "name": "Homemade Frangipane (Raw Almond Cream Filling)",
+    "category": "Frostings & Glazes",
+    "description": "An uncooked almond cream for baking inside tarts and pastries. Not ready to eat until baked. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-frangipane",
+      "slug": "baking-frangipane",
+      "quantity": 223,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 57,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 66,
+        "unit": "gram"
+      },
+      {
+        "token": "alt-flour-almond",
+        "item": "almond flour",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the softened butter and sugar until smooth, then mix in almond flour, vanilla and salt. Add the egg and mix until evenly combined.",
+      "Use as a raw filling in pastries intended for baking. Do not taste raw filling; bake the finished pastry until the filling is set and reaches at least 160°F (71°C).",
+      "Keep uncooked cream covered and refrigerated; use within 1 day. Refrigerate baked leftovers promptly.",
+      "If extra ingredients were used or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1020,
+      "protein": 19,
+      "carbs": 78,
+      "fat": 75
+    },
+    "allergens": [
+      "dairy",
+      "eggs",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/frangipane-almond-cream-recipe"
   }
 ];

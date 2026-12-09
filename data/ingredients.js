@@ -771,4 +771,13 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"baking-lemon-curd","admissionVersion":1,"name":"Lemon Curd","category":"Baking","tags":["Contains Dairy","Contains Eggs","Vegetarian"]},
   {"slug":"baking-chocolate-pastry-cream","admissionVersion":1,"name":"Chocolate Pastry Cream","category":"Baking","tags":["Contains Dairy","Contains Eggs","Vegetarian"]},
   {"slug":"baking-salted-caramel-sauce","admissionVersion":1,"name":"Salted Caramel Sauce","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"spice-celery-salt","admissionVersion":1,"name":"Celery Salt","category":"Spice","tags":["Vegetarian","Vegan","Contains Celery"]},
+  {"slug":"baking-white-chocolate-soy-free","admissionVersion":1,"name":"White Baking Chocolate (Soy-Free)","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-gelatin-mammalian","admissionVersion":1,"name":"Gelatin (Unflavored Mammalian Powder)","category":"Baking","tags":["Contains Gelatin"]},
+  {"slug":"spice-seafood-seasoning","admissionVersion":1,"name":"Old Bay-Style Seafood Seasoning","category":"Spice","tags":["Vegetarian","Vegan","Contains Celery","Contains Mustard","Nightshade"]},
+  {"slug":"spice-apple-pie-spice","admissionVersion":1,"name":"Apple Pie Spice","category":"Spice","tags":["Vegetarian","Vegan"]},
+  {"slug":"spice-salt-free-all-purpose-seasoning","admissionVersion":1,"name":"No-Added-Salt All-Purpose Seasoning","category":"Spice","tags":["Vegetarian","Vegan","Nightshade","Allium"]},
+  {"slug":"baking-white-chocolate-ganache","admissionVersion":1,"name":"White Chocolate Ganache","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-gelatin-stabilized-whipped-cream","admissionVersion":1,"name":"Gelatin-Stabilized Whipped Cream","category":"Baking","tags":["Contains Dairy","Contains Gelatin"]},
+  {"slug":"baking-frangipane","admissionVersion":1,"name":"Frangipane (Raw Almond Cream Filling)","category":"Baking","tags":["Contains Dairy","Contains Eggs","Contains Nuts","Vegetarian"]},
 ];
