@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 22);
+assert.equal(recipes.length, 24);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers',
 ]));
@@ -64,6 +64,7 @@ assert.equal(
 );
 assert(canonical.get('sweetener-powdered-sugar').aliases.includes('Confectioners Sugar'));
 for (const [legacy, tracked] of [
+  ['recipe-ingredient-fajita-seasoning', 'spice-fajita-seasoning'],
   ['recipe-ingredient-balsamic-vinaigrette', 'condiment-balsamic-vinaigrette'],
   ['recipe-ingredient-italian-seasoning', 'spice-italian-seasoning'],
   ['recipe-ingredient-pumpkin-pie-spice', 'spice-pumpkin-pie-spice'],
@@ -72,4 +73,4 @@ for (const [legacy, tracked] of [
   assert(mealInputs.some(({ token }) => token === tracked));
   assert(!mealInputs.some(({ token }) => token === legacy));
 }
-console.log('Verified all 22 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+console.log('Verified all 24 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
