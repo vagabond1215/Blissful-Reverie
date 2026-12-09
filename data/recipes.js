@@ -2926,7 +2926,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-za-atar-seasoning",
+        "token": "spice-zaatar",
         "item": "za'atar seasoning",
         "quantity": 2,
         "unit": "tablespoons"
@@ -2950,7 +2950,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-ground-sumac",
+        "token": "spice-sumac",
         "item": "ground sumac",
         "quantity": 1,
         "unit": "teaspoon"
@@ -3014,7 +3014,8 @@ window.BLISSFUL_RECIPES = [
       "sodium": 520
     },
     "allergens": [
-      "dairy"
+      "dairy",
+      "sesame"
     ]
   },
   {
@@ -39359,5 +39360,493 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://lanebakery.com/mascarpone-whipped-cream-frosting/"
+  },
+  {
+    "id": "homemade-chinese-five-spice",
+    "admissionVersion": 1,
+    "name": "Homemade Chinese Five-Spice Powder",
+    "category": "Seasoning Mixes",
+    "description": "Aromatic ground-spice blend for marinades, braises and roasted foods. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chinese-five-spice",
+      "slug": "spice-chinese-five-spice",
+      "quantity": 7.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-star-anise-ground",
+        "item": "ground culinary Chinese star anise",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-fennel-ground",
+        "item": "ground fennel seed",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-sichuan-peppercorn-ground",
+        "item": "ground Sichuan peppercorn",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured dry ingredients in a bowl until evenly distributed.",
+      "Transfer to a labeled airtight container and keep in a cool dry cupboard. Check ingredient packaging for allergens and cross-contact. Use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 50,
+      "protein": 1.5,
+      "carbs": 10,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://thewoksoflife.com/how-to-make-five-spice-powder/"
+  },
+  {
+    "id": "homemade-zaatar",
+    "admissionVersion": 1,
+    "name": "Homemade Za'atar Blend",
+    "category": "Seasoning Mixes",
+    "description": "Tangy herb and sesame blend with sumac, thyme and oregano. Regional formulations vary. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-zaatar",
+      "slug": "spice-zaatar",
+      "quantity": 8.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-sumac",
+        "item": "ground sumac",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "seed-sesame",
+        "item": "sesame seeds",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured dry ingredients in a bowl until evenly distributed.",
+      "Transfer to a labeled airtight container and keep in a cool dry cupboard. Check ingredient packaging for allergens and cross-contact. Use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 67,
+      "protein": 2,
+      "carbs": 7,
+      "fat": 4
+    },
+    "allergens": [
+      "sesame"
+    ],
+    "sourceUrl": "https://www.feastingathome.com/zaatar-spice-recipe/"
+  },
+  {
+    "id": "homemade-montreal-steak-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Montreal-Style Steak Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Pepper-forward coarse steak blend; use sparingly because it contains salt. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-montreal-steak-seasoning",
+      "slug": "spice-montreal-steak-seasoning",
+      "quantity": 12,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "coarse ground black pepper",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dill-seed",
+        "item": "dill seed",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-crushed-red-pepper",
+        "item": "crushed red pepper flakes",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured dry ingredients in a bowl until evenly distributed.",
+      "Transfer to a labeled airtight container and keep in a cool dry cupboard. Check ingredient packaging for allergens and cross-contact. Use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 72,
+      "protein": 3,
+      "carbs": 15,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.culinaryhill.com/montreal-steak-seasoning-recipe/"
+  },
+  {
+    "id": "homemade-vanilla-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Vanilla Pastry Cream",
+    "category": "Frostings & Glazes",
+    "description": "Cooked vanilla custard filling for tarts, cream puffs and other desserts; also the base for German buttercream and diplomat cream. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vanilla-pastry-cream",
+      "slug": "baking-vanilla-pastry-cream",
+      "quantity": 465,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 284,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 66,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 14,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks, weighed out of shell",
+        "quantity": 54,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.75,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, cubed",
+        "quantity": 56,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm the milk in a saucepan until steaming. In a separate bowl whisk sugar, cornstarch, salt and yolks until smooth.",
+      "Gradually whisk some hot milk into the yolks, then return everything to the pan. Cook while whisking until the custard bubbles in the center; continue whisking for 1 minute and verify 190–200°F (88–93°C).",
+      "Strain into a clean bowl and stir in vanilla and butter until smooth. Cool promptly in an ice bath, cover directly on the surface, refrigerate within 2 hours and chill completely before using. Use within 3 days.",
+      "If additional ingredients were used or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1110,
+      "protein": 19,
+      "carbs": 98,
+      "fat": 72
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/pastry-cream-creme-patissiere-recipe"
+  },
+  {
+    "id": "homemade-german-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade German Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Custard-based buttercream using prepared vanilla pastry cream as its sweetened base. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-german-buttercream",
+      "slug": "baking-german-buttercream",
+      "quantity": 370,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-pastry-cream",
+        "item": "prepared vanilla pastry cream",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 170,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Use fresh chilled pastry cream; stir until smooth and allow it to soften briefly, keeping total time out of refrigeration under 2 hours.",
+      "Beat softened butter until light. Add pastry cream in small additions, beating between additions until emulsified and smooth. Butter and pastry cream should be close in temperature.",
+      "Use promptly, refrigerate the finished dessert, and use within 3 days or the remaining storage life of the original pastry cream, whichever is shorter.",
+      "If additional ingredients were used or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1700,
+      "protein": 9,
+      "carbs": 42,
+      "fat": 169
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/german-buttercream-recipe"
+  },
+  {
+    "id": "homemade-diplomat-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Diplomat Cream (Without Gelatin)",
+    "category": "Frostings & Glazes",
+    "description": "A light, soft pastry filling made by folding whipped cream into prepared pastry cream. This version is not intended for tall load-bearing layers. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-diplomat-cream",
+      "slug": "baking-diplomat-cream",
+      "quantity": 300,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-pastry-cream",
+        "item": "prepared chilled vanilla pastry cream",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy whipping cream",
+        "quantity": 100,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Stir cold pastry cream until smooth. In a separate chilled bowl whip the cold cream to medium-firm peaks.",
+      "Fold the whipped cream into the pastry cream in two or three additions without deflating it. Use as a soft filling for cream puffs or tarts.",
+      "Keep chilled and use within 2 days or the remaining storage life of the original pastry cream, whichever is shorter.",
+      "If additional ingredients were used or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 820,
+      "protein": 11,
+      "carbs": 45,
+      "fat": 67
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/blog/2024/01/17/diplomat-cream"
   }
 ];
