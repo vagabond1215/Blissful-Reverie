@@ -39848,5 +39848,510 @@ window.BLISSFUL_RECIPES = [
       "eggs"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/blog/2024/01/17/diplomat-cream"
+  },
+  {
+    "id": "homemade-lemon-pepper-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Pepper Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Dry citrus and pepper blend using completely dried lemon peel. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-pepper-seasoning",
+      "slug": "spice-lemon-pepper-seasoning",
+      "quantity": 10,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "dried lemon peel",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "coarsely ground black pepper",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured dry ingredients thoroughly in a dry bowl.",
+      "Store in a labeled airtight container in a cool dry cupboard. Check packaged ingredients for allergens and cross-contact; use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 24,
+      "protein": 0.8,
+      "carbs": 5,
+      "fat": 0.4
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.simplyscratch.com/homemade-lemon-pepper-seasoning-2/"
+  },
+  {
+    "id": "homemade-chili-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Chili Seasoning Mix",
+    "category": "Seasoning Mixes",
+    "description": "A savory spice mix for bean, beef or turkey chili; distinct from plain chili powder. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chili-seasoning",
+      "slug": "spice-chili-seasoning",
+      "quantity": 7.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-chili-powder",
+        "item": "mild chili powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured dry ingredients thoroughly in a dry bowl.",
+      "Store in a labeled airtight container in a cool dry cupboard. Check packaged ingredients for allergens and cross-contact; use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 47,
+      "protein": 2,
+      "carbs": 9,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.budgetbytes.com/homemade-chili-seasoning/"
+  },
+  {
+    "id": "homemade-ranch-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Buttermilk Ranch Seasoning Mix",
+    "category": "Seasoning Mixes",
+    "description": "Dry dairy-containing ranch mix for dips, dressings and savory foods. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-ranch-seasoning",
+      "slug": "spice-ranch-seasoning",
+      "quantity": 17.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-buttermilk-powder",
+        "item": "dry buttermilk powder",
+        "quantity": 8,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-chives",
+        "item": "dried chives",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-dill",
+        "item": "dried dill weed",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured dry ingredients thoroughly in a dry bowl.",
+      "Store airtight in the refrigerator; follow the opened buttermilk powder storage instructions and earliest use-by date. Use a clean dry spoon and check ingredient labels for allergens."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 96,
+      "protein": 7,
+      "carbs": 15,
+      "fat": 1.5
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.rachelcooks.com/homemade-ranch-seasoning-mix/"
+  },
+  {
+    "id": "homemade-lemon-curd",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Curd",
+    "category": "Frostings & Glazes",
+    "description": "Rich yolk-based refrigerated lemon curd for tarts, scones and pastry fillings; not a shelf-stable canning recipe. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-curd",
+      "slug": "baking-lemon-curd",
+      "quantity": 295,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks, weighed out of shell",
+        "quantity": 72,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 80,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, cold and cubed",
+        "quantity": 56,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk yolks, sugar and lemon juice in a heatproof bowl. Set it over gently simmering water without letting the bowl touch the water.",
+      "Whisk constantly until thickened and the center reaches 170°F (77°C); do not boil. Remove from heat, strain into a clean bowl and whisk in the butter until smooth.",
+      "Cool promptly, refrigerate within 2 hours and use within 4 days. This is a refrigerated or frozen preparation, not a canning recipe.",
+      "If extra ingredients were added or recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1050,
+      "protein": 12,
+      "carbs": 105,
+      "fat": 68
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.byandreajanssen.com/homemade-lemon-curd/"
+  },
+  {
+    "id": "homemade-chocolate-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Pastry Cream",
+    "category": "Frostings & Glazes",
+    "description": "Chocolate-enriched vanilla pastry cream for éclairs, tarts and chilled dessert fillings. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-pastry-cream",
+      "slug": "baking-chocolate-pastry-cream",
+      "quantity": 400,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-pastry-cream",
+        "item": "freshly made warm vanilla pastry cream",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-chocolate-semisweet-milk-soy-free",
+        "item": "finely chopped semisweet chocolate, milk- and soy-free formulation",
+        "quantity": 100,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Measure freshly prepared warm pastry cream and the chopped chocolate. Check chocolate packaging for allergens and cross-contact.",
+      "Stir chocolate into the still-warm custard until melted and uniform. Cool promptly in a clean shallow container over an ice bath; refrigerate within 2 hours.",
+      "Use within 3 days or the remaining refrigerated life of the pastry cream, whichever is shorter.",
+      "If extra ingredients were added or recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1250,
+      "protein": 18,
+      "carbs": 118,
+      "fat": 82
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/pastry-cream-creme-patissiere-recipe"
+  },
+  {
+    "id": "homemade-salted-caramel-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Salted Caramel Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Pourable caramel dessert sauce, thickens when chilled. Use as a drizzle or soft filling rather than a structural cake layer. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-salted-caramel-sauce",
+      "slug": "baking-salted-caramel-sauce",
+      "quantity": 195,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 99,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 1,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 42.5,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 56.5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 1.5,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "In a deep heavy-bottomed saucepan of at least 1.5 quarts, stir together the sugar, salt and water. Heat over medium heat until boiling, then gently swirl the pan as the syrup turns amber; do not stir.",
+      "Take the saucepan off the heat. Carefully stir in the butter in small additions, followed by the cream, then vanilla. Hot caramel can bubble violently; keep hands and face away and never touch or taste it while hot.",
+      "Transfer after it has cooled somewhat to a heatproof container, refrigerate within 2 hours and use within 4 days. Warm gently before serving.",
+      "If extra ingredients were added or recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 900,
+      "protein": 1.5,
+      "carbs": 102,
+      "fat": 55
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/caramel-sauce-recipe"
   }
 ];
