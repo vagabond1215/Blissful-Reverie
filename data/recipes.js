@@ -44719,5 +44719,1147 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://amindfullmom.com/sugar-cookie-frosting/"
+  },
+  {
+    "id": "homemade-nashville-hot-chicken-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Nashville Hot Chicken Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Cayenne-forward sweet-hot rub inspired by Nashville hot chicken. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-nashville-hot-chicken-seasoning",
+      "slug": "spice-nashville-hot-chicken-seasoning",
+      "quantity": 17,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "brown sugar",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+      "Start with 1 tsp per pound of poultry; increase cautiously for heat. For Nashville-style finishing, mix a measured portion with warm cooking oil immediately before serving. Cook poultry to 165°F (74°C).",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 120,
+      "protein": 3,
+      "carbs": 25,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.chilesandsmoke.com/nashville-hot-seasoning/"
+  },
+  {
+    "id": "homemade-buffalo-wing-dry-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Buffalo Wing Dry Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Tangy cayenne and vinegar dry seasoning; no liquid hot sauce or butter in storage. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-buffalo-wing-dry-seasoning",
+      "slug": "spice-buffalo-wing-dry-seasoning",
+      "quantity": 14,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-vinegar-powder",
+        "item": "vinegar powder",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+      "Use food-grade white vinegar powder with a corn-based carrier and check the label for additional allergens. Start with 1 to 2 tsp per pound of wings, cook poultry to 165°F (74°C), and toss cooked wings with more clean seasoning if desired.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 73,
+      "protein": 2,
+      "carbs": 16,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.food.com/recipe/wing-powder-buffalo-wing-dry-rub-538605"
+  },
+  {
+    "id": "homemade-mediterranean-herb-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Greek-Style Mediterranean Herb Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Mint, dill, oregano and lemon herb blend, distinct from Italian seasoning. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mediterranean-herb-seasoning",
+      "slug": "spice-mediterranean-herb-seasoning",
+      "quantity": 15,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-mint",
+        "item": "dried mint",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-dill",
+        "item": "dried dill",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "lemon peel dried",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+      "Start with 1 to 2 tsp per pound of vegetables or meat. Add salt separately.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 64,
+      "protein": 3,
+      "carbs": 13,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.simplyscratch.com/homemade-greek-seasoning-blend/"
+  },
+  {
+    "id": "homemade-pizza-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Pizza Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Pizzeria-style herb mix with fennel and red pepper, no added salt. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-pizza-seasoning",
+      "slug": "spice-pizza-seasoning",
+      "quantity": 13.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-basil",
+        "item": "dried basil",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-fennel-ground",
+        "item": "fennel ground",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-crushed-red-pepper",
+        "item": "crushed red pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+      "Sprinkle 1 to 2 tsp over pizza or stir into a cup of tomato sauce; salt separately.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 62,
+      "protein": 2,
+      "carbs": 13,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.daringgourmet.com/pizza-seasoning/"
+  },
+  {
+    "id": "homemade-salt-vinegar-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Salt and Vinegar Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Tart dry potato and popcorn topping using food-grade vinegar powder. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-salt-vinegar-seasoning",
+      "slug": "spice-salt-vinegar-seasoning",
+      "quantity": 8.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-vinegar-powder",
+        "item": "vinegar powder",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+      "Use commercially prepared food-grade white vinegar powder with a corn-based carrier. Start with 1/2 tsp per four cups of popcorn or a pound of cooked potatoes; adjust to taste.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 34,
+      "protein": 0,
+      "carbs": 8,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.pekinthechef.com/buffalowildwings/side-of-salt-vinegar-dry-rub"
+  },
+  {
+    "id": "homemade-honey-mustard-dry-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Honey Mustard Dry Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Sweet-tangy snack and poultry seasoning using a commercially dried honey-and-sugar powder. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-honey-mustard-dry-seasoning",
+      "slug": "spice-honey-mustard-dry-seasoning",
+      "quantity": 12.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-honey-powder",
+        "item": "honey powder (honey and cane sugar)",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-mustard-powder",
+        "item": "mustard powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-vinegar-powder",
+        "item": "vinegar powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "table salt",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir measured dry ingredients together in a clean dry bowl, breaking up lumps.",
+      "Check the powder labels for carriers and other allergens. Sprinkle lightly on pretzels, potatoes or cooked poultry. Never substitute liquid honey into the stored mix; honey-containing food is not for infants under 12 months.",
+      "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 135,
+      "protein": 3,
+      "carbs": 28,
+      "fat": 2
+    },
+    "allergens": [
+      "mustard"
+    ],
+    "sourceUrl": "https://www.seriouseats.com/homemade-honey-mustard-powder-11686706"
+  },
+  {
+    "id": "homemade-cinnamon-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Cinnamon Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Warm cinnamon variation using an existing vanilla buttercream batch. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cinnamon-buttercream",
+      "slug": "baking-cinnamon-buttercream",
+      "quantity": 363,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 5,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened buttercream briefly until smooth, sift in cinnamon and beat until evenly blended. Use on cooled cakes or buns.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1705,
+      "protein": 2,
+      "carbs": 236,
+      "fat": 93
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://wilton.com/cinnamon-buttercream-frosting/wlrecip-8886/"
+  },
+  {
+    "id": "homemade-brown-butter-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Brown Butter Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Nutty-tasting browned dairy butter frosting; contains no added nuts. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-brown-butter-frosting",
+      "slug": "baking-brown-butter-frosting",
+      "quantity": 338,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 220,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Melt butter in a light-colored saucepan over medium heat, stirring until the milk solids turn golden brown and smell toasted. Pour into a heatproof bowl immediately, including browned solids.",
+      "Cool until soft but no longer liquid. Beat in powdered sugar, cream and vanilla until spreadable.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1738,
+      "protein": 2,
+      "carbs": 222,
+      "fat": 99
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.mybakingaddiction.com/brown-butter-frosting/"
+  },
+  {
+    "id": "homemade-orange-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Orange Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Citrus-flavored variation of the existing vanilla buttercream. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-orange-buttercream",
+      "slug": "baking-orange-buttercream",
+      "quantity": 361,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-orange-extract",
+        "item": "food-grade orange extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened vanilla buttercream until smooth and blend in measured orange extract. Use on cooled baked goods.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1700,
+      "protein": 2,
+      "carbs": 232,
+      "fat": 93
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.jamesbeard.org/recipes/quick-and-easy-orange-buttercream"
+  },
+  {
+    "id": "homemade-raspberry-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Raspberry Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Fruit-flavored frosting made with pure freeze-dried raspberry powder. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-raspberry-buttercream",
+      "slug": "baking-raspberry-buttercream",
+      "quantity": 375,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-raspberry-freeze-dried-powder",
+        "item": "pure freeze-dried raspberry powder",
+        "quantity": 17,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Sift raspberry powder to remove large lumps, then beat it into the softened vanilla buttercream until uniform. Use immediately for piping or spreading.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1750,
+      "protein": 3,
+      "carbs": 244,
+      "fat": 93
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://sugarandsparrow.com/raspberry-buttercream-recipe/comment-page-1/"
+  },
+  {
+    "id": "homemade-chocolate-fudge-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Cooked Chocolate Fudge Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Glossy cooked cocoa frosting that sets as it cools, distinct from buttercream and ganache. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-fudge-frosting",
+      "slug": "baking-chocolate-fudge-frosting",
+      "quantity": 330,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 56.5,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "unsweetened cocoa powder",
+        "quantity": 10.5,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-yogurt-plain",
+        "item": "plain yogurt",
+        "quantity": 42.5,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 227,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Melt butter in a saucepan, whisk in cocoa and yogurt and heat until just bubbling. Reduce heat to low; whisk in sifted powdered sugar and vanilla until smooth.",
+      "Use while warm and pourable over cooled cake; it firms as it cools. Cool unused frosting promptly before refrigeration.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1365,
+      "protein": 4,
+      "carbs": 238,
+      "fat": 49
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/fudge-frosting-recipe"
+  },
+  {
+    "id": "homemade-apricot-pastry-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Apricot Pastry Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Thin fruit-preserve glaze for tart fruit or baked pastry; not a canning preparation. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-apricot-pastry-glaze",
+      "slug": "baking-apricot-pastry-glaze",
+      "quantity": 125,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "condiment-apricot-preserves",
+        "item": "apricot preserves",
+        "quantity": 125,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 1,
+        "unit": "tbsp",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Warm preserves with the measured water over low heat until fluid. Strain through a fine sieve, discarding solids. Brush a thin layer on cooled tarts or pastries.",
+      "Refrigerate clean unused glaze within 2 hours and use within 4 days. Do not return glaze that touched fruit or pastry to the storage container. Not shelf-stable.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "strainer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 300,
+      "protein": 0,
+      "carbs": 75,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.americastestkitchen.com/articles/7297-how-to-glaze-a-fruit-tart"
+  },
+  {
+    "id": "homemade-neutral-fruit-tart-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Neutral Fruit Tart Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Clear pectin nappage-style glaze for fresh fruit tarts; not a preservation method. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-neutral-fruit-tart-glaze",
+      "slug": "baking-neutral-fruit-tart-glaze",
+      "quantity": 280,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 12,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 90,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-pectin-powder",
+        "item": "pure high-methoxyl powdered pectin",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 16,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Dry-blend sugar and pure pectin. Warm measured water to about 113°F (45°C), whisk in the sugar-pectin mixture, and boil gently for 3 minutes while stirring.",
+      "Remove from heat and stir in lemon juice. Cool to around 95°F (35°C) and brush thinly over fruit. Pectin formulations vary; do not substitute a premixed jam-setting product without adjusting and recording actual yield.",
+      "Refrigerate unused clean glaze within 2 hours and use within 4 days. Rewarm gently once if needed; this is not a canning or shelf-stable recipe.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 377,
+      "protein": 0,
+      "carbs": 95,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://chefiso.com/p/glaze-fruit-tart-recipe/"
+  },
+  {
+    "id": "homemade-almond-cream-frangipane",
+    "admissionVersion": 1,
+    "name": "Homemade Almond Cream (Frangipane, Unbaked)",
+    "category": "Frostings & Glazes",
+    "description": "Raw almond pastry filling that MUST be fully baked before eating; not ready-to-eat frosting. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-almond-cream-frangipane",
+      "slug": "baking-almond-cream-frangipane",
+      "quantity": 350,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 85,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 99,
+        "unit": "gram"
+      },
+      {
+        "token": "alt-flour-almond",
+        "item": "almond flour",
+        "quantity": 96,
+        "unit": "gram"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose wheat flour",
+        "quantity": 23,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg, cracked into bowl",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 1.5,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened butter, sugar and salt until fluffy. Beat in the egg and vanilla, then mix in the almond flour and wheat flour until smooth.",
+      "Use immediately in a tart shell or pastry and bake until fully set and cooked through; the center must reach at least 160°F (71°C) and the flour must be fully cooked. Never taste or serve this raw mixture.",
+      "Refrigerate the raw filling immediately if not baking straight away and bake within 24 hours. Wash utensils and surfaces after contact with raw egg and flour.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1790,
+      "protein": 33,
+      "carbs": 138,
+      "fat": 134
+    },
+    "allergens": [
+      "dairy",
+      "eggs",
+      "gluten",
+      "wheat",
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/frangipane-almond-cream-recipe"
   }
 ];
