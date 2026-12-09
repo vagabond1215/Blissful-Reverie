@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 75);
+assert.equal(recipes.length, 81);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -336,4 +336,94 @@ assert(canonical.get(mirror.makes.slug).tags.includes('Contains Soy'));
 assert(mirror.ingredients.some((line) => line.token === 'baking-white-chocolate-soy'));
 assert(mirror.instructions.some((step) => step.includes('90–95°F')));
 
-console.log('Verified all 75 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const wave10 = [
+  {
+    "id": "homemade-pickling-spice",
+    "slug": "spice-pickling-spice",
+    "quantity": 15,
+    "unit": "tsp",
+    "allergens": [
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-onion-soup-mix",
+    "slug": "spice-onion-soup-mix",
+    "quantity": 12,
+    "unit": "tsp",
+    "allergens": [
+      "celery"
+    ]
+  },
+  {
+    "id": "homemade-garlic-herb-bread-seasoning",
+    "slug": "spice-garlic-herb-bread-seasoning",
+    "quantity": 15.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-bavarian-cream",
+    "slug": "baking-bavarian-cream",
+    "quantity": 540,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-mousse-filling",
+    "slug": "baking-chocolate-mousse-filling",
+    "quantity": 426,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-strawberry-pastry-filling",
+    "slug": "baking-strawberry-pastry-filling",
+    "quantity": 320,
+    "unit": "gram",
+    "allergens": []
+  }
+];
+for (const expected of wave10) {
+  const recipe = recipes.find((entry) => entry.id === expected.id);
+  assert(recipe, expected.id);
+  assert.equal(recipe.makes.slug, expected.slug);
+  assert.equal(recipe.makes.quantity, expected.quantity);
+  assert.equal(recipe.makes.unit, expected.unit);
+  assert.deepEqual(recipe.allergens, expected.allergens);
+  if (recipe.category === 'Seasoning Mixes') {
+    assert.equal(recipe.makes.quantity, recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0));
+  }
+}
+assert(canonical.get('spice-pickling-spice').tags.includes('Contains Mustard'));
+assert(canonical.get('spice-onion-soup-mix').tags.includes('Contains Celery'));
+assert(!recipes.find((entry) => entry.id === 'homemade-onion-soup-mix').tags.includes('Vegetarian'));
+assert(canonical.get('baking-bavarian-cream').tags.includes('Contains Gelatin'));
+assert(!recipes.find((entry) => entry.id === 'homemade-bavarian-cream').tags.includes('Vegetarian'));
+const frenchDip = global.BLISSFUL_RECIPES.find((entry) => entry.id === 'french-dip-au-jus');
+assert.deepEqual(frenchDip.ingredients.find((line) => line.token === 'spice-onion-soup-mix'), {token:'spice-onion-soup-mix',item:'dry onion soup mix',quantity:12,unit:'tsp'});
+assert(frenchDip.allergens.includes('celery'));
+assert(!frenchDip.ingredients.some((line) => line.token === 'recipe-ingredient-dry-onion-soup-mix'));
+const ganacheProcess = processById.get('homemade-semisweet-ganache');
+const mousseProcess = processById.get('homemade-chocolate-mousse-filling');
+const mousseStock = Object.fromEntries(ganacheProcess.inputs.map(({slug,quantity,unit}) => [slug,{quantity,unit}]));
+mousseStock['dairy-cream-heavy'].quantity += 200;
+const ganacheMade = inventoryUnits.executeProcess({inventory:mousseStock,process:ganacheProcess});
+assert(ganacheMade.ok);
+const mousseMade = inventoryUnits.executeProcess({inventory:ganacheMade.inventory,process:mousseProcess});
+assert(mousseMade.ok);
+assert.deepEqual(mousseMade.inventory['baking-chocolate-mousse-filling'],{quantity:426,unit:'gram'});
+assert(!mousseMade.inventory['baking-semisweet-ganache'] || mousseMade.inventory['baking-semisweet-ganache'].quantity === 0);
+for (const id of ['homemade-bavarian-cream','homemade-strawberry-pastry-filling']) {
+  const recipe = recipes.find((entry) => entry.id === id);
+  assert.equal(recipe.ingredients.filter(inventoryUnits.isPantryExemptRecipeLine).length,1);
+  assert(!processById.get(id).inputs.some((line) => line.slug === 'recipe-ingredient-water'));
+}
+
+console.log('Verified all 81 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
