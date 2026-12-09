@@ -1306,6 +1306,125 @@
           "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
         ]
       },
+    {
+      "id": "homemade-cajun-seasoning",
+      "name": "Homemade Cajun Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-cajun-seasoning",
+        "quantity": 8.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+        "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+        "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+      ]
+    },
+    {
+      "id": "homemade-fajita-seasoning",
+      "name": "Homemade Fajita Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-chili-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-fajita-seasoning",
+        "quantity": 9,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+        "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+        "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
