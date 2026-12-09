@@ -2475,6 +2475,319 @@
         "If extra ingredients were added or recovered weight differs materially from the estimated yield, record actual quantities manually instead of using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-barbecue-dry-rub",
+      "name": "Homemade Sweet Smoky Barbecue Dry Rub",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-chili-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-barbecue-dry-rub",
+        "quantity": 12.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Break up any lumps and mix the measured ingredients in a dry bowl.",
+        "Store in a labeled airtight container in a cool dry cupboard. Use clean dry utensils; check packaged ingredients for allergen cross-contact."
+      ]
+    },
+    {
+      "id": "homemade-blackening-seasoning",
+      "name": "Homemade Blackening Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-blackening-seasoning",
+        "quantity": 8.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Break up any lumps and mix the measured ingredients in a dry bowl.",
+        "Store in a labeled airtight container in a cool dry cupboard. Use clean dry utensils; check packaged ingredients for allergen cross-contact."
+      ]
+    },
+    {
+      "id": "homemade-seasoned-salt",
+      "name": "Homemade Seasoned Salt",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-table-salt",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-turmeric",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-seasoned-salt",
+        "quantity": 9.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Break up any lumps and mix the measured ingredients in a dry bowl.",
+        "Store in a labeled airtight container in a cool dry cupboard. Use clean dry utensils; check packaged ingredients for allergen cross-contact."
+      ]
+    },
+    {
+      "id": "homemade-royal-icing",
+      "name": "Homemade Royal Icing (Pasteurized Egg White)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-egg-whites-pasteurized",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 170,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 0.75,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-royal-icing",
+        "quantity": 205.75,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat the pasteurized whites, sifted sugar, lemon juice and salt in a clean grease-free bowl until the icing holds firm peaks.",
+        "Cover the surface to prevent drying. Pipe onto cookies or gingerbread; the decoration hardens as it dries.",
+        "Refrigerate unused wet icing promptly in a sealed container and use within 2 days.",
+        "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-russian-buttercream",
+      "name": "Homemade Russian Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-sweetened-condensed-milk",
+          "quantity": 198,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-russian-buttercream",
+        "quantity": 317,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Whip softened butter until pale and airy. Mix in salt and vanilla.",
+        "With the mixer running at medium speed, add the condensed milk gradually in several additions. Continue beating until the emulsion is smooth.",
+        "Use immediately or refrigerate covered within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days.",
+        "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mascarpone-whipped-frosting",
+      "name": "Homemade Mascarpone-Stabilized Whipped Cream Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cheese-mascarpone",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-mascarpone-whipped-frosting",
+        "quantity": 265,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Chill the mixing bowl and keep the cream and mascarpone cold. Briefly mix the mascarpone until smooth.",
+        "Gradually incorporate cream, then add sugar and vanilla. Whip just until firm peaks form; stop before the mixture becomes grainy.",
+        "Use on cooled cakes or desserts. Keep refrigerated, including finished desserts, and use within 3 days.",
+        "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
