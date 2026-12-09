@@ -6679,6 +6679,643 @@
         "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-harissa-dry-seasoning",
+      "name": "Homemade Harissa Dry Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-harissa-dry-seasoning",
+        "quantity": 14,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+        "Start with 1 tsp per pound of meat or vegetables. For a sauce, mix with oil or water immediately before use; do not store the hydrated mixture at room temperature.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-peri-peri-seasoning",
+      "name": "Homemade Peri-Peri Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-lemon-peel-dried",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-peri-peri-seasoning",
+        "quantity": 16.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+        "Start with 1 tsp per pound of poultry or vegetables; cook poultry to 165°F (74°C).",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-chaat-masala",
+      "name": "Homemade Chaat Masala",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cumin",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-amchur",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-salt",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-mint",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-chaat-masala",
+        "quantity": 15.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+        "Sprinkle a small pinch over fruit, chickpeas, potatoes or yogurt just before serving. Kala namak contributes sodium; do not treat this blend as salt-free.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-chinese-salt-pepper-seasoning",
+      "name": "Homemade Chinese Salt and Pepper Seasoning (Jiao Yan)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-sichuan-peppercorn-ground",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-chinese-salt-pepper-seasoning",
+        "quantity": 8,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+        "Sprinkle sparingly over fried tofu, chicken or potatoes. Sichuan pepper has a characteristic tingling sensation; adjust to taste.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-shichimi-togarashi",
+      "name": "Homemade Shichimi Togarashi (Japanese Seven Spice)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-crushed-red-pepper",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-sansho-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "seed-sesame",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "nuts-black-sesame",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-orange-peel-dried",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "seaweed-nori-plain",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "seed-poppy",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-shichimi-togarashi",
+        "quantity": 12,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+        "Use small pinches on noodles, rice or grilled foods. Use unseasoned plain nori, not seaweed snacks with additional oils or allergens; sesame is present.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-korean-bbq-dry-seasoning",
+      "name": "Homemade Korean BBQ Dry Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-gochugaru",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "seed-sesame",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-korean-bbq-dry-seasoning",
+        "quantity": 18,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+        "Start with 1 to 2 tsp per pound of meat or vegetables. The sugar may scorch over high heat; use moderate heat. Contains sesame.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-chimichurri-dry-mix",
+      "name": "Homemade Argentine-Style Chimichurri Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-crushed-red-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-chimichurri-dry-mix",
+        "quantity": 14,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir measured commercially dried ingredients together in a clean dry bowl until evenly distributed.",
+        "To make a sauce, combine a portion with vinegar, water and olive oil immediately before serving. Refrigerate any hydrated mixture promptly and use within 3 days; do not store garlic-in-oil mixtures at room temperature.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Follow the shortest ingredient storage guidance; use within 3 months for best quality. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-pistachio-buttercream",
+      "name": "Homemade Pistachio Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-buttercream",
+          "quantity": 358,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-pistachio-paste-pure",
+          "quantity": 60,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-pistachio-buttercream",
+        "quantity": 418,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened vanilla buttercream until smooth. Gradually beat in measured pistachio paste until evenly blended. Use on cooled cakes.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-lemon-buttercream",
+      "name": "Homemade Lemon Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-buttercream",
+          "quantity": 358,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-lemon-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-lemon-buttercream",
+        "quantity": 361,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened prepared vanilla buttercream until smooth; blend in measured lemon extract and whip briefly. Use on cooled baked goods.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-white-chocolate-buttercream",
+      "name": "Homemade White Chocolate Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-buttercream",
+          "quantity": 358,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-white-chocolate-soy",
+          "quantity": 85,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-white-chocolate-buttercream",
+        "quantity": 443,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator",
+        "Microwave"
+      ],
+      "instructions": [
+        "Melt chopped chocolate in a microwave-safe bowl in 15-second intervals, stirring between each. Cool until barely warm and still fluid; do not add hot chocolate to buttercream.",
+        "Beat softened buttercream and slowly incorporate chocolate until smooth. Use on cooled desserts.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-cremeux",
+      "name": "Homemade Chocolate Crémeux",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-creme-anglaise",
+          "quantity": 345,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-chocolate-semisweet-milk-soy-free",
+          "quantity": 170,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-cremeux",
+        "quantity": 515,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Kitchen Scale",
+        "Mixing Bowls",
+        "Whisk",
+        "Refrigerator",
+        "Instant-Read Thermometer",
+        "Immersion Blender"
+      ],
+      "instructions": [
+        "Warm the prepared crème anglaise gently until steaming (about 160–170°F/71–77°C); stir constantly and do not boil. Pour over chopped chocolate in a heatproof bowl and let stand briefly.",
+        "Stir gently from the center until smooth; blend briefly with an immersion blender held under the surface. Pour into a clean shallow container, cover and refrigerate within 2 hours. Chill until set, at least 4 hours.",
+        "Use within 3 days or the remaining storage life of the crème anglaise, whichever is shorter. Keep filled desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-peanut-butter-ganache",
+      "name": "Homemade Chocolate Peanut Butter Ganache",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-semisweet-ganache",
+          "quantity": 226,
+          "unit": "gram"
+        },
+        {
+          "slug": "condiment-peanut-butter-smooth",
+          "quantity": 50,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-peanut-butter-ganache",
+        "quantity": 276,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Kitchen Scale",
+        "Mixing Bowls",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Gently warm the measured ganache until fluid but not hot. Stir in smooth peanut butter until emulsified. Use warm for drips or cool for fillings.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C). Use within 4 days or the shortest remaining life of any prepared ingredient; keep finished desserts refrigerated.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-coconut-pastry-cream",
+      "name": "Homemade Coconut Pastry Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "bev-coconut-milk",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 60,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-egg-yolks",
+          "quantity": 54,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 28,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-coconut-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-coconut-pastry-cream",
+        "quantity": 430,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Kitchen Scale",
+        "Mixing Bowls",
+        "Whisk",
+        "Refrigerator",
+        "Strainer",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Warm coconut milk until steaming. Separately whisk yolks, sugar and cornstarch until smooth; gradually whisk in some hot coconut milk to temper, then return to the saucepan.",
+        "Whisk over medium heat until the custard bubbles in the center, then continue whisking for 1 minute and verify 190–200°F (88–93°C). Remove from heat, stir in butter and coconut extract, and strain.",
+        "Cool promptly in a shallow container over an ice bath, cover the surface and refrigerate within 2 hours. Use within 3 days. Contains coconut; do not serve to anyone with a coconut allergy.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
