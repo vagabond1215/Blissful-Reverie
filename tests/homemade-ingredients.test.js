@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 39);
+assert.equal(recipes.length, 45);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -85,4 +85,28 @@ for (const [legacy, tracked] of [
   assert(mealInputs.some(({ token }) => token === tracked));
   assert(!mealInputs.some(({ token }) => token === legacy));
 }
-console.log('Verified all 39 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+for (const [id, allergens, expectedYield] of [
+  ['homemade-swiss-meringue-buttercream', ['dairy', 'eggs'], 530],
+  ['homemade-ermine-frosting', ['dairy', 'gluten', 'wheat'], 560],
+  ['homemade-lemon-sugar-glaze', [], 145],
+]) {
+  const recipe = recipes.find((entry) => entry.id === id);
+  assert(recipe, id);
+  assert.deepEqual(recipe.allergens, allergens);
+  assert.equal(recipe.makes.unit, 'gram');
+  assert.equal(recipe.makes.quantity, expectedYield);
+  const inputMass = recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0);
+  assert(recipe.makes.quantity <= inputMass);
+}
+const swiss = recipes.find((entry) => entry.id === 'homemade-swiss-meringue-buttercream');
+assert(swiss.equipment.some((item) => item.token === 'instant-read-thermometer'));
+assert(swiss.instructions.some((step) => step.includes('161°F')));
+assert(canonical.get(swiss.makes.slug).tags.includes('Contains Eggs'));
+const ermine = recipes.find((entry) => entry.id === 'homemade-ermine-frosting');
+assert(canonical.get(ermine.makes.slug).tags.includes('Contains Gluten'));
+const everything = recipes.find((entry) => entry.id === 'homemade-everything-bagel-seasoning');
+assert.deepEqual(everything.allergens, ['sesame']);
+assert(canonical.get(everything.makes.slug).tags.includes('Sesame'));
+
+console.log('Verified all 45 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
