@@ -7,6 +7,7 @@
     <title>Blissful Reverie Meal Planner</title>
     <link rel="stylesheet" href="styles/app.css" />
     <link rel="stylesheet" href="styles/family-dislikes.css" />
+    <link rel="stylesheet" href="styles/recipe-family-diet-mode.css" />
   </head>
   <body>
     <div class="app-shell" id="recipes-page">
@@ -352,6 +353,23 @@
           </details>
         </aside>
         <section class="content" id="meal-view">
+          <div
+            class="recipe-family-diet-mode"
+            id="family-diet-mode"
+            role="group"
+            aria-labelledby="family-diet-mode-label"
+            aria-describedby="family-diet-mode-help"
+            hidden
+          >
+            <span id="family-diet-mode-label">Family diet matches</span>
+            <div class="recipe-family-diet-mode__options">
+              <button type="button" data-family-diet-mode="as-written" aria-pressed="true">As written</button>
+              <button type="button" data-family-diet-mode="with-swaps" aria-pressed="false">Include reviewed swaps</button>
+            </div>
+            <p id="family-diet-mode-help">
+              Reviewed swaps can count even if you still need to buy them. Recorded allergies and dislikes still apply.
+            </p>
+          </div>
           <div class="meal-grid" id="meal-grid"></div>
         </section>
         <section class="pantry-view kitchen-view" id="kitchen-view" hidden>
@@ -362,13 +380,21 @@
             </div>
             <div class="pantry-view__summary kitchen-view__summary">
               <span id="kitchen-count">0</span>
-              <p>items in your kitchen</p>
+              <p>equipment types owned</p>
             </div>
           </header>
           <p class="kitchen-view__intro">
             Check off the cookware, appliances, and tools you own. We'll remember your selections for
             next time.
           </p>
+          <div class="kitchen-browse" id="kitchen-browse">
+            <div class="kitchen-browse__scope" role="group" aria-label="Equipment view">
+              <button type="button" data-kitchen-scope="everyday" aria-pressed="true">Everyday</button>
+              <button type="button" data-kitchen-scope="all" aria-pressed="false">All Equipment</button>
+            </div>
+            <div class="kitchen-browse__specialties" id="kitchen-specialties" role="group" aria-label="Equipment specialties" hidden></div>
+            <p class="kitchen-browse__status" id="kitchen-browse-status" role="status"></p>
+          </div>
           <ul class="kitchen-list" id="kitchen-list"></ul>
         </section>
         <section class="pantry-view" id="pantry-view" hidden>
@@ -509,6 +535,7 @@
     <script src="scripts/family-dislikes-picker.js" defer></script>
     <script src="scripts/inventory-units-core.js" defer></script>
     <script src="scripts/planner-stock.js" defer></script>
+    <script src="scripts/recipe-substitutions.js" defer></script>
     <script src="scripts/app.js" defer></script>
     <div class="meal-plan-day-modal" id="meal-plan-day-modal" hidden>
       <div class="meal-plan-day-modal__backdrop" id="meal-plan-day-modal-backdrop" aria-hidden="true"></div>

@@ -37,6 +37,24 @@ assert.deepEqual(model.instructions, ['Boil pasta.', 'Add sauce.']);
 assert.deepEqual(model.equipment, ['Saucepan']);
 assert.equal(model.nutrition.calories, 420);
 
+const effectiveRecipe = {
+  ...recipes[0],
+  ingredients: [{ token: 'pasta-rice', quantity: 8, unit: 'oz', item: 'Rice Pasta' }],
+  allergens: [],
+  nutritionPerServing: { calories: 999 },
+};
+const selection = {
+  recipe: effectiveRecipe,
+  swaps: [{ requiredSlug: 'pasta-spaghetti', substituteSlug: 'pasta-rice', instruction: 'Follow the package cooking time.' }],
+};
+const catalog = [{ slug: 'pasta-spaghetti', name: 'Spaghetti' }, { slug: 'pasta-rice', name: 'Rice Pasta' }];
+const effective = preview.buildPreviewModel(recipes[0], selection, catalog);
+assert.equal(effective.ingredients[0].token, 'pasta-rice');
+assert.deepEqual(effective.swapNotes, ['Spaghetti → Rice Pasta. Follow the package cooking time.']);
+assert.deepEqual(effective.allergens, ['gluten'], 'Preview must not imply branded ingredients are allergy-safe.');
+assert.equal(effective.nutrition.calories, 420, 'Authored nutrition is not recomputed from tool stock.');
+assert.deepEqual(preview.buildPreviewModel(recipes[0], { ...selection, recipe: { ...effectiveRecipe, id: 'other' } }).swapNotes, []);
+
 assert.equal(preview.normalizePageNumber('3'), 3);
 assert.equal(preview.normalizePageNumber('not-a-page'), 1);
 let restoredPage = 1;

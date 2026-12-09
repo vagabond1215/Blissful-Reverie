@@ -163,6 +163,10 @@
       if (!clean(entry.item)) add(errors, `${ref} must include an item name.`);
       const token = clean(entry.token);
       if (!slugPattern.test(token)) add(errors, `${ref} must include a lowercase kebab-case token.`);
+      const exempt = Boolean(recipe.makes && units.isPantryExemptRecipeLine?.(entry));
+      if (entry.pantryExempt === true && !exempt) {
+        add(errors, `${ref} may only exempt measured tap water in a Pantry batch recipe.`);
+      }
 
       const hasQuantity = entry.quantity !== undefined && entry.quantity !== null && entry.quantity !== '';
       if (hasQuantity) {
@@ -178,7 +182,7 @@
 
       if (token && Array.isArray(ingredients) && ingredients.length) {
         const ingredientTokens = new Set(ingredients.map((ingredient) => clean(ingredient?.slug)).filter(Boolean));
-        if (!ingredientTokens.has(token)) {
+        if (!ingredientTokens.has(token) && !exempt) {
           add(errors, `${ref} token '${token}' does not resolve to a canonical ingredient.`);
         }
       }

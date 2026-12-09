@@ -6,6 +6,13 @@ const rootDir = path.resolve(__dirname, '..');
 const read = (relativePath) => fs.readFileSync(path.join(rootDir, relativePath), 'utf8');
 
 const indexHtml = read('index.html');
+const mealView = indexHtml.slice(indexHtml.indexOf('id="meal-view"'), indexHtml.indexOf('id="kitchen-view"'));
+assert.match(mealView, /id="family-diet-mode"\s+role="group"\s+aria-labelledby="family-diet-mode-label"\s+aria-describedby="family-diet-mode-help"\s+hidden/);
+assert.match(mealView, /data-family-diet-mode="as-written" aria-pressed="true">As written<\/button>/);
+assert.match(mealView, /data-family-diet-mode="with-swaps" aria-pressed="false">Include reviewed swaps<\/button>/);
+assert(indexHtml.includes('href="styles/recipe-family-diet-mode.css"'));
+assert.match(read('styles/recipe-family-diet-mode.css'), /\.recipe-family-diet-mode\[hidden\][^{}]*\{\s*display: none;/);
+
 const expectedScripts = [
   'data/ingredients.js',
   'data/equipment.js',
@@ -18,6 +25,7 @@ const expectedScripts = [
   'scripts/productivity-onboarding.js',
   'scripts/productivity-ui.js',
   'scripts/theme-utils.js',
+  'scripts/recipe-substitutions.js',
   'scripts/app.js',
 ];
 

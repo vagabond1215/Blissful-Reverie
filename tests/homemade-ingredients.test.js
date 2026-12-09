@@ -1,0 +1,84 @@
+const assert = require('node:assert/strict');
+const inventoryUnits = require('../scripts/inventory-units-core.js');
+const equipmentModel = require('../scripts/equipment-model.js');
+const equipmentCatalog = require('../data/equipment.js');
+
+global.window = global;
+require('../data/ingredients.js');
+require('../data/recipes.js');
+const matching = require('../scripts/ingredient-matching.js');
+const processes = require('../data/ingredient-processes.js');
+
+const canonical = new Map(global.BLISSFUL_INGREDIENTS.map((ingredient) => [ingredient.slug, ingredient]));
+const processById = new Map(processes.map((process) => [process.id, process]));
+const recipes = global.BLISSFUL_RECIPES.filter((recipe) => recipe.tags.includes('Make It Yourself'));
+const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
+  recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
+);
+const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
+assert.equal(recipes.length, 27);
+assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
+  'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
+]));
+assert.equal(new Set(recipes.map(({ makes }) => makes.slug)).size, recipes.length, 'Each card makes a unique tracked output');
+for (const recipe of recipes) {
+  const { processId, ...output } = recipe.makes;
+  const process = processById.get(processId);
+  assert(process, `Missing Pantry process for ${recipe.id}`);
+  assert.equal(recipe.baseServings, 1, `${recipe.id} starts as one batch`);
+  assert.deepEqual(process.output, output, `Recipe and Pantry output mismatch for ${recipe.id}`);
+  assert.deepEqual(process.inputs, recipe.ingredients.filter((entry) => !inventoryUnits.isPantryExemptRecipeLine(entry))
+    .map(({ token: slug, quantity, unit }) => ({ slug, quantity, unit })));
+  assert.deepEqual(process.instructions, recipe.instructions);
+  assert.deepEqual(inventoryUnits.validateProcess(process, new Set(canonical.keys())), []);
+  assert.deepEqual([...recipeIngredientMatches.get(recipe.id)], recipe.ingredients.filter((entry) => !inventoryUnits.isPantryExemptRecipeLine(entry)).map(({ token }) => token));
+  assert(recipe.equipment.every((item) => equipmentModel.getRequirementTokens(item, equipmentIndex).length));
+  assert.match(recipe.sourceUrl, /^https:\/\//);
+
+  const inventory = Object.fromEntries(process.inputs.map(({ slug, quantity, unit }) => [slug, { quantity, unit }]));
+  const snapshot = structuredClone(inventory);
+  const result = inventoryUnits.executeProcess({ inventory, process });
+  assert(result.ok, `Compatible ingredients should produce ${recipe.id}: ${result.reason}`);
+  assert.deepEqual(inventory, snapshot, 'Assessing a process must not mutate input stock');
+  assert.equal(result.consumed.length, process.inputs.length);
+  assert.deepEqual(result.inventory[output.slug], { quantity: output.quantity, unit: output.unit });
+
+  const exhausted = { ...inventory };
+  delete exhausted[process.inputs[0].slug];
+  const failed = inventoryUnits.executeProcess({ inventory: exhausted, process });
+  assert.equal(failed.ok, false);
+  assert.deepEqual(failed.inventory, exhausted, 'A missing ingredient must not consume or produce anything');
+}
+for (const id of ['homemade-vanilla-buttercream', 'homemade-cream-cheese-frosting', 'homemade-vanilla-glaze']) {
+  const frosting = recipes.find((recipe) => recipe.id === id);
+  assert(frosting, id);
+  assert.deepEqual(frosting.allergens, ['dairy']);
+  assert(canonical.get(frosting.makes.slug).tags.includes('Contains Dairy'));
+  assert.equal(frosting.makes.unit, 'gram');
+  assert.equal(frosting.makes.quantity, frosting.ingredients.reduce((sum, line) => sum + line.quantity, 0));
+}
+const flour = recipes.find((recipe) => recipe.id === 'homemade-cake-flour-substitute');
+assert(flour.allergens.includes('wheat') && flour.allergens.includes('gluten'));
+assert(!flour.tags.includes('Gluten Free'));
+const ranch = recipes.find((recipe) => recipe.id === 'homemade-ranch-dressing');
+assert.deepEqual(ranch.allergens, ['dairy', 'eggs']);
+const teriyaki = recipes.find((recipe) => recipe.id === 'homemade-teriyaki-sauce');
+assert.deepEqual(teriyaki.allergens, ['gluten', 'soy']);
+
+assert.equal(
+  recipes.filter(({ makes }) => makes.slug === 'sweetener-powdered-sugar').length,
+  1,
+  'Confectioners’ sugar and powdered sugar are the same makeable ingredient.',
+);
+assert(canonical.get('sweetener-powdered-sugar').aliases.includes('Confectioners Sugar'));
+for (const [legacy, tracked] of [
+  ['recipe-ingredient-fajita-seasoning', 'spice-fajita-seasoning'],
+  ['recipe-ingredient-balsamic-vinaigrette', 'condiment-balsamic-vinaigrette'],
+  ['recipe-ingredient-italian-seasoning', 'spice-italian-seasoning'],
+  ['recipe-ingredient-pumpkin-pie-spice', 'spice-pumpkin-pie-spice'],
+]) {
+  const mealInputs = global.BLISSFUL_RECIPES.filter(({ makes }) => !makes).flatMap(({ ingredients }) => ingredients);
+  assert(mealInputs.some(({ token }) => token === tracked));
+  assert(!mealInputs.some(({ token }) => token === legacy));
+}
+console.log('Verified all 27 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

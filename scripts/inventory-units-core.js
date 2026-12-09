@@ -104,6 +104,12 @@
 
   const getUnit = (value) => BY_ID.get(normalizeUnit(value)) || null;
   const isValidUnit = (value) => Boolean(getUnit(value));
+  // A recipe can explicitly measure tap water without treating it as a stocked
+  // Pantry item. Other ingredients, even common ones, must stay tracked.
+  const isPantryExemptRecipeLine = (entry) => Boolean(entry?.pantryExempt === true
+    && entry.token === 'recipe-ingredient-water'
+    && Number.isFinite(entry.quantity) && entry.quantity > 0
+    && getUnit(entry.unit)?.dimension === 'volume');
   const getUnitGroups = () => ({
     count: UNIT_REGISTRY.filter((entry) => entry.group === 'count'),
     volume: UNIT_REGISTRY.filter((entry) => entry.group === 'volume'),
@@ -468,6 +474,7 @@
     addPurchase,
     consumeIngredient,
     normalizeRecipeUnit,
+    isPantryExemptRecipeLine,
     mapRecipeEntryToSlug,
     consumeRecipe,
     validateProcess,

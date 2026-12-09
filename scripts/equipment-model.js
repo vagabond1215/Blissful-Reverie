@@ -4,11 +4,49 @@
   const normalizeLabel = (value) => clean(value).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
   const normalizeLegacyToken = (value) => clean(value).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').replace(/-+/g, '-');
 
+  // Display/search normalization is intentionally separate from saved IDs.
+  const normalizeEquipmentSearch = (value) => clean(value)
+    .replace(/[¼½¾⅐-⅞]/gu, (fraction) => ` ${fraction} `)
+    .normalize('NFKD')
+    .toLowerCase()
+    .replace(/\p{M}/gu, '')
+    .replace(/[⁄∕]/gu, '/')
+    .replace(/(?<=\d)\s*\/\s*(?=\d)/g, '/')
+    .replace(/[^a-z0-9/×]+/g, ' ')
+    .replace(/(?<=\d)\s*[x×]\s*(?=\d)/g, ' x ')
+    .replace(/×/g, ' x ')
+    .trim()
+    .replace(/\s+/g, ' ');
+
+  const matchesEquipmentSearch = (item, query) => {
+    const normalized = normalizeEquipmentSearch(query);
+    if (!normalized) return true;
+    const variantLabels = Array.isArray(item?.variants)
+      ? item.variants.flatMap((variant) => [variant?.label, variant?.id])
+      : [];
+    const fields = [
+      item?.token,
+      item?.name,
+      item?.category,
+      ...(Array.isArray(item?.aliases) ? item.aliases : []),
+      ...(Array.isArray(item?.specialties) ? item.specialties : []),
+      ...variantLabels,
+    ].map(normalizeEquipmentSearch).filter(Boolean);
+    // Keep dimensions atomic so a query cannot borrow sizes from different variants.
+    const terms = normalized.match(/\b\d+(?:\/\d+)?(?: x \d+(?:\/\d+)?)+\b|\S+/g) || [];
+    return terms.every((term) => fields.some((part) =>
+      term.includes(' x ') || /^\d+\/\d+$/.test(term)
+        ? ` ${part} `.includes(` ${term} `)
+        : part.includes(term),
+    ));
+  };
+
   const createIndex = (catalog = global.BLISSFUL_EQUIPMENT || []) => {
     const items = Array.isArray(catalog) ? catalog : [];
     const byToken = new Map();
     const legacyToToken = new Map();
     const variantIds = new Set();
+    const variantParentById = new Map();
     items.forEach((item) => {
       const token = clean(item?.token);
       if (!token) return;
@@ -26,10 +64,13 @@
       });
       (Array.isArray(item?.variants) ? item.variants : []).forEach((variant) => {
         const id = clean(variant?.id);
-        if (id) variantIds.add(id);
+        if (id) {
+          variantIds.add(id);
+          variantParentById.set(id, token);
+        }
       });
     });
-    return { catalog: items, byToken, legacyToToken, variantIds };
+    return { catalog: items, byToken, legacyToToken, variantIds, variantParentById };
   };
 
   const resolveToken = (value, index = createIndex()) => {
@@ -74,7 +115,7 @@
   const requirementSatisfiedBy = (requirement, owned, index = createIndex()) => {
     const tokens = getRequirementTokens(requirement, index);
     if (!tokens.length) return false;
-    const ownedSet = owned instanceof Set ? owned : new Set(Array.isArray(owned) ? owned : []);
+    const ownedSet = getOwnedEquipmentTokens(owned, index);
     return tokens.some((token) => ownedSet.has(token));
   };
 
@@ -104,6 +145,33 @@
     return result;
   };
 
+  const getOwnedEquipmentTokens = (owned, index = createIndex()) => {
+    const resolved = new Set();
+    normalizeInventory(owned, index).forEach((storedId) => {
+      const parent = index.variantParentById?.get(storedId);
+      const token = parent || resolveToken(storedId, index);
+      if (token && index.byToken.has(token)) resolved.add(token);
+    });
+    return resolved;
+  };
+
+  const getMissingRecipeRequirements = (recipe, owned, index = createIndex()) => {
+    const ownedTokens = getOwnedEquipmentTokens(owned, index);
+    return (Array.isArray(recipe?.equipment) ? recipe.equipment : []).filter((requirement) =>
+      !getRequirementTokens(requirement, index).some((token) => ownedTokens.has(token)),
+    );
+  };
+
+  const hasExcludedRecipeRequirement = (recipe, excluded, index = createIndex()) => {
+    const excludedTokens = new Set(normalizeFilterValues(
+      excluded instanceof Set ? Array.from(excluded) : excluded, index,
+    ));
+    return (Array.isArray(recipe?.equipment) ? recipe.equipment : []).some((requirement) => {
+      const tokens = getRequirementTokens(requirement, index);
+      return tokens.length > 0 && tokens.every((token) => excludedTokens.has(token));
+    });
+  };
+
   const validateCatalog = (catalog = global.BLISSFUL_EQUIPMENT || []) => {
     const errors = [];
     const seen = new Set();
@@ -125,12 +193,17 @@
     TOKEN_PATTERN,
     normalizeLabel,
     normalizeLegacyToken,
+    normalizeEquipmentSearch,
+    matchesEquipmentSearch,
     createIndex,
     resolveToken,
     getRequirementTokens,
     formatRequirement,
     collectRecipeTokens,
     requirementSatisfiedBy,
+    getOwnedEquipmentTokens,
+    getMissingRecipeRequirements,
+    hasExcludedRecipeRequirement,
     normalizeFilterValues,
     normalizeInventory,
     validateCatalog,

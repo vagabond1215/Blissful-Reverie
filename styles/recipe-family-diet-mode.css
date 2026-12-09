@@ -1,0 +1,70 @@
+/* Keep the mode separate from the compact, relocated family action buttons. */
+.recipe-family-diet-mode {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: .75rem;
+  row-gap: .35rem;
+  margin-block-end: 1rem;
+  padding: .7rem .85rem;
+  border: 1px solid var(--border, #d5cec5);
+  border-radius: var(--radius, .75rem);
+  background: var(--surface, #fff);
+  color: var(--text, #221d18);
+  font-size: .9rem;
+}
+
+.recipe-family-diet-mode[hidden],
+body.shop-view-active .recipe-family-diet-mode {
+  display: none;
+}
+
+#family-diet-mode-label {
+  font-weight: 650;
+}
+
+.recipe-family-diet-mode__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+}
+
+.recipe-family-diet-mode__options button {
+  min-height: 36px;
+  padding: .35rem .65rem;
+  border: 1px solid var(--border-strong, #9b8e7e);
+  border-radius: .4rem;
+  background: var(--surface, #fff);
+  color: var(--text, #221d18);
+  font: inherit;
+  cursor: pointer;
+}
+
+.recipe-family-diet-mode__options button[aria-pressed="true"] {
+  border-color: currentColor;
+  background: var(--accent-1, #e9e0d5);
+  box-shadow: inset 0 0 0 1px currentColor;
+  font-weight: 650;
+}
+
+.recipe-family-diet-mode__options button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+#family-diet-mode-help {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--text-muted, #625b53);
+  font-size: .8rem;
+}
+
+.meal-card__diet-adaptation {
+  margin: 0.3rem 0.85rem 0.55rem;
+  color: var(--text-muted, #4e5660);
+  font-size: 0.8rem;
+}
+.schedule-dialog__diet-note {
+  margin: 0.25rem 0;
+  font-size: 0.85rem;
+}

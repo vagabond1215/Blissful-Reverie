@@ -384,6 +384,1177 @@
         'Dry, portion, and freeze the kernels in a freezer-safe bag.',
       ],
     },
+      {
+        "id": "homemade-powdered-sugar",
+        "name": "Homemade Powdered Sugar (Confectioners’ Sugar)",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "sweetener-white-sugar",
+            "quantity": 1,
+            "unit": "cup"
+          },
+          {
+            "slug": "baking-cornstarch",
+            "quantity": 1,
+            "unit": "tbsp"
+          }
+        ],
+        "output": {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 1.75,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Blender or Food Processor",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Add the measured sugar and cornstarch to a dry blender or food processor. Blend until the sugar is a fine powder, pausing as needed to let the machine rest.",
+          "Wait for the dust to settle before opening. Sift if you need to remove coarse grains.",
+          "Measure by weight in a dough or batter. Use commercial powdered sugar if a satin-smooth icing is important."
+        ]
+      },
+      {
+        "id": "homemade-light-brown-sugar",
+        "name": "Homemade Light Brown Sugar",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "sweetener-white-sugar",
+            "quantity": 1,
+            "unit": "cup"
+          },
+          {
+            "slug": "sweetener-molasses",
+            "quantity": 2,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Put the sugar and molasses in a bowl. Press and mix them with a fork until the color is even and no dark clumps remain.",
+          "If a recipe calls for packed light brown sugar, pack this mixture in the measuring cup just as you would the packaged kind."
+        ]
+      },
+      {
+        "id": "homemade-cake-flour-substitute",
+        "name": "DIY Cake Flour Substitute",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "grain-wheat-flour-ap",
+            "quantity": 0.875,
+            "unit": "cup"
+          },
+          {
+            "slug": "baking-cornstarch",
+            "quantity": 2,
+            "unit": "tbsp"
+          }
+        ],
+        "output": {
+          "slug": "baking-cake-flour-substitute",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Whisk",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Measure ¾ cup plus 2 tablespoons of all-purpose flour (105 g) and add 2 tablespoons of cornstarch (14 g).",
+          "Whisk thoroughly to distribute the starch across the batch, or sift the two powders together.",
+          "Use in a baked recipe that tolerates a cake-flour blend. The texture and rise can differ from commercial cake flour, especially in delicate cakes. Do not taste the raw blend."
+        ]
+      },
+      {
+        "id": "homemade-bbq-sauce",
+        "name": "Quick Pantry Barbecue Sauce",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "condiment-ketchup",
+            "quantity": 0.5,
+            "unit": "cup"
+          },
+          {
+            "slug": "condiment-apple-cider-vinegar",
+            "quantity": 1,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "sweetener-brown-sugar",
+            "quantity": 1,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-smoked-paprika",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-garlic-powder",
+            "quantity": 0.25,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "condiment-bbq-sauce",
+          "quantity": 10,
+          "unit": "tbsp"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Whisk",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Whisk the ketchup and vinegar together. Stir in the brown sugar and spices until the sauce is smooth and the sugar is no longer gritty.",
+          "Taste before using it as a dipping or glazing sauce. Refrigerate leftovers; this is not a canning recipe."
+        ]
+      },
+      {
+        "id": "homemade-teriyaki-sauce",
+        "name": "Three-Ingredient Teriyaki Sauce",
+        "kind": "cook",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "condiment-soy-sauce",
+            "quantity": 3,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "condiment-mirin",
+            "quantity": 3,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "sweetener-white-sugar",
+            "quantity": 2,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "condiment-teriyaki-sauce",
+          "quantity": 5,
+          "unit": "tbsp"
+        },
+        "equipment": [
+          "Saucepan",
+          "Mixing Spoon",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Stir the soy sauce, mirin, and sugar in a small saucepan. Heat gently and stir until the sugar dissolves.",
+          "Simmer to about 5 tablespoons. Cool before measuring, and use as a cooking glaze or refrigerate."
+        ]
+      },
+      {
+        "id": "homemade-balsamic-vinaigrette",
+        "name": "Everyday Balsamic Vinaigrette",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "oil-olive-extra-virgin",
+            "quantity": 6,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "condiment-balsamic-vinegar",
+            "quantity": 2,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "condiment-dijon-mustard",
+            "quantity": 1,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "condiment-balsamic-vinaigrette",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Whisk",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Whisk the vinegar and mustard in a bowl. Drizzle in the oil gradually while whisking.",
+          "Use immediately, or refrigerate and whisk again before dressing a salad."
+        ]
+      },
+      {
+        "id": "homemade-ranch-dressing",
+        "name": "Homemade Buttermilk Ranch Dressing",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "condiment-mayonnaise",
+            "quantity": 0.25,
+            "unit": "cup"
+          },
+          {
+            "slug": "dairy-buttermilk",
+            "quantity": 0.5,
+            "unit": "cup"
+          },
+          {
+            "slug": "spice-dried-parsley",
+            "quantity": 1,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-garlic-powder",
+            "quantity": 1,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-onion-powder",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-kosher-salt",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-black-pepper",
+            "quantity": 0.25,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "condiment-ranch-dressing",
+          "quantity": 0.75,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Whisk",
+          "Measuring Cups",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Whisk the mayonnaise and seasonings in a small bowl. Gradually whisk in the cold buttermilk until smooth.",
+          "Cover and chill until serving. Return leftovers to the refrigerator promptly."
+        ]
+      },
+      {
+        "id": "homemade-taco-seasoning",
+        "name": "Homemade Mild Taco Seasoning",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "spice-chili-powder",
+            "quantity": 1,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-cumin",
+            "quantity": 1.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-paprika",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-garlic-powder",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-onion-powder",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-dried-oregano",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-kosher-salt",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-black-pepper",
+            "quantity": 1,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "spice-taco-seasoning",
+          "quantity": 7.25,
+          "unit": "tsp"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Measure the spices into a dry bowl and break up any lumps as you stir.",
+          "Season to taste rather than assuming a spoonful equals one commercial packet. Chili powders differ in heat and salt."
+        ]
+      },
+      {
+        "id": "homemade-italian-seasoning",
+        "name": "Homemade Italian Seasoning",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "spice-dried-basil",
+            "quantity": 2,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-dried-oregano",
+            "quantity": 2,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-dried-parsley",
+            "quantity": 2,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-dried-rosemary",
+            "quantity": 1,
+            "unit": "tbsp"
+          },
+          {
+            "slug": "spice-dried-thyme",
+            "quantity": 1,
+            "unit": "tbsp"
+          }
+        ],
+        "output": {
+          "slug": "spice-italian-seasoning",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Break up larger rosemary needles with your fingers. Combine the five dried herbs in a dry bowl.",
+          "Stir the blend again before measuring so the smaller flakes are evenly distributed."
+        ]
+      },
+      {
+        "id": "homemade-pumpkin-pie-spice",
+        "name": "Homemade Pumpkin Pie Spice",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "spice-cinnamon",
+            "quantity": 1,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-ginger-ground",
+            "quantity": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-clove-ground",
+            "quantity": 0.25,
+            "unit": "tsp"
+          },
+          {
+            "slug": "spice-nutmeg-ground",
+            "quantity": 0.25,
+            "unit": "tsp"
+          }
+        ],
+        "output": {
+          "slug": "spice-pumpkin-pie-spice",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        "equipment": [
+          "Mixing Bowls",
+          "Measuring Spoons"
+        ],
+        "instructions": [
+          "Stir the four ground spices in a dry bowl, smoothing out any small clumps.",
+          "Stir again before measuring; use only the amount your recipe calls for."
+        ]
+      },
+    {
+      "id": "homemade-dry-breadcrumbs",
+      "name": "Homemade Plain Dry Breadcrumbs",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baked-sandwich-bread",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-breadcrumbs-plain",
+        "quantity": 65,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Oven",
+        "Baking Sheet",
+        "Food Processor",
+        "Digital Kitchen Scale"
+      ],
+      "instructions": [
+        "Heat the oven to 350°F (177°C). Tear stale, non-moldy bread into pieces and pulse it in a food processor to the crumb size you want.",
+        "Spread in a thin layer on a baking sheet. Toast until dry and lightly golden, stirring occasionally. Cool completely and freeze in a covered container if not using right away.",
+        "Weigh the cooled crumbs if the exact yield matters. These are plain crumbs, not coarse panko. Check your bread’s label for any additional allergens."
+      ]
+    },
+    {
+      "id": "homemade-oat-flour",
+      "name": "Homemade Oat Flour from Rolled Oats",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-oats",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "grain-oat-flour",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Blender",
+        "Digital Kitchen Scale"
+      ],
+      "instructions": [
+        "Weigh plain rolled oats and put them in a clean, dry blender. Blend until powdery, stopping to shake or scrape the container as needed.",
+        "Let the dust settle before opening the lid. Use in a recipe designed for oat flour and cook or bake before eating.",
+        "This Pantry output represents standard oats. For a gluten-free need, verify the oats’ labeling and use clean equipment; this card does not certify the result."
+      ]
+    },
+    {
+      "id": "homemade-self-rising-flour",
+      "name": "Homemade Self-Rising Flour",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "baking-self-rising-flour",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Cups",
+        "Measuring Spoons",
+        "Whisk"
+      ],
+      "instructions": [
+        "Measure the flour, baking powder, and fine table salt into a dry bowl. Whisk well so the leavener is evenly spread.",
+        "Use in a recipe that calls for self-rising flour; do not add a second portion of baking powder or salt for this blend. Do not taste raw flour."
+      ]
+    },
+    {
+      "id": "homemade-pizza-sauce",
+      "name": "Quick No-Cook Pizza Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "veg-tomato-crushed-canned",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 0.125,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "sauce-pizza",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Cups",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "If the crushed tomatoes are watery, strain off enough liquid to make them spreadable. Measure the thick tomatoes after draining.",
+        "Stir in the oregano, garlic powder and salt. Use a thin layer on pizza before baking. Refrigerate or freeze any unused sauce promptly; this is not a canning recipe."
+      ]
+    },
+    {
+      "id": "homemade-simple-syrup",
+      "name": "Simple Syrup (Equal Parts Sugar and Water)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 0.5,
+          "unit": "cup"
+        }
+      ],
+      "output": {
+        "slug": "sweetener-simple-syrup",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Measuring Cups",
+        "Liquid Measuring Cups",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Warm equal volumes of granulated sugar and water in a small saucepan while stirring, just until the sugar dissolves. Remove from the heat rather than boiling it down.",
+        "Let it cool briefly, then pour into a clean, covered container and refrigerate promptly. Use chilled for drinks or as a cake soak."
+      ]
+    },
+    {
+      "id": "homemade-tahini",
+      "name": "Homemade Tahini from Sesame Seeds",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "seed-sesame",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "slug": "oil-canola",
+          "quantity": 2,
+          "unit": "tbsp"
+        }
+      ],
+      "output": {
+        "slug": "condiment-tahini",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Skillet",
+        "Stovetop",
+        "Food Processor",
+        "Measuring Cups",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Stir the sesame seeds in a dry skillet over medium-low heat until lightly golden and fragrant. Transfer them to a plate to cool before grinding.",
+        "Process the cooled seeds to a paste. Add the oil and blend until smooth, scraping down the bowl as needed.",
+        "Transfer to a clean covered container and refrigerate promptly. Stir before use if the oil separates."
+      ]
+    },
+    {
+      "id": "homemade-lemon-vinaigrette",
+      "name": "Lemon Dijon Vinaigrette",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-lemon",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "oil-olive-extra-virgin",
+          "quantity": 4,
+          "unit": "tbsp"
+        },
+        {
+          "slug": "condiment-dijon-mustard",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "condiment-lemon-vinaigrette",
+        "quantity": 6,
+        "unit": "tbsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Whisk"
+      ],
+      "instructions": [
+        "Squeeze the lemon and measure 2 tablespoons of its juice. Whisk the juice and mustard, then add the olive oil in a thin stream while whisking.",
+        "Use immediately or refrigerate promptly in a covered container. Whisk again before serving. Check the mustard’s label for any additional ingredients."
+      ]
+    },
+    {
+      "id": "homemade-poultry-seasoning",
+      "name": "Homemade Poultry Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-sage",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-marjoram",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-rosemary",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-poultry-seasoning",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Rub the rosemary and any large herb flakes between your fingers before measuring. Mix the herbs and spices in a clean, dry bowl.",
+        "Stir again before measuring out the amount needed; this is an herb blend and does not replace a recipe’s salt."
+      ]
+    },
+      {
+        "id": "homemade-chicken-stock",
+        "name": "Homemade Chicken Stock",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "meat-chicken-wing",
+            "quantity": 2,
+            "unit": "lb"
+          },
+          {
+            "slug": "veg-onion-yellow",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-carrot",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-celery",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "spice-bay-leaf",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "output": {
+          "slug": "bev-chicken-stock",
+          "quantity": 6,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Stock Pot",
+          "Chef Knife",
+          "Cutting Board",
+          "Strainer",
+          "Liquid Measuring Cups",
+          "Mixing Bowls"
+        ],
+        "instructions": [
+          "Put the wings, onion, carrots, celery and bay leaf in a stockpot with the measured cold water. Bring just to a boil, then lower to a gentle simmer. Skim off foam.",
+          "Simmer gently with the lid ajar for about 2½ to 3 hours, adding a little hot water only if the solids are no longer mostly covered.",
+          "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+          "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+        ]
+      },
+      {
+        "id": "homemade-beef-stock",
+        "name": "Homemade Roasted Beef Stock",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "meat-beef-soup-bones",
+            "quantity": 3,
+            "unit": "lb"
+          },
+          {
+            "slug": "veg-onion-yellow",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-carrot",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-celery",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "spice-bay-leaf",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "output": {
+          "slug": "bev-beef-stock",
+          "quantity": 6,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Stock Pot",
+          "Chef Knife",
+          "Cutting Board",
+          "Strainer",
+          "Liquid Measuring Cups",
+          "Mixing Bowls",
+          "Roasting Pan"
+        ],
+        "instructions": [
+          "Heat the oven to 425°F (220°C). Spread the beef bones in a roasting pan and roast for 30 to 40 minutes, turning once, until well browned.",
+          "Move the bones to a stockpot. Carefully use some of the measured water to loosen the browned bits from the pan; add them and the remaining measured water to the pot. Bring just to a boil, skim, then reduce to a gentle simmer.",
+          "Simmer with the lid ajar for 4 to 5 hours. Add the onion, carrot, celery and bay leaf for the final hour. Add a little hot water during cooking only if needed to keep the bones mostly covered.",
+          "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+          "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+        ]
+      },
+      {
+        "id": "homemade-vegetable-stock",
+        "name": "Homemade Vegetable Stock",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "veg-onion-yellow",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-carrot",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-celery",
+            "quantity": 2,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-garlic",
+            "quantity": 2,
+            "unit": "clove"
+          },
+          {
+            "slug": "spice-bay-leaf",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "output": {
+          "slug": "bev-vegetable-stock",
+          "quantity": 6,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Stock Pot",
+          "Chef Knife",
+          "Cutting Board",
+          "Strainer",
+          "Liquid Measuring Cups",
+          "Mixing Bowls"
+        ],
+        "instructions": [
+          "Wash and chop the vegetables. Put them in a stockpot with the garlic, bay leaf and measured cold water.",
+          "Bring to a boil, then cover partially and simmer gently for 45 to 60 minutes, until the vegetables have given the stock their flavor.",
+          "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+          "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+        ]
+      },
+      {
+        "id": "homemade-mushroom-stock",
+        "name": "Homemade Mushroom Stock",
+        "kind": "process",
+        "buyable": true,
+        "inputs": [
+          {
+            "slug": "veg-mushroom-button",
+            "quantity": 1,
+            "unit": "lb"
+          },
+          {
+            "slug": "veg-onion-yellow",
+            "quantity": 1,
+            "unit": "each"
+          },
+          {
+            "slug": "veg-garlic",
+            "quantity": 2,
+            "unit": "clove"
+          },
+          {
+            "slug": "spice-bay-leaf",
+            "quantity": 1,
+            "unit": "each"
+          }
+        ],
+        "output": {
+          "slug": "bev-mushroom-stock",
+          "quantity": 4,
+          "unit": "cup"
+        },
+        "equipment": [
+          "Stock Pot",
+          "Chef Knife",
+          "Cutting Board",
+          "Strainer",
+          "Liquid Measuring Cups",
+          "Mixing Bowls"
+        ],
+        "instructions": [
+          "Wipe the mushrooms clean and slice them, including the stems. Put the mushrooms, onion, garlic and bay leaf in a stockpot with the measured water.",
+          "Bring to a boil, then simmer gently with the lid ajar for 50 to 60 minutes. Press the mushrooms down if they float above the liquid.",
+          "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 4 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+          "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+        ]
+      },
+    {
+      "id": "homemade-cajun-seasoning",
+      "name": "Homemade Cajun Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-cajun-seasoning",
+        "quantity": 8.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+        "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+        "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+      ]
+    },
+    {
+      "id": "homemade-fajita-seasoning",
+      "name": "Homemade Fajita Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-chili-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-fajita-seasoning",
+        "quantity": 9,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+        "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+        "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+      ]
+    },
+    {
+      "id": "homemade-vanilla-buttercream",
+      "name": "Homemade Vanilla Buttercream Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 226,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-vanilla-buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat the softened butter until smooth and light. Add the powdered sugar gradually on low speed.",
+        "Beat in the measured milk and vanilla, then whip on medium speed until fluffy.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+        "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cream-cheese-frosting",
+      "name": "Homemade Cream Cheese Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 56,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 226,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cream-cheese-frosting",
+        "quantity": 399,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat the butter and cream cheese together until smooth. Mix in the vanilla.",
+        "Add powdered sugar a little at a time on low speed, then beat just until evenly combined. Avoid prolonged beating if the frosting starts to soften.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+        "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-vanilla-glaze",
+      "name": "Homemade Vanilla Sugar Glaze",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-vanilla-glaze",
+        "quantity": 142,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Sift or break up any lumps in the powdered sugar. Whisk in the measured milk and vanilla until smooth.",
+        "Drizzle over cooled baked goods or dip doughnuts. Let the surface set before serving.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+        "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

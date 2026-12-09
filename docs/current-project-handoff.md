@@ -40,6 +40,13 @@ Kitchen is a real destination and must remain independently navigable. Restock i
 
 Do not add mock-only navigation destinations, account controls, notification controls, or other decorative screenshot elements unless they have defined Blissful Reverie behavior.
 
+## Kitchen workspace
+
+- **Everyday** is the default. It lists common household equipment and any specialty equipment already marked owned. **All Equipment** shows the broader home-use catalog, with optional specialty filters.
+- Both views use collapsible categories. Search looks through the entire catalog, including names, synonyms and sizes (e.g. `13 x 18` and `13 × 18`).
+- Catalog selections remain browser-local. Existing equipment and variant IDs are unchanged; owning a size variant satisfies the generic requirement for that tool, not separate tools or appliances.
+- Recipes only label a meal ready to cook when pantry coverage and marked equipment both satisfy the listed requirements. Discovery is ingredient-based and calls out equipment that still needs checking. A recipe's explicit equipment alternatives still work when one option is excluded.
+
 ## Pantry workspace
 
 PR #175 / issue #174 reconciled the Pantry mockup from a separate project thread into the actual repository.
@@ -69,7 +76,7 @@ Smart Shopping is a Pantry-owned, meal-plan-specific surface.
 - Label: `Missing or Low Meal Plan Ingredients`.
 - Smart Shopping works on a direct Pantry load. It includes all outstanding ingredients for today and future meals, not calendar history, and the copy action includes the same items.
 - Repeated upcoming meals consume shared quantities for planning only; guests and selected family members scale the ingredients, and zero stock never counts. This does not deduct pantry stock.
-- Only supported, measured milk swaps can clear a shopping item. The substitute needs enough stock in a compatible unit and cannot conflict with the assigned family members. Unsupported swaps or unverified amounts do not clear an item.
+- Only recipe-specific reviewed swaps can clear a shopping item, and the replacement needs enough compatible stock. A scheduled diet adaptation keeps its specific replacements even if the browse setting changes; unavailable replacements appear on Smart Shopping. The planner never clears a recorded allergy based on a substitution.
 - Usage-based low-stock recommendations are retained only when the ingredient belongs to the current meal plan.
 - Unrelated general pantry restock recommendations are filtered out of Smart Shopping.
 - The old Shopping source selector and `Closest recipes` source are removed.
@@ -82,10 +89,10 @@ The old `Cook now`, `Shopping candidates`, and missing-count `Almost ready` dash
 
 Current discovery surface:
 
-- Label: `Discover new meals:`.
+- Label: `Discover new meals with ingredients on hand:`.
 - It is always on; there is no Off / 1 ingredient / 2 ingredients threshold control.
 - A recipe qualifies only when its substitution-aware pantry fit has zero missing ingredients.
-- When substitutions are enabled, only supported measured milk swaps with sufficient compatible stock count as coverage. Other catalog swap families are not assumed interchangeable.
+- With pantry swaps enabled, only recipe-specific reviewed options with sufficient compatible stock count as coverage. Family diet filtering can include an adaptation before the replacement is stocked; this does not make a meal pantry-ready.
 - A recipe is treated as previously made when it appears on a past-dated meal-plan entry.
 - Today/future meal-plan entries do not count as made yet.
 - Previously made recipes are excluded from Discover new meals.
@@ -94,6 +101,10 @@ Current discovery surface:
 - The preview `Plan & shop` action forwards to the live recipe card scheduling workflow and restores the underlying scroll position.
 
 Recipe-card ingredient lines use a fixed measurement/name grid so ingredient names align consistently. At the existing 641–920px single-wide-card range, Ingredients and Instructions render side-by-side; narrow mobile cards stack those sections.
+
+## Homemade ingredients
+
+Use the **Make It Yourself** tag to find Baking Basics, Stocks & Broths, Homemade Sauces, Dressings, Seasoning Mixes, and Drink Mixers. These are one-batch prep cards with measured yields and linked references. **Make & add to Pantry** checks all tracked inputs before consuming them and crediting the canonical output. A few recipes explicitly measure tap water, which is not tracked or deducted. Stock should be made and measured to the recipe's target yield before recording it in Pantry; the card describes safe cooling and storage, not shelf-stable preservation. Planning a batch never changes Pantry stock. Prep batches and saved swap plans do not contribute unverified meal macros.
 
 ## Family
 
@@ -107,6 +118,7 @@ Current Family behavior includes:
 - Diet, Allergies, and Dislikes are arranged as the secondary member fields.
 - Clicking a member avatar opens a matrix picker containing initials and the available avatar choices; it does not cycle icons.
 - Each member’s Dislikes picker searches ingredient names and aliases, ingredient categories, meal categories, and meals. Selected entries appear as removable chips. Existing ingredient and category chips remain compatible with backups, and explicit legacy “Dislikes:” summaries can still supply recognized items. Other old preference notes are preserved as-is.
+- With at least one family member diet selected, **As written** is the default; **Include reviewed swaps** adds recipes with a complete reviewed plan for all selected diets, not guessed swaps. The calendar shows the specific ingredients it will save.
 - Recipes, discovery, scheduling, and attendee edits share the per-member rules for recorded allergies and dislikes. The planner checks the allergen metadata it has, not product labels or cross-contact. Previously scheduled meals stay on the calendar and flag any current conflicts when opened.
 
 ## Top-bar conventions

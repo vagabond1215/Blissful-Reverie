@@ -96,6 +96,7 @@ window.BLISSFUL_INGREDIENTS = [
 
   // Meat (raw single-ingredient; suitability tags are general)
   { slug: 'meat-beef-ground-85', name: 'Ground Beef (85% Lean)', category: 'Meat', tags: ['Halal-Friendly', 'Kosher-Friendly', 'Paleo'], aliases: ['Lean Ground Beef', 'Ground Beef'] },
+  { slug: 'meat-beef-soup-bones', admissionVersion: 1, name: 'Beef Soup Bones', category: 'Meat', tags: ['Paleo'], aliases: ['Beef Stock Bones', 'Meaty Beef Bones'] },
   { slug: 'meat-beef-steak-ribeye', name: 'Beef Ribeye', category: 'Meat', tags: ['Halal-Friendly', 'Kosher-Friendly', 'Paleo'] },
   { slug: 'meat-beef-flank-steak', name: 'Beef Flank Steak', category: 'Meat', tags: ['Halal-Friendly', 'Kosher-Friendly', 'Paleo'] },
   { slug: 'meat-beef-sirloin-steak', name: 'Beef Sirloin Steak', category: 'Meat', tags: ['Halal-Friendly', 'Kosher-Friendly', 'Paleo'] },
@@ -182,7 +183,7 @@ window.BLISSFUL_INGREDIENTS = [
   { slug: 'veg-broccoli', name: 'Broccoli', category: 'Vegetable', tags: ['Gluten-Free', 'Vegan', 'Vegetarian'] },
   { slug: 'veg-carrot', name: 'Carrot', category: 'Vegetable', tags: ['Gluten-Free', 'Vegan', 'Vegetarian', 'Low-FODMAP'] },
   { slug: 'veg-cauliflower', name: 'Cauliflower', category: 'Vegetable', tags: ['Gluten-Free', 'Vegan', 'Vegetarian', 'Low-FODMAP'] },
-  { slug: 'veg-celery', name: 'Celery', category: 'Vegetable', tags: ['Gluten-Free', 'Vegan', 'Vegetarian', 'Low-FODMAP'] },
+  { slug: 'veg-celery', name: 'Celery', category: 'Vegetable', tags: ['Contains Celery', 'Gluten-Free', 'Vegan', 'Vegetarian', 'Low-FODMAP'] },
   { slug: 'veg-arugula-baby', name: 'Baby Arugula', category: 'Vegetable', tags: ['Gluten-Free', 'Vegan', 'Vegetarian'] },
   { slug: 'veg-corn', name: 'Corn', category: 'Vegetable', tags: ['Gluten-Free', 'Vegan', 'Vegetarian'] },
   { slug: 'veg-coleslaw-mix', name: 'Coleslaw Mix', category: 'Vegetable', tags: ['Gluten-Free', 'Vegan', 'Vegetarian'] },
@@ -301,15 +302,15 @@ window.BLISSFUL_INGREDIENTS = [
   { slug: 'oil-sunflower', name: 'Sunflower Oil', category: 'Oil/Fat', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
 
   // Sweeteners
-  { slug: 'sweetener-brown-sugar', name: 'Brown Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
+  { slug: 'sweetener-brown-sugar', name: 'Brown Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'], aliases: ["Light Brown Sugar"] },
   { slug: 'sweetener-honey', name: 'Honey', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian'] }, // not vegan
   { slug: 'sweetener-maple-syrup', name: 'Maple Syrup', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
-  { slug: 'sweetener-white-sugar', name: 'White Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
+  { slug: 'sweetener-white-sugar', name: 'White Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'], aliases: ["White Granulated Sugar", "Granulated Sugar"] },
   { slug: 'sweetener-agave-nectar', name: 'Agave Nectar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'sweetener-coconut-sugar', name: 'Coconut Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'sweetener-date-syrup', name: 'Date Syrup', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'sweetener-molasses', name: 'Molasses', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
-  { slug: 'sweetener-powdered-sugar', name: 'Powdered Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
+  { slug: 'sweetener-powdered-sugar', name: 'Powdered Sugar', category: 'Sweetener', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'], aliases: ["Confectioners Sugar", "Confectioner's Sugar", "Confectioners’ Sugar", "Icing Sugar", "Powdered Confectioners Sugar"] },
 
   // Baking
   { slug: 'baking-baking-powder', name: 'Baking Powder', category: 'Baking', tags: ['Gluten-Free*', 'Vegetarian', 'Vegan'] }, // *many are GF; check brand
@@ -377,7 +378,7 @@ window.BLISSFUL_INGREDIENTS = [
   // Condiments & Sauces
   { slug: 'condiment-apple-cider-vinegar', name: 'Apple Cider Vinegar', category: 'Condiment/Sauce', tags: ['Gluten-Free', 'Vegetarian', 'Vegan', 'Low-FODMAP'] },
   { slug: 'condiment-balsamic-vinegar', name: 'Balsamic Vinegar', category: 'Condiment/Sauce', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
-  { slug: 'condiment-dijon-mustard', name: 'Dijon Mustard', category: 'Condiment/Sauce', tags: ['Gluten-Free*', 'Vegetarian', 'Vegan'] },
+  { slug: 'condiment-dijon-mustard', name: 'Dijon Mustard', category: 'Condiment/Sauce', tags: ['Contains Mustard', 'Gluten-Free*', 'Vegetarian', 'Vegan'] },
   { slug: 'condiment-ketchup', name: 'Ketchup', category: 'Condiment/Sauce', tags: ['Gluten-Free*', 'Vegetarian', 'Vegan'] },
   { slug: 'condiment-mayonnaise', name: 'Mayonnaise', category: 'Condiment/Sauce', tags: ['Contains Eggs', 'Gluten-Free*', 'Vegetarian'] },
   {
@@ -417,12 +418,12 @@ window.BLISSFUL_INGREDIENTS = [
   { slug: 'sauce-arrabbiata', name: 'Spicy Arrabbiata Sauce', category: 'Condiment/Sauce', tags: ['Gluten-Free', 'Vegetarian', 'Vegan', 'Nightshade'] },
 
   // Beverages (common cooking uses: deglazing, marinades)
-  { slug: 'bev-chicken-stock', name: 'Chicken Stock', category: 'Beverage', tags: ['Gluten-Free*', 'Stock'] },
-  { slug: 'bev-vegetable-stock', name: 'Vegetable Stock', category: 'Beverage', tags: ['Gluten-Free*', 'Vegetarian', 'Vegan', 'Stock'] },
+  { slug: 'bev-chicken-stock', name: 'Chicken Stock', category: 'Beverage', tags: ['May Contain Celery', 'Gluten-Free*', 'Stock'] },
+  { slug: 'bev-vegetable-stock', name: 'Vegetable Stock', category: 'Beverage', tags: ['May Contain Celery', 'Gluten-Free*', 'Vegetarian', 'Vegan', 'Stock'] },
   { slug: 'bev-red-wine', name: 'Red Wine', category: 'Beverage', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'bev-white-wine', name: 'White Wine', category: 'Beverage', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'bev-beer', name: 'Beer (Standard)', category: 'Beverage', tags: ['Contains Gluten', 'Vegetarian', 'Vegan'] },
-  { slug: 'bev-beef-stock', name: 'Beef Stock', category: 'Beverage', tags: ['Gluten-Free*', 'Stock'] },
+  { slug: 'bev-beef-stock', name: 'Beef Stock', category: 'Beverage', tags: ['May Contain Celery', 'Gluten-Free*', 'Stock'] },
   { slug: 'bev-seafood-stock', name: 'Seafood Stock', category: 'Beverage', tags: ['Gluten-Free*', 'Pescatarian', 'Stock'] },
   { slug: 'bev-turkey-stock', name: 'Turkey Stock', category: 'Beverage', tags: ['Gluten-Free*', 'Stock'] },
   { slug: 'bev-bone-broth', name: 'Bone Broth', category: 'Beverage', tags: ['Gluten-Free*', 'Stock', 'Paleo'] },
@@ -651,7 +652,7 @@ window.BLISSFUL_INGREDIENTS = [
   { slug: 'spice-sumac', name: 'Sumac Spice', category: 'Spices & Seasonings', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'spice-zaatar', name: 'Za\'atar Blend', category: 'Spices & Seasonings', tags: ['Gluten-Free*', 'Vegetarian', 'Vegan'] },
   { slug: 'spice-fenugreek-seed', name: 'Fenugreek Seeds', category: 'Spices & Seasonings', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
-  { slug: 'spice-mustard-powder', name: 'Mustard Powder', category: 'Spices & Seasonings', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
+  { slug: 'spice-mustard-powder', name: 'Mustard Powder', category: 'Spices & Seasonings', tags: ['Contains Mustard', 'Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'spice-cardamom-pods', name: 'Cardamom Pods', category: 'Spices & Seasonings', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'spice-aleppo-flakes', name: 'Aleppo Pepper Flakes', category: 'Spices & Seasonings', tags: ['Gluten-Free', 'Vegetarian', 'Vegan', 'Nightshade'] },
   { slug: 'spice-black-lime', name: 'Black Lime Powder', category: 'Spices & Seasonings', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
@@ -689,4 +690,29 @@ window.BLISSFUL_INGREDIENTS = [
     category: 'Fruit',
     tags: ['Gluten-Free', 'Vegetarian', 'Vegan'],
   },
+  {"slug": "baking-cake-flour-substitute", "admissionVersion": 1, "name": "Cake Flour Substitute (AP Flour & Cornstarch)", "category": "Baking", "tags": ["Contains Gluten", "Vegetarian", "Vegan"]},
+  {"slug": "condiment-balsamic-vinaigrette", "admissionVersion": 1, "name": "Balsamic Vinaigrette", "category": "Condiment/Sauce", "tags": ["Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-basil", "admissionVersion": 1, "name": "Basil (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-oregano", "admissionVersion": 1, "name": "Oregano (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-parsley", "admissionVersion": 1, "name": "Parsley (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-rosemary", "admissionVersion": 1, "name": "Rosemary (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-dried-thyme", "admissionVersion": 1, "name": "Thyme (Dried)", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-italian-seasoning", "admissionVersion": 1, "name": "Italian Seasoning", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug": "spice-pumpkin-pie-spice", "admissionVersion": 1, "name": "Pumpkin Pie Spice", "category": "Spice", "tags": ["Gluten-Free", "Vegetarian", "Vegan"]},
+  {"slug":"baked-sandwich-bread","admissionVersion":1,"name":"Plain Sandwich Bread","category":"Baked Goods & Doughs","tags":["Contains Gluten"],"aliases":["Sandwich Bread"]},
+  {"slug":"baking-breadcrumbs-plain","admissionVersion":1,"name":"Plain Dry Breadcrumbs","category":"Baking","tags":["Contains Gluten"],"aliases":["Plain Bread Crumbs","Dry Breadcrumbs"]},
+  {"slug":"grain-oat-flour","admissionVersion":1,"name":"Oat Flour (Standard Oats)","category":"Grain","tags":["May Contain Gluten","Vegetarian","Vegan"],"aliases":["Ground Rolled Oats"]},
+  {"slug":"baking-self-rising-flour","admissionVersion":1,"name":"Self-Rising Flour","category":"Baking","tags":["Contains Gluten","Vegetarian","Vegan"],"aliases":["Self-Raising Flour"]},
+  {"slug":"spice-table-salt","admissionVersion":1,"name":"Fine Table Salt","category":"Spice","tags":[],"aliases":["Table Salt"]},
+  {"slug":"veg-tomato-crushed-canned","admissionVersion":1,"name":"Crushed Tomatoes (Canned)","category":"Vegetable","tags":["Nightshade","Vegetarian","Vegan"],"aliases":["Canned Crushed Tomatoes"]},
+  {"slug":"sauce-pizza","admissionVersion":1,"name":"Pizza Sauce","category":"Condiment/Sauce","tags":["Nightshade","Vegetarian","Vegan"],"aliases":["Tomato Pizza Sauce"]},
+  {"slug":"sweetener-simple-syrup","admissionVersion":1,"name":"Simple Syrup (1:1)","category":"Sweetener","tags":[],"aliases":["Basic Sugar Syrup"]},
+  {"slug":"condiment-lemon-vinaigrette","admissionVersion":1,"name":"Lemon Dijon Vinaigrette","category":"Condiment/Sauce","tags":["Contains Mustard","Vegetarian","Vegan"]},
+  {"slug":"spice-dried-sage","admissionVersion":1,"name":"Sage (Dried)","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Dried Sage","Rubbed Sage"]},
+  {"slug":"spice-dried-marjoram","admissionVersion":1,"name":"Marjoram (Dried)","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Dried Marjoram"]},
+  {"slug":"spice-poultry-seasoning","admissionVersion":1,"name":"Poultry Seasoning","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Poultry Herb Blend"]},
+  {"slug":"spice-fajita-seasoning","admissionVersion":1,"name":"Fajita Seasoning","category":"Spice","tags":["Vegetarian","Vegan","Nightshade","Allium"],"aliases":["Fajita Spice Mix"]},
+  {"slug":"baking-vanilla-buttercream","admissionVersion":1,"name":"Vanilla Buttercream Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-cream-cheese-frosting","admissionVersion":1,"name":"Cream Cheese Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-vanilla-glaze","admissionVersion":1,"name":"Vanilla Sugar Glaze","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
 ];

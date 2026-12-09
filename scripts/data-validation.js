@@ -38,10 +38,12 @@ const allowedIngredientCategories = new Set([
 ]);
 
 const canonicalAllergens = new Set([
+  'celery',
   'dairy',
   'eggs',
   'fish',
   'gluten',
+  'mustard',
   'nuts',
   'peanuts',
   'sesame',

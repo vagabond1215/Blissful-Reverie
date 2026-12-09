@@ -61,7 +61,7 @@
 }
 
 #recipes-page:has(#primary-nav [data-view-target="kitchen"]:is(.view-toggle__button--active, [aria-current="page"])) #kitchen-count::after {
-  content: ' selected';
+  content: ' owned';
 }
 
 #recipes-page:has(#primary-nav [data-view-target="kitchen"]:is(.view-toggle__button--active, [aria-current="page"])) #kitchen-list.kitchen-list {
@@ -74,4 +74,74 @@
     min-height: 58px;
     padding-inline: 10px !important;
   }
+}
+
+.kitchen-browse {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.75rem 0.875rem;
+}
+.kitchen-browse__scope,
+.kitchen-browse__specialties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.kitchen-browse__specialties[hidden] {
+  display: none;
+}
+.kitchen-browse button {
+  min-height: 2rem;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--border, #d6dbe1);
+  border-radius: 0.45rem;
+  background: var(--surface, #fff);
+  color: var(--text, #25272a);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.kitchen-browse button[aria-pressed="true"] {
+  border-color: var(--main, #6d3b58);
+  background: var(--surface-muted, #f2f4f6);
+  font-weight: 700;
+  box-shadow: inset 0 -2px currentColor;
+}
+.kitchen-browse__status {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-muted, #4e5660);
+}
+.kitchen-category {
+  margin-block: 0.4rem;
+  list-style: none;
+  border: 1px solid var(--border, #d6dbe1);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.kitchen-category__summary {
+  min-height: 2rem;
+  padding: 0.5rem 0.65rem;
+  background: var(--surface-muted, #f2f4f6);
+  color: var(--text, #25272a);
+  font-weight: 700;
+  cursor: pointer;
+}
+.kitchen-category__summary:focus-visible {
+  outline-offset: -3px;
+}
+.kitchen-category__count {
+  float: right;
+  margin-inline-start: 0.25rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted, #4e5660);
+}
+.kitchen-category__items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.kitchen-category__items > :is(.kitchen-list__item, .kitchen-equipment-group) + li {
+  border-top: 1px solid var(--border, #d6dbe1);
 }

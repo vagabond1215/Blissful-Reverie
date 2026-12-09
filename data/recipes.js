@@ -199,7 +199,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "tablespoon"
@@ -1851,7 +1851,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "medium"
       },
       {
-        "token": "recipe-ingredient-fajita-seasoning",
+        "token": "spice-fajita-seasoning",
         "item": "fajita seasoning",
         "quantity": 2,
         "unit": "tablespoons"
@@ -1959,7 +1959,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-balsamic-vinaigrette",
+        "token": "condiment-balsamic-vinaigrette",
         "item": "balsamic vinaigrette",
         "quantity": 0.5,
         "unit": "cup"
@@ -1971,7 +1971,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "tablespoon"
@@ -4264,7 +4264,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "tablespoon"
@@ -4674,7 +4674,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "tablespoon"
@@ -5409,7 +5409,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pound"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cups"
@@ -5451,7 +5451,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "tablespoon"
@@ -6081,7 +6081,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "tablespoon"
@@ -6182,7 +6182,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 1,
         "unit": "can (14.5 ounces)"
@@ -7360,7 +7360,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "tablespoon"
@@ -7986,7 +7986,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 1,
         "unit": "cup"
@@ -8278,7 +8278,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "teaspoon"
       },
       {
-        "token": "recipe-ingredient-self-rising-flour",
+        "token": "baking-self-rising-flour",
         "item": "self-rising flour",
         "quantity": 1.5,
         "unit": "cups"
@@ -10929,7 +10929,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "teaspoon"
@@ -11616,7 +11616,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cups"
@@ -13106,7 +13106,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 3,
         "unit": "cups"
@@ -13118,7 +13118,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "tablespoon"
@@ -13777,13 +13777,13 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "teaspoon"
@@ -16579,7 +16579,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "tablespoon"
@@ -17922,7 +17922,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cups"
@@ -19257,7 +19257,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "large"
       },
       {
-        "token": "recipe-ingredient-pumpkin-pie-spice",
+        "token": "spice-pumpkin-pie-spice",
         "item": "pumpkin pie spice",
         "quantity": 2,
         "unit": "teaspoons"
@@ -22560,7 +22560,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-pumpkin-pie-spice",
+        "token": "spice-pumpkin-pie-spice",
         "item": "pumpkin pie spice",
         "quantity": 2,
         "unit": "teaspoons"
@@ -26884,7 +26884,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-crushed-tomatoes",
+        "token": "veg-tomato-crushed-canned",
         "item": "crushed tomatoes",
         "quantity": 2,
         "unit": "cans (14.5 ounces)"
@@ -27447,7 +27447,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pound"
       },
       {
-        "token": "condiment-hot-sauce",
+        "token": "sauce-pizza",
         "item": "pizza sauce",
         "quantity": 1,
         "unit": "cup"
@@ -27471,7 +27471,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoon"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "teaspoon"
@@ -27527,7 +27527,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pound"
       },
       {
-        "token": "condiment-hot-sauce",
+        "token": "sauce-pizza",
         "item": "pizza sauce",
         "quantity": 1,
         "unit": "cup"
@@ -27619,7 +27619,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pound"
       },
       {
-        "token": "condiment-hot-sauce",
+        "token": "sauce-pizza",
         "item": "pizza sauce",
         "quantity": 1,
         "unit": "cup"
@@ -31341,7 +31341,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-italian-seasoning",
+        "token": "spice-italian-seasoning",
         "item": "Italian seasoning",
         "quantity": 1,
         "unit": "teaspoon"
@@ -34078,5 +34078,3314 @@ window.BLISSFUL_RECIPES = [
       "gluten",
       "dairy"
     ]
+  },
+    {
+      "id": "homemade-powdered-sugar",
+      "admissionVersion": 1,
+      "name": "Homemade Powdered Sugar (Confectioners’ Sugar)",
+      "category": "Baking Basics",
+      "description": "Finely ground white sugar and cornstarch for dusting and baking. Also called confectioners sugar or icing sugar. Makes roughly 1¾ cups; the grind affects volume.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-powdered-sugar",
+        "slug": "sweetener-powdered-sugar",
+        "quantity": 1.75,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "sweetener-white-sugar",
+          "item": "granulated white sugar",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "token": "baking-cornstarch",
+          "item": "cornstarch",
+          "quantity": 1,
+          "unit": "tbsp"
+        }
+      ],
+      "instructions": [
+        "Add the measured sugar and cornstarch to a dry blender or food processor. Blend until the sugar is a fine powder, pausing as needed to let the machine rest.",
+        "Wait for the dust to settle before opening. Sift if you need to remove coarse grains.",
+        "Measure by weight in a dough or batter. Use commercial powdered sugar if a satin-smooth icing is important."
+      ],
+      "equipment": [
+        {
+          "anyOf": [
+            "blender",
+            "food-processor"
+          ]
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Baking Basics",
+        "Gluten Free",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 790,
+        "protein": 0,
+        "carbs": 204,
+        "fat": 0
+      },
+      "allergens": [],
+      "sourceUrl": "https://www.kingarthurbaking.com/blog/2023/03/21/a-guide-to-different-types-of-sugars-how-to-use-them-and-when-to-substitute"
+    },
+    {
+      "id": "homemade-light-brown-sugar",
+      "admissionVersion": 1,
+      "name": "Homemade Light Brown Sugar",
+      "category": "Baking Basics",
+      "description": "Granulated white sugar worked together with mild molasses. Makes about 1 cup of light brown sugar.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-light-brown-sugar",
+        "slug": "sweetener-brown-sugar",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "sweetener-white-sugar",
+          "item": "granulated white sugar",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "token": "sweetener-molasses",
+          "item": "regular molasses (not blackstrap)",
+          "quantity": 2,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Put the sugar and molasses in a bowl. Press and mix them with a fork until the color is even and no dark clumps remain.",
+        "If a recipe calls for packed light brown sugar, pack this mixture in the measuring cup just as you would the packaged kind."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Baking Basics",
+        "Gluten Free",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 810,
+        "protein": 0,
+        "carbs": 208,
+        "fat": 0
+      },
+      "allergens": [],
+      "sourceUrl": "https://www.kingarthurbaking.com/blog/2020/03/04/substitute-for-brown-sugar"
+    },
+    {
+      "id": "homemade-cake-flour-substitute",
+      "admissionVersion": 1,
+      "name": "DIY Cake Flour Substitute",
+      "category": "Baking Basics",
+      "description": "An all-purpose flour and cornstarch blend for baking. Makes about 1 cup (119 g). It still contains wheat and gluten.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-cake-flour-substitute",
+        "slug": "baking-cake-flour-substitute",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "grain-wheat-flour-ap",
+          "item": "all-purpose wheat flour",
+          "quantity": 0.875,
+          "unit": "cup"
+        },
+        {
+          "token": "baking-cornstarch",
+          "item": "cornstarch",
+          "quantity": 2,
+          "unit": "tbsp"
+        }
+      ],
+      "instructions": [
+        "Measure ¾ cup plus 2 tablespoons of all-purpose flour (105 g) and add 2 tablespoons of cornstarch (14 g).",
+        "Whisk thoroughly to distribute the starch across the batch, or sift the two powders together.",
+        "Use in a baked recipe that tolerates a cake-flour blend. The texture and rise can differ from commercial cake flour, especially in delicate cakes. Do not taste the raw blend."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "whisk"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Baking Basics",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 435,
+        "protein": 11,
+        "carbs": 92,
+        "fat": 1
+      },
+      "allergens": [
+        "wheat",
+        "gluten"
+      ],
+      "sourceUrl": "https://www.kingarthurbaking.com/blog/2024/09/30/how-to-make-cake-flour"
+    },
+    {
+      "id": "homemade-bbq-sauce",
+      "admissionVersion": 1,
+      "name": "Quick Pantry Barbecue Sauce",
+      "category": "Homemade Sauces",
+      "description": "A no-cook ketchup sauce with cider vinegar, brown sugar, and smoked paprika. Makes about 10 tablespoons.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-bbq-sauce",
+        "slug": "condiment-bbq-sauce",
+        "quantity": 10,
+        "unit": "tbsp"
+      },
+      "ingredients": [
+        {
+          "token": "condiment-ketchup",
+          "item": "ketchup",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "token": "condiment-apple-cider-vinegar",
+          "item": "apple cider vinegar",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "token": "sweetener-brown-sugar",
+          "item": "light brown sugar",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "token": "spice-smoked-paprika",
+          "item": "smoked paprika",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-garlic-powder",
+          "item": "garlic powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Whisk the ketchup and vinegar together. Stir in the brown sugar and spices until the sauce is smooth and the sugar is no longer gritty.",
+        "Taste before using it as a dipping or glazing sauce. Refrigerate leftovers; this is not a canning recipe."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "whisk"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Homemade Sauces",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 175,
+        "protein": 2,
+        "carbs": 42,
+        "fat": 0
+      },
+      "allergens": [],
+      "sourceUrl": "https://extension.usu.edu/createbetterhealth/blog/healthybbqchickenpizza"
+    },
+    {
+      "id": "homemade-teriyaki-sauce",
+      "admissionVersion": 1,
+      "name": "Three-Ingredient Teriyaki Sauce",
+      "category": "Homemade Sauces",
+      "description": "A soy sauce, mirin, and sugar glaze for a quick meal. Makes about 5 tablespoons.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-teriyaki-sauce",
+        "slug": "condiment-teriyaki-sauce",
+        "quantity": 5,
+        "unit": "tbsp"
+      },
+      "ingredients": [
+        {
+          "token": "condiment-soy-sauce",
+          "item": "soy sauce",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "token": "condiment-mirin",
+          "item": "mirin",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "token": "sweetener-white-sugar",
+          "item": "granulated white sugar",
+          "quantity": 2,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Stir the soy sauce, mirin, and sugar in a small saucepan. Heat gently and stir until the sugar dissolves.",
+        "Simmer to about 5 tablespoons. Cool before measuring, and use as a cooking glaze or refrigerate."
+      ],
+      "equipment": [
+        {
+          "token": "saucepan"
+        },
+        {
+          "token": "mixing-spoon"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Homemade Sauces",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 126,
+        "protein": 4,
+        "carbs": 20,
+        "fat": 0
+      },
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "sourceUrl": "https://www.kikkoman.com/en/cookbook/glossary/mirin.html"
+    },
+    {
+      "id": "homemade-balsamic-vinaigrette",
+      "admissionVersion": 1,
+      "name": "Everyday Balsamic Vinaigrette",
+      "category": "Dressings",
+      "description": "An olive oil and balsamic dressing with Dijon. Makes about ½ cup.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-balsamic-vinaigrette",
+        "slug": "condiment-balsamic-vinaigrette",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "oil-olive-extra-virgin",
+          "item": "extra-virgin olive oil",
+          "quantity": 6,
+          "unit": "tbsp"
+        },
+        {
+          "token": "condiment-balsamic-vinegar",
+          "item": "balsamic vinegar",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "token": "condiment-dijon-mustard",
+          "item": "Dijon mustard",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Whisk the vinegar and mustard in a bowl. Drizzle in the oil gradually while whisking.",
+        "Use immediately, or refrigerate and whisk again before dressing a salad."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "whisk"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Dressings",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 750,
+        "protein": 0,
+        "carbs": 6,
+        "fat": 81
+      },
+      "allergens": [],
+      "sourceUrl": "https://extension.usu.edu/fscreate/files/2023-26-staff/Farmers-Market-Recipes.pdf#page=151"
+    },
+    {
+      "id": "homemade-ranch-dressing",
+      "admissionVersion": 1,
+      "name": "Homemade Buttermilk Ranch Dressing",
+      "category": "Dressings",
+      "description": "A quick, creamy ranch made with buttermilk, mayonnaise, and dried seasonings. Makes about ¾ cup.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-ranch-dressing",
+        "slug": "condiment-ranch-dressing",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "condiment-mayonnaise",
+          "item": "mayonnaise",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "token": "dairy-buttermilk",
+          "item": "buttermilk",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "token": "spice-dried-parsley",
+          "item": "dried parsley",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-garlic-powder",
+          "item": "garlic powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-onion-powder",
+          "item": "onion powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-kosher-salt",
+          "item": "kosher salt",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-black-pepper",
+          "item": "ground black pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Whisk the mayonnaise and seasonings in a small bowl. Gradually whisk in the cold buttermilk until smooth.",
+        "Cover and chill until serving. Return leftovers to the refrigerator promptly."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "whisk"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Dressings",
+        "Vegetarian"
+      ],
+      "nutritionPerServing": {
+        "calories": 450,
+        "protein": 6,
+        "carbs": 12,
+        "fat": 42
+      },
+      "allergens": [
+        "dairy",
+        "eggs"
+      ],
+      "sourceUrl": "https://foodhero.org/recipes/ranch-dressing"
+    },
+    {
+      "id": "homemade-taco-seasoning",
+      "admissionVersion": 1,
+      "name": "Homemade Mild Taco Seasoning",
+      "category": "Seasoning Mixes",
+      "description": "A small batch of chili powder, cumin, and pantry spices for tacos, beans, or vegetables. Makes about 7¼ teaspoons.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-taco-seasoning",
+        "slug": "spice-taco-seasoning",
+        "quantity": 7.25,
+        "unit": "tsp"
+      },
+      "ingredients": [
+        {
+          "token": "spice-chili-powder",
+          "item": "mild chili powder",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "token": "spice-cumin",
+          "item": "ground cumin",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-paprika",
+          "item": "paprika",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-garlic-powder",
+          "item": "garlic powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-onion-powder",
+          "item": "onion powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-dried-oregano",
+          "item": "dried oregano",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-kosher-salt",
+          "item": "kosher salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-black-pepper",
+          "item": "ground black pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Measure the spices into a dry bowl and break up any lumps as you stir.",
+        "Season to taste rather than assuming a spoonful equals one commercial packet. Chili powders differ in heat and salt."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Seasoning Mixes",
+        "Gluten Free",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 51,
+        "protein": 2,
+        "carbs": 9,
+        "fat": 2
+      },
+      "allergens": [],
+      "sourceUrl": "https://extension.usu.edu/createbetterhealth/blog/tacoseasoning"
+    },
+    {
+      "id": "homemade-italian-seasoning",
+      "admissionVersion": 1,
+      "name": "Homemade Italian Seasoning",
+      "category": "Seasoning Mixes",
+      "description": "A flexible dried-herb blend for tomato sauce, pizza, roasted vegetables, and soups. Makes about ½ cup.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-italian-seasoning",
+        "slug": "spice-italian-seasoning",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "spice-dried-basil",
+          "item": "dried basil",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "token": "spice-dried-oregano",
+          "item": "dried oregano",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "token": "spice-dried-parsley",
+          "item": "dried parsley",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "token": "spice-dried-rosemary",
+          "item": "dried rosemary",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "token": "spice-dried-thyme",
+          "item": "dried thyme",
+          "quantity": 1,
+          "unit": "tbsp"
+        }
+      ],
+      "instructions": [
+        "Break up larger rosemary needles with your fingers. Combine the five dried herbs in a dry bowl.",
+        "Stir the blend again before measuring so the smaller flakes are evenly distributed."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Seasoning Mixes",
+        "Gluten Free",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 55,
+        "protein": 3,
+        "carbs": 11,
+        "fat": 1
+      },
+      "allergens": [],
+      "sourceUrl": "https://foodhero.org/recipes/italian-seasoning-mix"
+    },
+    {
+      "id": "homemade-pumpkin-pie-spice",
+      "admissionVersion": 1,
+      "name": "Homemade Pumpkin Pie Spice",
+      "category": "Seasoning Mixes",
+      "description": "Cinnamon, ginger, cloves, and nutmeg blended for pies, oats, and quick breads. Makes 2 teaspoons.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-pumpkin-pie-spice",
+        "slug": "spice-pumpkin-pie-spice",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      "ingredients": [
+        {
+          "token": "spice-cinnamon",
+          "item": "ground cinnamon",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-ginger-ground",
+          "item": "ground ginger",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-clove-ground",
+          "item": "ground cloves",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-nutmeg-ground",
+          "item": "ground nutmeg",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Stir the four ground spices in a dry bowl, smoothing out any small clumps.",
+        "Stir again before measuring; use only the amount your recipe calls for."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Seasoning Mixes",
+        "Gluten Free",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 14,
+        "protein": 0,
+        "carbs": 3,
+        "fat": 0
+      },
+      "allergens": [],
+      "sourceUrl": "https://www.mccormick.com/blogs/recipes/signature-pumpkin-pie-recipe"
+    },
+    {
+      "id": "homemade-dry-breadcrumbs",
+      "admissionVersion": 1,
+      "name": "Homemade Plain Dry Breadcrumbs",
+      "category": "Baking Basics",
+      "description": "Turn stale, non-moldy plain sandwich bread into fine crumbs for toppings or breading. Yield varies with the bread’s moisture.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-dry-breadcrumbs",
+        "slug": "baking-breadcrumbs-plain",
+        "quantity": 65,
+        "unit": "gram"
+      },
+      "ingredients": [
+        {
+          "token": "baked-sandwich-bread",
+          "item": "plain sandwich bread",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        "Heat the oven to 350°F (177°C). Tear stale, non-moldy bread into pieces and pulse it in a food processor to the crumb size you want.",
+        "Spread in a thin layer on a baking sheet. Toast until dry and lightly golden, stirring occasionally. Cool completely and freeze in a covered container if not using right away.",
+        "Weigh the cooled crumbs if the exact yield matters. These are plain crumbs, not coarse panko. Check your bread’s label for any additional allergens."
+      ],
+      "equipment": [
+        {
+          "token": "oven"
+        },
+        {
+          "token": "baking-sheet"
+        },
+        {
+          "token": "food-processor"
+        },
+        {
+          "token": "kitchen-scale"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Baking Basics"
+      ],
+      "nutritionPerServing": {
+        "calories": 260,
+        "protein": 9,
+        "carbs": 49,
+        "fat": 3
+      },
+      "allergens": [
+        "wheat",
+        "gluten"
+      ],
+      "sourceUrl": "https://extension.usu.edu/nutrition/recipes/homemade-breadcrumbs"
+    },
+    {
+      "id": "homemade-oat-flour",
+      "admissionVersion": 1,
+      "name": "Homemade Oat Flour from Rolled Oats",
+      "category": "Baking Basics",
+      "description": "Grind old-fashioned rolled oats into a flour for recipes that call for oat flour. Not an automatic one-for-one swap for wheat flour.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-oat-flour",
+        "slug": "grain-oat-flour",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      "ingredients": [
+        {
+          "token": "grain-oats",
+          "item": "plain old-fashioned rolled oats (not steel-cut or instant)",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        "Weigh plain rolled oats and put them in a clean, dry blender. Blend until powdery, stopping to shake or scrape the container as needed.",
+        "Let the dust settle before opening the lid. Use in a recipe designed for oat flour and cook or bake before eating.",
+        "This Pantry output represents standard oats. For a gluten-free need, verify the oats’ labeling and use clean equipment; this card does not certify the result."
+      ],
+      "equipment": [
+        {
+          "token": "blender"
+        },
+        {
+          "token": "kitchen-scale"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Baking Basics",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 380,
+        "protein": 13,
+        "carbs": 67,
+        "fat": 7
+      },
+      "allergens": [
+        "gluten"
+      ],
+      "sourceUrl": "https://www.quakeroats.com/cooking-and-recipes/how-to-prepare-oats"
+    },
+    {
+      "id": "homemade-self-rising-flour",
+      "admissionVersion": 1,
+      "name": "Homemade Self-Rising Flour",
+      "category": "Baking Basics",
+      "description": "A small batch of all-purpose flour with baking powder and fine salt, for recipes that already specify self-rising flour.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-self-rising-flour",
+        "slug": "baking-self-rising-flour",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "grain-wheat-flour-ap",
+          "item": "all-purpose wheat flour",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "token": "baking-baking-powder",
+          "item": "baking powder",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-table-salt",
+          "item": "fine table salt",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Measure the flour, baking powder, and fine table salt into a dry bowl. Whisk well so the leavener is evenly spread.",
+        "Use in a recipe that calls for self-rising flour; do not add a second portion of baking powder or salt for this blend. Do not taste raw flour."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        },
+        {
+          "token": "whisk"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Baking Basics",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 445,
+        "protein": 12,
+        "carbs": 95,
+        "fat": 1
+      },
+      "allergens": [
+        "wheat",
+        "gluten"
+      ],
+      "sourceUrl": "https://www.kingarthurbaking.com/recipes/homemade-self-rising-flour-recipe"
+    },
+    {
+      "id": "homemade-pizza-sauce",
+      "admissionVersion": 1,
+      "name": "Quick No-Cook Pizza Sauce",
+      "category": "Homemade Sauces",
+      "description": "A thick crushed-tomato sauce for spreading on pizza before baking.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-pizza-sauce",
+        "slug": "sauce-pizza",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "veg-tomato-crushed-canned",
+          "item": "canned crushed tomatoes",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "token": "spice-dried-oregano",
+          "item": "dried oregano",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-garlic-powder",
+          "item": "garlic powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-table-salt",
+          "item": "fine table salt",
+          "quantity": 0.125,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "If the crushed tomatoes are watery, strain off enough liquid to make them spreadable. Measure the thick tomatoes after draining.",
+        "Stir in the oregano, garlic powder and salt. Use a thin layer on pizza before baking. Refrigerate or freeze any unused sauce promptly; this is not a canning recipe."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        },
+        {
+          "token": "mixing-spoon"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Homemade Sauces",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 90,
+        "protein": 4,
+        "carbs": 19,
+        "fat": 1
+      },
+      "allergens": [],
+      "sourceUrl": "https://www.kingarthurbaking.com/blog/2023/05/22/how-to-make-south-shore-bar-pizza"
+    },
+    {
+      "id": "homemade-simple-syrup",
+      "admissionVersion": 1,
+      "name": "Simple Syrup (Equal Parts Sugar and Water)",
+      "category": "Drink Mixers",
+      "description": "A small batch of dissolved white sugar for iced coffee, lemonade, or brushing onto cakes.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-simple-syrup",
+        "slug": "sweetener-simple-syrup",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "sweetener-white-sugar",
+          "item": "white granulated sugar",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "tap water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Warm equal volumes of granulated sugar and water in a small saucepan while stirring, just until the sugar dissolves. Remove from the heat rather than boiling it down.",
+        "Let it cool briefly, then pour into a clean, covered container and refrigerate promptly. Use chilled for drinks or as a cake soak."
+      ],
+      "equipment": [
+        {
+          "token": "saucepan"
+        },
+        {
+          "token": "stovetop"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-spoon"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Drink Mixers",
+        "Vegetarian"
+      ],
+      "nutritionPerServing": {
+        "calories": 390,
+        "protein": 0,
+        "carbs": 100,
+        "fat": 0
+      },
+      "allergens": [],
+      "sourceUrl": "https://extension.umaine.edu/food-health/2025/05/15/drinks-from-the-garden-using-fresh-fruit-vegetables-and-herbs-in-drinks/"
+    },
+    {
+      "id": "homemade-tahini",
+      "admissionVersion": 1,
+      "name": "Homemade Tahini from Sesame Seeds",
+      "category": "Homemade Sauces",
+      "description": "Toasted sesame paste for hummus, dressings and sauces. Contains sesame.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-tahini",
+        "slug": "condiment-tahini",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "seed-sesame",
+          "item": "hulled sesame seeds",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "token": "oil-canola",
+          "item": "canola oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        }
+      ],
+      "instructions": [
+        "Stir the sesame seeds in a dry skillet over medium-low heat until lightly golden and fragrant. Transfer them to a plate to cool before grinding.",
+        "Process the cooled seeds to a paste. Add the oil and blend until smooth, scraping down the bowl as needed.",
+        "Transfer to a clean covered container and refrigerate promptly. Stir before use if the oil separates."
+      ],
+      "equipment": [
+        {
+          "token": "skillet"
+        },
+        {
+          "token": "stovetop"
+        },
+        {
+          "token": "food-processor"
+        },
+        {
+          "token": "measuring-cups"
+        },
+        {
+          "token": "measuring-spoons"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Homemade Sauces",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 1060,
+        "protein": 26,
+        "carbs": 33,
+        "fat": 96
+      },
+      "allergens": [
+        "sesame"
+      ],
+      "sourceUrl": "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2023-06-16-elevate-your-hummus-creamy-tahini"
+    },
+    {
+      "id": "homemade-lemon-vinaigrette",
+      "admissionVersion": 1,
+      "name": "Lemon Dijon Vinaigrette",
+      "category": "Dressings",
+      "description": "A bright salad dressing with fresh lemon juice, olive oil and Dijon mustard.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-lemon-vinaigrette",
+        "slug": "condiment-lemon-vinaigrette",
+        "quantity": 6,
+        "unit": "tbsp"
+      },
+      "ingredients": [
+        {
+          "token": "fruit-lemon",
+          "item": "large lemon, for 2 tablespoons juice",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "oil-olive-extra-virgin",
+          "item": "extra-virgin olive oil",
+          "quantity": 4,
+          "unit": "tbsp"
+        },
+        {
+          "token": "condiment-dijon-mustard",
+          "item": "Dijon mustard",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Squeeze the lemon and measure 2 tablespoons of its juice. Whisk the juice and mustard, then add the olive oil in a thin stream while whisking.",
+        "Use immediately or refrigerate promptly in a covered container. Whisk again before serving. Check the mustard’s label for any additional ingredients."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-spoons"
+        },
+        {
+          "token": "whisk"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Dressings",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 490,
+        "protein": 0,
+        "carbs": 3,
+        "fat": 54
+      },
+      "allergens": [
+        "mustard"
+      ],
+      "sourceUrl": "https://hr.umich.edu/benefits-wellness/health/mhealthy/physical-well-being/nutrition/mhealthy-recipes/herbalicious-mixed-green-salad"
+    },
+    {
+      "id": "homemade-poultry-seasoning",
+      "admissionVersion": 1,
+      "name": "Homemade Poultry Seasoning",
+      "category": "Seasoning Mixes",
+      "description": "A sage-forward dry herb mix for stuffing, roast vegetables or poultry.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-poultry-seasoning",
+        "slug": "spice-poultry-seasoning",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      "ingredients": [
+        {
+          "token": "spice-dried-sage",
+          "item": "dried rubbed sage",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-dried-thyme",
+          "item": "dried thyme",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-dried-marjoram",
+          "item": "dried marjoram",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-dried-rosemary",
+          "item": "dried rosemary",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-black-pepper",
+          "item": "ground black pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "token": "spice-nutmeg-ground",
+          "item": "ground nutmeg",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "instructions": [
+        "Rub the rosemary and any large herb flakes between your fingers before measuring. Mix the herbs and spices in a clean, dry bowl.",
+        "Stir again before measuring out the amount needed; this is an herb blend and does not replace a recipe’s salt."
+      ],
+      "equipment": [
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "measuring-spoons"
+        },
+        {
+          "token": "mixing-spoon"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Seasoning Mixes",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 17,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 0.5
+      },
+      "allergens": [],
+      "sourceUrl": "https://www.mccormick.com/products/mccormick-r-poultry-seasoning-0-65-oz"
+    },
+    {
+      "id": "homemade-chicken-stock",
+      "admissionVersion": 1,
+      "name": "Homemade Chicken Stock",
+      "category": "Stocks & Broths",
+      "description": "A light, unsalted chicken stock for soups, grains and pan sauces. Contains celery. Targets 6 cups. If a dish calls for seasoned broth, adjust seasoning in the finished dish; this is not a labeled low-sodium product.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-chicken-stock",
+        "slug": "bev-chicken-stock",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "meat-chicken-wing",
+          "item": "plain raw chicken wings",
+          "quantity": 2,
+          "unit": "lb"
+        },
+        {
+          "token": "veg-onion-yellow",
+          "item": "yellow onion, quartered",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "veg-carrot",
+          "item": "carrots, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "veg-celery",
+          "item": "celery stalks, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "spice-bay-leaf",
+          "item": "dried bay leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "cold tap water",
+          "quantity": 8,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Put the wings, onion, carrots, celery and bay leaf in a stockpot with the measured cold water. Bring just to a boil, then lower to a gentle simmer. Skim off foam.",
+        "Simmer gently with the lid ajar for about 2½ to 3 hours, adding a little hot water only if the solids are no longer mostly covered.",
+        "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+        "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+      ],
+      "equipment": [
+        {
+          "token": "stock-pot"
+        },
+        {
+          "token": "chef-knife"
+        },
+        {
+          "token": "cutting-board"
+        },
+        {
+          "token": "strainer"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-bowls"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Stocks & Broths",
+        "Gluten Free",
+        "Dairy Free"
+      ],
+      "nutritionPerServing": {
+        "calories": 230,
+        "protein": 27,
+        "carbs": 8,
+        "fat": 10
+      },
+      "allergens": ["celery"],
+      "sourceUrl": "https://www.ciafoodies.com/a-no-rules-guide-for-rich-chicken-stock/"
+    },
+    {
+      "id": "homemade-beef-stock",
+      "admissionVersion": 1,
+      "name": "Homemade Roasted Beef Stock",
+      "category": "Stocks & Broths",
+      "description": "An unsalted roasted bone stock for gravy, braises and soups. Contains celery. Targets 6 cups. Taste before using instead of seasoned broth; salt and richness vary.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-beef-stock",
+        "slug": "bev-beef-stock",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "meat-beef-soup-bones",
+          "item": "meaty beef soup bones",
+          "quantity": 3,
+          "unit": "lb"
+        },
+        {
+          "token": "veg-onion-yellow",
+          "item": "yellow onion, quartered",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "veg-carrot",
+          "item": "carrots, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "veg-celery",
+          "item": "celery stalks, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "spice-bay-leaf",
+          "item": "dried bay leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "cold tap water",
+          "quantity": 10,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Heat the oven to 425°F (220°C). Spread the beef bones in a roasting pan and roast for 30 to 40 minutes, turning once, until well browned.",
+        "Move the bones to a stockpot. Carefully use some of the measured water to loosen the browned bits from the pan; add them and the remaining measured water to the pot. Bring just to a boil, skim, then reduce to a gentle simmer.",
+        "Simmer with the lid ajar for 4 to 5 hours. Add the onion, carrot, celery and bay leaf for the final hour. Add a little hot water during cooking only if needed to keep the bones mostly covered.",
+        "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+        "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+      ],
+      "equipment": [
+        {
+          "token": "stock-pot"
+        },
+        {
+          "token": "chef-knife"
+        },
+        {
+          "token": "cutting-board"
+        },
+        {
+          "token": "strainer"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-bowls"
+        },
+        {
+          "token": "roasting-pan"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Stocks & Broths",
+        "Gluten Free",
+        "Dairy Free"
+      ],
+      "nutritionPerServing": {
+        "calories": 260,
+        "protein": 30,
+        "carbs": 8,
+        "fat": 12
+      },
+      "allergens": ["celery"],
+      "sourceUrl": "https://www.bonappetit.com/recipe/roast-beef-stock"
+    },
+    {
+      "id": "homemade-vegetable-stock",
+      "admissionVersion": 1,
+      "name": "Homemade Vegetable Stock",
+      "category": "Stocks & Broths",
+      "description": "An unsalted everyday vegetable stock for soups, risotto and beans. Contains celery. Targets 6 cups; season the finished dish to taste.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-vegetable-stock",
+        "slug": "bev-vegetable-stock",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "veg-onion-yellow",
+          "item": "yellow onion, quartered",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "veg-carrot",
+          "item": "carrots, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "veg-celery",
+          "item": "celery stalks, roughly chopped",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "token": "veg-garlic",
+          "item": "garlic cloves, lightly crushed",
+          "quantity": 2,
+          "unit": "clove"
+        },
+        {
+          "token": "spice-bay-leaf",
+          "item": "dried bay leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "cold tap water",
+          "quantity": 8,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Wash and chop the vegetables. Put them in a stockpot with the garlic, bay leaf and measured cold water.",
+        "Bring to a boil, then cover partially and simmer gently for 45 to 60 minutes, until the vegetables have given the stock their flavor.",
+        "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 6 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+        "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+      ],
+      "equipment": [
+        {
+          "token": "stock-pot"
+        },
+        {
+          "token": "chef-knife"
+        },
+        {
+          "token": "cutting-board"
+        },
+        {
+          "token": "strainer"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-bowls"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Stocks & Broths",
+        "Gluten Free",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 55,
+        "protein": 2,
+        "carbs": 11,
+        "fat": 0
+      },
+      "allergens": ["celery"],
+      "sourceUrl": "https://foodhero.org/recipes/kitchen-scraps-vegetable-broth"
+    },
+    {
+      "id": "homemade-mushroom-stock",
+      "admissionVersion": 1,
+      "name": "Homemade Mushroom Stock",
+      "category": "Stocks & Broths",
+      "description": "A savory, unsalted stock made with fresh mushrooms, useful for risotto, gravy and soup. Targets 4 cups.",
+      "baseServings": 1,
+      "makes": {
+        "processId": "homemade-mushroom-stock",
+        "slug": "bev-mushroom-stock",
+        "quantity": 4,
+        "unit": "cup"
+      },
+      "ingredients": [
+        {
+          "token": "veg-mushroom-button",
+          "item": "button mushrooms, sliced",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "token": "veg-onion-yellow",
+          "item": "yellow onion, roughly chopped",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "veg-garlic",
+          "item": "garlic cloves, lightly crushed",
+          "quantity": 2,
+          "unit": "clove"
+        },
+        {
+          "token": "spice-bay-leaf",
+          "item": "dried bay leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "token": "recipe-ingredient-water",
+          "item": "cold tap water",
+          "quantity": 6,
+          "unit": "cup",
+          "pantryExempt": true
+        }
+      ],
+      "instructions": [
+        "Wipe the mushrooms clean and slice them, including the stems. Put the mushrooms, onion, garlic and bay leaf in a stockpot with the measured water.",
+        "Bring to a boil, then simmer gently with the lid ajar for 50 to 60 minutes. Press the mushrooms down if they float above the liquid.",
+        "Strain into a heatproof bowl or pot, then measure. Simmer the strained stock down if you have more than 4 cups, or top up with a little boiling water if slightly short. If the volume is very low, log your actual yield manually in Pantry instead of using the fixed-yield action.",
+        "Use immediately or cool promptly in shallow containers; use an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C), and use refrigerated stock within 3 to 4 days or freeze it."
+      ],
+      "equipment": [
+        {
+          "token": "stock-pot"
+        },
+        {
+          "token": "chef-knife"
+        },
+        {
+          "token": "cutting-board"
+        },
+        {
+          "token": "strainer"
+        },
+        {
+          "token": "liquid-measuring-cups"
+        },
+        {
+          "token": "mixing-bowls"
+        }
+      ],
+      "tags": [
+        "Make It Yourself",
+        "Stocks & Broths",
+        "Gluten Free",
+        "Dairy Free",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "nutritionPerServing": {
+        "calories": 70,
+        "protein": 4,
+        "carbs": 12,
+        "fat": 1
+      },
+      "allergens": [],
+      "sourceUrl": "https://www.bonappetit.com/story/mushroom-stock"
+    },
+  {
+    "id": "vanilla-glazed-yeast-doughnuts",
+    "admissionVersion": 1,
+    "name": "Vanilla-Glazed Yeast Doughnuts",
+    "category": "Dessert",
+    "description": "Light, raised ring donuts with a thin vanilla glaze. Makes 12 rings, plus the cutout holes.",
+    "baseServings": 12,
+    "ingredients": [
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk, divided",
+        "quantity": 1.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-yeast-active-dry",
+        "item": "active dry yeast",
+        "quantity": 2.25,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 3.5,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.75,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "oil-canola",
+        "item": "canola oil, for frying (not all absorbed)",
+        "quantity": 4,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 1.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Warm 1 cup milk to about 105°F (41°C). Stir in yeast and a pinch of the measured sugar; wait 5–10 minutes until foamy.",
+      "Mix in the remaining sugar, egg, butter, flour, and salt. Knead until smooth and slightly tacky, 6–8 minutes. Cover and let rise until doubled, 60–90 minutes.",
+      "Roll to 1/2 inch thick; cut 3-inch rings with a smaller cutter or glass for the centers. Cover and proof on parchment until puffy, 25–40 minutes.",
+      "In a deep, heavy pot, heat the oil to 350°F (177°C); the pot should be no more than one-third full. Fry 2 or 3 at a time for about 1 minute per side until golden and cooked through. Let the oil return to temperature between batches. Lift onto a rack with a slotted spoon.",
+      "Whisk powdered sugar and vanilla with 3 tablespoons of the remaining milk, adding the last tablespoon only if needed. Dip the warm rings and let the glaze set on the rack."
+    ],
+    "equipment": [
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "dutch-oven"
+      },
+      {
+        "token": "fryer-thermometer"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "rolling-pin"
+      },
+      {
+        "token": "slotted-spoon"
+      },
+      {
+        "token": "wire-rack"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Doughnuts",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 305,
+      "protein": 5,
+      "carbs": 48,
+      "fat": 10
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/yeast-raised-doughnuts-recipe"
+  },
+  {
+    "id": "cinnamon-sugar-doughnut-muffins",
+    "admissionVersion": 1,
+    "name": "Baked Cinnamon-Sugar Doughnut Muffins",
+    "category": "Dessert",
+    "description": "Tender cake donut-style muffins rolled in cinnamon sugar. No fryer or doughnut pan needed.",
+    "baseServings": 12,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1.75,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar, divided",
+        "quantity": 0.875,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "baking powder",
+        "quantity": 2,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon, divided",
+        "quantity": 2,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, melted and divided",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 375°F (190°C). Grease a 12-cup muffin tin with a little of the measured butter.",
+      "Whisk flour, 1/2 cup sugar, baking powder, salt, and 1/2 teaspoon cinnamon. Separately whisk milk, egg, 1/4 cup butter, and vanilla. Fold wet into dry just until combined.",
+      "Divide among the 12 cups. Bake 14–18 minutes, until the tops spring back and a toothpick comes out clean.",
+      "Mix the remaining 3/8 cup sugar and 1 1/2 teaspoons cinnamon. Once cool enough to handle, brush the muffins with remaining melted butter and roll the tops in cinnamon sugar."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "muffin-tin"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "pastry-brush"
+      },
+      {
+        "token": "toothpicks"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Doughnuts",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 208,
+      "protein": 3,
+      "carbs": 30,
+      "fat": 9
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "classic-vanilla-layer-cake",
+    "admissionVersion": 1,
+    "name": "Classic Vanilla Layer Cake",
+    "category": "Dessert",
+    "description": "Two buttery vanilla layers with fluffy vanilla buttercream.",
+    "baseServings": 12,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 2.5,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 1.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "baking powder",
+        "quantity": 2.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened and divided",
+        "quantity": 1.75,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 3,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract, divided",
+        "quantity": 4,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 3.5,
+        "unit": "cup"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 0.125,
+        "unit": "cup"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 350°F (177°C). Grease and line two 8-inch round pans. Whisk flour, baking powder, and salt.",
+      "Cream 3/4 cup butter with granulated sugar until fluffy. Beat in eggs individually and add 2 teaspoons vanilla. On low speed, alternate adding the flour mixture and milk, beginning and ending with flour.",
+      "Divide the batter between the pans. Bake 28–35 minutes, until a toothpick comes out clean. Cool 10 minutes in the pans, then turn onto a rack to cool completely.",
+      "Beat the remaining 1 cup butter with powdered sugar, remaining 2 teaspoons vanilla, and heavy cream until fluffy. Spread between and over the cooled layers."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "cake-pans"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "wire-rack"
+      },
+      {
+        "token": "toothpicks"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cakes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 608,
+      "protein": 5,
+      "carbs": 81,
+      "fat": 30
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "one-bowl-chocolate-snack-cake",
+    "admissionVersion": 1,
+    "name": "One-Bowl Chocolate Snack Cake",
+    "category": "Dessert",
+    "description": "An everyday 8-inch cocoa cake with a crackly top and no frosting needed.",
+    "baseServings": 9,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "unsweetened natural cocoa powder",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "baking powder",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "baking soda",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 2,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-buttermilk",
+        "item": "buttermilk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "oil-canola",
+        "item": "canola oil",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 350°F (177°C) and line an 8-inch square baking dish with parchment.",
+      "Whisk flour, cocoa, sugar, baking powder, baking soda, and salt in a bowl. Whisk in eggs, buttermilk, oil, and vanilla just until smooth.",
+      "Pour into the dish and bake 32–40 minutes, until the center springs back and a toothpick has only a few moist crumbs. Cool before slicing."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-dish"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "toothpicks"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cakes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 297,
+      "protein": 5,
+      "carbs": 40,
+      "fat": 14
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "lemon-glazed-pound-cake",
+    "admissionVersion": 1,
+    "name": "Lemon-Glazed Pound Cake",
+    "category": "Dessert",
+    "description": "A buttery lemon loaf finished with a tart powdered-sugar glaze.",
+    "baseServings": 10,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1.5,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "baking powder",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 3,
+        "unit": "each"
+      },
+      {
+        "token": "fruit-lemon",
+        "item": "lemons, for zest and juice",
+        "quantity": 2,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-cream-cheese",
+        "item": "cream cheese, softened",
+        "quantity": 4,
+        "unit": "ounce"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 1,
+        "unit": "cup"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 325°F (163°C). Line a 9-by-5-inch loaf pan. Whisk flour, baking powder, and salt.",
+      "Rub zest from both lemons into the granulated sugar. Beat with butter and cream cheese until fluffy. Add eggs one at a time, then beat in 2 tablespoons lemon juice. Fold in the flour mixture.",
+      "Bake 55–70 minutes, until a skewer comes out clean. Cool 15 minutes in the pan, then cool fully on a rack.",
+      "Whisk powdered sugar with 1 1/2–2 tablespoons lemon juice and drizzle over the cooled loaf."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "loaf-pan"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "citrus-zester"
+      },
+      {
+        "token": "wire-rack"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cakes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 381,
+      "protein": 5,
+      "carbs": 48,
+      "fat": 19
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "chewy-chocolate-chip-cookies",
+    "admissionVersion": 1,
+    "name": "Chewy Chocolate Chip Cookies",
+    "category": "Dessert",
+    "description": "Classic cookies with crisp edges, chewy centers, and semisweet chips.",
+    "baseServings": 24,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 2.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "baking soda",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.75,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 2,
+        "unit": "each"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "baking-chocolate-chips",
+        "item": "semisweet chocolate chips",
+        "quantity": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "instructions": [
+      "Whisk flour, baking soda, and salt. Cream butter and both sugars, then beat in eggs one at a time and add vanilla.",
+      "Mix in the dry ingredients just until combined. Fold in chocolate chips and refrigerate the dough 30 minutes.",
+      "Heat oven to 350°F (177°C). Scoop 24 portions onto parchment-lined sheets, spaced about 2 inches apart. Bake one sheet at a time, 10–13 minutes, until the edges are lightly browned. Cool 5 minutes on the sheet."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cookies",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 210,
+      "protein": 2,
+      "carbs": 26,
+      "fat": 11
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "oatmeal-raisin-cookies",
+    "admissionVersion": 1,
+    "name": "Soft Oatmeal Raisin Cookies",
+    "category": "Dessert",
+    "description": "Cinnamon-spiced oatmeal cookies that stay soft in the middle.",
+    "baseServings": 24,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "baking soda",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 1.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "grain-oats",
+        "item": "old-fashioned rolled oats",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      {
+        "token": "fruit-raisins",
+        "item": "raisins",
+        "quantity": 0.75,
+        "unit": "cup"
+      }
+    ],
+    "instructions": [
+      "Whisk flour, soda, salt, and cinnamon. Cream butter and sugars, then beat in egg and vanilla.",
+      "Mix in flour mixture and fold in oats and raisins. Chill 30 minutes. Heat oven to 350°F (177°C).",
+      "Scoop 24 portions on parchment-lined sheets. Bake one sheet at a time for 11–14 minutes, until edges set and middles still look slightly soft. Cool on the sheet 5 minutes."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cookies",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 152,
+      "protein": 2,
+      "carbs": 22,
+      "fat": 6
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "vanilla-shortbread-cookies",
+    "admissionVersion": 1,
+    "name": "Vanilla Shortbread Cookies",
+    "category": "Dessert",
+    "description": "Slice-and-bake butter cookies with a crisp, sandy crumb.",
+    "baseServings": 24,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 0.625,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.25,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Beat butter, powdered sugar, salt, and vanilla until smooth. Mix in flour just until the dough holds together.",
+      "Divide into two logs about 1 1/2 inches wide and chill, wrapped, until firm, about an hour.",
+      "Heat oven to 325°F (163°C). Slice each log into 12 even rounds and bake on lined sheets 16–22 minutes, until the edges turn pale gold. Cool before moving."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "sharp-knife"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Cookies",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 118,
+      "protein": 1,
+      "carbs": 11,
+      "fat": 8
+    },
+    "allergens": [
+      "gluten",
+      "dairy"
+    ]
+  },
+  {
+    "id": "flaky-apple-turnovers",
+    "admissionVersion": 1,
+    "name": "Flaky Apple Turnovers",
+    "category": "Dessert",
+    "description": "Puff pastry triangles filled with cinnamon apples.",
+    "baseServings": 8,
+    "ingredients": [
+      {
+        "token": "baked-puff-pastry",
+        "item": "puff pastry (two sheets), thawed but still cold",
+        "quantity": 17.3,
+        "unit": "ounce"
+      },
+      {
+        "token": "fruit-apple",
+        "item": "medium baking apple",
+        "quantity": 3,
+        "unit": "each"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "packed brown sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 0.125,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 1,
+        "unit": "tablespoon"
+      },
+      {
+        "token": "fruit-lemon",
+        "item": "lemon, for 1 tablespoon juice",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg, for brushing",
+        "quantity": 1,
+        "unit": "each"
+      }
+    ],
+    "instructions": [
+      "Peel, core, and dice apples. Cook with butter, brown sugar, and cinnamon over medium heat for 5–7 minutes. Toss the apples with cornstarch and lemon juice and cook, stirring, 1 minute more. Cool completely.",
+      "Heat oven to 400°F (204°C). Cut each pastry sheet into four squares. Spoon filling onto one half of each square, leaving a border. Brush borders with beaten egg, fold into triangles, and crimp.",
+      "Brush the tops with egg and cut a small vent in each. Bake 18–23 minutes on a lined baking sheet, until puffed and deeply golden."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "chef-knife"
+      },
+      {
+        "token": "pastry-brush"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Pastries",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 445,
+      "protein": 5,
+      "carbs": 46,
+      "fat": 27
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "blueberry-cream-cheese-danish",
+    "admissionVersion": 1,
+    "name": "Blueberry Cream Cheese Danish",
+    "category": "Dessert",
+    "description": "Individual puff-pastry Danishes with lemon cream cheese and blueberries.",
+    "baseServings": 8,
+    "ingredients": [
+      {
+        "token": "baked-puff-pastry",
+        "item": "puff pastry (two sheets), thawed but still cold",
+        "quantity": 17.3,
+        "unit": "ounce"
+      },
+      {
+        "token": "dairy-cream-cheese",
+        "item": "cream cheese, softened",
+        "quantity": 8,
+        "unit": "ounce"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "fruit-lemon",
+        "item": "lemon, for zest",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "fruit-blueberry",
+        "item": "blueberries",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg, for brushing",
+        "quantity": 1,
+        "unit": "each"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 400°F (204°C) and line two baking sheets. Mix cream cheese, sugar, vanilla, and lemon zest.",
+      "Cut each pastry sheet into four squares. Score a border 1/2 inch from the edges without cutting through; prick the center with a fork.",
+      "Spread cream cheese in the centers and top with blueberries. Brush the exposed borders with beaten egg. Bake 17–22 minutes until golden and puffed. Cool on a rack."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "sharp-knife"
+      },
+      {
+        "token": "pastry-brush"
+      },
+      {
+        "token": "citrus-zester"
+      },
+      {
+        "token": "wire-rack"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Pastries",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 489,
+      "protein": 7,
+      "carbs": 39,
+      "fat": 34
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "vanilla-cream-puffs",
+    "admissionVersion": 1,
+    "name": "Vanilla Cream Puffs",
+    "category": "Dessert",
+    "description": "Crisp choux shells filled with softly sweetened vanilla whipped cream. Makes 12.",
+    "baseServings": 12,
+    "ingredients": [
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 0.25,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large eggs",
+        "quantity": 4,
+        "unit": "each"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy cream",
+        "quantity": 1.5,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 400°F (204°C). Bring milk, butter, and salt to a boil. Add flour all at once and stir vigorously over medium heat until a dough ball forms and leaves a film on the pan, 1–2 minutes.",
+      "Transfer to a bowl and stir for 3 minutes to release steam. Beat in eggs one at a time. Add the last egg gradually, stopping when the dough is glossy and drops from the spoon in a thick V.",
+      "Scoop or pipe 12 mounds onto a lined baking sheet. Bake 20 minutes without opening the oven; reduce to 350°F (177°C) and bake 12–18 minutes more, until deep golden and firm. Prick each shell to vent and cool fully.",
+      "Whip cold cream, powdered sugar, and vanilla to firm peaks. Split and fill the shells shortly before serving; refrigerate filled puffs if not serving right away."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Pastries",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 254,
+      "protein": 4,
+      "carbs": 12,
+      "fat": 21
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "double-crust-apple-pie",
+    "admissionVersion": 1,
+    "name": "Double-Crust Apple Pie",
+    "category": "Dessert",
+    "description": "Classic cinnamon apple pie with a homemade butter-and-cream-cheese crust.",
+    "baseServings": 8,
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 2.5,
+        "unit": "cup"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "very cold unsalted butter, cubed",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "dairy-cream-cheese",
+        "item": "cold cream cheese, cubed",
+        "quantity": 6,
+        "unit": "ounce"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy cream, as needed",
+        "quantity": 0.125,
+        "unit": "cup"
+      },
+      {
+        "token": "fruit-apple",
+        "item": "medium firm baking apples",
+        "quantity": 7,
+        "unit": "each"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 0.625,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 1.5,
+        "unit": "teaspoon"
+      },
+      {
+        "token": "fruit-lemon",
+        "item": "lemon, for 1 tablespoon juice",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 3,
+        "unit": "tablespoon"
+      },
+      {
+        "token": "baking-egg",
+        "item": "large egg, for brushing",
+        "quantity": 1,
+        "unit": "each"
+      }
+    ],
+    "instructions": [
+      "Mix flour and salt. Rub the cold cream cheese into the flour until coarse crumbs form. Cut in the butter until mostly pea-sized. Sprinkle in 1 tablespoon cold cream, then add the remaining tablespoon only as needed until the dough holds when squeezed. Divide into two disks, wrap, and chill at least 1 hour.",
+      "Peel and thinly slice apples. Toss with sugar, cinnamon, lemon juice, and cornstarch. Roll one disk and line a 9-inch pie plate; add filling. Roll the second disk, lay it over the filling, then trim, crimp, and vent. Brush with beaten egg.",
+      "Set pie on a baking sheet and bake at 425°F (218°C) for 20 minutes. Reduce to 375°F (190°C) and bake 40–50 minutes more, until the crust is deep golden and filling bubbles through the vents. Cool at least 3 hours so the filling sets."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "pie-plate"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "rolling-pin"
+      },
+      {
+        "token": "chef-knife"
+      },
+      {
+        "token": "pastry-brush"
+      }
+    ],
+    "tags": [
+      "Dessert",
+      "Pies & Tarts",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 601,
+      "protein": 7,
+      "carbs": 72,
+      "fat": 33
+    },
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.realbakingwithrose.com/month/2017/11/22/this-months-recipe-my-favorite-pie-crust-js52s"
+  },
+  {
+    "id": "homemade-cajun-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Cajun Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Paprika-forward Louisiana-style blend with moderate heat and a little added salt. Approximate yield: 8.5 teaspoons.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cajun-seasoning",
+      "slug": "spice-cajun-seasoning",
+      "quantity": 8.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+      "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+      "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 48,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 1.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.budgetbytes.com/homemade-cajun-seasoning/"
+  },
+  {
+    "id": "homemade-fajita-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Fajita Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Cumin-forward blend for skillet fajitas with a smoky paprika note. Approximate yield: 9 teaspoons.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-fajita-seasoning",
+      "slug": "spice-fajita-seasoning",
+      "quantity": 9,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-chili-powder",
+        "item": "chili powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+      "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+      "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 58,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.budgetbytes.com/homemade-fajita-seasoning/"
+  },
+  {
+    "id": "homemade-vanilla-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Vanilla Buttercream Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Classic American-style buttercream for spreading and piping. Estimated batch yield: 358 g. Nutrition is estimated per batch.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vanilla-buttercream",
+      "slug": "baking-vanilla-buttercream",
+      "quantity": 358,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the softened butter until smooth and light. Add the powdered sugar gradually on low speed.",
+      "Beat in the measured milk and vanilla, then whip on medium speed until fluffy.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1710,
+      "protein": 2,
+      "carbs": 227,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/easy-vanilla-buttercream-frosting-recipe"
+  },
+  {
+    "id": "homemade-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Cream Cheese Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Tangy, smooth frosting for carrot cake, spice cake and cupcakes. Estimated batch yield: 399 g. Nutrition is estimated per batch.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cream-cheese-frosting",
+      "slug": "baking-cream-cheese-frosting",
+      "quantity": 399,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-cheese",
+        "item": "full-fat block cream cheese, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 56,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the butter and cream cheese together until smooth. Mix in the vanilla.",
+      "Add powdered sugar a little at a time on low speed, then beat just until evenly combined. Avoid prolonged beating if the frosting starts to soften.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1660,
+      "protein": 8,
+      "carbs": 232,
+      "fat": 84
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/cream-cheese-frosting-recipe-1957924"
+  },
+  {
+    "id": "homemade-vanilla-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Vanilla Sugar Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Thin confectioners’ sugar icing for doughnuts, loaf cakes and pastries. Estimated batch yield: 142 g. Nutrition is estimated per batch.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vanilla-glaze",
+      "slug": "baking-vanilla-glaze",
+      "quantity": 142,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Sift or break up any lumps in the powdered sugar. Whisk in the measured milk and vanilla until smooth.",
+      "Drizzle over cooled baked goods or dip doughnuts. Let the surface set before serving.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 486,
+      "protein": 1,
+      "carbs": 120,
+      "fat": 1
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/three-easy-doughnut-glazes-recipe"
   }
 ];

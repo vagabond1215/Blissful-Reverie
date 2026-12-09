@@ -41,7 +41,32 @@
     return Array.from(slugs).sort();
   };
 
-  const helperApi = { collectPastMealPlanRecipeIds, filterDiscoveryEntries, collectPlannedIngredientSlugs };
+  const getRecipeBadgeState = (fit, equipmentFit) => {
+    if (!fit || fit.total === 0) return { pantryText: 'Pantry unknown' };
+    if (fit.status === 'ready' || fit.status === 'ready-with-substitutions') {
+      const withSwaps = fit.status === 'ready-with-substitutions';
+      if (equipmentFit?.status === 'ready') {
+        return { pantryText: withSwaps ? 'Ready with swaps' : 'Ready to cook' };
+      }
+      const missing = equipmentFit?.status === 'missing';
+      const labels = Array.isArray(equipmentFit?.missingLabels) ? equipmentFit.missingLabels.filter(Boolean) : [];
+      const details = labels.length ? `Required equipment not marked owned: ${labels.join('; ')}.`
+        : 'Review the required equipment before cooking.';
+      return {
+        pantryText: withSwaps ? 'Ingredients ready with swaps' : 'Ingredients ready',
+        equipmentText: missing ? 'Equipment not marked owned' : 'Check equipment',
+        equipmentDetails: details,
+      };
+    }
+    const count = Array.isArray(fit.missing) ? fit.missing.length : 0;
+    if (count === 1) return { pantryText: 'Missing 1 item' };
+    if (count > 1) return { pantryText: `Missing ${count} items` };
+    if (fit.status === 'nearly-ready') return { pantryText: 'Almost ready' };
+    if (fit.status === 'needs-shopping') return { pantryText: 'Needs shopping' };
+    return { pantryText: 'Pantry unknown' };
+  };
+
+  const helperApi = { collectPastMealPlanRecipeIds, filterDiscoveryEntries, collectPlannedIngredientSlugs, getRecipeBadgeState };
   if (typeof module !== 'undefined' && module.exports) module.exports = helperApi;
   global.BlissfulProductivityUIHelpers = Object.assign({}, global.BlissfulProductivityUIHelpers || {}, helperApi);
 
@@ -84,30 +109,12 @@
 
   const getMadeRecipeIds = () => new Set(collectPastMealPlanRecipeIds(readMealPlanHistory(), getLocalTodayKey()));
 
-  const statusLabels = new Map([
-    ['ready', 'Ready to cook'],
-    ['ready-with-substitutions', 'Ready with swaps'],
-    ['nearly-ready', 'Almost ready'],
-    ['needs-shopping', 'Needs shopping'],
-    ['unknown', 'Pantry unknown'],
-  ]);
-
   const createBadge = (text, variant, title) => {
     const badge = document.createElement('span');
     badge.className = `productivity-badge productivity-badge--${variant}`;
     badge.textContent = text;
     if (title) badge.title = title;
     return badge;
-  };
-
-  const getPantryBadgeText = (fit) => {
-    if (!fit || fit.total === 0) return 'Pantry unknown';
-    if (fit.status === 'ready') return 'Ready to cook';
-    if (fit.status === 'ready-with-substitutions') return 'Ready with swaps';
-    const count = Array.isArray(fit.missing) ? fit.missing.length : 0;
-    if (count === 1) return 'Missing 1 item';
-    if (count > 1) return `Missing ${count} items`;
-    return statusLabels.get(fit.status) || 'Pantry unknown';
   };
 
   const getPantryBadgeTitle = (fit) => {
@@ -143,7 +150,15 @@
       'source',
       'Recipe source label',
     ));
-    badgeRow.appendChild(createBadge(getPantryBadgeText(fit), fit.status || 'unknown', getPantryBadgeTitle(fit)));
+    const badges = getRecipeBadgeState(fit, currentContext?.getEquipmentFit?.(recipe));
+    badgeRow.appendChild(createBadge(badges.pantryText, fit.status || 'unknown', getPantryBadgeTitle(fit)));
+    if (badges.equipmentText) {
+      badgeRow.appendChild(createBadge(badges.equipmentText, 'nearly-ready', badges.equipmentDetails));
+      const details = document.createElement('span');
+      details.className = 'sr-only';
+      details.textContent = badges.equipmentDetails;
+      badgeRow.appendChild(details);
+    }
     const tagList = headerInfo.querySelector('.tag-list');
     if (tagList) headerInfo.insertBefore(badgeRow, tagList);
     else headerInfo.appendChild(badgeRow);
@@ -213,12 +228,12 @@
     section.className = 'productivity-dashboard__group productivity-dashboard__group--discover';
     const heading = document.createElement('h3');
     heading.className = 'productivity-dashboard__group-title';
-    heading.textContent = 'Discover new meals:';
+    heading.textContent = 'Discover new meals with ingredients on hand:';
     section.appendChild(heading);
     if (!entries.length) {
       const empty = document.createElement('p');
       empty.className = 'productivity-dashboard__empty';
-      empty.textContent = 'No new fully stocked recipes right now.';
+      empty.textContent = 'No new recipes with all ingredients on hand right now.';
       section.appendChild(empty);
       return section;
     }
@@ -229,8 +244,8 @@
       chip.type = 'button';
       chip.className = 'productivity-dashboard__recipe-chip';
       chip.textContent = recipe.name;
-      chip.title = `${recipe.name} · all ingredients on hand · not previously made`;
-      chip.setAttribute('aria-label', `Preview ${recipe.name}; all ingredients on hand and not previously made`);
+      chip.title = `${recipe.name} · ingredients on hand (including allowed swaps) · not previously made · review equipment in recipe`;
+      chip.setAttribute('aria-label', `Preview ${recipe.name}; ingredients on hand, including allowed swaps; review required equipment`);
       chip.addEventListener('click', () => openRecipePreview(recipe, chip));
       list.appendChild(chip);
     });
