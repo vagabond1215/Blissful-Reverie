@@ -48325,5 +48325,104 @@ window.BLISSFUL_RECIPES = [
       "celery"
     ],
     "sourceUrl": "https://godairyfree.org/recipes/homemade-dairy-free-gravy-mix"
+  },
+  {
+    "id": "homemade-turkey-stock",
+    "admissionVersion": 1,
+    "name": "Homemade Turkey Stock",
+    "category": "Stocks & Broths",
+    "description": "A light, no-added-salt turkey stock for gravy, soups and stuffing. Contains celery. Estimated 6-cup batch and whole-batch nutrition; not a verified low-sodium product. Use plain bone-in turkey, not pre-seasoned meat.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-turkey-stock",
+      "slug": "bev-turkey-stock",
+      "quantity": 6,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "meat-turkey-drumstick",
+        "item": "plain raw bone-in turkey drumsticks (not brined or injected)",
+        "quantity": 2,
+        "unit": "lb"
+      },
+      {
+        "token": "veg-onion-yellow",
+        "item": "yellow onion, quartered",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "veg-carrot",
+        "item": "carrots, roughly chopped",
+        "quantity": 2,
+        "unit": "each"
+      },
+      {
+        "token": "veg-celery",
+        "item": "celery stalks, roughly chopped",
+        "quantity": 2,
+        "unit": "each"
+      },
+      {
+        "token": "spice-bay-leaf",
+        "item": "dried bay leaf",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 8,
+        "unit": "cup",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Place the raw turkey drumsticks, onion, carrot, celery and bay leaf in a stockpot. Pour in the measured cold water. Bring to a boil, skim any foam, then reduce to a gentle simmer.",
+      "Simmer with the lid slightly open for about 2½ to 3 hours. Confirm the thickest part of the meat reaches at least 165°F (74°C), away from the bone. If water drops below the solids, add enough hot water to keep them mostly covered.",
+      "Lift out the turkey and vegetables. Strain the liquid into a clean heatproof vessel, skim surface fat, and measure the stock. Reduce gently if above 6 cups; if slightly short, top up with a little boiling water. If the yield differs materially or requires significant dilution, enter the actual amount manually rather than using the fixed-yield Pantry action. The cooked meat is not automatically credited by this process.",
+      "Use immediately or cool promptly in shallow containers; an ice-water bath helps speed cooling. Refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below, and use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a boil before serving. This stock is not shelf-stable. If saving the cooked turkey meat, refrigerate it promptly under the same time limits."
+    ],
+    "equipment": [
+      {
+        "token": "stock-pot"
+      },
+      {
+        "token": "chef-knife"
+      },
+      {
+        "token": "cutting-board"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Stocks & Broths",
+      "Stock",
+      "Gluten Free",
+      "Dairy Free"
+    ],
+    "nutritionPerServing": {
+      "calories": 240,
+      "protein": 28,
+      "carbs": 8,
+      "fat": 11
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://www.eatturkey.org/recipe/rich-turkey-stock/"
   }
 ];

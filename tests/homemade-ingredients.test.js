@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 154);
+assert.equal(recipes.length, 155);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -1284,4 +1284,4 @@ for (const [id, slug, bouillon] of [
   assert.deepEqual(third.inventory,second.inventory);
 }
 
-console.log('Verified all 154 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+console.log('Verified all 155 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

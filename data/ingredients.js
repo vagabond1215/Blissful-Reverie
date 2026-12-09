@@ -425,7 +425,7 @@ window.BLISSFUL_INGREDIENTS = [
   { slug: 'bev-beer', name: 'Beer (Standard)', category: 'Beverage', tags: ['Contains Gluten', 'Vegetarian', 'Vegan'] },
   { slug: 'bev-beef-stock', name: 'Beef Stock', category: 'Beverage', tags: ['May Contain Celery', 'Gluten-Free*', 'Stock'] },
   { slug: 'bev-seafood-stock', name: 'Seafood Stock', category: 'Beverage', tags: ['Gluten-Free*', 'Pescatarian', 'Stock'] },
-  { slug: 'bev-turkey-stock', name: 'Turkey Stock', category: 'Beverage', tags: ['Gluten-Free*', 'Stock'] },
+  { slug: 'bev-turkey-stock', name: 'Turkey Stock', category: 'Beverage', tags: ['May Contain Celery', 'Gluten-Free*', 'Stock'] },
   { slug: 'bev-bone-broth', name: 'Bone Broth', category: 'Beverage', tags: ['Gluten-Free*', 'Stock', 'Paleo'] },
   { slug: 'bev-mushroom-stock', name: 'Mushroom Stock', category: 'Beverage', tags: ['Gluten-Free*', 'Vegetarian', 'Vegan', 'Stock'] },
   { slug: 'bev-chicken-bouillon', name: 'Chicken Bouillon', category: 'Beverage', tags: ['Gluten-Free*', 'Stock', 'Bouillon'] },
@@ -930,4 +930,8 @@ window.BLISSFUL_INGREDIENTS = [
       "Dry Chicken Gravy Mix"
     ]
   },
+  {"slug":"bev-chicken-broth","admissionVersion":1,"name":"Chicken Broth","category":"Beverage","tags":["Broth","May Contain Celery"]},
+  {"slug":"bev-beef-broth","admissionVersion":1,"name":"Beef Broth","category":"Beverage","tags":["Broth","May Contain Celery"]},
+  {"slug":"bev-vegetable-broth","admissionVersion":1,"name":"Vegetable Broth","category":"Beverage","tags":["Broth","May Contain Celery","Vegetarian","Vegan"]},
+  {"slug":"bev-chicken-broth-low-sodium","admissionVersion":1,"name":"Low-Sodium Chicken Broth","category":"Beverage","tags":["Broth","May Contain Celery"]},
 ];

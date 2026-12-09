@@ -10,12 +10,13 @@ const processes = require('../data/ingredient-processes.js');
 const ingredients = new Map(global.BLISSFUL_INGREDIENTS.map((item) => [item.slug, item]));
 const recipes = global.BLISSFUL_RECIPES;
 const stockCards = recipes.filter((recipe) => recipe.category === 'Stocks & Broths');
-assert.equal(stockCards.length, 4);
+assert.equal(stockCards.length, 5);
 for (const [kind, cups, waterCups, plantBased, celery] of [
   ['chicken', 6, 8, false, true],
   ['beef', 6, 10, false, true],
   ['vegetable', 6, 8, true, true],
   ['mushroom', 4, 6, true, false],
+  ['turkey', 6, 8, false, true],
 ]) {
   const id = `homemade-${kind}-stock`;
   const recipe = stockCards.find((item) => item.id === id);
@@ -58,4 +59,33 @@ for (const [kind, cups, waterCups, plantBased, celery] of [
 assert.equal(ingredients.get('meat-beef-soup-bones').admissionVersion, 1);
 assert(recipes.some((recipe) => !recipe.makes && recipe.ingredients.some(({ token }) => token === 'bev-chicken-stock')));
 assert(recipes.some((recipe) => !recipe.makes && recipe.ingredients.some(({ token }) => token === 'recipe-ingredient-low-sodium-chicken-broth')));
-console.log('Verified four stock recipes with measured tap water, canonical outputs, safety notes and atomic Pantry processes.');
+const turkeyStock = stockCards.find(({id}) => id === 'homemade-turkey-stock');
+assert(turkeyStock.ingredients.some(({token,quantity,unit}) => token === 'meat-turkey-drumstick' && quantity === 2 && unit === 'lb'));
+assert.deepEqual(turkeyStock.allergens,['celery']);
+assert(turkeyStock.instructions.some(step => step.includes('165°F')));
+assert(ingredients.get('bev-turkey-stock').tags.includes('May Contain Celery'));
+for (const [slug,name] of [
+  ['bev-chicken-broth','Chicken Broth'],
+  ['bev-beef-broth','Beef Broth'],
+  ['bev-vegetable-broth','Vegetable Broth'],
+  ['bev-chicken-broth-low-sodium','Low-Sodium Chicken Broth'],
+]) {
+  const entry = ingredients.get(slug);
+  assert(entry, slug);
+  assert.equal(entry.name,name);
+  assert.equal(entry.admissionVersion,1);
+  assert.equal(entry.category,'Beverage');
+  assert(entry.tags.includes('Broth'));
+  assert(!entry.tags.includes('Stock'));
+  assert(!processes.some(p => p.output.slug === slug), 'Broth production will be admitted separately');
+}
+assert.notEqual(ingredients.get('bev-chicken-broth-low-sodium').slug,ingredients.get('bev-chicken-broth').slug);
+for (const [token,count] of [
+  ['recipe-ingredient-chicken-broth',34],
+  ['recipe-ingredient-vegetable-broth',7],
+  ['recipe-ingredient-beef-broth',5],
+  ['recipe-ingredient-low-sodium-chicken-broth',2],
+]) {
+  assert.equal(recipes.flatMap(r=>r.ingredients).filter(line=>line.token===token).length,count,'Legacy broth lines stay unchanged until reviewed migration');
+}
+console.log('Verified five stock recipes, distinct broth identities, measured tap water, safe storage and atomic Pantry processes.');
