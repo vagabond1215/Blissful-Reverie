@@ -38381,5 +38381,485 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/chocolate-ganache-recipe"
+  },
+  {
+    "id": "homemade-creole-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Creole Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Paprika-forward Creole-style seasoning with herbs and moderate heat. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-creole-seasoning",
+      "slug": "spice-creole-seasoning",
+      "quantity": 10,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 2.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry ingredients in a bowl and mix thoroughly.",
+      "Keep in a labeled airtight container in a cool, dry cupboard. Check packaged ingredient labels for allergens and cross-contact. Use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 55,
+      "protein": 2,
+      "carbs": 12,
+      "fat": 1.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.emerils.com/120057/emerils-essence-creole-seasoning"
+  },
+  {
+    "id": "homemade-everything-bagel-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Everything Bagel Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Crunchy seed and allium topping for bagels, eggs and vegetables. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-everything-bagel-seasoning",
+      "slug": "spice-everything-bagel-seasoning",
+      "quantity": 10,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "seed-sesame",
+        "item": "sesame seeds",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "nuts-black-sesame",
+        "item": "black sesame seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "seed-poppy",
+        "item": "poppy seeds",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-garlic-flakes",
+        "item": "dried garlic flakes",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-onion-flakes",
+        "item": "dried onion flakes",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry ingredients in a bowl and mix thoroughly.",
+      "Keep in a labeled airtight container in a cool, dry cupboard. Check packaged ingredient labels for allergens and cross-contact. Use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 80,
+      "protein": 3,
+      "carbs": 8,
+      "fat": 5
+    },
+    "allergens": [
+      "sesame"
+    ],
+    "sourceUrl": "https://www.thekitchn.com/how-to-make-everything-bagel-spice-223103"
+  },
+  {
+    "id": "homemade-herbes-de-provence",
+    "admissionVersion": 1,
+    "name": "Homemade Herbes de Provence",
+    "category": "Seasoning Mixes",
+    "description": "Salt-free southern French-style herb blend, without lavender. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-herbes-de-provence",
+      "slug": "spice-herbes-de-provence",
+      "quantity": 8,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-rosemary",
+        "item": "dried rosemary, crushed",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-marjoram",
+        "item": "dried marjoram",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-savory",
+        "item": "dried savory",
+        "quantity": 2,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry ingredients in a bowl and mix thoroughly.",
+      "Keep in a labeled airtight container in a cool, dry cupboard. Check packaged ingredient labels for allergens and cross-contact. Use to taste."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 23,
+      "protein": 1,
+      "carbs": 5,
+      "fat": 0.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/herbs-de-provence-3645633"
+  },
+  {
+    "id": "homemade-swiss-meringue-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Swiss Meringue Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Silky cooked egg-white meringue buttercream. Use pasteurized whites labeled suitable for whipping. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-swiss-meringue-buttercream",
+      "slug": "baking-swiss-meringue-buttercream",
+      "quantity": 530,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-egg-whites-pasteurized",
+        "item": "pasteurized egg whites suitable for whipping",
+        "quantity": 70,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 165,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk the egg whites and sugar together in a clean heatproof bowl. Set it over gently simmering water in a saucepan without letting the bowl touch the water.",
+      "Whisk constantly until the sugar dissolves and the mixture reaches 161°F (72°C) on an instant-read thermometer. Do not skip the temperature check.",
+      "Remove from heat. Whip with the stand mixer until stiff and cooled to room temperature. Gradually beat in softened butter, then vanilla. Whip until smooth.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as appropriate.",
+      "If extra ingredients were added or recovered weight differs materially from the estimated yield, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "stand-mixer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 2820,
+      "protein": 10,
+      "carbs": 166,
+      "fat": 244
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/swiss-meringue-buttercream-recipe"
+  },
+  {
+    "id": "homemade-ermine-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Ermine Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Light cooked-flour and milk frosting with butter and granulated sugar. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-ermine-frosting",
+      "slug": "baking-ermine-frosting",
+      "quantity": 560,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 149,
+        "unit": "gram"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose flour",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 227,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 170,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 8,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Mix sugar and flour in a saucepan, whisk in milk and cook over medium heat while whisking until it boils and becomes thick.",
+      "Transfer to a clean mixing bowl and cool promptly to below 80°F (27°C), stirring to prevent a skin. Beat until smooth.",
+      "Gradually beat in softened butter with the mixer, add vanilla, then whip until fluffy.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as appropriate.",
+      "If extra ingredients were added or recovered weight differs materially from the estimated yield, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "stand-mixer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 2050,
+      "protein": 12,
+      "carbs": 188,
+      "fat": 145
+    },
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/ermine-frosting-cooked-flour-frosting-recipe"
+  },
+  {
+    "id": "homemade-lemon-sugar-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Sugar Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Simple dairy-free citrus icing for cooled pastries and cakes. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-sugar-glaze",
+      "slug": "baking-lemon-sugar-glaze",
+      "quantity": 145,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 25,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk powdered sugar with measured lemon juice until smooth. Drizzle onto cooled baked goods and allow to set.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as appropriate.",
+      "If extra ingredients were added or recovered weight differs materially from the estimated yield, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan",
+      "Dairy Free"
+    ],
+    "nutritionPerServing": {
+      "calories": 472,
+      "protein": 0,
+      "carbs": 121,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/quick-and-easy-icing-recipe"
   }
 ];
