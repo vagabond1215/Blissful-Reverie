@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 125);
+assert.equal(recipes.length, 138);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -932,4 +932,152 @@ assert(cinnamonMade.ok);
 assert.deepEqual(cinnamonMade.inventory[cinnamonProcess.output.slug],{quantity:363,unit:'gram'});
 assert.equal(cinnamonMade.inventory[vanillaBase.output.slug]?.quantity||0,0);
 
-console.log('Verified all 125 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const wave15 = [
+  {
+    "id": "homemade-harissa-dry-seasoning",
+    "slug": "spice-harissa-dry-seasoning",
+    "quantity": 14,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-peri-peri-seasoning",
+    "slug": "spice-peri-peri-seasoning",
+    "quantity": 16.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-chaat-masala",
+    "slug": "spice-chaat-masala",
+    "quantity": 15.25,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-chinese-salt-pepper-seasoning",
+    "slug": "spice-chinese-salt-pepper-seasoning",
+    "quantity": 8,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-shichimi-togarashi",
+    "slug": "spice-shichimi-togarashi",
+    "quantity": 12,
+    "unit": "tsp",
+    "allergens": [
+      "sesame"
+    ]
+  },
+  {
+    "id": "homemade-korean-bbq-dry-seasoning",
+    "slug": "spice-korean-bbq-dry-seasoning",
+    "quantity": 18,
+    "unit": "tsp",
+    "allergens": [
+      "sesame"
+    ]
+  },
+  {
+    "id": "homemade-chimichurri-dry-mix",
+    "slug": "spice-chimichurri-dry-mix",
+    "quantity": 14,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-pistachio-buttercream",
+    "slug": "baking-pistachio-buttercream",
+    "quantity": 418,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-lemon-buttercream",
+    "slug": "baking-lemon-buttercream",
+    "quantity": 361,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-white-chocolate-buttercream",
+    "slug": "baking-white-chocolate-buttercream",
+    "quantity": 443,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "soy"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-cremeux",
+    "slug": "baking-chocolate-cremeux",
+    "quantity": 515,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-peanut-butter-ganache",
+    "slug": "baking-peanut-butter-ganache",
+    "quantity": 276,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ]
+  },
+  {
+    "id": "homemade-coconut-pastry-cream",
+    "slug": "baking-coconut-pastry-cream",
+    "quantity": 430,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  }
+];
+for (const expected of wave15) {
+  const recipe = recipes.find(r=>r.id===expected.id);
+  assert(recipe,expected.id);
+  assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:expected.unit});
+  assert.deepEqual(recipe.allergens,expected.allergens);
+  const total=recipe.ingredients.reduce((s,l)=>s+l.quantity,0);
+  if (recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,total);
+  else assert(recipe.makes.quantity<=total);
+}
+for (const id of ['homemade-shawarma-seasoning','homemade-german-buttercream','homemade-diplomat-cream']) assert(recipes.some(r=>r.id===id));
+for (const id of ['homemade-shichimi-togarashi','homemade-korean-bbq-dry-seasoning']) assert(recipes.find(r=>r.id===id).allergens.includes('sesame'));
+assert(canonical.get('baking-pistachio-buttercream').tags.includes('Contains Tree Nuts'));
+assert(canonical.get('baking-coconut-pastry-cream').tags.includes('Contains Coconut'));
+for (const [baseId,outputId] of [
+  ['homemade-creme-anglaise','homemade-chocolate-cremeux'],
+  ['homemade-semisweet-ganache','homemade-peanut-butter-ganache'],
+  ['homemade-vanilla-buttercream','homemade-pistachio-buttercream']
+]) {
+  const from=processById.get(baseId), to=processById.get(outputId);
+  const raw=Object.fromEntries(from.inputs.map(({slug,quantity,unit})=>[slug,{quantity,unit}]));
+  for (const input of to.inputs.filter(i=>i.slug!==from.output.slug)) {
+    if(raw[input.slug]) {assert.equal(raw[input.slug].unit,input.unit);raw[input.slug].quantity+=input.quantity;}
+    else raw[input.slug]={quantity:input.quantity,unit:input.unit};
+  }
+  const prepared=inventoryUnits.executeProcess({inventory:raw,process:from});
+  assert(prepared.ok);
+  const finished=inventoryUnits.executeProcess({inventory:prepared.inventory,process:to});
+  assert(finished.ok);
+  assert.deepEqual(finished.inventory[to.output.slug],{quantity:to.output.quantity,unit:to.output.unit});
+  assert.equal(finished.inventory[from.output.slug]?.quantity||0,0);
+}
+
+console.log('Verified all 138 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
