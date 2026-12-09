@@ -2788,6 +2788,303 @@
         "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-chinese-five-spice",
+      "name": "Homemade Chinese Five-Spice Powder",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-star-anise-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-fennel-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-sichuan-peppercorn-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-chinese-five-spice",
+        "quantity": 7.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix the measured dry ingredients in a bowl until evenly distributed.",
+        "Transfer to a labeled airtight container and keep in a cool dry cupboard. Check ingredient packaging for allergens and cross-contact. Use to taste."
+      ]
+    },
+    {
+      "id": "homemade-zaatar",
+      "name": "Homemade Za'atar Blend",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-sumac",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "seed-sesame",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-zaatar",
+        "quantity": 8.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix the measured dry ingredients in a bowl until evenly distributed.",
+        "Transfer to a labeled airtight container and keep in a cool dry cupboard. Check ingredient packaging for allergens and cross-contact. Use to taste."
+      ]
+    },
+    {
+      "id": "homemade-montreal-steak-seasoning",
+      "name": "Homemade Montreal-Style Steak Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dill-seed",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-crushed-red-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-montreal-steak-seasoning",
+        "quantity": 12,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix the measured dry ingredients in a bowl until evenly distributed.",
+        "Transfer to a labeled airtight container and keep in a cool dry cupboard. Check ingredient packaging for allergens and cross-contact. Use to taste."
+      ]
+    },
+    {
+      "id": "homemade-vanilla-pastry-cream",
+      "name": "Homemade Vanilla Pastry Cream",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 284,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 66,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 14,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-egg-yolks",
+          "quantity": 54,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 0.75,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 56,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-vanilla-pastry-cream",
+        "quantity": 465,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Stovetop",
+        "Saucepan",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Whisk",
+        "Strainer",
+        "Instant-Read Thermometer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Warm the milk in a saucepan until steaming. In a separate bowl whisk sugar, cornstarch, salt and yolks until smooth.",
+        "Gradually whisk some hot milk into the yolks, then return everything to the pan. Cook while whisking until the custard bubbles in the center; continue whisking for 1 minute and verify 190–200°F (88–93°C).",
+        "Strain into a clean bowl and stir in vanilla and butter until smooth. Cool promptly in an ice bath, cover directly on the surface, refrigerate within 2 hours and chill completely before using. Use within 3 days.",
+        "If additional ingredients were used or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-german-buttercream",
+      "name": "Homemade German Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-pastry-cream",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 170,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-german-buttercream",
+        "quantity": 370,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Use fresh chilled pastry cream; stir until smooth and allow it to soften briefly, keeping total time out of refrigeration under 2 hours.",
+        "Beat softened butter until light. Add pastry cream in small additions, beating between additions until emulsified and smooth. Butter and pastry cream should be close in temperature.",
+        "Use promptly, refrigerate the finished dessert, and use within 3 days or the remaining storage life of the original pastry cream, whichever is shorter.",
+        "If additional ingredients were used or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-diplomat-cream",
+      "name": "Homemade Diplomat Cream (Without Gelatin)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-pastry-cream",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-diplomat-cream",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Stir cold pastry cream until smooth. In a separate chilled bowl whip the cold cream to medium-firm peaks.",
+        "Fold the whipped cream into the pastry cream in two or three additions without deflating it. Use as a soft filling for cream puffs or tarts.",
+        "Keep chilled and use within 2 days or the remaining storage life of the original pastry cream, whichever is shorter.",
+        "If additional ingredients were used or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
