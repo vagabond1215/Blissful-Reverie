@@ -1425,6 +1425,136 @@
         "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
       ]
     },
+    {
+      "id": "homemade-vanilla-buttercream",
+      "name": "Homemade Vanilla Buttercream Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 226,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-vanilla-buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat the softened butter until smooth and light. Add the powdered sugar gradually on low speed.",
+        "Beat in the measured milk and vanilla, then whip on medium speed until fluffy.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+        "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cream-cheese-frosting",
+      "name": "Homemade Cream Cheese Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 56,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 226,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cream-cheese-frosting",
+        "quantity": 399,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat the butter and cream cheese together until smooth. Mix in the vanilla.",
+        "Add powdered sugar a little at a time on low speed, then beat just until evenly combined. Avoid prolonged beating if the frosting starts to soften.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+        "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-vanilla-glaze",
+      "name": "Homemade Vanilla Sugar Glaze",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-vanilla-glaze",
+        "quantity": 142,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Sift or break up any lumps in the powdered sugar. Whisk in the measured milk and vanilla until smooth.",
+        "Drizzle over cooled baked goods or dip doughnuts. Let the surface set before serving.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+        "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
