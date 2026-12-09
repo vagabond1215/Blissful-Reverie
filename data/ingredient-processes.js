@@ -3394,6 +3394,298 @@
         "If extra ingredients were added or recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-seafood-seasoning",
+      "name": "Homemade Old Bay-Style Seafood Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-celery-salt",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-mustard-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-seafood-seasoning",
+        "quantity": 9.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix the measured dry ingredients thoroughly in a dry bowl.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Check packaged ingredient labels for allergens and cross-contact; use to taste."
+      ]
+    },
+    {
+      "id": "homemade-apple-pie-spice",
+      "name": "Homemade Apple Pie Spice",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-apple-pie-spice",
+        "quantity": 8,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix the measured dry ingredients thoroughly in a dry bowl.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Check packaged ingredient labels for allergens and cross-contact; use to taste."
+      ]
+    },
+    {
+      "id": "homemade-salt-free-all-purpose-seasoning",
+      "name": "Homemade No-Added-Salt All-Purpose Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-lemon-peel-dried",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-salt-free-all-purpose-seasoning",
+        "quantity": 10,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix the measured dry ingredients thoroughly in a dry bowl.",
+        "Store in a labeled airtight jar in a cool dry cupboard. Check packaged ingredient labels for allergens and cross-contact; use to taste."
+      ]
+    },
+    {
+      "id": "homemade-white-chocolate-ganache",
+      "name": "Homemade White Chocolate Ganache",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-white-chocolate-soy-free",
+          "quantity": 180,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 60,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-white-chocolate-ganache",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Saucepan",
+        "Stovetop",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Finely chop the white chocolate into a dry heatproof bowl. Check packaging for milk, soy and cross-contact.",
+        "Warm cream until steaming but not boiling. Pour over chocolate, let stand briefly, then stir gently until smooth. If necessary, warm gently over a water bath without allowing water into the ganache.",
+        "Cool to spreading consistency, refrigerate promptly and use within 3 days. Keep filled cakes refrigerated.",
+        "If extra ingredients were used or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-gelatin-stabilized-whipped-cream",
+      "name": "Homemade Gelatin-Stabilized Whipped Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 240,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-gelatin-mammalian",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-gelatin-stabilized-whipped-cream",
+        "quantity": 290,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Measuring Spoons",
+        "Microwave",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Sprinkle gelatin over cold water and let bloom for several minutes. Warm gently in a microwave-safe bowl until just dissolved; do not boil. Let cool slightly while still fluid.",
+        "Whip cold cream with sugar and vanilla to soft peaks. With mixer running, slowly drizzle in the still-liquid gelatin mixture and whip to firm peaks.",
+        "Use immediately for piping or filling. Refrigerate finished desserts and use within 2 days.",
+        "If extra ingredients were used or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-frangipane",
+      "name": "Homemade Frangipane (Raw Almond Cream Filling)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 57,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 66,
+          "unit": "gram"
+        },
+        {
+          "slug": "alt-flour-almond",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-egg",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 0.5,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-frangipane",
+        "quantity": 223,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat the softened butter and sugar until smooth, then mix in almond flour, vanilla and salt. Add the egg and mix until evenly combined.",
+        "Use as a raw filling in pastries intended for baking. Do not taste raw filling; bake the finished pastry until the filling is set and reaches at least 160°F (71°C).",
+        "Keep uncooked cream covered and refrigerated; use within 1 day. Refrigerate baked leftovers promptly.",
+        "If extra ingredients were used or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
