@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 99);
+assert.equal(recipes.length, 111);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -636,4 +636,151 @@ assert.deepEqual(popcornBatch.inventory[popcornRanch.output.slug],{quantity:8,un
 const ranchLeft = ranchBase.output.quantity - 6;
 assert.equal(popcornBatch.inventory[ranchBase.output.slug]?.quantity || 0,ranchLeft);
 
-console.log('Verified all 99 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const wave13 = [
+  {
+    "id": "homemade-burger-seasoning",
+    "slug": "spice-burger-seasoning",
+    "quantity": 15.25,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-meatloaf-seasoning",
+    "slug": "spice-meatloaf-seasoning",
+    "quantity": 17,
+    "unit": "tsp",
+    "allergens": [
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-meatball-seasoning",
+    "slug": "spice-meatball-seasoning",
+    "quantity": 18.25,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-french-fry-seasoning",
+    "slug": "spice-french-fry-seasoning",
+    "quantity": 12.25,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-lemon-herb-chicken-seasoning",
+    "slug": "spice-lemon-herb-chicken-seasoning",
+    "quantity": 13,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-steakhouse-dry-rub",
+    "slug": "spice-steakhouse-dry-rub",
+    "quantity": 16.25,
+    "unit": "tsp",
+    "allergens": [
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-whipped-cream",
+    "slug": "baking-chocolate-whipped-cream",
+    "quantity": 290,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-salted-caramel-buttercream",
+    "slug": "baking-salted-caramel-buttercream",
+    "quantity": 423,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-coffee-buttercream",
+    "slug": "baking-coffee-buttercream",
+    "quantity": 340,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-cookies-and-cream-frosting",
+    "slug": "baking-cookies-and-cream-frosting",
+    "quantity": 423,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat",
+      "soy"
+    ]
+  },
+  {
+    "id": "homemade-coconut-buttercream",
+    "slug": "baking-coconut-buttercream",
+    "quantity": 360,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-cream-cheese-cookie-icing",
+    "slug": "baking-cream-cheese-cookie-icing",
+    "quantity": 235,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  }
+];
+for (const expected of wave13) {
+  const recipe = recipes.find((entry) => entry.id === expected.id);
+  assert(recipe, expected.id);
+  assert.equal(recipe.makes.slug, expected.slug);
+  assert.equal(recipe.makes.quantity, expected.quantity);
+  assert.equal(recipe.makes.unit, expected.unit);
+  assert.deepEqual(recipe.allergens, expected.allergens);
+  assert.equal(recipe.makes.quantity, recipe.ingredients.reduce((sum,line) => sum + line.quantity,0));
+}
+for (const slug of ['spice-meatloaf-seasoning','spice-steakhouse-dry-rub']) assert(canonical.get(slug).tags.includes('Contains Mustard'));
+for (const tag of ['Contains Gluten','Contains Wheat','Contains Soy','Contains Dairy']) assert(canonical.get('baking-cookies-and-cream-frosting').tags.includes(tag));
+assert(canonical.get('baking-coconut-buttercream').tags.includes('Contains Coconut'));
+assert(recipes.find((r) => r.id === 'homemade-coffee-buttercream').description.includes('caffeine'));
+assert(recipes.find((r) => r.id === 'homemade-cream-cheese-cookie-icing').description.includes('does not dry hard'));
+const caramelBase = processById.get('homemade-salted-caramel-sauce');
+const vanillaBase = processById.get('homemade-vanilla-buttercream');
+const caramelFrosting = processById.get('homemade-salted-caramel-buttercream');
+const caramelRaw = {};
+for (const process of [caramelBase,vanillaBase]) for (const input of process.inputs) {
+  if (caramelRaw[input.slug]) { assert.equal(caramelRaw[input.slug].unit,input.unit); caramelRaw[input.slug].quantity += input.quantity; }
+  else caramelRaw[input.slug] = {quantity:input.quantity,unit:input.unit};
+}
+const madeCaramel = inventoryUnits.executeProcess({inventory:caramelRaw,process:caramelBase});
+assert(madeCaramel.ok);
+const madeVanilla = inventoryUnits.executeProcess({inventory:madeCaramel.inventory,process:vanillaBase});
+assert(madeVanilla.ok);
+const madeCaramelFrosting = inventoryUnits.executeProcess({inventory:madeVanilla.inventory,process:caramelFrosting});
+assert(madeCaramelFrosting.ok);
+assert.deepEqual(madeCaramelFrosting.inventory[caramelFrosting.output.slug],{quantity:423,unit:'gram'});
+assert.deepEqual(madeCaramelFrosting.inventory[caramelBase.output.slug],{quantity:130,unit:'gram'});
+assert.equal(madeCaramelFrosting.inventory[vanillaBase.output.slug]?.quantity || 0,0);
+const cookieFrosting = processById.get('homemade-cookies-and-cream-frosting');
+const cookieRaw = Object.fromEntries(vanillaBase.inputs.map(({slug,quantity,unit})=>[slug,{quantity,unit}]));
+cookieRaw['baking-chocolate-sandwich-cookies'] = {quantity:65,unit:'gram'};
+const vanillaForCookies = inventoryUnits.executeProcess({inventory:cookieRaw,process:vanillaBase});
+assert(vanillaForCookies.ok);
+const cookiesMade = inventoryUnits.executeProcess({inventory:vanillaForCookies.inventory,process:cookieFrosting});
+assert(cookiesMade.ok);
+assert.deepEqual(cookiesMade.inventory[cookieFrosting.output.slug],{quantity:423,unit:'gram'});
+assert.equal(cookiesMade.inventory[vanillaBase.output.slug]?.quantity || 0,0);
+
+console.log('Verified all 111 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
