@@ -37162,5 +37162,230 @@ window.BLISSFUL_RECIPES = [
     },
     "allergens": [],
     "sourceUrl": "https://www.budgetbytes.com/homemade-fajita-seasoning/"
+  },
+  {
+    "id": "homemade-vanilla-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Vanilla Buttercream Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Classic American-style buttercream for spreading and piping. Estimated batch yield: 358 g. Nutrition is estimated per batch.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vanilla-buttercream",
+      "slug": "baking-vanilla-buttercream",
+      "quantity": 358,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the softened butter until smooth and light. Add the powdered sugar gradually on low speed.",
+      "Beat in the measured milk and vanilla, then whip on medium speed until fluffy.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1710,
+      "protein": 2,
+      "carbs": 227,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/easy-vanilla-buttercream-frosting-recipe"
+  },
+  {
+    "id": "homemade-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Cream Cheese Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Tangy, smooth frosting for carrot cake, spice cake and cupcakes. Estimated batch yield: 399 g. Nutrition is estimated per batch.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cream-cheese-frosting",
+      "slug": "baking-cream-cheese-frosting",
+      "quantity": 399,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-cheese",
+        "item": "full-fat block cream cheese, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 56,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the butter and cream cheese together until smooth. Mix in the vanilla.",
+      "Add powdered sugar a little at a time on low speed, then beat just until evenly combined. Avoid prolonged beating if the frosting starts to soften.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1660,
+      "protein": 8,
+      "carbs": 232,
+      "fat": 84
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/cream-cheese-frosting-recipe-1957924"
+  },
+  {
+    "id": "homemade-vanilla-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Vanilla Sugar Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Thin confectioners’ sugar icing for doughnuts, loaf cakes and pastries. Estimated batch yield: 142 g. Nutrition is estimated per batch.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vanilla-glaze",
+      "slug": "baking-vanilla-glaze",
+      "quantity": 142,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Sift or break up any lumps in the powdered sugar. Whisk in the measured milk and vanilla until smooth.",
+      "Drizzle over cooled baked goods or dip doughnuts. Let the surface set before serving.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 486,
+      "protein": 1,
+      "carbs": 120,
+      "fat": 1
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/three-easy-doughnut-glazes-recipe"
   }
 ];
