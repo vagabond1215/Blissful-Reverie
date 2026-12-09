@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 81);
+assert.equal(recipes.length, 87);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -426,4 +426,66 @@ for (const id of ['homemade-bavarian-cream','homemade-strawberry-pastry-filling'
   assert(!processById.get(id).inputs.some((line) => line.slug === 'recipe-ingredient-water'));
 }
 
-console.log('Verified all 81 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const wave11 = [
+  {
+    "id": "homemade-blueberry-pastry-filling",
+    "slug": "baking-blueberry-pastry-filling",
+    "fruit": "fruit-blueberry",
+    "quantity": 335
+  },
+  {
+    "id": "homemade-cherry-pastry-filling",
+    "slug": "baking-cherry-pastry-filling",
+    "fruit": "fruit-cherry",
+    "quantity": 345
+  },
+  {
+    "id": "homemade-raspberry-pastry-filling",
+    "slug": "baking-raspberry-pastry-filling",
+    "fruit": "fruit-raspberry",
+    "quantity": 330
+  },
+  {
+    "id": "homemade-cinnamon-apple-pastry-filling",
+    "slug": "baking-cinnamon-apple-pastry-filling",
+    "fruit": "fruit-apple",
+    "quantity": 350
+  },
+  {
+    "id": "homemade-peach-pastry-filling",
+    "slug": "baking-peach-pastry-filling",
+    "fruit": "fruit-peach",
+    "quantity": 335
+  },
+  {
+    "id": "homemade-blackberry-pastry-filling",
+    "slug": "baking-blackberry-pastry-filling",
+    "fruit": "fruit-blackberry",
+    "quantity": 330
+  }
+];
+for (const expected of wave11) {
+  const recipe = recipes.find((entry) => entry.id === expected.id);
+  assert(recipe, expected.id);
+  assert.equal(recipe.makes.slug, expected.slug);
+  assert.equal(recipe.makes.quantity, expected.quantity);
+  assert.equal(recipe.makes.unit, 'gram');
+  assert.deepEqual(recipe.allergens, []);
+  assert(recipe.tags.includes('Vegetarian') && recipe.tags.includes('Vegan'));
+  assert(canonical.get(expected.slug).tags.includes('Vegan'));
+  assert(recipe.ingredients.some((line) => line.token === expected.fruit && line.quantity === 300 && line.unit === 'gram'));
+  assert.equal(recipe.ingredients.filter(inventoryUnits.isPantryExemptRecipeLine).length, 1);
+  assert(!processById.get(expected.id).inputs.some((line) => line.slug === 'recipe-ingredient-water'));
+  assert(recipe.instructions.some((step) => step.includes('refrigerate within 2 hours')));
+  assert(recipe.instructions.some((step) => step.includes('not a tested home-canning recipe')));
+  const maxMass = recipe.ingredients.reduce((sum, line) => sum + (line.pantryExempt ? line.quantity * 15 : line.quantity), 0);
+  assert(recipe.makes.quantity <= maxMass, 'Recovered filling cannot exceed total input mass');
+}
+assert.equal(new Set(wave11.map(({fruit}) => fruit)).size, 6);
+for (const slug of ['fruit-cherry','fruit-raspberry','fruit-blackberry']) {
+  assert.equal(canonical.get(slug).category,'Fruit');
+  assert.equal(canonical.get(slug).admissionVersion,1);
+}
+
+console.log('Verified all 87 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

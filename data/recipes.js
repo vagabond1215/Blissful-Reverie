@@ -42053,5 +42053,557 @@ window.BLISSFUL_RECIPES = [
     },
     "allergens": [],
     "sourceUrl": "https://wilton.com/strawberry-cake-filling/wlblogrecip-22317/"
+  },
+  {
+    "id": "homemade-blueberry-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Blueberry Pastry Filling",
+    "category": "Frostings & Glazes",
+    "description": "A thick blueberry compote for Danish pastries, cupcakes and layer cakes, with some whole berries retained. Refrigerated preparation, not shelf-stable pie filling or jam. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-blueberry-pastry-filling",
+      "slug": "baking-blueberry-pastry-filling",
+      "quantity": 335,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-blueberry",
+        "item": "blueberries, weighed after sorting",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Heat two-thirds of the berries with sugar and lemon juice until they release juice. Fold in the remaining berries just before thickening.",
+      "Whisk the cornstarch into the measured cold water until smooth. Stir the slurry into the hot fruit and bring to a gentle bubbling boil, stirring for about 1 minute until glossy and thickened. Avoid prolonged boiling after adding starch.",
+      "Transfer to a clean shallow container and refrigerate within 2 hours (1 hour above 90°F/32°C). Use within 4 days. Chill thoroughly before filling pastries; use a frosting dam for cake layers and keep filled cakes refrigerated.",
+      "This is not a tested home-canning recipe. Do not store at room temperature. If freezing, thaw in the refrigerator; cornstarch-thickened filling may weep or change texture.",
+      "Weigh the recovered batch before recording it. If the weight differs materially, the fruit is strained, or ingredients are adjusted, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 399,
+      "protein": 2,
+      "carbs": 101,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.pastrywishes.com/easy-blueberry-cake-filling/"
+  },
+  {
+    "id": "homemade-cherry-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Cherry Pastry Filling",
+    "category": "Frostings & Glazes",
+    "description": "Glossy sweet cherry filling for turnovers and Black Forest-style cakes; no almond extract is required. Refrigerated preparation, not shelf-stable pie filling or jam. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cherry-pastry-filling",
+      "slug": "baking-cherry-pastry-filling",
+      "quantity": 345,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-cherry",
+        "item": "sweet cherries, pitted and halved, weighed after pitting",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 50,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Heat the cherries with sugar and lemon juice until they release their juices and are tender, stirring gently to keep some fruit pieces intact.",
+      "Whisk the cornstarch into the measured cold water until smooth. Stir the slurry into the hot fruit and bring to a gentle bubbling boil, stirring for about 1 minute until glossy and thickened. Avoid prolonged boiling after adding starch.",
+      "Transfer to a clean shallow container and refrigerate within 2 hours (1 hour above 90°F/32°C). Use within 4 days. Chill thoroughly before filling pastries; use a frosting dam for cake layers and keep filled cakes refrigerated.",
+      "This is not a tested home-canning recipe. Do not store at room temperature. If freezing, thaw in the refrigerator; cornstarch-thickened filling may weep or change texture.",
+      "Weigh the recovered batch before recording it. If the weight differs materially, the fruit is strained, or ingredients are adjusted, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 437,
+      "protein": 3,
+      "carbs": 110,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.mybakingaddiction.com/homemade-cherry-pie-filling-recipe/"
+  },
+  {
+    "id": "homemade-raspberry-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Raspberry Pastry Filling",
+    "category": "Frostings & Glazes",
+    "description": "Bright, tart raspberry filling for cakes and tarts. This measured version retains the seeds; straining changes the yield. Refrigerated preparation, not shelf-stable pie filling or jam. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-raspberry-pastry-filling",
+      "slug": "baking-raspberry-pastry-filling",
+      "quantity": 330,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-raspberry",
+        "item": "raspberries, weighed after sorting",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Cook the raspberries, sugar and lemon juice together until the fruit breaks down, crushing gently with the spoon. Do not strain this measured batch unless recording the actual reduced yield manually.",
+      "Whisk the cornstarch into the measured cold water until smooth. Stir the slurry into the hot fruit and bring to a gentle bubbling boil, stirring for about 1 minute until glossy and thickened. Avoid prolonged boiling after adding starch.",
+      "Transfer to a clean shallow container and refrigerate within 2 hours (1 hour above 90°F/32°C). Use within 4 days. Chill thoroughly before filling pastries; use a frosting dam for cake layers and keep filled cakes refrigerated.",
+      "This is not a tested home-canning recipe. Do not store at room temperature. If freezing, thaw in the refrigerator; cornstarch-thickened filling may weep or change texture.",
+      "Weigh the recovered batch before recording it. If the weight differs materially, the fruit is strained, or ingredients are adjusted, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 429,
+      "protein": 4,
+      "carbs": 105,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://wilton.com/raspberry-cake-filling/wlrecip-209/"
+  },
+  {
+    "id": "homemade-cinnamon-apple-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Cinnamon Apple Pastry Filling",
+    "category": "Frostings & Glazes",
+    "description": "Tender diced cinnamon apples for turnovers, hand pies and strudels; butter-free filling. Refrigerated preparation, not shelf-stable pie filling or jam. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cinnamon-apple-pastry-filling",
+      "slug": "baking-cinnamon-apple-pastry-filling",
+      "quantity": 350,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-apple",
+        "item": "firm baking apples, peeled, cored and diced, weighed after trimming",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 9,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 3,
+        "unit": "tbsp",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Toss diced apples with sugar, lemon juice and cinnamon. Cover and cook over medium-low heat until the apples are nearly tender, stirring to avoid scorching; uncover and allow excess liquid to reduce.",
+      "Whisk the cornstarch into the measured cold water until smooth. Stir the slurry into the hot fruit and bring to a gentle bubbling boil, stirring for about 1 minute until glossy and thickened. Avoid prolonged boiling after adding starch.",
+      "Transfer to a clean shallow container and refrigerate within 2 hours (1 hour above 90°F/32°C). Use within 4 days. Chill thoroughly before filling pastries; use a frosting dam for cake layers and keep filled cakes refrigerated.",
+      "This is not a tested home-canning recipe. Do not store at room temperature. If freezing, thaw in the refrigerator; cornstarch-thickened filling may weep or change texture.",
+      "Weigh the recovered batch before recording it. If the weight differs materially, the fruit is strained, or ingredients are adjusted, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 369,
+      "protein": 1,
+      "carbs": 97,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.thekitchn.com/apple-pie-filling-recipe-23234853"
+  },
+  {
+    "id": "homemade-peach-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Peach Pastry Filling",
+    "category": "Frostings & Glazes",
+    "description": "Juicy peach filling for hand pies, pastries and cobblers; uses ripe but firm peaches. Refrigerated preparation, not shelf-stable pie filling or jam. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-peach-pastry-filling",
+      "slug": "baking-peach-pastry-filling",
+      "quantity": 335,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-peach",
+        "item": "ripe firm peaches, peeled, pitted and diced, weighed after trimming",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Simmer the peaches with sugar and lemon juice until they begin to soften and release juice, keeping the fruit pieces intact.",
+      "Whisk the cornstarch into the measured cold water until smooth. Stir the slurry into the hot fruit and bring to a gentle bubbling boil, stirring for about 1 minute until glossy and thickened. Avoid prolonged boiling after adding starch.",
+      "Transfer to a clean shallow container and refrigerate within 2 hours (1 hour above 90°F/32°C). Use within 4 days. Chill thoroughly before filling pastries; use a frosting dam for cake layers and keep filled cakes refrigerated.",
+      "This is not a tested home-canning recipe. Do not store at room temperature. If freezing, thaw in the refrigerator; cornstarch-thickened filling may weep or change texture.",
+      "Weigh the recovered batch before recording it. If the weight differs materially, the fruit is strained, or ingredients are adjusted, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 350,
+      "protein": 3,
+      "carbs": 89,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.chocolatemoosey.com/homemade-peach-pie-filling/"
+  },
+  {
+    "id": "homemade-blackberry-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Blackberry Pastry Filling",
+    "category": "Frostings & Glazes",
+    "description": "Deeply flavored blackberry filling for tarts, cakes and turnovers. Seeds are retained in this measured batch. Refrigerated preparation, not shelf-stable pie filling or jam. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-blackberry-pastry-filling",
+      "slug": "baking-blackberry-pastry-filling",
+      "quantity": 330,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-blackberry",
+        "item": "blackberries, weighed after sorting",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Simmer blackberries, sugar and lemon juice until the berries soften, lightly crushing some of the fruit. Keep the seeds for this measured batch; if straining, record the actual recovered yield manually.",
+      "Whisk the cornstarch into the measured cold water until smooth. Stir the slurry into the hot fruit and bring to a gentle bubbling boil, stirring for about 1 minute until glossy and thickened. Avoid prolonged boiling after adding starch.",
+      "Transfer to a clean shallow container and refrigerate within 2 hours (1 hour above 90°F/32°C). Use within 4 days. Chill thoroughly before filling pastries; use a frosting dam for cake layers and keep filled cakes refrigerated.",
+      "This is not a tested home-canning recipe. Do not store at room temperature. If freezing, thaw in the refrigerator; cornstarch-thickened filling may weep or change texture.",
+      "Weigh the recovered batch before recording it. If the weight differs materially, the fruit is strained, or ingredients are adjusted, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 402,
+      "protein": 4,
+      "carbs": 102,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://thewhitewhisk.com/blackberry-filling/"
   }
 ];
