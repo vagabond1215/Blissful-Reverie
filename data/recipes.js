@@ -1851,7 +1851,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "medium"
       },
       {
-        "token": "recipe-ingredient-fajita-seasoning",
+        "token": "spice-fajita-seasoning",
         "item": "fajita seasoning",
         "quantity": 2,
         "unit": "tablespoons"
@@ -36986,5 +36986,406 @@ window.BLISSFUL_RECIPES = [
       "eggs"
     ],
     "sourceUrl": "https://www.realbakingwithrose.com/month/2017/11/22/this-months-recipe-my-favorite-pie-crust-js52s"
+  },
+  {
+    "id": "homemade-cajun-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Cajun Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Paprika-forward Louisiana-style blend with moderate heat and a little added salt. Approximate yield: 8.5 teaspoons.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cajun-seasoning",
+      "slug": "spice-cajun-seasoning",
+      "quantity": 8.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+      "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+      "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 48,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 1.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.budgetbytes.com/homemade-cajun-seasoning/"
+  },
+  {
+    "id": "homemade-fajita-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Fajita Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Cumin-forward blend for skillet fajitas with a smoky paprika note. Approximate yield: 9 teaspoons.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-fajita-seasoning",
+      "slug": "spice-fajita-seasoning",
+      "quantity": 9,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-chili-powder",
+        "item": "chili powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Measure the listed spices into a clean, dry bowl and mix until evenly distributed.",
+      "Transfer to a dry airtight container, label and store in a cool, dark cupboard. Stir before use. Check packaged spice labels for allergens, added salt and other ingredients.",
+      "Season the finished dish to taste; this blend is not a fixed equivalent of a commercial packet. The measured batch yield is approximate."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 58,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.budgetbytes.com/homemade-fajita-seasoning/"
+  },
+  {
+    "id": "homemade-vanilla-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Vanilla Buttercream Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Classic American-style buttercream for spreading and piping. Estimated batch yield: 358 g. Nutrition is estimated per batch.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vanilla-buttercream",
+      "slug": "baking-vanilla-buttercream",
+      "quantity": 358,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the softened butter until smooth and light. Add the powdered sugar gradually on low speed.",
+      "Beat in the measured milk and vanilla, then whip on medium speed until fluffy.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1710,
+      "protein": 2,
+      "carbs": 227,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/easy-vanilla-buttercream-frosting-recipe"
+  },
+  {
+    "id": "homemade-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Cream Cheese Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Tangy, smooth frosting for carrot cake, spice cake and cupcakes. Estimated batch yield: 399 g. Nutrition is estimated per batch.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cream-cheese-frosting",
+      "slug": "baking-cream-cheese-frosting",
+      "quantity": 399,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-cheese",
+        "item": "full-fat block cream cheese, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 56,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the butter and cream cheese together until smooth. Mix in the vanilla.",
+      "Add powdered sugar a little at a time on low speed, then beat just until evenly combined. Avoid prolonged beating if the frosting starts to soften.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1660,
+      "protein": 8,
+      "carbs": 232,
+      "fat": 84
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/cream-cheese-frosting-recipe-1957924"
+  },
+  {
+    "id": "homemade-vanilla-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Vanilla Sugar Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Thin confectioners’ sugar icing for doughnuts, loaf cakes and pastries. Estimated batch yield: 142 g. Nutrition is estimated per batch.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vanilla-glaze",
+      "slug": "baking-vanilla-glaze",
+      "quantity": 142,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Sift or break up any lumps in the powdered sugar. Whisk in the measured milk and vanilla until smooth.",
+      "Drizzle over cooled baked goods or dip doughnuts. Let the surface set before serving.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate frosted items as well.",
+      "The batch yield is based on weighed ingredients; if extra ingredients were added or actual recovered weight differs materially, record the actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 486,
+      "protein": 1,
+      "carbs": 120,
+      "fat": 1
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/three-easy-doughnut-glazes-recipe"
   }
 ];
