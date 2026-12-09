@@ -16,9 +16,9 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 24);
+assert.equal(recipes.length, 27);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
-  'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers',
+  'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
 assert.equal(new Set(recipes.map(({ makes }) => makes.slug)).size, recipes.length, 'Each card makes a unique tracked output');
 for (const recipe of recipes) {
@@ -49,6 +49,14 @@ for (const recipe of recipes) {
   assert.equal(failed.ok, false);
   assert.deepEqual(failed.inventory, exhausted, 'A missing ingredient must not consume or produce anything');
 }
+for (const id of ['homemade-vanilla-buttercream', 'homemade-cream-cheese-frosting', 'homemade-vanilla-glaze']) {
+  const frosting = recipes.find((recipe) => recipe.id === id);
+  assert(frosting, id);
+  assert.deepEqual(frosting.allergens, ['dairy']);
+  assert(canonical.get(frosting.makes.slug).tags.includes('Contains Dairy'));
+  assert.equal(frosting.makes.unit, 'gram');
+  assert.equal(frosting.makes.quantity, frosting.ingredients.reduce((sum, line) => sum + line.quantity, 0));
+}
 const flour = recipes.find((recipe) => recipe.id === 'homemade-cake-flour-substitute');
 assert(flour.allergens.includes('wheat') && flour.allergens.includes('gluten'));
 assert(!flour.tags.includes('Gluten Free'));
@@ -73,4 +81,4 @@ for (const [legacy, tracked] of [
   assert(mealInputs.some(({ token }) => token === tracked));
   assert(!mealInputs.some(({ token }) => token === legacy));
 }
-console.log('Verified all 24 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+console.log('Verified all 27 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
