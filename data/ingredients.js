@@ -806,4 +806,13 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"baking-bavarian-cream","admissionVersion":1,"name":"Vanilla Bavarian Cream","category":"Baking","tags":["Contains Dairy","Contains Eggs","Contains Gelatin"],"aliases":["Crème Bavaroise"]},
   {"slug":"baking-chocolate-mousse-filling","admissionVersion":1,"name":"Chocolate Mousse Filling","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
   {"slug":"baking-strawberry-pastry-filling","admissionVersion":1,"name":"Strawberry Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Strawberry Cake Filling"]},
+  {"slug":"fruit-cherry","admissionVersion":1,"name":"Cherries","category":"Fruit","tags":["Vegetarian","Vegan"],"aliases":["Sweet Cherries","Fresh Cherries"]},
+  {"slug":"fruit-raspberry","admissionVersion":1,"name":"Raspberries","category":"Fruit","tags":["Vegetarian","Vegan"],"aliases":["Fresh Raspberries"]},
+  {"slug":"fruit-blackberry","admissionVersion":1,"name":"Blackberries","category":"Fruit","tags":["Vegetarian","Vegan"],"aliases":["Fresh Blackberries"]},
+  {"slug":"baking-blueberry-pastry-filling","admissionVersion":1,"name":"Blueberry Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Blueberry Cake Filling"]},
+  {"slug":"baking-cherry-pastry-filling","admissionVersion":1,"name":"Cherry Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Cherry Cake Filling"]},
+  {"slug":"baking-raspberry-pastry-filling","admissionVersion":1,"name":"Raspberry Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Raspberry Cake Filling"]},
+  {"slug":"baking-cinnamon-apple-pastry-filling","admissionVersion":1,"name":"Cinnamon Apple Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Cinnamon Apple Cake Filling"]},
+  {"slug":"baking-peach-pastry-filling","admissionVersion":1,"name":"Peach Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Peach Cake Filling"]},
+  {"slug":"baking-blackberry-pastry-filling","admissionVersion":1,"name":"Blackberry Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Blackberry Cake Filling"]},
 ];
