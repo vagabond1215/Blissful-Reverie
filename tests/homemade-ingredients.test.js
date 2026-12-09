@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 51);
+assert.equal(recipes.length, 57);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -78,6 +78,7 @@ for (const [legacy, tracked] of [
   ['recipe-ingredient-curry-powder', 'spice-curry-powder'],
   ['recipe-ingredient-mascarpone-cheese', 'dairy-cheese-mascarpone'],
   ['recipe-ingredient-sweetened-condensed-milk', 'dairy-sweetened-condensed-milk'],
+  ['recipe-ingredient-za-atar-seasoning', 'spice-zaatar'],
   ['recipe-ingredient-fajita-seasoning', 'spice-fajita-seasoning'],
   ['recipe-ingredient-balsamic-vinaigrette', 'condiment-balsamic-vinaigrette'],
   ['recipe-ingredient-italian-seasoning', 'spice-italian-seasoning'],
@@ -123,4 +124,20 @@ for (const id of ['homemade-russian-buttercream', 'homemade-mascarpone-whipped-f
   assert.equal(recipe.makes.quantity, recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0));
 }
 
-console.log('Verified all 51 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const zaatar = recipes.find((entry) => entry.id === 'homemade-zaatar');
+assert.deepEqual(zaatar.allergens, ['sesame']);
+assert(canonical.get('spice-zaatar').tags.includes('Sesame'));
+assert(global.BLISSFUL_RECIPES.find((entry) => entry.id === 'zaatar-chicken-cauliflower').allergens.includes('sesame'));
+for (const id of ['homemade-vanilla-pastry-cream', 'homemade-german-buttercream', 'homemade-diplomat-cream']) {
+  const recipe = recipes.find((entry) => entry.id === id);
+  assert.deepEqual(recipe.allergens, ['dairy', 'eggs']);
+  assert(canonical.get(recipe.makes.slug).tags.includes('Contains Dairy'));
+  assert(canonical.get(recipe.makes.slug).tags.includes('Contains Eggs'));
+  assert(recipe.makes.quantity <= recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0));
+}
+for (const id of ['homemade-german-buttercream', 'homemade-diplomat-cream']) {
+  assert(recipes.find((entry) => entry.id === id).ingredients.some((line) => line.token === 'baking-vanilla-pastry-cream'));
+}
+
+console.log('Verified all 57 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
