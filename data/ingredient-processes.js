@@ -1888,6 +1888,302 @@
         "If additional ingredients were added or the recovered weight differs materially from the estimate, record actual quantities manually instead of using the fixed-yield action."
       ]
     },
+    {
+      "id": "homemade-garam-masala",
+      "name": "Homemade Garam Masala",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cardamom-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-garam-masala",
+        "quantity": 8.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix all measured spices in a dry bowl until evenly distributed.",
+        "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients; adjust seasoning to taste when using."
+      ]
+    },
+    {
+      "id": "homemade-curry-powder",
+      "name": "Homemade Mild Curry Powder",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-turmeric",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-curry-powder",
+        "quantity": 8,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix all measured spices in a dry bowl until evenly distributed.",
+        "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients; adjust seasoning to taste when using."
+      ]
+    },
+    {
+      "id": "homemade-greek-seasoning",
+      "name": "Homemade Greek-Style Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-basil",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-greek-seasoning",
+        "quantity": 7.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix all measured spices in a dry bowl until evenly distributed.",
+        "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients; adjust seasoning to taste when using."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-cream-cheese-frosting",
+      "name": "Homemade Chocolate Cream Cheese Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 56,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 180,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-cream-cheese-frosting",
+        "quantity": 378,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened butter and cream cheese just until smooth. Sift the sugar and cocoa to break up lumps.",
+        "Mix in the sugar and cocoa gradually at low speed, then add vanilla and beat just until smooth.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as well.",
+        "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-maple-sugar-glaze",
+      "name": "Homemade Maple Sugar Glaze",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-maple-syrup",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-maple-sugar-glaze",
+        "quantity": 162,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Break up lumps in the powdered sugar, then whisk in maple syrup, milk and vanilla until smooth.",
+        "Drizzle onto cooled baked goods and allow the surface to set.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as well.",
+        "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-semisweet-ganache",
+      "name": "Homemade Semisweet Chocolate Ganache",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-chocolate-semisweet-milk-soy-free",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 113,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-semisweet-ganache",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Stovetop",
+        "Saucepan",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Check the chocolate label for milk, soy and any cross-contact concerns. Put the finely chopped chocolate in a dry heatproof bowl.",
+        "Heat the cream in a saucepan just until steaming and beginning to simmer at the edges. Pour over chocolate and rest for several minutes.",
+        "Stir gently from the center outward until smooth and glossy. Use warm as a glaze or cool until spreadable.",
+        "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as well.",
+        "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
