@@ -15593,7 +15593,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoon"
       },
       {
-        "token": "recipe-ingredient-curry-powder",
+        "token": "spice-curry-powder",
         "item": "curry powder",
         "quantity": 2,
         "unit": "tablespoons"
@@ -37906,5 +37906,480 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.epicurious.com/recipes/food/views/chocolate-glaze-51157030"
+  },
+  {
+    "id": "homemade-garam-masala",
+    "admissionVersion": 1,
+    "name": "Homemade Garam Masala",
+    "category": "Seasoning Mixes",
+    "description": "A convenient ground-spice version of the aromatic warming blend. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-garam-masala",
+      "slug": "spice-garam-masala",
+      "quantity": 8.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cardamom-ground",
+        "item": "ground cardamom",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured spices in a dry bowl until evenly distributed.",
+      "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients; adjust seasoning to taste when using."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 54,
+      "protein": 2,
+      "carbs": 10,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://veenaazmanov.com/homemade-garam-masala-spice-mix/"
+  },
+  {
+    "id": "homemade-curry-powder",
+    "admissionVersion": 1,
+    "name": "Homemade Mild Curry Powder",
+    "category": "Seasoning Mixes",
+    "description": "Turmeric-forward mild curry powder for sauces, stews and vegetables. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-curry-powder",
+      "slug": "spice-curry-powder",
+      "quantity": 8,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-turmeric",
+        "item": "ground turmeric",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured spices in a dry bowl until evenly distributed.",
+      "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients; adjust seasoning to taste when using."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 49,
+      "protein": 2,
+      "carbs": 9,
+      "fat": 1.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.sprinklesandsprouts.com/wprm_print/recipe/11556/"
+  },
+  {
+    "id": "homemade-greek-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Greek-Style Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Oregano-forward herb blend for vegetables, chicken and fish. Approximate batch yield.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-greek-seasoning",
+      "slug": "spice-greek-seasoning",
+      "quantity": 7.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-basil",
+        "item": "dried basil",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured spices in a dry bowl until evenly distributed.",
+      "Store in a labeled airtight jar in a cool, dark cupboard. Check packaged spice labels for allergens and added ingredients; adjust seasoning to taste when using."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 40,
+      "protein": 1,
+      "carbs": 9,
+      "fat": 0.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.goodlifeeats.com/greek-seasoning/"
+  },
+  {
+    "id": "homemade-chocolate-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Cream Cheese Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Tangy cocoa frosting for cakes and cupcakes. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-cream-cheese-frosting",
+      "slug": "baking-chocolate-cream-cheese-frosting",
+      "quantity": 378,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-cheese",
+        "item": "full-fat block cream cheese, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 56,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "unsweetened cocoa powder",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened butter and cream cheese just until smooth. Sift the sugar and cocoa to break up lumps.",
+      "Mix in the sugar and cocoa gradually at low speed, then add vanilla and beat just until smooth.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as well.",
+      "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1510,
+      "protein": 12,
+      "carbs": 199,
+      "fat": 82
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.rachelcooks.com/chocolate-cream-cheese-frosting/"
+  },
+  {
+    "id": "homemade-maple-sugar-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Maple Sugar Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Pourable maple glaze for scones and cooled pastries. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-maple-sugar-glaze",
+      "slug": "baking-maple-sugar-glaze",
+      "quantity": 162,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-maple-syrup",
+        "item": "pure maple syrup",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Break up lumps in the powdered sugar, then whisk in maple syrup, milk and vanilla until smooth.",
+      "Drizzle onto cooled baked goods and allow the surface to set.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as well.",
+      "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 558,
+      "protein": 0.5,
+      "carbs": 141,
+      "fat": 0.5
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/maple-glaze-51226220"
+  },
+  {
+    "id": "homemade-semisweet-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade Semisweet Chocolate Ganache",
+    "category": "Frostings & Glazes",
+    "description": "Equal-weight chocolate and cream ganache for pouring or soft filling. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-semisweet-ganache",
+      "slug": "baking-semisweet-ganache",
+      "quantity": 226,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-chocolate-semisweet-milk-soy-free",
+        "item": "semisweet baking chocolate, milk- and soy-free formulation, finely chopped",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 113,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Check the chocolate label for milk, soy and any cross-contact concerns. Put the finely chopped chocolate in a dry heatproof bowl.",
+      "Heat the cream in a saucepan just until steaming and beginning to simmer at the edges. Pour over chocolate and rest for several minutes.",
+      "Stir gently from the center outward until smooth and glossy. Use warm as a glaze or cool until spreadable.",
+      "Use promptly or refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days. Refrigerate finished items as well.",
+      "If extra ingredients were added or recovered weight differs materially, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 975,
+      "protein": 7,
+      "carbs": 62,
+      "fat": 79
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/chocolate-ganache-recipe"
   }
 ];

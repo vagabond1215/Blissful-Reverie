@@ -723,4 +723,11 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"baking-chocolate-buttercream","admissionVersion":1,"name":"Chocolate Buttercream Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
   {"slug":"baking-maple-buttercream","admissionVersion":1,"name":"Maple Buttercream Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
   {"slug":"baking-chocolate-sugar-glaze","admissionVersion":1,"name":"Chocolate Sugar Glaze","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"spice-cardamom-ground","admissionVersion":1,"name":"Cardamom (Ground)","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Ground Cardamom"]},
+  {"slug":"baking-chocolate-semisweet-milk-soy-free","admissionVersion":1,"name":"Semisweet Baking Chocolate (Milk- and Soy-Free)","category":"Baking","tags":["Vegetarian","Vegan"]},
+  {"slug":"spice-curry-powder","admissionVersion":1,"name":"Mild Curry Powder","category":"Spice","tags":["Vegetarian","Vegan"]},
+  {"slug":"spice-greek-seasoning","admissionVersion":1,"name":"Greek-Style Seasoning","category":"Spice","tags":["Vegetarian","Vegan","Allium"]},
+  {"slug":"baking-chocolate-cream-cheese-frosting","admissionVersion":1,"name":"Chocolate Cream Cheese Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-maple-sugar-glaze","admissionVersion":1,"name":"Maple Sugar Glaze","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-semisweet-ganache","admissionVersion":1,"name":"Semisweet Chocolate Ganache","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
 ];
