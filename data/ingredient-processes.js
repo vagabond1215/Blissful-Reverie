@@ -3714,7 +3714,7 @@
       "instructions": [
         "Beat softened butter until creamy, then incorporate the marshmallow creme and vanilla. Add sifted powdered sugar in several additions on low speed.",
         "Whip briefly on medium speed until fluffy. Use for spreading or piping soft swirls; do not add milk unless recording a modified batch manually.",
-        "Refrigerate in a covered container within 2 hours and use within 4 days, or freeze. Thaw in the refrigerator, then soften briefly and rewhip before use.",
+        "Refrigerate in a covered container within 2 hours and use within 4 days or the remaining refrigerated life of the marshmallow creme, whichever is shorter. If freezing, freeze promptly while fresh, thaw in the refrigerator, and use the remaining storage life; soften briefly and rewhip before use.",
         "The batch weight is an estimate. If the recovered weight differs materially or extra ingredients were used, record actual amounts manually rather than using the fixed-yield Pantry action."
       ]
     },
