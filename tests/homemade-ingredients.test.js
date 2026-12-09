@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 57);
+assert.equal(recipes.length, 63);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -160,4 +160,21 @@ const insufficient = inventoryUnits.executeProcess({ inventory: madeDiplomat.inv
 assert.equal(insufficient.ok, false, 'Do not produce another batch from insufficient stock');
 assert.deepEqual(insufficient.inventory, madeDiplomat.inventory);
 
-console.log('Verified all 57 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const dryRanch = recipes.find((entry) => entry.id === 'homemade-ranch-seasoning');
+assert.deepEqual(dryRanch.allergens, ['dairy']);
+assert(canonical.get(dryRanch.makes.slug).tags.includes('Contains Dairy'));
+assert(!dryRanch.tags.includes('Vegan'));
+for (const id of ['homemade-lemon-curd', 'homemade-chocolate-pastry-cream']) {
+  const recipe = recipes.find((entry) => entry.id === id);
+  assert.deepEqual(recipe.allergens, ['dairy', 'eggs']);
+  assert(canonical.get(recipe.makes.slug).tags.includes('Contains Eggs'));
+  assert(recipe.makes.quantity <= recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0));
+}
+assert(recipes.find((entry) => entry.id === 'homemade-chocolate-pastry-cream').ingredients.some((line) => line.token === 'baking-vanilla-pastry-cream'));
+const caramel = recipes.find((entry) => entry.id === 'homemade-salted-caramel-sauce');
+assert.deepEqual(caramel.allergens, ['dairy']);
+assert(caramel.ingredients.some((line) => inventoryUnits.isPantryExemptRecipeLine(line)));
+assert(!processById.get(caramel.makes.processId).inputs.some((line) => line.slug === 'recipe-ingredient-water'));
+
+console.log('Verified all 63 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
