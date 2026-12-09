@@ -26578,10 +26578,10 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-dry-onion-soup-mix",
+        "token": "spice-onion-soup-mix",
         "item": "dry onion soup mix",
-        "quantity": 1,
-        "unit": "packet"
+        "quantity": 12,
+        "unit": "tsp"
       },
       {
         "token": "condiment-worcestershire",
@@ -26603,7 +26603,7 @@ window.BLISSFUL_RECIPES = [
       }
     ],
     "instructions": [
-      "Simmer beef broth with onion soup mix and Worcestershire to make au jus.",
+      "Simmer beef broth with the measured onion soup mix and Worcestershire to make au jus; start with half the mix and add the remainder to taste.",
       "Slice baguettes lengthwise and toast lightly.",
       "Warm roast beef in a portion of hot au jus.",
       "Spread baguettes with horseradish mayo, layer with beef and provolone, and serve with bowls of au jus for dipping."
@@ -26635,7 +26635,10 @@ window.BLISSFUL_RECIPES = [
     },
     "allergens": [
       "gluten",
-      "dairy"
+      "dairy",
+      "celery",
+      "eggs",
+      "fish"
     ]
   },
   {
@@ -41509,5 +41512,546 @@ window.BLISSFUL_RECIPES = [
       "soy"
     ],
     "sourceUrl": "https://biancolievito.it/en/colored-mirror-glaze/"
+  },
+  {
+    "id": "homemade-pickling-spice",
+    "admissionVersion": 1,
+    "name": "Homemade Pickling Spice",
+    "category": "Seasoning Mixes",
+    "description": "Whole-spice blend for flavoring refrigerator pickles, braises and brines; not a preservation formula. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-pickling-spice",
+      "slug": "spice-pickling-spice",
+      "quantity": 15,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-mustard-seed-yellow",
+        "item": "yellow mustard seeds",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-seed-whole",
+        "item": "whole coriander seeds",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-allspice-whole",
+        "item": "whole allspice berries",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-peppercorn-whole",
+        "item": "whole black peppercorns",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cloves-whole",
+        "item": "whole cloves",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dill-seed",
+        "item": "dill seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-crushed-red-pepper",
+        "item": "crushed red pepper flakes",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the measured whole spices in a dry bowl. Stir before each use, as different-sized spices settle.",
+      "For cooking, place in a spice bag or strain out whole spices before eating. For shelf-stable canning, follow a separately tested recipe exactly; this blend provides flavor only and does not replace required vinegar, salt, processing or other safety controls.",
+      "Store in a labeled airtight container away from heat and moisture; use within 3 months for best flavor or sooner if an ingredient's label requires it."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 87,
+      "protein": 4,
+      "carbs": 10,
+      "fat": 5
+    },
+    "allergens": [
+      "mustard"
+    ],
+    "sourceUrl": "https://www.williams-sonoma.com/recipe/homemade-pickling-spice.html"
+  },
+  {
+    "id": "homemade-onion-soup-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Dry Onion Soup Mix",
+    "category": "Seasoning Mixes",
+    "description": "Beef-bouillon and dried-onion seasoning for soups, dips and au jus. One batch is an approximate packet replacement; sodium depends on the bouillon label. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-onion-soup-mix",
+      "slug": "spice-onion-soup-mix",
+      "quantity": 12,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-onion-flakes",
+        "item": "dried onion flakes",
+        "quantity": 8,
+        "unit": "tsp"
+      },
+      {
+        "token": "bev-beef-bouillon",
+        "item": "granulated beef bouillon (choose a formulation without wheat, gluten, soy or other undeclared allergens; check label)",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-celery-seed",
+        "item": "celery seed",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix the dry ingredients thoroughly, using granulated bouillon rather than paste or cubes. Check the bouillon label for allergens and sodium; if the formulation differs from the declared ingredients, do not rely on this card for allergy safety.",
+      "For au jus, start with half the batch in 4 cups of broth and add the rest to taste; simmer until the onion flakes soften. One 12-tsp batch is an approximate substitute for a dry soup mix envelope.",
+      "Store in a labeled airtight container away from heat and moisture; use within 3 months for best flavor or sooner if an ingredient's label requires it."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes"
+    ],
+    "nutritionPerServing": {
+      "calories": 72,
+      "protein": 3,
+      "carbs": 15,
+      "fat": 0.5
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://therecipecritic.com/onion-soup-mix/"
+  },
+  {
+    "id": "homemade-garlic-herb-bread-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Garlic Herb Bread Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Salt-free dry herb blend for garlic bread, compound butter and focaccia; no cheese or butter in the stored mix. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-garlic-herb-bread-seasoning",
+      "slug": "spice-garlic-herb-bread-seasoning",
+      "quantity": 15.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-basil",
+        "item": "dried basil",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry herbs and spices. For garlic bread, stir 1–2 tsp into 4 tbsp softened butter or olive oil and season with salt to taste, then spread on bread and toast.",
+      "Store the dry mix separately; do not store homemade garlic-in-oil mixtures at room temperature.",
+      "Store in a labeled airtight container away from heat and moisture; use within 3 months for best flavor or sooner if an ingredient's label requires it."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 90,
+      "protein": 4,
+      "carbs": 18,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.southernplate.com/zesty-bread-seasoning/"
+  },
+  {
+    "id": "homemade-bavarian-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Vanilla Bavarian Cream",
+    "category": "Frostings & Glazes",
+    "description": "Classic gelatin-set cooked vanilla custard lightened with whipped cream; for chilled molded desserts and supported cake fillings. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-bavarian-cream",
+      "slug": "baking-bavarian-cream",
+      "quantity": 540,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks",
+        "quantity": 54,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 50,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-gelatin-powder",
+        "item": "unflavored powdered gelatin",
+        "quantity": 7,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy whipping cream",
+        "quantity": 200,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Sprinkle gelatin over the cold measured water and let hydrate for 5 minutes. Warm milk until steaming; separately whisk yolks with sugar.",
+      "Gradually temper the yolks with warm milk, return to the saucepan and stir over low heat until the custard coats a spoon and reaches 170–175°F (77–79°C). Do not boil. Remove from heat, stir in gelatin until dissolved, strain and add vanilla.",
+      "Cool the custard in an ice bath, stirring until cool and starting to thicken but still fluid. Whip the cold cream to soft peaks and gently fold into the custard. Transfer to a mold or supported cake ring; refrigerate promptly and chill at least 4 hours.",
+      "Refrigerate within 2 hours and use within 3 days. Keep assembled desserts chilled.",
+      "Weigh the recovered batch. If extra ingredients were added or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes"
+    ],
+    "nutritionPerServing": {
+      "calories": 1175,
+      "protein": 20,
+      "carbs": 68,
+      "fat": 91
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/michael-symon/bavarian-cream-recipe-1939359"
+  },
+  {
+    "id": "homemade-chocolate-mousse-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Mousse Filling",
+    "category": "Frostings & Glazes",
+    "description": "Eggless chilled chocolate mousse made from prepared semisweet ganache and whipped cream; intended for supported cake layers, not exterior frosting. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-mousse-filling",
+      "slug": "baking-chocolate-mousse-filling",
+      "quantity": 426,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-semisweet-ganache",
+        "item": "prepared semisweet ganache",
+        "quantity": 226,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy whipping cream",
+        "quantity": 200,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Gently warm prepared ganache just until fluid, then cool until barely warm and still pourable. If using chilled ganache, warm only the measured amount needed.",
+      "Whip the cold cream to medium peaks. Stir a small portion into the ganache to lighten it, then gently fold in the remaining whipped cream. Use in a cake ring or within a buttercream dam before it sets.",
+      "Refrigerate within 2 hours and chill at least 4 hours before slicing. Use within 3 days or the remaining storage life of the original ganache, whichever is shorter. Keep filled cakes refrigerated.",
+      "Weigh the recovered batch. If extra ingredients were added or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1655,
+      "protein": 12,
+      "carbs": 68,
+      "fat": 151
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.sugarologie.com/recipes/chocolate-mousse"
+  },
+  {
+    "id": "homemade-strawberry-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Strawberry Pastry Filling",
+    "category": "Frostings & Glazes",
+    "description": "Fresh strawberry filling thickened with cornstarch for cakes, cupcakes and pastries; refrigerated preparation, not shelf-stable jam. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-strawberry-pastry-filling",
+      "slug": "baking-strawberry-pastry-filling",
+      "quantity": 320,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-strawberry",
+        "item": "hulled and diced strawberries",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 50,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 2,
+        "unit": "tbsp",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Combine strawberries, sugar and lemon juice in a saucepan. Cook over medium heat until juicy and softened, stirring occasionally.",
+      "Mix cornstarch with the measured cold water until smooth. Stir into the fruit and bring to a gentle boil; stir until thickened and glossy, about 1 minute. Cook further as needed to reach a thick filling consistency.",
+      "Cool promptly in a shallow covered container and refrigerate within 2 hours. Use chilled within 4 days. Use a buttercream dam for layer cakes and keep filled desserts refrigerated; this is not a canning recipe.",
+      "Weigh the recovered batch. If extra ingredients were added or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 346,
+      "protein": 2,
+      "carbs": 89,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://wilton.com/strawberry-cake-filling/wlblogrecip-22317/"
   }
 ];
