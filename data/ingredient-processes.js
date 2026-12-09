@@ -3718,6 +3718,396 @@
         "The batch weight is an estimate. If the recovered weight differs materially or extra ingredients were used, record actual amounts manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-berbere",
+      "name": "Homemade Berbere Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 9,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-fenugreek-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cardamom-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-turmeric",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-berbere",
+        "quantity": 17.75,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir together the measured ground spices until evenly distributed in a dry mixing bowl.",
+        "Store in a labeled, airtight jar in a cool dark cupboard; use within 3 months for best aroma. Check spice labels for allergens and season the dish separately."
+      ]
+    },
+    {
+      "id": "homemade-tandoori-masala",
+      "name": "Homemade Tandoori Masala",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-amchur",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-turmeric",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cardamom-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-tandoori-masala",
+        "quantity": 21.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir together the measured ground spices until evenly distributed in a dry mixing bowl.",
+        "Store in a labeled, airtight jar in a cool dark cupboard; use within 3 months for best aroma. Check spice labels for allergens and season the dish separately."
+      ]
+    },
+    {
+      "id": "homemade-jamaican-curry-powder",
+      "name": "Homemade Jamaican-Style Curry Powder",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-turmeric",
+          "quantity": 9,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-fenugreek-ground",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-mustard-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-jamaican-curry-powder",
+        "quantity": 21.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir together the measured ground spices until evenly distributed in a dry mixing bowl.",
+        "Store in a labeled, airtight jar in a cool dark cupboard; use within 3 months for best aroma. Check spice labels for allergens and season the dish separately."
+      ]
+    },
+    {
+      "id": "homemade-marshmallow-fondant",
+      "name": "Homemade Marshmallow Fondant",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-mini-marshmallows",
+          "quantity": 227,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 454,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vegetable-shortening",
+          "quantity": 20,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-marshmallow-fondant",
+        "quantity": 700,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Microwave",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Measuring Spoons",
+        "Rubber Spatula"
+      ],
+      "instructions": [
+        "Set aside a small portion of the measured shortening for kneading. Microwave the marshmallows and measured water in a large microwave-safe bowl in 20-second bursts, stirring between bursts until smooth. Let the hot mixture cool enough to handle safely.",
+        "Work in most of the sifted sugar with a spatula, then knead on a clean surface lightly greased with the reserved shortening. Incorporate the remaining measured sugar gradually until pliable. Wrap tightly and rest overnight before rolling.",
+        "Store tightly wrapped in a clean airtight container at cool room temperature for up to a week; refrigerate for longer storage and let soften before kneading. Keep decorated cakes refrigerated if their fillings require it.",
+        "Weigh the recovered batch before adding to Pantry. If you adjust water, sugar or other ingredients, or if the recovered weight differs materially, record the actual quantities manually instead of the fixed-yield action."
+      ]
+    },
+    {
+      "id": "homemade-rolled-fondant",
+      "name": "Homemade Traditional Rolled Fondant",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-gelatin-powder",
+          "quantity": 7,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-light-corn-syrup",
+          "quantity": 80,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vegetable-shortening",
+          "quantity": 14,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-food-grade-glycerin",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 475,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-rolled-fondant",
+        "quantity": 610,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Sprinkle gelatin over the measured cold water and let hydrate for 5 minutes. Warm gently in a heatproof bowl over simmering water until dissolved; avoid boiling.",
+        "Mix the corn syrup and shortening into the gelatin, then remove from the heat and add glycerin and vanilla. Let cool to lukewarm. Gradually incorporate the sifted sugar, using a small amount of the measured sugar to dust the work surface as you knead until smooth.",
+        "Wrap tightly to prevent drying and allow to rest before rolling. Keep in an airtight container at cool room temperature for up to a week; refrigerate for longer storage and bring to room temperature before kneading. Do not freeze.",
+        "Weigh the recovered batch before adding to Pantry. If you adjust water, sugar or other ingredients, or if the recovered weight differs materially, record the actual quantities manually instead of the fixed-yield action."
+      ]
+    },
+    {
+      "id": "homemade-white-chocolate-mirror-glaze",
+      "name": "Homemade White Chocolate Mirror Glaze",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-gelatin-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-light-corn-syrup",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-sweetened-condensed-milk",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-white-chocolate-soy",
+          "quantity": 150,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-white-chocolate-mirror-glaze",
+        "quantity": 640,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Measuring Spoons",
+        "Instant-Read Thermometer",
+        "Immersion Blender",
+        "Strainer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Use 3 tablespoons of the measured cold tap water to bloom the gelatin for 5–10 minutes. Combine the remaining 4 tablespoons with sugar and corn syrup in a saucepan. Heat to 217°F (103°C), using a thermometer rated for hot syrup.",
+        "Remove from the heat, stir in condensed milk and hydrated gelatin, and pour over the chopped chocolate. Let stand briefly; blend with an immersion blender held below the surface to minimize air bubbles. Strain into a clean container.",
+        "Cool to about 90–95°F (32–35°C), then pour over a fully frozen smooth cake set on a rack. This is the prepared glaze yield, not the amount retained on the cake. Do not return used glaze or cake-contact drips to Pantry.",
+        "If not using immediately, cool promptly and refrigerate covered within 2 hours for up to 3 days. Rewarm gently and check the pouring temperature before use; keep glazed perishable cakes refrigerated.",
+        "Weigh the recovered batch before adding to Pantry. If you adjust water, sugar or other ingredients, or if the recovered weight differs materially, record the actual quantities manually instead of the fixed-yield action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
