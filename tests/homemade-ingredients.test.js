@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 63);
+assert.equal(recipes.length, 69);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -177,4 +177,87 @@ assert.deepEqual(caramel.allergens, ['dairy']);
 assert(caramel.ingredients.some((line) => inventoryUnits.isPantryExemptRecipeLine(line)));
 assert(!processById.get(caramel.makes.processId).inputs.some((line) => line.slug === 'recipe-ingredient-water'));
 
-console.log('Verified all 63 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const wave8 = [
+  {
+    "id": "homemade-adobo-seasoning",
+    "slug": "spice-adobo-seasoning",
+    "quantity": 19.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-sazon-seasoning",
+    "slug": "spice-sazon-seasoning",
+    "quantity": 17.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-baharat",
+    "slug": "spice-baharat",
+    "quantity": 11.25,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-italian-meringue-buttercream",
+    "slug": "baking-italian-meringue-buttercream",
+    "quantity": 630,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-french-buttercream",
+    "slug": "baking-french-buttercream",
+    "quantity": 430,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-marshmallow-frosting",
+    "slug": "baking-marshmallow-frosting",
+    "quantity": 337,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  }
+];
+for (const expected of wave8) {
+  const recipe = recipes.find((entry) => entry.id === expected.id);
+  assert(recipe, expected.id);
+  assert.equal(recipe.makes.slug, expected.slug);
+  assert.equal(recipe.makes.quantity, expected.quantity);
+  assert.equal(recipe.makes.unit, expected.unit);
+  assert.deepEqual(recipe.allergens, expected.allergens);
+  if (recipe.category === 'Seasoning Mixes') {
+    assert.equal(recipe.makes.quantity, recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0));
+  } else {
+    assert(canonical.get(expected.slug).tags.includes('Contains Dairy'));
+    assert(canonical.get(expected.slug).tags.includes('Contains Eggs'));
+    assert(!recipe.tags.includes('Vegan'));
+  }
+}
+for (const [id, token] of [
+  ['homemade-italian-meringue-buttercream', 'baking-egg-whites-pasteurized'],
+  ['homemade-french-buttercream', 'baking-egg-yolks-pasteurized'],
+]) {
+  const recipe = recipes.find((entry) => entry.id === id);
+  assert(recipe.ingredients.some((line) => line.token === token));
+  assert(recipe.instructions.some((step) => step.includes('240°F')));
+  assert.equal(recipe.ingredients.filter(inventoryUnits.isPantryExemptRecipeLine).length, 1);
+  assert(!processById.get(id).inputs.some((line) => line.slug === 'recipe-ingredient-water'));
+}
+assert(recipes.find((entry) => entry.id === 'homemade-marshmallow-frosting').ingredients.some((line) => line.token === 'baking-marshmallow-creme'));
+assert(canonical.get('baking-marshmallow-creme').tags.includes('Contains Eggs'));
+assert(recipes.find((entry) => entry.id === 'homemade-sazon-seasoning').ingredients.some((line) => line.token === 'spice-annatto-ground'));
+
+console.log('Verified all 69 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
