@@ -168,3 +168,7 @@ populated historical backup/restore fixture before extracting planner or shoppin
 logic. Re-run the browser smoke matrix after any UI change.
 
 Generated `Ingredient Spotlight` / `Spotlight Skillet` entries still share the runtime recipe catalog path. Separating generated ideas from the trusted curated catalog remains a follow-up because that change affects planning, matching, and shopping behavior beyond this render-scale integration.
+
+## Parallel catalog expansion: Culinary Foundations
+
+See [Culinary Foundations expansion roadmap](culinary-foundations-roadmap.md) for the additive soup, stock, broth, culinary base and gravy program (CF-01 onward). This track does not supersede the seasonings/frostings/glazes expansion, outstanding PRs, or current browser and persistence work. Check live main, open PRs and hosted validation before continuing either catalog track.

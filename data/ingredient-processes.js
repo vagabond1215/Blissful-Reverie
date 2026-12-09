@@ -4724,6 +4724,116 @@
         "Weigh the recovered batch before recording it. If the weight differs materially, the fruit is strained, or ingredients are adjusted, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-brown-gravy-mix",
+      "name": "Homemade Brown (Beef) Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "bev-beef-bouillon",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-brown-gravy-mix",
+        "quantity": 72,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the dry ingredients into a clean, completely dry mixing bowl. Stir thoroughly, breaking up clumps. Use only commercially dried, shelf-stable powder and spices; no fresh ingredients, liquid bouillon, paste, meat, fat or dairy. Check every package for allergens, sodium, storage directions and dates. The specified bouillon is formulated at 4 g per cup and contains celery; a different formulation changes the recipe and allergen profile.",
+        "Transfer to a clean dry airtight container. Label with name, batch date, ingredients and allergens. Keep cool, dark and dry; use a dry spoon and stir before measuring. For best quality use within 3 months or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "To prepare approximately 1 cup gravy, whisk 18 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil over medium heat, whisking, and cook about 1 minute until thickened. Serve hot; adjust the thickness with water as needed. Do not add salt without tasting. The full 72 g batch makes approximately 4 cups prepared gravy.",
+        "Cool any cooked gravy promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring gravy to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+        "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 72 g batch; if recovered weight or ingredients differ materially, record actual quantities manually."
+      ]
+    },
+    {
+      "id": "homemade-chicken-gravy-mix",
+      "name": "Homemade Chicken Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "bev-chicken-bouillon",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-chicken-gravy-mix",
+        "quantity": 72,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the dry ingredients into a clean, completely dry mixing bowl. Stir thoroughly, breaking up clumps. Use only commercially dried, shelf-stable powder and spices; no fresh ingredients, liquid bouillon, paste, meat, fat or dairy. Check every package for allergens, sodium, storage directions and dates. The specified bouillon is formulated at 4 g per cup and contains celery; a different formulation changes the recipe and allergen profile.",
+        "Transfer to a clean dry airtight container. Label with name, batch date, ingredients and allergens. Keep cool, dark and dry; use a dry spoon and stir before measuring. For best quality use within 3 months or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "To prepare approximately 1 cup gravy, whisk 18 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil over medium heat, whisking, and cook about 1 minute until thickened. Serve hot; adjust the thickness with water as needed. Do not add salt without tasting. The full 72 g batch makes approximately 4 cups prepared gravy.",
+        "Cool any cooked gravy promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring gravy to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+        "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 72 g batch; if recovered weight or ingredients differ materially, record actual quantities manually."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

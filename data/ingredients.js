@@ -815,4 +815,33 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"baking-cinnamon-apple-pastry-filling","admissionVersion":1,"name":"Cinnamon Apple Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Cinnamon Apple Cake Filling"]},
   {"slug":"baking-peach-pastry-filling","admissionVersion":1,"name":"Peach Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Peach Cake Filling"]},
   {"slug":"baking-blackberry-pastry-filling","admissionVersion":1,"name":"Blackberry Pastry Filling","category":"Baking","tags":["Vegetarian","Vegan"],"aliases":["Blackberry Cake Filling"]},
+  {
+    "slug": "spice-brown-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Brown (Beef) Gravy Mix",
+    "category": "Spice",
+    "tags": [
+      "Dry Mix",
+      "Gravy Mix",
+      "Contains Celery"
+    ],
+    "aliases": [
+      "Brown Gravy Mix",
+      "Beef Gravy Mix"
+    ]
+  },
+  {
+    "slug": "spice-chicken-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Chicken Gravy Mix",
+    "category": "Spice",
+    "tags": [
+      "Dry Mix",
+      "Gravy Mix",
+      "Contains Celery"
+    ],
+    "aliases": [
+      "Dry Chicken Gravy Mix"
+    ]
+  },
 ];
