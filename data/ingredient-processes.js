@@ -3394,6 +3394,330 @@
         "If extra ingredients were added or recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-adobo-seasoning",
+      "name": "Homemade Puerto Rican-Style Adobo Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 1.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-adobo-seasoning",
+        "quantity": 19.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir all measured ground spices together in a clean, dry bowl until uniformly mixed.",
+        "Keep in a labeled airtight jar away from heat, light and moisture. For best flavor use within 3 months or before the oldest ingredient loses its aroma; check packaged spices for allergens."
+      ]
+    },
+    {
+      "id": "homemade-sazon-seasoning",
+      "name": "Homemade Sazón Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-annatto-ground",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-turmeric",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-sazon-seasoning",
+        "quantity": 17.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir all measured ground spices together in a clean, dry bowl until uniformly mixed.",
+        "Keep in a labeled airtight jar away from heat, light and moisture. For best flavor use within 3 months or before the oldest ingredient loses its aroma; check packaged spices for allergens."
+      ]
+    },
+    {
+      "id": "homemade-baharat",
+      "name": "Homemade Baharat",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 2.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 0.375,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 0.375,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-baharat",
+        "quantity": 11.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Stir all measured ground spices together in a clean, dry bowl until uniformly mixed.",
+        "Keep in a labeled airtight jar away from heat, light and moisture. For best flavor use within 3 months or before the oldest ingredient loses its aroma; check packaged spices for allergens."
+      ]
+    },
+    {
+      "id": "homemade-italian-meringue-buttercream",
+      "name": "Homemade Italian Meringue Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 156,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-egg-whites-pasteurized",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cream-of-tartar",
+          "quantity": 1.5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1.5,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 340,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-italian-meringue-buttercream",
+        "quantity": 630,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Stand Mixer",
+        "Saucepan",
+        "Stovetop",
+        "Kitchen Scale",
+        "Measuring Spoons",
+        "Instant-Read Thermometer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Measure out 32 g of the sugar for the whites. Put the remaining 124 g sugar and the measured tap water in a small saucepan; dissolve over medium heat, then boil undisturbed to 240°F (116°C), using a thermometer rated for hot syrup.",
+        "Whip the pasteurized whites with cream of tartar and salt in a stand mixer, slowly adding the reserved sugar until glossy peaks hold. With the mixer on low, carefully stream the hot syrup into the whites between the whisk and bowl wall; keep hands clear of splashes.",
+        "Whip until the meringue is about 80°F (27°C) or cooler. Add the softened butter gradually, then vanilla; continue beating until smooth. Do not rely on syrup alone to pasteurize raw eggs.",
+        "Refrigerate in a covered container within 2 hours and use within 4 days, or freeze. Thaw in the refrigerator, then soften briefly and rewhip before use.",
+        "The batch weight is an estimate. If the recovered weight differs materially or extra ingredients were used, record actual amounts manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-french-buttercream",
+      "name": "Homemade French Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-egg-yolks-pasteurized",
+          "quantity": 90,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1.5,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 227,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-french-buttercream",
+        "quantity": 430,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Stand Mixer",
+        "Saucepan",
+        "Stovetop",
+        "Kitchen Scale",
+        "Measuring Spoons",
+        "Instant-Read Thermometer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Whip the pasteurized yolks in a stand mixer until thick and pale. Combine sugar, salt and measured tap water in a saucepan and heat until dissolved; bring to a boil and cook to 240°F (116°C), checking with a hot-syrup-rated thermometer.",
+        "With the mixer running on medium-low, carefully pour the hot syrup between the whisk and bowl wall. Continue whipping until the yolk foam cools to about 68–72°F (20–22°C). Keep clear of splashes and do not substitute unpasteurized yolks.",
+        "Beat in softened butter a little at a time, then vanilla, until the mixture is smooth and spreadable.",
+        "Refrigerate in a covered container within 2 hours and use within 4 days, or freeze. Thaw in the refrigerator, then soften briefly and rewhip before use.",
+        "The batch weight is an estimate. If the recovered weight differs materially or extra ingredients were used, record actual amounts manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-marshmallow-frosting",
+      "name": "Homemade Marshmallow Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-marshmallow-creme",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-marshmallow-frosting",
+        "quantity": 337,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened butter until creamy, then incorporate the marshmallow creme and vanilla. Add sifted powdered sugar in several additions on low speed.",
+        "Whip briefly on medium speed until fluffy. Use for spreading or piping soft swirls; do not add milk unless recording a modified batch manually.",
+        "Refrigerate in a covered container within 2 hours and use within 4 days, or freeze. Thaw in the refrigerator, then soften briefly and rewhip before use.",
+        "The batch weight is an estimate. If the recovered weight differs materially or extra ingredients were used, record actual amounts manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

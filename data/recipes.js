@@ -40353,5 +40353,543 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/caramel-sauce-recipe"
+  },
+  {
+    "id": "homemade-adobo-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Puerto Rican-Style Adobo Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Savory dry garlic and oregano seasoning for meats, beans and vegetables, not canned chipotles in adobo sauce. Approximate batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-adobo-seasoning",
+      "slug": "spice-adobo-seasoning",
+      "quantity": 19.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 1.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir all measured ground spices together in a clean, dry bowl until uniformly mixed.",
+      "Keep in a labeled airtight jar away from heat, light and moisture. For best flavor use within 3 months or before the oldest ingredient loses its aroma; check packaged spices for allergens."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 123,
+      "protein": 5,
+      "carbs": 27,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.cookingwithdiannemorin.com/recipes/homemade-adobo-seasoning"
+  },
+  {
+    "id": "homemade-sazon-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Sazón Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Salt-free Puerto Rican-style achiote blend for golden rice, beans and stews; add salt separately. Approximate batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sazon-seasoning",
+      "slug": "spice-sazon-seasoning",
+      "quantity": 17.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-annatto-ground",
+        "item": "ground annatto (achiote)",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-turmeric",
+        "item": "ground turmeric",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir all measured ground spices together in a clean, dry bowl until uniformly mixed.",
+      "Keep in a labeled airtight jar away from heat, light and moisture. For best flavor use within 3 months or before the oldest ingredient loses its aroma; check packaged spices for allergens."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 139,
+      "protein": 5,
+      "carbs": 25,
+      "fat": 5
+    },
+    "allergens": [],
+    "sourceUrl": "https://madewithsazon.com/homemade-sazon-sazon-puertorriqueno/"
+  },
+  {
+    "id": "homemade-baharat",
+    "admissionVersion": 1,
+    "name": "Homemade Baharat",
+    "category": "Seasoning Mixes",
+    "description": "A Lebanese-style seven-spice blend with warm allspice and cinnamon; no added salt. Approximate batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-baharat",
+      "slug": "spice-baharat",
+      "quantity": 11.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 2.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 0.375,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 0.375,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Stir all measured ground spices together in a clean, dry bowl until uniformly mixed.",
+      "Keep in a labeled airtight jar away from heat, light and moisture. For best flavor use within 3 months or before the oldest ingredient loses its aroma; check packaged spices for allergens."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 68,
+      "protein": 2,
+      "carbs": 13,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.recipetineats.com/baharat/"
+  },
+  {
+    "id": "homemade-italian-meringue-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Italian Meringue Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Silky, syrup-stabilized buttercream for cakes and piping. Use only commercially pasteurized egg whites suitable for whipping. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-italian-meringue-buttercream",
+      "slug": "baking-italian-meringue-buttercream",
+      "quantity": 630,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 156,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 4,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "baking-egg-whites-pasteurized",
+        "item": "pasteurized whippable egg whites",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cream-of-tartar",
+        "item": "cream of tartar",
+        "quantity": 1.5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 1.5,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 340,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Measure out 32 g of the sugar for the whites. Put the remaining 124 g sugar and the measured tap water in a small saucepan; dissolve over medium heat, then boil undisturbed to 240°F (116°C), using a thermometer rated for hot syrup.",
+      "Whip the pasteurized whites with cream of tartar and salt in a stand mixer, slowly adding the reserved sugar until glossy peaks hold. With the mixer on low, carefully stream the hot syrup into the whites between the whisk and bowl wall; keep hands clear of splashes.",
+      "Whip until the meringue is about 80°F (27°C) or cooler. Add the softened butter gradually, then vanilla; continue beating until smooth. Do not rely on syrup alone to pasteurize raw eggs.",
+      "Refrigerate in a covered container within 2 hours and use within 4 days, or freeze. Thaw in the refrigerator, then soften briefly and rewhip before use.",
+      "The batch weight is an estimate. If the recovered weight differs materially or extra ingredients were used, record actual amounts manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "stand-mixer"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 3140,
+      "protein": 13,
+      "carbs": 158,
+      "fat": 276
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/italian-buttercream-recipe"
+  },
+  {
+    "id": "homemade-french-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade French Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Rich yolk-based buttercream, ideal for filling and piping. Use commercially pasteurized yolks or yolks from commercially pasteurized shell eggs. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-french-buttercream",
+      "slug": "baking-french-buttercream",
+      "quantity": 430,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-egg-yolks-pasteurized",
+        "item": "pasteurized egg yolks",
+        "quantity": 90,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "tap water",
+        "quantity": 3,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 1.5,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 227,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whip the pasteurized yolks in a stand mixer until thick and pale. Combine sugar, salt and measured tap water in a saucepan and heat until dissolved; bring to a boil and cook to 240°F (116°C), checking with a hot-syrup-rated thermometer.",
+      "With the mixer running on medium-low, carefully pour the hot syrup between the whisk and bowl wall. Continue whipping until the yolk foam cools to about 68–72°F (20–22°C). Keep clear of splashes and do not substitute unpasteurized yolks.",
+      "Beat in softened butter a little at a time, then vanilla, until the mixture is smooth and spreadable.",
+      "Refrigerate in a covered container within 2 hours and use within 4 days, or freeze. Thaw in the refrigerator, then soften briefly and rewhip before use.",
+      "The batch weight is an estimate. If the recovered weight differs materially or extra ingredients were used, record actual amounts manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "stand-mixer"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 2305,
+      "protein": 15,
+      "carbs": 103,
+      "fat": 208
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://wilton.com/creamy-french-buttercream-frosting-recipe/wlrecip-181/"
+  },
+  {
+    "id": "homemade-marshmallow-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Marshmallow Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Soft whipped marshmallow-creme buttercream for cupcakes and cakes; use egg-based marshmallow creme, not melted mini marshmallows. Estimated batch weight and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-marshmallow-frosting",
+      "slug": "baking-marshmallow-frosting",
+      "quantity": 337,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-marshmallow-creme",
+        "item": "egg-based marshmallow creme",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "powdered sugar, sifted",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened butter until creamy, then incorporate the marshmallow creme and vanilla. Add sifted powdered sugar in several additions on low speed.",
+      "Whip briefly on medium speed until fluffy. Use for spreading or piping soft swirls; do not add milk unless recording a modified batch manually.",
+      "Refrigerate in a covered container within 2 hours and use within 4 days, or freeze. Thaw in the refrigerator, then soften briefly and rewhip before use.",
+      "The batch weight is an estimate. If the recovered weight differs materially or extra ingredients were used, record actual amounts manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1615,
+      "protein": 2,
+      "carbs": 201,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://bakingathome.com/recipe/marshmallow-frosting/"
   }
 ];
