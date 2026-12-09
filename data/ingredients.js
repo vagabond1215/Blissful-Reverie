@@ -712,4 +712,7 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"spice-dried-marjoram","admissionVersion":1,"name":"Marjoram (Dried)","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Dried Marjoram"]},
   {"slug":"spice-poultry-seasoning","admissionVersion":1,"name":"Poultry Seasoning","category":"Spice","tags":["Vegetarian","Vegan"],"aliases":["Poultry Herb Blend"]},
   {"slug":"spice-fajita-seasoning","admissionVersion":1,"name":"Fajita Seasoning","category":"Spice","tags":["Vegetarian","Vegan","Nightshade","Allium"],"aliases":["Fajita Spice Mix"]},
+  {"slug":"baking-vanilla-buttercream","admissionVersion":1,"name":"Vanilla Buttercream Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-cream-cheese-frosting","admissionVersion":1,"name":"Cream Cheese Frosting","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
+  {"slug":"baking-vanilla-glaze","admissionVersion":1,"name":"Vanilla Sugar Glaze","category":"Baking","tags":["Contains Dairy","Vegetarian"]},
 ];
