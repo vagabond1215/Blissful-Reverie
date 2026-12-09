@@ -3085,6 +3085,315 @@
         "If additional ingredients were used or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-lemon-pepper-seasoning",
+      "name": "Homemade Lemon Pepper Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-lemon-peel-dried",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-lemon-pepper-seasoning",
+        "quantity": 10,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix the measured dry ingredients thoroughly in a dry bowl.",
+        "Store in a labeled airtight container in a cool dry cupboard. Check packaged ingredients for allergens and cross-contact; use to taste."
+      ]
+    },
+    {
+      "id": "homemade-chili-seasoning",
+      "name": "Homemade Chili Seasoning Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-chili-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-chili-seasoning",
+        "quantity": 7.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Mix the measured dry ingredients thoroughly in a dry bowl.",
+        "Store in a labeled airtight container in a cool dry cupboard. Check packaged ingredients for allergens and cross-contact; use to taste."
+      ]
+    },
+    {
+      "id": "homemade-ranch-seasoning",
+      "name": "Homemade Buttermilk Ranch Seasoning Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-buttermilk-powder",
+          "quantity": 8,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-chives",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-ranch-seasoning",
+        "quantity": 17.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Mix the measured dry ingredients thoroughly in a dry bowl.",
+        "Store airtight in the refrigerator; follow the opened buttermilk powder storage instructions and earliest use-by date. Use a clean dry spoon and check ingredient labels for allergens."
+      ]
+    },
+    {
+      "id": "homemade-lemon-curd",
+      "name": "Homemade Lemon Curd",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-egg-yolks",
+          "quantity": 72,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 80,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 56,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-lemon-curd",
+        "quantity": 295,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Stovetop",
+        "Saucepan",
+        "Whisk",
+        "Strainer",
+        "Instant-Read Thermometer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Whisk yolks, sugar and lemon juice in a heatproof bowl. Set it over gently simmering water without letting the bowl touch the water.",
+        "Whisk constantly until thickened and the center reaches 170°F (77°C); do not boil. Remove from heat, strain into a clean bowl and whisk in the butter until smooth.",
+        "Cool promptly, refrigerate within 2 hours and use within 4 days. This is a refrigerated or frozen preparation, not a canning recipe.",
+        "If extra ingredients were added or recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-pastry-cream",
+      "name": "Homemade Chocolate Pastry Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-pastry-cream",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-chocolate-semisweet-milk-soy-free",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-pastry-cream",
+        "quantity": 400,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Measure freshly prepared warm pastry cream and the chopped chocolate. Check chocolate packaging for allergens and cross-contact.",
+        "Stir chocolate into the still-warm custard until melted and uniform. Cool promptly in a clean shallow container over an ice bath; refrigerate within 2 hours.",
+        "Use within 3 days or the remaining refrigerated life of the pastry cream, whichever is shorter.",
+        "If extra ingredients were added or recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-salted-caramel-sauce",
+      "name": "Homemade Salted Caramel Sauce",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 99,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 42.5,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 56.5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1.5,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-salted-caramel-sauce",
+        "quantity": 195,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "In a deep heavy-bottomed saucepan of at least 1.5 quarts, stir together the sugar, salt and water. Heat over medium heat until boiling, then gently swirl the pan as the syrup turns amber; do not stir.",
+        "Take the saucepan off the heat. Carefully stir in the butter in small additions, followed by the cream, then vanilla. Hot caramel can bubble violently; keep hands and face away and never touch or taste it while hot.",
+        "Transfer after it has cooled somewhat to a heatproof container, refrigerate within 2 hours and use within 4 days. Warm gently before serving.",
+        "If extra ingredients were added or recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
