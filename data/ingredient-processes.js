@@ -4725,6 +4725,1295 @@
       ]
     },
     {
+      "id": "homemade-breakfast-sausage-seasoning",
+      "name": "Homemade Breakfast Sausage Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-sage",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-marjoram",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-fennel-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-crushed-red-pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-breakfast-sausage-seasoning",
+        "quantity": 14.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+        "Start with 2 to 3 tsp per pound of ground meat; cook a small test patty before adjusting the seasoning. Cook ground pork or beef to 160°F (71°C) and ground poultry to 165°F (74°C).",
+        "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+      ]
+    },
+    {
+      "id": "homemade-rotisserie-chicken-seasoning",
+      "name": "Homemade Rotisserie Chicken Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-rotisserie-chicken-seasoning",
+        "quantity": 15.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+        "Start with 1 to 2 tsp per pound of chicken. Apply to the meat just before roasting; cook poultry to 165°F (74°C) and discard seasoning that contacted raw poultry.",
+        "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+      ]
+    },
+    {
+      "id": "homemade-cheesesteak-seasoning",
+      "name": "Homemade Cheesesteak Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-cheesesteak-seasoning",
+        "quantity": 12.5,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+        "Start with 1 to 2 tsp per pound of beef; adjust to taste after accounting for salty cheese. Cook ground beef to 160°F (71°C).",
+        "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+      ]
+    },
+    {
+      "id": "homemade-ranch-popcorn-seasoning",
+      "name": "Homemade Ranch Popcorn Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-ranch-seasoning",
+          "quantity": 6,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-ranch-popcorn-seasoning",
+        "quantity": 8,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+        "Crush any large dried herb pieces with the back of a spoon before mixing. Sprinkle about 1 to 2 tsp over 4 cups of warm, lightly oiled popcorn; adjust to taste. Check the ranch mix's remaining shelf life.",
+        "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+      ]
+    },
+    {
+      "id": "homemade-old-bay-style-seasoning",
+      "name": "Homemade Old Bay-Style Seafood Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-celery-seed-ground",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-mustard-powder",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-old-bay-style-seasoning",
+        "quantity": 14.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+        "Start with 1 to 2 tsp per pound of seafood or potatoes. Contains celery and mustard; the dry spice mix itself does not contain seafood.",
+        "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+      ]
+    },
+    {
+      "id": "homemade-salt-free-all-purpose-seasoning",
+      "name": "Homemade Salt-Free All-Purpose Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-basil",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-salt-free-all-purpose-seasoning",
+        "quantity": 16,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+        "Start with 1 to 2 tsp per pound of food. Use individual spices with no added salt; this is not a sodium-free guarantee.",
+        "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+      ]
+    },
+    {
+      "id": "homemade-gelatin-stabilized-whipped-cream",
+      "name": "Homemade Gelatin-Stabilized Whipped Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 240,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-gelatin-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-gelatin-stabilized-whipped-cream",
+        "quantity": 270,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator",
+        "Microwave",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Sprinkle gelatin over the measured cold water and let hydrate 5 minutes. Warm gently in a microwave-safe bowl in short bursts until just dissolved; cool to lukewarm without allowing it to set.",
+        "Reserve a spoonful of the measured cream to temper the gelatin. Whip the remaining cold cream with sugar and vanilla until soft peaks form. Stir the reserved cream into the gelatin, drizzle into the whipping cream while mixing, then beat to medium-firm peaks.",
+        "Use immediately for piping or spreading. Refrigerate within 2 hours and use within 2 days; keep decorated desserts chilled.",
+        "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-mirror-glaze",
+      "name": "Homemade Chocolate Mirror Glaze (Cocoa)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-gelatin-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 45,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 105,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-mirror-glaze",
+        "quantity": 350,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Measuring Spoons",
+        "Whisk",
+        "Strainer",
+        "Instant-Read Thermometer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Bloom gelatin in 2 tbsp of the measured cold water. In a saucepan combine cocoa with the remaining 3 tbsp water, then stir in sugar and cream until smooth.",
+        "Heat gently, stirring without incorporating air, until the sugar dissolves and the mixture reaches a gentle simmer. Remove from heat and stir in the hydrated gelatin until fully dissolved. Strain into a clean container.",
+        "Cool to about 86°F (30°C) and pour over a smooth, thoroughly chilled or frozen cake. Do not count glaze that contacted the cake or dripped into a used tray as unused Pantry stock.",
+        "Refrigerate unused clean glaze within 2 hours and use within 3 days; warm gently and check pouring temperature before reuse.",
+        "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-strawberry-buttercream",
+      "name": "Homemade Strawberry Buttercream Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 220,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-strawberry-freeze-dried-powder",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 17,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-strawberry-buttercream",
+        "quantity": 367,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat butter until smooth. Sift the strawberry powder together with powdered sugar and gradually mix into the butter.",
+        "Beat in the measured cream and vanilla until smooth and fluffy; use for spreading or piping.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days. Keep finished pastries refrigerated and soften briefly before spreading.",
+        "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-peanut-butter-frosting",
+      "name": "Homemade Peanut Butter Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "condiment-peanut-butter-smooth",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 135,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-peanut-butter-frosting",
+        "quantity": 370,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened butter and peanut butter together until smooth. Add sifted sugar gradually at low speed.",
+        "Mix in the measured cream and vanilla, then beat until fluffy. Use on cooled cakes or cupcakes.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days. Keep finished pastries refrigerated and soften briefly before spreading.",
+        "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cinnamon-roll-cream-cheese-glaze",
+      "name": "Homemade Cinnamon Roll Cream Cheese Glaze",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 56,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 14,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 18,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cinnamon-roll-cream-cheese-glaze",
+        "quantity": 190,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat cream cheese and butter until completely smooth. Add the powdered sugar, then measured milk and vanilla to make a spreadable glaze.",
+        "Spread over warm, not piping-hot, rolls. For a different consistency, record the adjusted batch manually.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days. Keep finished pastries refrigerated and soften briefly before spreading.",
+        "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-creme-anglaise",
+      "name": "Homemade Classic Crème Anglaise",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-egg-yolks",
+          "quantity": 54,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 45,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-creme-anglaise",
+        "quantity": 345,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Whisk",
+        "Strainer",
+        "Instant-Read Thermometer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Heat milk and cream until steaming. Whisk yolks and sugar until smooth; gradually whisk in some hot dairy to temper the yolks.",
+        "Return to the saucepan and stir continuously over low heat until the sauce coats a spoon and reaches 170–175°F (77–79°C). Do not boil. Remove from heat, stir in vanilla and strain into a clean bowl.",
+        "Cool promptly over an ice bath and refrigerate within 2 hours. Use within 3 days; serve chilled or gently warmed. Do not leave at room temperature.",
+        "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-burger-seasoning",
+      "name": "Homemade Burger Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-burger-seasoning",
+        "quantity": 15.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+        "Season the outside of patties with about 1 to 2 tsp per pound of ground meat to start. Cook ground beef to 160°F (71°C) and ground poultry to 165°F (74°C).",
+        "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-meatloaf-seasoning",
+      "name": "Homemade Meatloaf Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-mustard-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 2,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-meatloaf-seasoning",
+        "quantity": 17,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+        "Start with 2 to 3 tsp per pound of ground meat, accounting for salt in other ingredients. Cook beef or pork meatloaf to 160°F (71°C) or poultry meatloaf to 165°F (74°C).",
+        "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-meatball-seasoning",
+      "name": "Homemade Italian-Style Meatball Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-basil",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-marjoram",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-crushed-red-pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-meatball-seasoning",
+        "quantity": 18.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+        "Start with 2 to 3 tsp per pound of ground meat; adjust for salty cheese. Cook ground beef or pork to 160°F (71°C) and ground poultry to 165°F (74°C).",
+        "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-french-fry-seasoning",
+      "name": "Homemade French Fry Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-french-fry-seasoning",
+        "quantity": 12.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+        "Toss freshly cooked fries with about 1 tsp seasoning per pound to start; add more to taste.",
+        "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-lemon-herb-chicken-seasoning",
+      "name": "Homemade Lemon Herb Chicken Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-lemon-peel-dried",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-rosemary",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-lemon-herb-chicken-seasoning",
+        "quantity": 13,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+        "Rub 1 to 2 tsp per pound of chicken before cooking; cook poultry to 165°F (74°C). Use only commercially dried peel in the stored blend.",
+        "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-steakhouse-dry-rub",
+      "name": "Homemade Steakhouse Dry Rub",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 3,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-mustard-powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-steakhouse-dry-rub",
+        "quantity": 16.25,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+        "Season whole steaks with about 1 to 2 tsp per pound to start. Cook whole cuts of beef to at least 145°F (63°C) with a 3-minute rest.",
+        "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-whipped-cream",
+      "name": "Homemade Chocolate Whipped Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 240,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 18,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-whipped-cream",
+        "quantity": 290,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Chill the bowl and beaters. Sift cocoa and powdered sugar together, then whisk with a small portion of the measured cream to make a smooth paste.",
+        "Add the remaining cream and vanilla and whip on medium speed until medium-firm peaks form. Stop before it becomes grainy.",
+        "Use immediately or refrigerate within 2 hours and use within 1 day. Keep finished desserts chilled.",
+        "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-salted-caramel-buttercream",
+      "name": "Homemade Salted Caramel Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-buttercream",
+          "quantity": 358,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-salted-caramel-sauce",
+          "quantity": 65,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-salted-caramel-buttercream",
+        "quantity": 423,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat the softened prepared vanilla buttercream until smooth. Stir in the cooled, pourable caramel sauce in several small additions until evenly blended.",
+        "Use for spreading and piping on cooled baked goods. Do not add hot caramel, which can melt the frosting.",
+        "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+        "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-coffee-buttercream",
+      "name": "Homemade Coffee Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-instant-espresso",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-coffee-buttercream",
+        "quantity": 340,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Dissolve the instant espresso in the measured cream, stirring until smooth. Beat softened butter until creamy, then gradually add the powdered sugar.",
+        "Beat in the espresso mixture and vanilla until smooth and fluffy. Use on cooled baked goods.",
+        "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+        "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cookies-and-cream-frosting",
+      "name": "Homemade Cookies and Cream Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-buttercream",
+          "quantity": 358,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-chocolate-sandwich-cookies",
+          "quantity": 65,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cookies-and-cream-frosting",
+        "quantity": 423,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator",
+        "Rolling Pin"
+      ],
+      "instructions": [
+        "Beat prepared vanilla buttercream until smooth. Crush the measured sandwich cookies into fine crumbs using a clean bag and rolling pin or the back of a spoon.",
+        "Fold crumbs into the buttercream. Use a wide piping tip or spread with a spatula; larger crumbs can clog piping tips.",
+        "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+        "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-coconut-buttercream",
+      "name": "Homemade Coconut Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 220,
+          "unit": "gram"
+        },
+        {
+          "slug": "bev-coconut-milk",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-coconut-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-coconut-buttercream",
+        "quantity": 360,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat softened butter until smooth. Gradually add powdered sugar, followed by the measured coconut milk and extract.",
+        "Beat until fluffy and spreadable. Check coconut milk and extract labels for other allergens; avoid serving to anyone with a coconut allergy.",
+        "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+        "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cream-cheese-cookie-icing",
+      "name": "Homemade Cream Cheese Cookie Icing",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 85,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 140,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cream-cheese-cookie-icing",
+        "quantity": 235,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Rubber Spatula",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat cream cheese until smooth. Gradually incorporate powdered sugar at low speed, then mix in the measured milk and vanilla until spreadable.",
+        "Spread thinly on fully cooled cookies. This icing stays soft; do not stack or package as shelf-stable decorated cookies.",
+        "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+        "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
       "id": "homemade-brown-gravy-mix",
       "name": "Homemade Brown (Beef) Gravy Mix",
       "kind": "process",

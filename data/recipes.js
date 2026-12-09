@@ -42607,6 +42607,2120 @@ window.BLISSFUL_RECIPES = [
     "sourceUrl": "https://thewhitewhisk.com/blackberry-filling/"
   },
   {
+    "id": "homemade-breakfast-sausage-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Breakfast Sausage Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Sage-forward seasoning for breakfast patties and freezer burritos; no meat in the blend. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-breakfast-sausage-seasoning",
+      "slug": "spice-breakfast-sausage-seasoning",
+      "quantity": 14.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-sage",
+        "item": "rubbed dried sage",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-marjoram",
+        "item": "dried marjoram",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-fennel-ground",
+        "item": "ground fennel",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-crushed-red-pepper",
+        "item": "crushed red pepper flakes",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+      "Start with 2 to 3 tsp per pound of ground meat; cook a small test patty before adjusting the seasoning. Cook ground pork or beef to 160°F (71°C) and ground poultry to 165°F (74°C).",
+      "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 35,
+      "protein": 1,
+      "carbs": 6,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.themidwestkitchenblog.com/homemade-breakfast-sausage-seasoning-no-sugar/"
+  },
+  {
+    "id": "homemade-rotisserie-chicken-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Rotisserie Chicken Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Paprika-forward dry rub with familiar savory roasted-chicken flavor. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-rotisserie-chicken-seasoning",
+      "slug": "spice-rotisserie-chicken-seasoning",
+      "quantity": 15.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+      "Start with 1 to 2 tsp per pound of chicken. Apply to the meat just before roasting; cook poultry to 165°F (74°C) and discard seasoning that contacted raw poultry.",
+      "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 67,
+      "protein": 3,
+      "carbs": 13,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.culinaryhill.com/rotisserie-chicken-seasoning/comment-page-3/"
+  },
+  {
+    "id": "homemade-cheesesteak-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Cheesesteak Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "A savory home-style seasoning for shaved beef, ground beef and steak-and-cheese meal prep; not a claim of a traditional proprietary Philly blend. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cheesesteak-seasoning",
+      "slug": "spice-cheesesteak-seasoning",
+      "quantity": 12.5,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+      "Start with 1 to 2 tsp per pound of beef; adjust to taste after accounting for salty cheese. Cook ground beef to 160°F (71°C).",
+      "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 50,
+      "protein": 2,
+      "carbs": 11,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.5dollardinners.com/homemade-philly-cheesesteak-seasoning/"
+  },
+  {
+    "id": "homemade-ranch-popcorn-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Ranch Popcorn Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "A finely crumbled, dill-forward ranch topping that builds on the existing homemade buttermilk ranch mix. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-ranch-popcorn-seasoning",
+      "slug": "spice-ranch-popcorn-seasoning",
+      "quantity": 8,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-ranch-seasoning",
+        "item": "prepared buttermilk ranch seasoning mix",
+        "quantity": 6,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-dill",
+        "item": "dried dill weed",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+      "Crush any large dried herb pieces with the back of a spoon before mixing. Sprinkle about 1 to 2 tsp over 4 cups of warm, lightly oiled popcorn; adjust to taste. Check the ranch mix's remaining shelf life.",
+      "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 31,
+      "protein": 1,
+      "carbs": 6,
+      "fat": 0.5
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.forkinthekitchen.com/homemade-ranch-popcorn/"
+  },
+  {
+    "id": "homemade-old-bay-style-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Old Bay-Style Seafood Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Celery-and-paprika seafood seasoning inspired by Maryland-style blends; not an exact commercial formula. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-old-bay-style-seasoning",
+      "slug": "spice-old-bay-style-seasoning",
+      "quantity": 14.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-celery-seed-ground",
+        "item": "ground celery seed",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-mustard-powder",
+        "item": "mustard powder",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+      "Start with 1 to 2 tsp per pound of seafood or potatoes. Contains celery and mustard; the dry spice mix itself does not contain seafood.",
+      "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 72,
+      "protein": 3,
+      "carbs": 11,
+      "fat": 3
+    },
+    "allergens": [
+      "celery",
+      "mustard"
+    ],
+    "sourceUrl": "https://www.savorysimple.net/homemade-old-bay-seasoning-recipe/"
+  },
+  {
+    "id": "homemade-salt-free-all-purpose-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Salt-Free All-Purpose Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "No-added-salt herb and spice blend for vegetables, eggs, poultry and everyday meals. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-salt-free-all-purpose-seasoning",
+      "slug": "spice-salt-free-all-purpose-seasoning",
+      "quantity": 16,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-basil",
+        "item": "dried basil",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Mix all measured dry ingredients thoroughly in a clean, dry bowl.",
+      "Start with 1 to 2 tsp per pound of food. Use individual spices with no added salt; this is not a sodium-free guarantee.",
+      "Store in a labeled airtight jar in a cool dark cupboard; follow the shortest ingredient storage instructions, including refrigeration if required by powdered dairy. Use within 3 months for best quality or sooner if required by the ingredient label."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 93,
+      "protein": 4,
+      "carbs": 18,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://extension.unh.edu/recipe/all-purpose-seasoning-blend"
+  },
+  {
+    "id": "homemade-gelatin-stabilized-whipped-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Gelatin-Stabilized Whipped Cream",
+    "category": "Frostings & Glazes",
+    "description": "Light whipped cream stabilized with animal gelatin, distinct from mascarpone frosting. Pipe immediately after whipping. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-gelatin-stabilized-whipped-cream",
+      "slug": "baking-gelatin-stabilized-whipped-cream",
+      "quantity": 270,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy whipping cream",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-gelatin-powder",
+        "item": "unflavored powdered animal gelatin",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 1,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Sprinkle gelatin over the measured cold water and let hydrate 5 minutes. Warm gently in a microwave-safe bowl in short bursts until just dissolved; cool to lukewarm without allowing it to set.",
+      "Reserve a spoonful of the measured cream to temper the gelatin. Whip the remaining cold cream with sugar and vanilla until soft peaks form. Stir the reserved cream into the gelatin, drizzle into the whipping cream while mixing, then beat to medium-firm peaks.",
+      "Use immediately for piping or spreading. Refrigerate within 2 hours and use within 2 days; keep decorated desserts chilled.",
+      "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "microwave"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes"
+    ],
+    "nutritionPerServing": {
+      "calories": 900,
+      "protein": 8,
+      "carbs": 23,
+      "fat": 86
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://sugargeekshow.com/stabilized-whipped-cream/"
+  },
+  {
+    "id": "homemade-chocolate-mirror-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Mirror Glaze (Cocoa)",
+    "category": "Frostings & Glazes",
+    "description": "Dark glossy cocoa-and-cream glaze set with animal gelatin, without white chocolate or condensed milk. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-mirror-glaze",
+      "slug": "baking-chocolate-mirror-glaze",
+      "quantity": 350,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-gelatin-powder",
+        "item": "unflavored powdered animal gelatin",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 5,
+        "unit": "tbsp",
+        "pantryExempt": true
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "sifted unsweetened cocoa powder",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy whipping cream",
+        "quantity": 105,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Bloom gelatin in 2 tbsp of the measured cold water. In a saucepan combine cocoa with the remaining 3 tbsp water, then stir in sugar and cream until smooth.",
+      "Heat gently, stirring without incorporating air, until the sugar dissolves and the mixture reaches a gentle simmer. Remove from heat and stir in the hydrated gelatin until fully dissolved. Strain into a clean container.",
+      "Cool to about 86°F (30°C) and pour over a smooth, thoroughly chilled or frozen cake. Do not count glaze that contacted the cake or dripped into a used tray as unused Pantry stock.",
+      "Refrigerate unused clean glaze within 2 hours and use within 3 days; warm gently and check pouring temperature before reuse.",
+      "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes"
+    ],
+    "nutritionPerServing": {
+      "calories": 1066,
+      "protein": 11,
+      "carbs": 180,
+      "fat": 44
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.recipetineats.com/chocolate-mirror-glaze/"
+  },
+  {
+    "id": "homemade-strawberry-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Strawberry Buttercream Frosting",
+    "category": "Frostings & Glazes",
+    "description": "American buttercream flavored with pure freeze-dried strawberry powder rather than fresh fruit puree. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-strawberry-buttercream",
+      "slug": "baking-strawberry-buttercream",
+      "quantity": 367,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "softened unsalted butter",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 220,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-strawberry-freeze-dried-powder",
+        "item": "pure freeze-dried strawberry powder",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy whipping cream",
+        "quantity": 17,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat butter until smooth. Sift the strawberry powder together with powdered sugar and gradually mix into the butter.",
+      "Beat in the measured cream and vanilla until smooth and fluffy; use for spreading or piping.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days. Keep finished pastries refrigerated and soften briefly before spreading.",
+      "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1780,
+      "protein": 2,
+      "carbs": 232,
+      "fat": 98
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://sallysbakingaddiction.com/strawberry-frosting/"
+  },
+  {
+    "id": "homemade-peanut-butter-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Peanut Butter Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Creamy peanut butter buttercream using smooth shelf-stable peanut butter; check the label for cross-contact and other allergens. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-peanut-butter-frosting",
+      "slug": "baking-peanut-butter-frosting",
+      "quantity": 370,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "softened unsalted butter",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "condiment-peanut-butter-smooth",
+        "item": "smooth peanut butter",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 135,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy whipping cream",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened butter and peanut butter together until smooth. Add sifted sugar gradually at low speed.",
+      "Mix in the measured cream and vanilla, then beat until fluffy. Use on cooled cakes or cupcakes.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days. Keep finished pastries refrigerated and soften briefly before spreading.",
+      "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 2010,
+      "protein": 26,
+      "carbs": 160,
+      "fat": 148
+    },
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ],
+    "sourceUrl": "https://sallysbakingaddiction.com/peanut-butter-frosting/"
+  },
+  {
+    "id": "homemade-cinnamon-roll-cream-cheese-glaze",
+    "admissionVersion": 1,
+    "name": "Homemade Cinnamon Roll Cream Cheese Glaze",
+    "category": "Frostings & Glazes",
+    "description": "Soft tangy glaze for warm cinnamon rolls, thinner than the existing cream cheese frosting. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cinnamon-roll-cream-cheese-glaze",
+      "slug": "baking-cinnamon-roll-cream-cheese-glaze",
+      "quantity": 190,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-cheese",
+        "item": "softened full-fat cream cheese",
+        "quantity": 56,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "softened unsalted butter",
+        "quantity": 14,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 18,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat cream cheese and butter until completely smooth. Add the powdered sugar, then measured milk and vanilla to make a spreadable glaze.",
+      "Spread over warm, not piping-hot, rolls. For a different consistency, record the adjusted batch manually.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days. Keep finished pastries refrigerated and soften briefly before spreading.",
+      "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 704,
+      "protein": 4,
+      "carbs": 103,
+      "fat": 29
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.lecremedelacrumb.com/best-cinnamon-roll-icing/"
+  },
+  {
+    "id": "homemade-creme-anglaise",
+    "admissionVersion": 1,
+    "name": "Homemade Classic Crème Anglaise",
+    "category": "Frostings & Glazes",
+    "description": "Pourable vanilla custard sauce, cooked without starch; distinct from thick pastry cream. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-creme-anglaise",
+      "slug": "baking-creme-anglaise",
+      "quantity": 345,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy whipping cream",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks",
+        "quantity": 54,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Heat milk and cream until steaming. Whisk yolks and sugar until smooth; gradually whisk in some hot dairy to temper the yolks.",
+      "Return to the saucepan and stir continuously over low heat until the sauce coats a spoon and reaches 170–175°F (77–79°C). Do not boil. Remove from heat, stir in vanilla and strain into a clean bowl.",
+      "Cool promptly over an ice bath and refrigerate within 2 hours. Use within 3 days; serve chilled or gently warmed. Do not leave at room temperature.",
+      "Weigh the recovered batch. If ingredients were adjusted or the recovered weight differs materially, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 812,
+      "protein": 16,
+      "carbs": 60,
+      "fat": 56
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/creme-anglaise-vanilla-custard-sauce-recipe-1937918"
+  },
+  {
+    "id": "homemade-burger-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Burger Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Smoky, savory seasoning for burgers and smashburgers, with a touch of brown sugar. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-burger-seasoning",
+      "slug": "spice-burger-seasoning",
+      "quantity": 15.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "brown sugar",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+      "Season the outside of patties with about 1 to 2 tsp per pound of ground meat to start. Cook ground beef to 160°F (71°C) and ground poultry to 165°F (74°C).",
+      "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 87,
+      "protein": 3,
+      "carbs": 19,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://copykat.com/burger-seasoning/"
+  },
+  {
+    "id": "homemade-meatloaf-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Meatloaf Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Sweet-savory onion, mustard and herb blend for traditional meatloaf. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-meatloaf-seasoning",
+      "slug": "spice-meatloaf-seasoning",
+      "quantity": 17,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-mustard-powder",
+        "item": "dry mustard",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "brown sugar",
+        "quantity": 2,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+      "Start with 2 to 3 tsp per pound of ground meat, accounting for salt in other ingredients. Cook beef or pork meatloaf to 160°F (71°C) or poultry meatloaf to 165°F (74°C).",
+      "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 93,
+      "protein": 3,
+      "carbs": 20,
+      "fat": 2
+    },
+    "allergens": [
+      "mustard"
+    ],
+    "sourceUrl": "https://hiphipgourmet.com/meatloaf-seasoning/"
+  },
+  {
+    "id": "homemade-meatball-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Italian-Style Meatball Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Garlic and oregano-forward herb blend for meatballs; breadcrumbs and cheese are added separately if desired. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-meatball-seasoning",
+      "slug": "spice-meatball-seasoning",
+      "quantity": 18.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-basil",
+        "item": "dried basil",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-marjoram",
+        "item": "dried marjoram",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-crushed-red-pepper",
+        "item": "red pepper flakes",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+      "Start with 2 to 3 tsp per pound of ground meat; adjust for salty cheese. Cook ground beef or pork to 160°F (71°C) and ground poultry to 165°F (74°C).",
+      "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 83,
+      "protein": 4,
+      "carbs": 17,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.vincenzosplate.com/authentic-italian-meatballs/"
+  },
+  {
+    "id": "homemade-french-fry-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade French Fry Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Fine-textured paprika and garlic seasoning for hot fries and potato wedges. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-french-fry-seasoning",
+      "slug": "spice-french-fry-seasoning",
+      "quantity": 12.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+      "Toss freshly cooked fries with about 1 tsp seasoning per pound to start; add more to taste.",
+      "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 55,
+      "protein": 2,
+      "carbs": 11,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.recipetineats.com/fries-seasoning/"
+  },
+  {
+    "id": "homemade-lemon-herb-chicken-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Herb Chicken Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Citrus-forward dry blend for chicken and roasted vegetables using fully dried lemon peel. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-herb-chicken-seasoning",
+      "slug": "spice-lemon-herb-chicken-seasoning",
+      "quantity": 13,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "dried lemon peel",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-rosemary",
+        "item": "dried rosemary, crushed",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 2,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+      "Rub 1 to 2 tsp per pound of chicken before cooking; cook poultry to 165°F (74°C). Use only commercially dried peel in the stored blend.",
+      "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 53,
+      "protein": 2,
+      "carbs": 12,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://spiceupyourplate.com/mixes/lemon-herb"
+  },
+  {
+    "id": "homemade-steakhouse-dry-rub",
+    "admissionVersion": 1,
+    "name": "Homemade Steakhouse Dry Rub",
+    "category": "Seasoning Mixes",
+    "description": "Peppery, mustard-accented smoky steak rub, distinct from coarse Montreal seasoning. Estimated batch volume and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-steakhouse-dry-rub",
+      "slug": "spice-steakhouse-dry-rub",
+      "quantity": 16.25,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-black-pepper",
+        "item": "coarsely ground black pepper",
+        "quantity": 4,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 3,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-mustard-powder",
+        "item": "dry mustard",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Combine the measured dry ingredients in a clean dry bowl; break up any lumps and stir until evenly mixed.",
+      "Season whole steaks with about 1 to 2 tsp per pound to start. Cook whole cuts of beef to at least 145°F (63°C) with a 3-minute rest.",
+      "Store in a labeled airtight jar in a cool, dry cupboard. Use within 3 months for best flavor or sooner if required by an ingredient label. Do not return seasoning that touched raw meat to the jar."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 82,
+      "protein": 3,
+      "carbs": 15,
+      "fat": 3
+    },
+    "allergens": [
+      "mustard"
+    ],
+    "sourceUrl": "https://www.certifiedangusbeef.com/en/cooking/recipes/Easy-Steak-Rub"
+  },
+  {
+    "id": "homemade-chocolate-whipped-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Whipped Cream",
+    "category": "Frostings & Glazes",
+    "description": "Soft cocoa whipped topping without gelatin; not intended for load-bearing cake layers. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-whipped-cream",
+      "slug": "baking-chocolate-whipped-cream",
+      "quantity": 290,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy whipping cream",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "unsweetened cocoa powder, sifted",
+        "quantity": 18,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Chill the bowl and beaters. Sift cocoa and powdered sugar together, then whisk with a small portion of the measured cream to make a smooth paste.",
+      "Add the remaining cream and vanilla and whip on medium speed until medium-firm peaks form. Stop before it becomes grainy.",
+      "Use immediately or refrigerate within 2 hours and use within 1 day. Keep finished desserts chilled.",
+      "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 990,
+      "protein": 9,
+      "carbs": 46,
+      "fat": 88
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.bettycrocker.com/recipes/chocolate-whipped-cream-frosting/4c9ac8cd-bd9e-41e7-882b-e7abba940495"
+  },
+  {
+    "id": "homemade-salted-caramel-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Salted Caramel Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "American buttercream flavored with the existing homemade salted caramel sauce. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-salted-caramel-buttercream",
+      "slug": "baking-salted-caramel-buttercream",
+      "quantity": 423,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-salted-caramel-sauce",
+        "item": "prepared salted caramel sauce, cooled to room temperature",
+        "quantity": 65,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the softened prepared vanilla buttercream until smooth. Stir in the cooled, pourable caramel sauce in several small additions until evenly blended.",
+      "Use for spreading and piping on cooled baked goods. Do not add hot caramel, which can melt the frosting.",
+      "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+      "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1965,
+      "protein": 3,
+      "carbs": 261,
+      "fat": 107
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.ihearteating.com/salted-caramel-buttercream-frosting-recipe/"
+  },
+  {
+    "id": "homemade-coffee-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Coffee Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Espresso-flavored American buttercream; contains caffeine. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-coffee-buttercream",
+      "slug": "baking-coffee-buttercream",
+      "quantity": 340,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy whipping cream",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-instant-espresso",
+        "item": "instant espresso powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Dissolve the instant espresso in the measured cream, stirring until smooth. Beat softened butter until creamy, then gradually add the powdered sugar.",
+      "Beat in the espresso mixture and vanilla until smooth and fluffy. Use on cooled baked goods.",
+      "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+      "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1700,
+      "protein": 3,
+      "carbs": 203,
+      "fat": 98
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.americastestkitchen.com/recipes/1803-easy-coffee-buttercream"
+  },
+  {
+    "id": "homemade-cookies-and-cream-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Cookies and Cream Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Vanilla buttercream folded with fine chocolate sandwich cookie crumbs. Select cookies with wheat and soy and check labels for other allergens. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cookies-and-cream-frosting",
+      "slug": "baking-cookies-and-cream-frosting",
+      "quantity": 423,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-chocolate-sandwich-cookies",
+        "item": "finely crushed chocolate sandwich cookies",
+        "quantity": 65,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat prepared vanilla buttercream until smooth. Crush the measured sandwich cookies into fine crumbs using a clean bag and rolling pin or the back of a spoon.",
+      "Fold crumbs into the buttercream. Use a wide piping tip or spread with a spatula; larger crumbs can clog piping tips.",
+      "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+      "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "rolling-pin"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1980,
+      "protein": 5,
+      "carbs": 279,
+      "fat": 95
+    },
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat",
+      "soy"
+    ],
+    "sourceUrl": "https://doniafarms.com/our-recipes/cookies-and-cream-buttercream/"
+  },
+  {
+    "id": "homemade-coconut-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Coconut Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "American buttercream with unsweetened coconut milk and coconut extract; contains coconut and dairy. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-coconut-buttercream",
+      "slug": "baking-coconut-buttercream",
+      "quantity": 360,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter, softened",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 220,
+        "unit": "gram"
+      },
+      {
+        "token": "bev-coconut-milk",
+        "item": "unsweetened full-fat canned coconut milk, stirred smooth",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-coconut-extract",
+        "item": "coconut extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat softened butter until smooth. Gradually add powdered sugar, followed by the measured coconut milk and extract.",
+      "Beat until fluffy and spreadable. Check coconut milk and extract labels for other allergens; avoid serving to anyone with a coconut allergy.",
+      "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+      "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1720,
+      "protein": 2,
+      "carbs": 223,
+      "fat": 97
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://wilton.com/refreshing-coconut-buttercream-frosting-recipe/wlrecip-8846/"
+  },
+  {
+    "id": "homemade-cream-cheese-cookie-icing",
+    "admissionVersion": 1,
+    "name": "Homemade Cream Cheese Cookie Icing",
+    "category": "Frostings & Glazes",
+    "description": "Soft spreadable icing for cookies, distinct from firm-setting royal icing and cinnamon roll glaze; does not dry hard for stacking. Estimated batch yield and nutrition.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cream-cheese-cookie-icing",
+      "slug": "baking-cream-cheese-cookie-icing",
+      "quantity": 235,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-cheese",
+        "item": "softened full-fat block cream cheese",
+        "quantity": 85,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 140,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat cream cheese until smooth. Gradually incorporate powdered sugar at low speed, then mix in the measured milk and vanilla until spreadable.",
+      "Spread thinly on fully cooled cookies. This icing stays soft; do not stack or package as shelf-stable decorated cookies.",
+      "Refrigerate in a covered container within 2 hours (1 hour above 90°F/32°C); use within 4 days or the shortest remaining storage life of any prepared ingredient. Keep decorated desserts refrigerated.",
+      "If the recovered batch weight differs materially or you change the ingredients, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "rubber-spatula"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 865,
+      "protein": 6,
+      "carbs": 146,
+      "fat": 29
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://amindfullmom.com/sugar-cookie-frosting/"
+  },
+  {
     "id": "homemade-brown-gravy-mix",
     "admissionVersion": 1,
     "name": "Homemade Brown (Beef) Gravy Mix",
@@ -42778,5 +44892,4 @@ window.BLISSFUL_RECIPES = [
     ],
     "sourceUrl": "https://godairyfree.org/recipes/homemade-dairy-free-gravy-mix"
   }
-
 ];
