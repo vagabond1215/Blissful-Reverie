@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 113);
+assert.equal(recipes.length, 154);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -783,6 +783,478 @@ assert(cookiesMade.ok);
 assert.deepEqual(cookiesMade.inventory[cookieFrosting.output.slug],{quantity:423,unit:'gram'});
 assert.equal(cookiesMade.inventory[vanillaBase.output.slug]?.quantity || 0,0);
 
+
+const wave14 = [
+  {
+    "id": "homemade-nashville-hot-chicken-seasoning",
+    "slug": "spice-nashville-hot-chicken-seasoning",
+    "quantity": 17,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-buffalo-wing-dry-seasoning",
+    "slug": "spice-buffalo-wing-dry-seasoning",
+    "quantity": 14,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mediterranean-herb-seasoning",
+    "slug": "spice-mediterranean-herb-seasoning",
+    "quantity": 15,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-pizza-seasoning",
+    "slug": "spice-pizza-seasoning",
+    "quantity": 13.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-salt-vinegar-seasoning",
+    "slug": "spice-salt-vinegar-seasoning",
+    "quantity": 8.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-honey-mustard-dry-seasoning",
+    "slug": "spice-honey-mustard-dry-seasoning",
+    "quantity": 12.5,
+    "unit": "tsp",
+    "allergens": [
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-cinnamon-buttercream",
+    "slug": "baking-cinnamon-buttercream",
+    "quantity": 363,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-brown-butter-frosting",
+    "slug": "baking-brown-butter-frosting",
+    "quantity": 338,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-orange-buttercream",
+    "slug": "baking-orange-buttercream",
+    "quantity": 361,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-raspberry-buttercream",
+    "slug": "baking-raspberry-buttercream",
+    "quantity": 375,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-fudge-frosting",
+    "slug": "baking-chocolate-fudge-frosting",
+    "quantity": 330,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-apricot-pastry-glaze",
+    "slug": "baking-apricot-pastry-glaze",
+    "quantity": 125,
+    "unit": "gram",
+    "allergens": []
+  },
+  {
+    "id": "homemade-neutral-fruit-tart-glaze",
+    "slug": "baking-neutral-fruit-tart-glaze",
+    "quantity": 280,
+    "unit": "gram",
+    "allergens": []
+  },
+  {
+    "id": "homemade-almond-cream-frangipane",
+    "slug": "baking-almond-cream-frangipane",
+    "quantity": 350,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs",
+      "gluten",
+      "wheat",
+      "nuts",
+      "tree nuts"
+    ]
+  }
+];
+for (const expected of wave14) {
+  const recipe = recipes.find(r=>r.id===expected.id);
+  assert(recipe,expected.id);
+  assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:expected.unit});
+  assert.deepEqual(recipe.allergens,expected.allergens);
+  if (recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,recipe.ingredients.reduce((s,l)=>s+l.quantity,0));
+  else assert(recipe.makes.quantity <= recipe.ingredients.reduce((s,l)=>s+(l.pantryExempt?l.quantity*15:l.unit==='each'?l.quantity*50:l.quantity),0));
+}
+assert(canonical.get('spice-honey-mustard-dry-seasoning').tags.includes('Contains Mustard'));
+assert(!recipes.find(r=>r.id==='homemade-honey-mustard-dry-seasoning').tags.includes('Vegan'));
+for (const id of ['homemade-neutral-fruit-tart-glaze','homemade-apricot-pastry-glaze']) {
+  const recipe=recipes.find(r=>r.id===id);
+  assert(recipe.ingredients.some(inventoryUnits.isPantryExemptRecipeLine));
+  assert(!processById.get(id).inputs.some(i=>i.slug==='recipe-ingredient-water'));
+}
+const almondCream=recipes.find(r=>r.id==='homemade-almond-cream-frangipane');
+assert(almondCream.instructions.some(s=>s.includes('160°F')));
+assert(almondCream.instructions.some(s=>s.includes('24 hours')));
+assert(almondCream.allergens.includes('tree nuts'));
+const cinnamonProcess=processById.get('homemade-cinnamon-buttercream');
+const cinnamonRaw=Object.fromEntries(vanillaBase.inputs.map(({slug,quantity,unit})=>[slug,{quantity,unit}]));
+cinnamonRaw['spice-cinnamon']={quantity:5,unit:'gram'};
+const cinnamonVanilla=inventoryUnits.executeProcess({inventory:cinnamonRaw,process:vanillaBase});
+assert(cinnamonVanilla.ok);
+const cinnamonMade=inventoryUnits.executeProcess({inventory:cinnamonVanilla.inventory,process:cinnamonProcess});
+assert(cinnamonMade.ok);
+assert.deepEqual(cinnamonMade.inventory[cinnamonProcess.output.slug],{quantity:363,unit:'gram'});
+assert.equal(cinnamonMade.inventory[vanillaBase.output.slug]?.quantity||0,0);
+
+
+const wave15 = [
+  {
+    "id": "homemade-harissa-dry-seasoning",
+    "slug": "spice-harissa-dry-seasoning",
+    "quantity": 14,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-peri-peri-seasoning",
+    "slug": "spice-peri-peri-seasoning",
+    "quantity": 16.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-chaat-masala",
+    "slug": "spice-chaat-masala",
+    "quantity": 15.25,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-chinese-salt-pepper-seasoning",
+    "slug": "spice-chinese-salt-pepper-seasoning",
+    "quantity": 8,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-shichimi-togarashi",
+    "slug": "spice-shichimi-togarashi",
+    "quantity": 12,
+    "unit": "tsp",
+    "allergens": [
+      "sesame"
+    ]
+  },
+  {
+    "id": "homemade-korean-bbq-dry-seasoning",
+    "slug": "spice-korean-bbq-dry-seasoning",
+    "quantity": 18,
+    "unit": "tsp",
+    "allergens": [
+      "sesame"
+    ]
+  },
+  {
+    "id": "homemade-chimichurri-dry-mix",
+    "slug": "spice-chimichurri-dry-mix",
+    "quantity": 14,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-pistachio-buttercream",
+    "slug": "baking-pistachio-buttercream",
+    "quantity": 418,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-lemon-buttercream",
+    "slug": "baking-lemon-buttercream",
+    "quantity": 361,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-white-chocolate-buttercream",
+    "slug": "baking-white-chocolate-buttercream",
+    "quantity": 443,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "soy"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-cremeux",
+    "slug": "baking-chocolate-cremeux",
+    "quantity": 515,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-peanut-butter-ganache",
+    "slug": "baking-peanut-butter-ganache",
+    "quantity": 276,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ]
+  },
+  {
+    "id": "homemade-coconut-pastry-cream",
+    "slug": "baking-coconut-pastry-cream",
+    "quantity": 430,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  }
+];
+for (const expected of wave15) {
+  const recipe = recipes.find(r=>r.id===expected.id);
+  assert(recipe,expected.id);
+  assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:expected.unit});
+  assert.deepEqual(recipe.allergens,expected.allergens);
+  const total=recipe.ingredients.reduce((s,l)=>s+l.quantity,0);
+  if (recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,total);
+  else assert(recipe.makes.quantity<=total);
+}
+for (const id of ['homemade-shawarma-seasoning','homemade-german-buttercream','homemade-diplomat-cream']) assert(recipes.some(r=>r.id===id));
+for (const id of ['homemade-shichimi-togarashi','homemade-korean-bbq-dry-seasoning']) assert(recipes.find(r=>r.id===id).allergens.includes('sesame'));
+assert(canonical.get('baking-pistachio-buttercream').tags.includes('Contains Tree Nuts'));
+assert(canonical.get('baking-coconut-pastry-cream').tags.includes('Contains Coconut'));
+for (const [baseId,outputId] of [
+  ['homemade-creme-anglaise','homemade-chocolate-cremeux'],
+  ['homemade-semisweet-ganache','homemade-peanut-butter-ganache'],
+  ['homemade-vanilla-buttercream','homemade-pistachio-buttercream']
+]) {
+  const from=processById.get(baseId), to=processById.get(outputId);
+  const raw=Object.fromEntries(from.inputs.map(({slug,quantity,unit})=>[slug,{quantity,unit}]));
+  for (const input of to.inputs.filter(i=>i.slug!==from.output.slug)) {
+    if(raw[input.slug]) {assert.equal(raw[input.slug].unit,input.unit);raw[input.slug].quantity+=input.quantity;}
+    else raw[input.slug]={quantity:input.quantity,unit:input.unit};
+  }
+  const prepared=inventoryUnits.executeProcess({inventory:raw,process:from});
+  assert(prepared.ok);
+  const finished=inventoryUnits.executeProcess({inventory:prepared.inventory,process:to});
+  assert(finished.ok);
+  assert.deepEqual(finished.inventory[to.output.slug],{quantity:to.output.quantity,unit:to.output.unit});
+  assert.equal(finished.inventory[from.output.slug]?.quantity||0,0);
+}
+
+
+const wave16 = [
+  {
+    "id": "homemade-kansas-city-bbq-rub",
+    "slug": "spice-kansas-city-bbq-rub",
+    "quantity": 19.75,
+    "unit": "tsp",
+    "allergens": [
+      "mustard",
+      "celery"
+    ]
+  },
+  {
+    "id": "homemade-memphis-bbq-rub",
+    "slug": "spice-memphis-bbq-rub",
+    "quantity": 17.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-texas-brisket-rub",
+    "slug": "spice-texas-brisket-rub",
+    "quantity": 13,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-carolina-bbq-rub",
+    "slug": "spice-carolina-bbq-rub",
+    "quantity": 18.5,
+    "unit": "tsp",
+    "allergens": [
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-blackened-seasoning",
+    "slug": "spice-blackened-seasoning",
+    "quantity": 17.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mediterranean-lamb-seasoning",
+    "slug": "spice-mediterranean-lamb-seasoning",
+    "quantity": 15,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-orange-curd",
+    "slug": "baking-orange-curd",
+    "quantity": 295,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-lime-curd",
+    "slug": "baking-lime-curd",
+    "quantity": 295,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-passion-fruit-curd",
+    "slug": "baking-passion-fruit-curd",
+    "quantity": 305,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-raspberry-curd",
+    "slug": "baking-raspberry-curd",
+    "quantity": 300,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-hazelnut-ganache",
+    "slug": "baking-chocolate-hazelnut-ganache",
+    "quantity": 276,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-white-chocolate-ganache",
+    "slug": "baking-white-chocolate-ganache",
+    "quantity": 240,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "soy"
+    ]
+  },
+  {
+    "id": "homemade-caramel-pastry-cream",
+    "slug": "baking-caramel-pastry-cream",
+    "quantity": 545,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-marshmallow-creme",
+    "slug": "baking-marshmallow-creme",
+    "quantity": 350,
+    "unit": "gram",
+    "allergens": [
+      "eggs"
+    ]
+  }
+];
+for (const expected of wave16) {
+  const recipe=recipes.find(r=>r.id===expected.id);
+  assert(recipe,expected.id);
+  assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:expected.unit});
+  assert.deepEqual(recipe.allergens,expected.allergens);
+  if(recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,recipe.ingredients.reduce((s,l)=>s+l.quantity,0));
+  else assert(recipe.makes.quantity<=recipe.ingredients.reduce((s,l)=>s+(l.pantryExempt?l.quantity*15:l.quantity),0));
+}
+for (const id of ['homemade-orange-curd','homemade-lime-curd','homemade-passion-fruit-curd','homemade-raspberry-curd']) {
+  const recipe=recipes.find(r=>r.id===id);
+  assert(recipe.instructions.some(s=>s.includes('170°F')));
+  assert(recipe.instructions.some(s=>s.includes('not a shelf-stable')));
+}
+const cremeProcess=processById.get('homemade-marshmallow-creme');
+const frostingProcess=processById.get('homemade-marshmallow-frosting');
+assert.equal(cremeProcess.output.slug,'baking-marshmallow-creme');
+assert(cremeProcess.inputs.some(i=>i.slug==='baking-egg-whites-pasteurized'));
+assert(!cremeProcess.inputs.some(i=>i.slug==='recipe-ingredient-water'));
+assert(cremeProcess.instructions.some(s=>s.includes('240°F')));
+const cremeRaw=Object.fromEntries(cremeProcess.inputs.map(({slug,quantity,unit})=>[slug,{quantity,unit}]));
+for (const i of frostingProcess.inputs.filter(i=>i.slug!==cremeProcess.output.slug)) {
+  if(cremeRaw[i.slug]) {assert.equal(cremeRaw[i.slug].unit,i.unit);cremeRaw[i.slug].quantity+=i.quantity;}
+  else cremeRaw[i.slug]={quantity:i.quantity,unit:i.unit};
+}
+const cremeMade=inventoryUnits.executeProcess({inventory:cremeRaw,process:cremeProcess});
+assert(cremeMade.ok);
+const frostingMade=inventoryUnits.executeProcess({inventory:cremeMade.inventory,process:frostingProcess});
+assert(frostingMade.ok);
+assert.deepEqual(frostingMade.inventory[cremeProcess.output.slug],{quantity:250,unit:'gram'});
+assert.deepEqual(frostingMade.inventory[frostingProcess.output.slug],{quantity:337,unit:'gram'});
+const custardBase16=processById.get('homemade-vanilla-pastry-cream');
+const caramelBase16=processById.get('homemade-salted-caramel-sauce');
+const custardRaw16={};
+for(const p of [custardBase16,caramelBase16]) for(const i of p.inputs){
+  if(custardRaw16[i.slug]){assert.equal(custardRaw16[i.slug].unit,i.unit);custardRaw16[i.slug].quantity+=i.quantity;}
+  else custardRaw16[i.slug]={quantity:i.quantity,unit:i.unit};
+}
+const custardMade16=inventoryUnits.executeProcess({inventory:custardRaw16,process:custardBase16});assert(custardMade16.ok);
+const caramelMade16=inventoryUnits.executeProcess({inventory:custardMade16.inventory,process:caramelBase16});assert(caramelMade16.ok);
+const caramelCustard16=processById.get('homemade-caramel-pastry-cream');
+const finalCustard16=inventoryUnits.executeProcess({inventory:caramelMade16.inventory,process:caramelCustard16});assert(finalCustard16.ok);
+assert.deepEqual(finalCustard16.inventory[caramelCustard16.output.slug],{quantity:545,unit:'gram'});
+assert.deepEqual(finalCustard16.inventory[caramelBase16.output.slug],{quantity:115,unit:'gram'});
+assert.equal(finalCustard16.inventory[custardBase16.output.slug]?.quantity||0,0);
+
 // CF-01: Dry gravy mixes are distinct from prepared gravy. Weigh all inputs and the recovered batch.
 for (const [id, slug, bouillon] of [
   ['homemade-brown-gravy-mix', 'spice-brown-gravy-mix', 'bev-beef-bouillon'],
@@ -812,4 +1284,4 @@ for (const [id, slug, bouillon] of [
   assert.deepEqual(third.inventory,second.inventory);
 }
 
-console.log('Verified all 113 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+console.log('Verified all 154 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
