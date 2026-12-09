@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 45);
+assert.equal(recipes.length, 51);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -76,6 +76,8 @@ for (const [legacy, tracked] of [
   ['recipe-ingredient-ras-el-hanout-spice-blend', 'spice-ras-el-hanout'],
   ['recipe-ingredient-jerk-seasoning', 'spice-jerk-seasoning'],
   ['recipe-ingredient-curry-powder', 'spice-curry-powder'],
+  ['recipe-ingredient-mascarpone-cheese', 'dairy-cheese-mascarpone'],
+  ['recipe-ingredient-sweetened-condensed-milk', 'dairy-sweetened-condensed-milk'],
   ['recipe-ingredient-fajita-seasoning', 'spice-fajita-seasoning'],
   ['recipe-ingredient-balsamic-vinaigrette', 'condiment-balsamic-vinaigrette'],
   ['recipe-ingredient-italian-seasoning', 'spice-italian-seasoning'],
@@ -109,4 +111,16 @@ const everything = recipes.find((entry) => entry.id === 'homemade-everything-bag
 assert.deepEqual(everything.allergens, ['sesame']);
 assert(canonical.get(everything.makes.slug).tags.includes('Sesame'));
 
-console.log('Verified all 45 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const royal = recipes.find((entry) => entry.id === 'homemade-royal-icing');
+assert.deepEqual(royal.allergens, ['eggs']);
+assert(canonical.get(royal.makes.slug).tags.includes('Contains Eggs'));
+assert(royal.ingredients.some((line) => line.token === 'baking-egg-whites-pasteurized'));
+for (const id of ['homemade-russian-buttercream', 'homemade-mascarpone-whipped-frosting']) {
+  const recipe = recipes.find((entry) => entry.id === id);
+  assert.deepEqual(recipe.allergens, ['dairy']);
+  assert(canonical.get(recipe.makes.slug).tags.includes('Contains Dairy'));
+  assert.equal(recipe.makes.quantity, recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0));
+}
+
+console.log('Verified all 51 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
