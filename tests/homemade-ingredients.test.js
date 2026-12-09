@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 87);
+assert.equal(recipes.length, 99);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -488,4 +488,152 @@ for (const slug of ['fruit-cherry','fruit-raspberry','fruit-blackberry']) {
   assert.equal(canonical.get(slug).admissionVersion,1);
 }
 
-console.log('Verified all 87 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+
+const wave12 = [
+  {
+    "id": "homemade-breakfast-sausage-seasoning",
+    "slug": "spice-breakfast-sausage-seasoning",
+    "quantity": 14.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-rotisserie-chicken-seasoning",
+    "slug": "spice-rotisserie-chicken-seasoning",
+    "quantity": 15.25,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-cheesesteak-seasoning",
+    "slug": "spice-cheesesteak-seasoning",
+    "quantity": 12.5,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-ranch-popcorn-seasoning",
+    "slug": "spice-ranch-popcorn-seasoning",
+    "quantity": 8,
+    "unit": "tsp",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-old-bay-style-seasoning",
+    "slug": "spice-old-bay-style-seasoning",
+    "quantity": 14.25,
+    "unit": "tsp",
+    "allergens": [
+      "celery",
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-salt-free-all-purpose-seasoning",
+    "slug": "spice-salt-free-all-purpose-seasoning",
+    "quantity": 16,
+    "unit": "tsp",
+    "allergens": []
+  },
+  {
+    "id": "homemade-gelatin-stabilized-whipped-cream",
+    "slug": "baking-gelatin-stabilized-whipped-cream",
+    "quantity": 270,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-mirror-glaze",
+    "slug": "baking-chocolate-mirror-glaze",
+    "quantity": 350,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-strawberry-buttercream",
+    "slug": "baking-strawberry-buttercream",
+    "quantity": 367,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-peanut-butter-frosting",
+    "slug": "baking-peanut-butter-frosting",
+    "quantity": 370,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ]
+  },
+  {
+    "id": "homemade-cinnamon-roll-cream-cheese-glaze",
+    "slug": "baking-cinnamon-roll-cream-cheese-glaze",
+    "quantity": 190,
+    "unit": "gram",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-creme-anglaise",
+    "slug": "baking-creme-anglaise",
+    "quantity": 345,
+    "unit": "gram",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  }
+];
+for (const expected of wave12) {
+  const recipe = recipes.find((entry) => entry.id === expected.id);
+  assert(recipe, expected.id);
+  assert.equal(recipe.makes.slug, expected.slug);
+  assert.equal(recipe.makes.quantity, expected.quantity);
+  assert.equal(recipe.makes.unit, expected.unit);
+  assert.deepEqual(recipe.allergens, expected.allergens);
+  if (recipe.category === 'Seasoning Mixes') {
+    assert.equal(recipe.makes.quantity, recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0));
+  } else {
+    const maxMass = recipe.ingredients.reduce((sum, line) => sum + (line.pantryExempt ? line.quantity * 15 : line.quantity), 0);
+    assert(recipe.makes.quantity <= maxMass);
+  }
+}
+for (const id of ['homemade-gelatin-stabilized-whipped-cream','homemade-chocolate-mirror-glaze']) {
+  const recipe = recipes.find((entry) => entry.id === id);
+  assert(canonical.get(recipe.makes.slug).tags.includes('Contains Gelatin'));
+  assert(!recipe.tags.includes('Vegetarian') && !recipe.tags.includes('Vegan'));
+  assert.equal(recipe.ingredients.filter(inventoryUnits.isPantryExemptRecipeLine).length,1);
+  assert(!processById.get(id).inputs.some((line) => line.slug === 'recipe-ingredient-water'));
+}
+assert(canonical.get('spice-old-bay-style-seasoning').tags.includes('Contains Celery'));
+assert(canonical.get('spice-old-bay-style-seasoning').tags.includes('Contains Mustard'));
+assert(canonical.get('baking-peanut-butter-frosting').tags.includes('Contains Peanuts'));
+assert(!recipes.find((entry) => entry.id === 'homemade-salt-free-all-purpose-seasoning').ingredients.some((line) => /salt/.test(line.token)));
+const ranchBase = processById.get('homemade-ranch-seasoning');
+const popcornRanch = processById.get('homemade-ranch-popcorn-seasoning');
+assert(ranchBase && popcornRanch);
+const ranchInputs = Object.fromEntries(ranchBase.inputs.map(({slug,quantity,unit}) => [slug,{quantity,unit}]));
+for (const input of popcornRanch.inputs.filter((line) => line.slug !== ranchBase.output.slug)) {
+  const previous = ranchInputs[input.slug];
+  if (previous) { assert.equal(previous.unit,input.unit); previous.quantity += input.quantity; }
+  else ranchInputs[input.slug] = {quantity:input.quantity,unit:input.unit};
+}
+const ranchBatch = inventoryUnits.executeProcess({inventory:ranchInputs,process:ranchBase});
+assert(ranchBatch.ok);
+const popcornBatch = inventoryUnits.executeProcess({inventory:ranchBatch.inventory,process:popcornRanch});
+assert(popcornBatch.ok);
+assert.deepEqual(popcornBatch.inventory[popcornRanch.output.slug],{quantity:8,unit:'tsp'});
+const ranchLeft = ranchBase.output.quantity - 6;
+assert.equal(popcornBatch.inventory[ranchBase.output.slug]?.quantity || 0,ranchLeft);
+
+console.log('Verified all 99 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
