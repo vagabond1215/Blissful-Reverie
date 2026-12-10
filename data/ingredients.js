@@ -607,7 +607,7 @@ window.BLISSFUL_INGREDIENTS = [
   { slug: 'nuts-black-sesame', name: 'Black Sesame Seeds', category: 'Nuts & Seeds', tags: ['Gluten-Free', 'Vegetarian', 'Vegan', 'Sesame'] },
   { slug: 'nuts-sunflower-butter', name: 'Sunflower Seed Butter (Nut Section)', category: 'Nuts & Seeds', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'nuts-pili', name: 'Pili Nuts', category: 'Nuts & Seeds', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
-  { slug: 'nuts-hazelnut-butter', name: 'Hazelnut Butter', category: 'Nuts & Seeds', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
+  { slug: 'nuts-hazelnut-butter', name: 'Hazelnut Butter', category: 'Nuts & Seeds', tags: ['Gluten-Free', 'Vegetarian', 'Vegan', 'Contains Nuts', 'Contains Tree Nuts'] },
   { slug: 'nuts-pumpkin-seed-butter', name: 'Pumpkin Seed Butter', category: 'Nuts & Seeds', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
   { slug: 'nuts-watermelon-seeds', name: 'Watermelon Seeds', category: 'Nuts & Seeds', tags: ['Gluten-Free', 'Vegetarian', 'Vegan'] },
 
@@ -1462,6 +1462,172 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Gluten",
       "Contains Wheat",
       "Contains Soy"
+    ]
+  },
+  {
+    "slug": "spice-chipotle-powder",
+    "admissionVersion": 1,
+    "name": "Chipotle Chile Powder (Pure Dried)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-malted-milk-powder",
+    "admissionVersion": 1,
+    "name": "Malted Milk Powder (Milk, Wheat and Barley)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-dark-chocolate-70-milk-soy-free",
+    "admissionVersion": 1,
+    "name": "Dark Baking Chocolate (70%, Milk- and Soy-Free)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-breakfast-potato-seasoning",
+    "admissionVersion": 1,
+    "name": "Breakfast Potato Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-greek-gyro-seasoning",
+    "admissionVersion": 1,
+    "name": "Greek-Style Gyro Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-smoky-chipotle-seasoning",
+    "admissionVersion": 1,
+    "name": "Smoky Chipotle Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-honey-barbecue-seasoning",
+    "admissionVersion": 1,
+    "name": "Honey Barbecue Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-hazelnut-buttercream",
+    "admissionVersion": 1,
+    "name": "Hazelnut Buttercream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-honey-buttercream",
+    "admissionVersion": 1,
+    "name": "Honey Buttercream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-malted-chocolate-frosting",
+    "admissionVersion": 1,
+    "name": "Malted Chocolate Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-mocha-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Mocha Cream Cheese Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-banana-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Banana Pastry Cream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-lemon-diplomat-cream",
+    "admissionVersion": 1,
+    "name": "Lemon Diplomat Cream (Without Gelatin)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-dark-chocolate-raspberry-ganache",
+    "admissionVersion": 1,
+    "name": "Dark Chocolate Raspberry Ganache",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-salted-caramel-ganache",
+    "admissionVersion": 1,
+    "name": "Salted Caramel Chocolate Ganache",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
     ]
   },
 ];
