@@ -124,7 +124,16 @@ for (const [kind, waterCups, meatSlug] of [
   const first = inventory.executeProcess({inventory:before,process});
   assert(first.ok,id + ': ' + first.reason);
   assert.deepEqual(first.inventory[output.slug],{quantity:6,unit:'cup'});
-  for (const {slug,quantity,unit} of process.inputs) assert.deepEqual(first.inventory[slug],{quantity,unit});
+  for (const {slug,quantity,unit} of process.inputs) {
+    const profile = inventory.DEFAULT_PROFILES[slug]
+      ? inventory.resolveProfile(slug,{})
+      : inventory.normalizeProfile({stockUnit:inventory.normalizeUnit(unit)});
+    const expected = inventory.normalizeInventoryEntry({quantity,unit},profile);
+    const remaining = first.inventory[slug];
+    assert(expected.convertible && remaining,slug);
+    assert.equal(remaining.unit,expected.unit,slug + ' normalized unit');
+    assert(Math.abs(remaining.quantity-expected.quantity) < 1e-5,slug + ' remaining quantity');
+  }
   assert(!first.inventory['recipe-ingredient-water']);
   const second = inventory.executeProcess({inventory:first.inventory,process});
   assert(second.ok,id);
