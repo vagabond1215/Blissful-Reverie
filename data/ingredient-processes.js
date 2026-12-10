@@ -8216,6 +8216,304 @@
         "Use immediately or cool promptly in shallow containers; an ice-water bath helps speed cooling. Refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below, and use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a boil before serving. This stock is not shelf-stable. If saving the cooked turkey meat, refrigerate it promptly under the same time limits."
       ]
     },
+    {
+      "id": "homemade-chicken-broth",
+      "name": "Homemade Chicken Broth",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "meat-chicken-thigh",
+          "quantity": 2,
+          "unit": "lb"
+        },
+        {
+          "slug": "veg-onion-yellow",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-carrot",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-celery",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-garlic",
+          "quantity": 2,
+          "unit": "clove"
+        },
+        {
+          "slug": "spice-bay-leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-peppercorn-whole",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "bev-chicken-broth",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Stock Pot",
+        "Chef Knife",
+        "Cutting Board",
+        "Strainer",
+        "Liquid Measuring Cups",
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Kitchen Scale",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Place the raw chicken and vegetables in a stockpot. Add bay leaf, thyme and peppercorns, then cover with measured cold water. Reserve the salt until straining. Do not rinse raw meat.",
+        "Bring just to a boil, skim foam if present, then reduce to a gentle simmer with the lid ajar for 75 to 90 minutes. Confirm the chicken reaches at least 165°F (74°C) away from bone. Add hot water only if needed to keep the solids mostly submerged.",
+        "Remove meat and bones, strain into a clean heatproof vessel and skim visible fat. If saving cooked meat, cool it promptly in a separate shallow container; the Pantry process credits only broth.",
+        "Measure the strained broth. Reduce gently if above 6 cups or top up with boiling water if slightly short; if materially short, record actual yield manually instead of the fixed-yield Pantry action. Stir in the measured 4 g salt until dissolved. Season the final dish separately. Record actual quantities manually if changing ingredients or concentration materially.",
+        "Cool promptly in shallow containers, using an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below and use within 3 to 4 days, or freeze in measured portions. Reheat to 165°F/74°C and bring to a boil. This broth is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-beef-broth",
+      "name": "Homemade Beef Broth",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "meat-beef-short-rib",
+          "quantity": 2.5,
+          "unit": "lb"
+        },
+        {
+          "slug": "veg-onion-yellow",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-carrot",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-celery",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-garlic",
+          "quantity": 2,
+          "unit": "clove"
+        },
+        {
+          "slug": "spice-bay-leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-peppercorn-whole",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "bev-beef-broth",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Stock Pot",
+        "Chef Knife",
+        "Cutting Board",
+        "Strainer",
+        "Liquid Measuring Cups",
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Kitchen Scale",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Place the raw beef and vegetables in a stockpot. Add bay leaf, thyme and peppercorns, then cover with measured cold water. Reserve the salt until straining. Do not rinse raw meat.",
+        "Bring just to a boil, skim foam if present, then reduce to a gentle simmer with the lid ajar for 2 to 3 hours. Cook until the beef is tender and fully cooked; whole cuts must reach at least 145°F (63°C) with a 3-minute rest. Add hot water only if needed to keep the solids mostly submerged.",
+        "Remove meat and bones, strain into a clean heatproof vessel and skim visible fat. If saving cooked meat, cool it promptly in a separate shallow container; the Pantry process credits only broth.",
+        "Measure the strained broth. Reduce gently if above 6 cups or top up with boiling water if slightly short; if materially short, record actual yield manually instead of the fixed-yield Pantry action. Stir in the measured 4 g salt until dissolved. Season the final dish separately. Record actual quantities manually if changing ingredients or concentration materially.",
+        "Cool promptly in shallow containers, using an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below and use within 3 to 4 days, or freeze in measured portions. Reheat to 165°F/74°C and bring to a boil. This broth is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-turkey-broth",
+      "name": "Homemade Turkey Broth",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "meat-turkey-thigh",
+          "quantity": 2,
+          "unit": "lb"
+        },
+        {
+          "slug": "veg-onion-yellow",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-carrot",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-celery",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-garlic",
+          "quantity": 2,
+          "unit": "clove"
+        },
+        {
+          "slug": "spice-bay-leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-peppercorn-whole",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "bev-turkey-broth",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Stock Pot",
+        "Chef Knife",
+        "Cutting Board",
+        "Strainer",
+        "Liquid Measuring Cups",
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Kitchen Scale",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Place the raw turkey and vegetables in a stockpot. Add bay leaf, thyme and peppercorns, then cover with measured cold water. Reserve the salt until straining. Do not rinse raw meat.",
+        "Bring just to a boil, skim foam if present, then reduce to a gentle simmer with the lid ajar for 90 minutes to 2 hours. Confirm the turkey reaches at least 165°F (74°C) away from bone. Add hot water only if needed to keep the solids mostly submerged.",
+        "Remove meat and bones, strain into a clean heatproof vessel and skim visible fat. If saving cooked meat, cool it promptly in a separate shallow container; the Pantry process credits only broth.",
+        "Measure the strained broth. Reduce gently if above 6 cups or top up with boiling water if slightly short; if materially short, record actual yield manually instead of the fixed-yield Pantry action. Stir in the measured 4 g salt until dissolved. Season the final dish separately. Record actual quantities manually if changing ingredients or concentration materially.",
+        "Cool promptly in shallow containers, using an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below and use within 3 to 4 days, or freeze in measured portions. Reheat to 165°F/74°C and bring to a boil. This broth is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-vegetable-broth",
+      "name": "Homemade Vegetable Broth",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "veg-onion-yellow",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-carrot",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-celery",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "slug": "veg-garlic",
+          "quantity": 2,
+          "unit": "clove"
+        },
+        {
+          "slug": "spice-bay-leaf",
+          "quantity": 1,
+          "unit": "each"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-peppercorn-whole",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "bev-vegetable-broth",
+        "quantity": 6,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Stock Pot",
+        "Chef Knife",
+        "Cutting Board",
+        "Strainer",
+        "Liquid Measuring Cups",
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Kitchen Scale"
+      ],
+      "instructions": [
+        "Wash and roughly chop the vegetables. Combine with bay leaf, thyme, peppercorns and measured cold water in a stockpot. Reserve salt until straining.",
+        "Bring just to a boil, skim foam if present, then reduce to a gentle simmer with the lid ajar for 45 to 60 minutes. Cook until the vegetables are soft and the liquid is fragrant. Add hot water only if needed to keep the solids mostly submerged.",
+        "Strain into a clean heatproof vessel without pressing the vegetables hard. Discard or separately use the vegetables; Pantry credits only broth.",
+        "Measure the strained broth. Reduce gently if above 6 cups or top up with boiling water if slightly short; if materially short, record actual yield manually instead of the fixed-yield Pantry action. Stir in the measured 4 g salt until dissolved. Season the final dish separately. Record actual quantities manually if changing ingredients or concentration materially.",
+        "Cool promptly in shallow containers, using an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below and use within 3 to 4 days, or freeze in measured portions. Reheat to 165°F/74°C and bring to a boil. This broth is not shelf-stable."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

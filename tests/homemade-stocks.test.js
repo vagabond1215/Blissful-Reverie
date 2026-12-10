@@ -9,7 +9,9 @@ const processes = require('../data/ingredient-processes.js');
 
 const ingredients = new Map(global.BLISSFUL_INGREDIENTS.map((item) => [item.slug, item]));
 const recipes = global.BLISSFUL_RECIPES;
-const stockCards = recipes.filter((recipe) => recipe.category === 'Stocks & Broths');
+const stockCards = recipes.filter((recipe) => recipe.category === 'Stocks & Broths' && recipe.makes?.slug.endsWith('-stock'));
+const brothCards = recipes.filter((recipe) => recipe.category === 'Stocks & Broths' && recipe.tags.includes('Broth'));
+assert.equal(brothCards.length, 4);
 assert.equal(stockCards.length, 5);
 for (const [kind, cups, waterCups, plantBased, celery] of [
   ['chicken', 6, 8, false, true],
@@ -68,6 +70,7 @@ for (const [slug,name] of [
   ['bev-chicken-broth','Chicken Broth'],
   ['bev-beef-broth','Beef Broth'],
   ['bev-vegetable-broth','Vegetable Broth'],
+  ['bev-turkey-broth','Turkey Broth'],
   ['bev-chicken-broth-low-sodium','Low-Sodium Chicken Broth'],
 ]) {
   const entry = ingredients.get(slug);
@@ -77,7 +80,7 @@ for (const [slug,name] of [
   assert.equal(entry.category,'Beverage');
   assert(entry.tags.includes('Broth'));
   assert(!entry.tags.includes('Stock'));
-  assert(!processes.some(p => p.output.slug === slug), 'Broth production will be admitted separately');
+  assert.equal(processes.filter(p => p.output.slug === slug).length, slug === 'bev-chicken-broth-low-sodium' ? 0 : 1);
 }
 assert.notEqual(ingredients.get('bev-chicken-broth-low-sodium').slug,ingredients.get('bev-chicken-broth').slug);
 for (const [token,count] of [
@@ -88,4 +91,46 @@ for (const [token,count] of [
 ]) {
   assert.equal(recipes.flatMap(r=>r.ingredients).filter(line=>line.token===token).length,count,'Legacy broth lines stay unchanged until reviewed migration');
 }
-console.log('Verified five stock recipes, distinct broth identities, measured tap water, safe storage and atomic Pantry processes.');
+// CF-02B: four seasoned broths with distinct outputs, not stock aliases.
+for (const [kind, waterCups, meatSlug] of [
+  ['chicken', 8, 'meat-chicken-thigh'],
+  ['beef', 9, 'meat-beef-short-rib'],
+  ['turkey', 8, 'meat-turkey-thigh'],
+  ['vegetable', 8, null],
+]) {
+  const id = 'homemade-' + kind + '-broth';
+  const recipe = brothCards.find(r => r.id === id);
+  const process = processes.find(p => p.id === id);
+  const output = {slug:'bev-' + kind + '-broth',quantity:6,unit:'cup'};
+  assert(recipe,id);
+  assert.deepEqual(recipe.makes,{processId:id,...output});
+  assert.deepEqual(process.output,output);
+  assert.equal(recipe.admissionVersion,1);
+  assert.equal(recipe.baseServings,1);
+  assert.deepEqual(recipe.allergens,['celery']);
+  assert.equal(recipe.tags.includes('Vegan'),!meatSlug);
+  assert(!recipe.tags.includes('Low Sodium'));
+  assert(recipe.ingredients.some(i => i.token === 'spice-kosher-salt' && i.quantity === 4 && i.unit === 'gram'));
+  if (meatSlug) assert(recipe.ingredients.some(i => i.token === meatSlug));
+  else assert(!recipe.ingredients.some(i => i.token.startsWith('meat-')));
+  assert.deepEqual(recipe.ingredients.filter(i => i.pantryExempt),[{token:'recipe-ingredient-water',item:'cold tap water',quantity:waterCups,unit:'cup',pantryExempt:true}]);
+  assert.deepEqual(process.inputs,recipe.ingredients.filter(i => !i.pantryExempt).map(({token:slug,quantity,unit}) => ({slug,quantity,unit})));
+  assert.deepEqual(process.instructions,recipe.instructions);
+  assert.deepEqual(inventory.validateProcess(process,new Set(ingredients.keys())),[]);
+  assert(recipe.equipment.every(i => equipment.getRequirementTokens(i,equipmentIndex).length === 1));
+  assert(recipe.instructions.some(step => /shallow containers.*within 2 hours.*freeze/i.test(step)));
+  assert(recipe.instructions.some(step => step.includes('not shelf-stable')));
+  const before = Object.fromEntries(process.inputs.map(({slug,quantity,unit}) => [slug,{quantity:quantity*2,unit}]));
+  const first = inventory.executeProcess({inventory:before,process});
+  assert(first.ok,id + ': ' + first.reason);
+  assert.deepEqual(first.inventory[output.slug],{quantity:6,unit:'cup'});
+  for (const {slug,quantity,unit} of process.inputs) assert.deepEqual(first.inventory[slug],{quantity,unit});
+  assert(!first.inventory['recipe-ingredient-water']);
+  const second = inventory.executeProcess({inventory:first.inventory,process});
+  assert(second.ok,id);
+  assert.deepEqual(second.inventory[output.slug],{quantity:12,unit:'cup'});
+  const third = inventory.executeProcess({inventory:second.inventory,process});
+  assert(!third.ok);
+  assert.deepEqual(third.inventory,second.inventory);
+}
+console.log('Verified five stocks and four seasoned broths, distinct canonical identities, measured water, safe storage and atomic Pantry processes.');

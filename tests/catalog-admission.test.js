@@ -195,8 +195,8 @@ const currentGate = admission.validateCatalogGrowth({
   allowedCategories: allowedIngredientCategories,
 });
 assert.deepEqual(currentGate.errors, []);
-assert.equal(currentGate.admittedIngredients.length, 218);
-assert.equal(currentGate.admittedRecipes.length, 167);
+assert.equal(currentGate.admittedIngredients.length, 219);
+assert.equal(currentGate.admittedRecipes.length, 171);
 
 const newIngredient = {
   admissionVersion: 1,
