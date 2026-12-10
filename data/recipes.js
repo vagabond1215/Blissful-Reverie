@@ -31403,7 +31403,7 @@ window.BLISSFUL_RECIPES = [
     "id": "mini-crab-cakes-remoulade",
     "name": "Mini Crab Cakes with Remoulade",
     "category": "Appetizers",
-    "description": "Seared mini crab cakes with Old Bay seasoning served with zesty remoulade sauce.",
+    "description": "Seared mini crab cakes with Old Bay-style seafood seasoning served with zesty remoulade sauce.",
     "baseServings": 6,
     "ingredients": [
       {
@@ -31437,8 +31437,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoon"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-old-bay-style-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 2,
         "unit": "teaspoons"
       },
@@ -31468,7 +31468,7 @@ window.BLISSFUL_RECIPES = [
       }
     ],
     "instructions": [
-      "Gently combine crab meat with breadcrumbs, egg, mayonnaise, mustard, Old Bay, parsley, lemon juice, salt, and pepper.",
+      "Gently combine crab meat with breadcrumbs, egg, mayonnaise, mustard, Old Bay-style seafood seasoning, parsley, lemon juice, salt, and pepper.",
       "Form into 16 mini patties.",
       "Sear in oil over medium heat 3 minutes per side until golden.",
       "Serve with remoulade sauce for dipping."
@@ -31501,7 +31501,9 @@ window.BLISSFUL_RECIPES = [
     "allergens": [
       "shellfish",
       "gluten",
-      "eggs"
+      "eggs",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -31518,8 +31520,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "pounds"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-old-bay-style-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 1,
         "unit": "tablespoon"
       },
@@ -31567,7 +31569,7 @@ window.BLISSFUL_RECIPES = [
       }
     ],
     "instructions": [
-      "Bring a pot of salted water to a boil with Old Bay, bay leaves, and peppercorns.",
+      "Bring a pot of salted water to a boil with Old Bay-style seafood seasoning, bay leaves, and peppercorns.",
       "Add shrimp and cook 2 minutes until pink; transfer to an ice bath to cool.",
       "Whisk ketchup, horseradish, Worcestershire, and lemon juice for cocktail sauce.",
       "Serve chilled shrimp with sauce and lemon wedges."
@@ -31598,7 +31600,9 @@ window.BLISSFUL_RECIPES = [
       "sodium": 860
     },
     "allergens": [
-      "shellfish"
+      "shellfish",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -31914,8 +31918,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-old-bay-style-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 1,
         "unit": "teaspoon"
       },
@@ -31946,7 +31950,7 @@ window.BLISSFUL_RECIPES = [
     ],
     "instructions": [
       "Soak squid in buttermilk for 30 minutes.",
-      "Combine flour, cornmeal, Old Bay, salt, and pepper in a shallow bowl.",
+      "Combine flour, cornmeal, Old Bay-style seafood seasoning, salt, and pepper in a shallow bowl.",
       "Dredge squid in seasoned flour and fry at 360°F (182°C) until golden.",
       "Serve immediately with marinara and lemon wedges."
     ],
@@ -31978,7 +31982,9 @@ window.BLISSFUL_RECIPES = [
     "allergens": [
       "gluten",
       "shellfish",
-      "dairy"
+      "dairy",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -32328,8 +32334,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-old-bay-style-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 1,
         "unit": "teaspoon"
       },
@@ -32354,7 +32360,7 @@ window.BLISSFUL_RECIPES = [
     ],
     "instructions": [
       "Cook macaroni until al dente and drain.",
-      "Make cheese sauce by whisking butter and flour into a roux, then adding milk, cheddar, gruyere, Old Bay, salt, and pepper.",
+      "Make cheese sauce by whisking butter and flour into a roux, then adding milk, cheddar, gruyere, Old Bay-style seafood seasoning, salt, and pepper.",
       "Fold in macaroni and lobster; chill mixture until firm.",
       "Scoop into balls, coat in beaten eggs and breadcrumbs, then fry at 350°F (177°C) until crisp."
     ],
@@ -32387,7 +32393,9 @@ window.BLISSFUL_RECIPES = [
       "gluten",
       "dairy",
       "eggs",
-      "shellfish"
+      "shellfish",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -32819,7 +32827,7 @@ window.BLISSFUL_RECIPES = [
     "id": "deviled-crab-dip",
     "name": "Hot Deviled Crab Dip",
     "category": "Appetizers",
-    "description": "Bubbly crab dip with cream cheese, Old Bay, cheddar, and a buttery cracker topping.",
+    "description": "Bubbly crab dip with cream cheese, Old Bay-style seafood seasoning, cheddar, and a buttery cracker topping.",
     "baseServings": 8,
     "ingredients": [
       {
@@ -32853,8 +32861,8 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-old-bay-seasoning",
-        "item": "Old Bay seasoning",
+        "token": "spice-old-bay-style-seasoning",
+        "item": "Old Bay-style seafood seasoning",
         "quantity": 1.5,
         "unit": "teaspoons"
       },
@@ -32890,7 +32898,7 @@ window.BLISSFUL_RECIPES = [
       }
     ],
     "instructions": [
-      "Combine cream cheese, mayonnaise, sour cream, cheddar, Old Bay, Worcestershire, lemon juice, hot sauce, salt, and pepper.",
+      "Combine cream cheese, mayonnaise, sour cream, cheddar, Old Bay-style seafood seasoning, Worcestershire, lemon juice, hot sauce, salt, and pepper.",
       "Fold in crab meat gently.",
       "Spread mixture into a baking dish and top with crushed crackers mixed with melted butter.",
       "Bake at 375°F (191°C) for 20 minutes until golden and bubbling."
@@ -32920,7 +32928,9 @@ window.BLISSFUL_RECIPES = [
     "allergens": [
       "shellfish",
       "dairy",
-      "gluten"
+      "gluten",
+      "celery",
+      "mustard"
     ]
   },
   {
@@ -51952,5 +51962,982 @@ window.BLISSFUL_RECIPES = [
       "soy"
     ],
     "sourceUrl": "https://houseofnasheats.com/cookies-and-cream-macarons/"
+  },
+  {
+    "id": "homemade-breakfast-potato-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Breakfast Potato Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Paprika, onion and herb blend for skillet home fries and breakfast hash. Estimated 32 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-breakfast-potato-seasoning",
+      "slug": "spice-breakfast-potato-seasoning",
+      "quantity": 32,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-crushed-red-pepper",
+        "item": "crushed red pepper flakes",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly, break up clumps, and check package labels for allergens and storage instructions.",
+      "Start with 5 g per pound of diced potatoes. Toss with cooking oil added separately and roast or skillet-cook until tender and crisp; adjust to taste.",
+      "Store in a labeled airtight jar in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 77,
+      "protein": 3,
+      "carbs": 16,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.loveandlemons.com/breakfast-potatoes-recipe/"
+  },
+  {
+    "id": "homemade-greek-gyro-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Greek-Style Gyro Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Oregano, cumin and marjoram blend for gyro-style meat, distinct from general Greek herb seasoning. Estimated 37 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-greek-gyro-seasoning",
+      "slug": "spice-greek-gyro-seasoning",
+      "quantity": 37,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 7,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-marjoram",
+        "item": "dried marjoram",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly, break up clumps, and check package labels for allergens and storage instructions.",
+      "Start with 8 to 12 g per pound of meat. Mix into ground meat or use with oil added separately for grilled meat; cook to the safe temperature for the meat used.",
+      "Store in a labeled airtight jar in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 100,
+      "protein": 4,
+      "carbs": 19,
+      "fat": 4
+    },
+    "allergens": [],
+    "sourceUrl": "https://gyrosrecipes.com/gyro-seasoning/"
+  },
+  {
+    "id": "homemade-smoky-chipotle-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Smoky Chipotle Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Smoked chile-forward dry rub without sugar or honey. Estimated 38 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-smoky-chipotle-seasoning",
+      "slug": "spice-smoky-chipotle-seasoning",
+      "quantity": 38,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-chipotle-powder",
+        "item": "pure ground chipotle chile",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly, break up clumps, and check package labels for allergens and storage instructions.",
+      "Begin with a small sprinkle on beans or meat; pure chipotle powders vary in heat. Avoid breathing the dust; add oil separately if needed.",
+      "Store in a labeled airtight jar in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 108,
+      "protein": 4,
+      "carbs": 21,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://julieblanner.com/homemade-chipotle-seasoning/"
+  },
+  {
+    "id": "homemade-honey-barbecue-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Honey Barbecue Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Honey-powder-forward barbecue rub with mild smoked paprika; no liquid honey in the stored mix. Estimated 52 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-honey-barbecue-seasoning",
+      "slug": "spice-honey-barbecue-seasoning",
+      "quantity": 52,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-honey-powder",
+        "item": "commercial honey and cane sugar powder, shelf-stable after opening",
+        "quantity": 28,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-chipotle-powder",
+        "item": "pure ground chipotle chile",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly, break up clumps, and check package labels for allergens and storage instructions.",
+      "Start with 8 g per pound of meat or vegetables; use moderate or indirect heat to prevent sugar scorching. Honey is not suitable for infants under 12 months.",
+      "Store in a labeled airtight jar in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 174,
+      "protein": 2,
+      "carbs": 43,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://thisoldbaker.com/copycat-kinders-honey-chipotle/"
+  },
+  {
+    "id": "homemade-hazelnut-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Hazelnut Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Nut-rich frosting using pure unsweetened hazelnut butter and prepared vanilla buttercream. Estimated 418 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-hazelnut-buttercream",
+      "slug": "baking-hazelnut-buttercream",
+      "quantity": 418,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "nuts-hazelnut-butter",
+        "item": "smooth pure unsweetened hazelnut butter, stirred well",
+        "quantity": 60,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Allow buttercream to soften briefly. Stir the hazelnut butter until smooth, then beat it into the frosting in several additions.",
+      "Mix just until uniform and spreadable; chill before storing.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 2100,
+      "protein": 12,
+      "carbs": 246,
+      "fat": 124
+    },
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://newengland.com/food/desserts/hazelnut-buttercream-frosting/"
+  },
+  {
+    "id": "homemade-honey-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Honey Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Honey-flavored powdered-sugar buttercream, distinct from maple buttercream. Estimated 341 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-honey-buttercream",
+      "slug": "baking-honey-buttercream",
+      "quantity": 341,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "softened unsalted butter",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-honey",
+        "item": "honey",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat butter until creamy. Slowly incorporate powdered sugar at low speed.",
+      "Drizzle in honey and vanilla; beat until smooth. Honey softens frosting, so chill briefly before piping. Do not feed to infants under 12 months.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1650,
+      "protein": 1,
+      "carbs": 218,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://dollopofdough.com/honey-buttercream-frosting/"
+  },
+  {
+    "id": "homemade-malted-chocolate-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Malted Chocolate Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Chocolate buttercream flavored with milk-, wheat- and barley-containing malted milk powder. Estimated 433 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-malted-chocolate-frosting",
+      "slug": "baking-malted-chocolate-frosting",
+      "quantity": 433,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-chocolate-buttercream",
+        "item": "prepared chocolate buttercream",
+        "quantity": 403,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-malted-milk-powder",
+        "item": "commercial malted milk powder with milk, wheat and barley; no other declared allergens",
+        "quantity": 30,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Sift malted milk powder to remove lumps. Soften the buttercream briefly until workable.",
+      "Beat powder into the frosting gradually on low speed, then whip briefly until smooth. Do not use barley malt syrup as a direct replacement.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1920,
+      "protein": 9,
+      "carbs": 282,
+      "fat": 87
+    },
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.americastestkitchen.com/recipes/5973-creamy-malted-milk-chocolate-frosting"
+  },
+  {
+    "id": "homemade-mocha-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Mocha Cream Cheese Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Chocolate cream cheese frosting flavored with instant espresso; contains caffeine. Estimated 381 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mocha-cream-cheese-frosting",
+      "slug": "baking-mocha-cream-cheese-frosting",
+      "quantity": 381,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-chocolate-cream-cheese-frosting",
+        "item": "prepared chocolate cream cheese frosting",
+        "quantity": 378,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-instant-espresso",
+        "item": "fine instant espresso powder",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Crush espresso powder if necessary to make it fine. Soften frosting briefly while keeping it cool.",
+      "Mix in the espresso powder on low speed until dispersed; chill briefly before piping. Espresso strength varies.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1450,
+      "protein": 9,
+      "carbs": 190,
+      "fat": 75
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.food.com/recipe/mocha-cream-cheese-frosting-520726"
+  },
+  {
+    "id": "homemade-banana-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Banana Pastry Cream",
+    "category": "Frostings & Glazes",
+    "description": "Cooked banana custard filling using pureed ripe banana, not a shelf-stable pudding mix. Estimated 510 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-banana-pastry-cream",
+      "slug": "baking-banana-pastry-cream",
+      "quantity": 510,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-banana",
+        "item": "peeled ripe banana, weighed after peeling",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 260,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 55,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks, weighed out of shell",
+        "quantity": 54,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 22,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Puree the peeled banana with milk until smooth and heat in a saucepan until steaming. Whisk yolks, sugar and starch in a separate bowl.",
+      "Temper yolks with a portion of hot banana milk, whisking, then return to saucepan. Cook over medium heat while whisking until bubbling throughout, continue 1 minute, and verify 190–200°F (88–93°C). Remove from heat and whisk in butter and vanilla.",
+      "Transfer to a shallow clean container, cover the surface and cool promptly in an ice bath. Refrigerate; natural banana browning may occur.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "blender"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 865,
+      "protein": 19,
+      "carbs": 124,
+      "fat": 32
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://wheelofbaking.com/banana-pastry-cream-filling/"
+  },
+  {
+    "id": "homemade-lemon-diplomat-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Diplomat Cream (Without Gelatin)",
+    "category": "Frostings & Glazes",
+    "description": "Light lemon custard filling combining prepared vanilla pastry cream, lemon curd and whipped cream. Estimated 360 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-diplomat-cream",
+      "slug": "baking-lemon-diplomat-cream",
+      "quantity": 360,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-pastry-cream",
+        "item": "prepared cold vanilla pastry cream",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-lemon-curd",
+        "item": "prepared cold lemon curd",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy whipping cream",
+        "quantity": 100,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk cold pastry cream and lemon curd gently until smooth. Whip cold cream in a chilled bowl to medium peaks.",
+      "Fold whipped cream into the lemon custard in two or three additions. Use as a soft chilled filling; not a room-temperature structural frosting.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1090,
+      "protein": 10,
+      "carbs": 79,
+      "fat": 82
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://sallysbakingaddiction.com/pastry-cream-recipe/"
+  },
+  {
+    "id": "homemade-dark-chocolate-raspberry-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade Dark Chocolate Raspberry Ganache",
+    "category": "Frostings & Glazes",
+    "description": "Dark chocolate filling flavored with concentrated freeze-dried raspberry powder. Estimated 287 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-dark-chocolate-raspberry-ganache",
+      "slug": "baking-dark-chocolate-raspberry-ganache",
+      "quantity": 287,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-dark-chocolate-70-milk-soy-free",
+        "item": "finely chopped 70% dark baking chocolate, milk- and soy-free formulation",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 95,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-raspberry-freeze-dried-powder",
+        "item": "pure freeze-dried raspberry powder, sifted",
+        "quantity": 12,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm cream until steaming, stir in sifted raspberry powder and pour over chopped chocolate. Allow to stand briefly.",
+      "Stir gently until smooth and glossy. Cool until spreadable; chill to set. This fresh-cream ganache is not shelf-stable confectionery.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1430,
+      "protein": 15,
+      "carbs": 95,
+      "fat": 110
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.oetker.ie/recipes/r/raspberry-and-dark-chocolate-ganache"
+  },
+  {
+    "id": "homemade-salted-caramel-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade Salted Caramel Chocolate Ganache",
+    "category": "Frostings & Glazes",
+    "description": "Dark chocolate ganache enriched with prepared salted caramel sauce. Estimated 300 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-salted-caramel-ganache",
+      "slug": "baking-salted-caramel-ganache",
+      "quantity": 300,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-dark-chocolate-70-milk-soy-free",
+        "item": "finely chopped 70% dark baking chocolate, milk- and soy-free formulation",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-salted-caramel-sauce",
+        "item": "prepared salted caramel sauce",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 60,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm cream and caramel sauce together until smooth and steaming, without boiling vigorously.",
+      "Pour over chopped chocolate, rest briefly, then stir gently until glossy. Cool until spreadable; use as a chilled cake or pastry filling.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1540,
+      "protein": 15,
+      "carbs": 104,
+      "fat": 116
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.isugarcoatit.com/2016/05/salted-caramel-ganache-dark-chocolate.html/"
   }
 ];
