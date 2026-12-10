@@ -10894,6 +10894,722 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-brazilian-churrasco-seasoning",
+      "name": "Homemade Brazilian Steakhouse-Inspired Churrasco Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 24,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-rosemary",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-brazilian-churrasco-seasoning",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+        "Use sparingly, starting with 3 to 5 g per pound of beef. Grill or roast using suitable heat and cook whole beef cuts to at least 145°F/63°C with a 3-minute rest; do not return any rub that contacted raw meat to the jar.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cuban-mojo-dry-seasoning",
+      "name": "Homemade Cuban Mojo-Inspired Dry Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-orange-peel-dried",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-lime-zest-dried",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-cuban-mojo-dry-seasoning",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+        "Start with 6 to 10 g per pound of pork or chicken. For a fresh marinade, combine the measured mix with citrus juice and oil added separately and refrigerate while marinating. Discard marinade that contacted raw meat; do not return it to the dry jar.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-montreal-chicken-seasoning",
+      "name": "Homemade Montreal-Style Chicken Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-garlic-flakes",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-onion-flakes",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-rosemary",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-orange-peel-dried",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-montreal-chicken-seasoning",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+        "Start with 5 to 8 g per pound of chicken; cook poultry to 165°F/74°C. This is a homemade adaptation rather than an exact commercial formula.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cajun-seafood-boil-seasoning",
+      "name": "Homemade Cajun Seafood Boil Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 14,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-mustard-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-celery-seed-ground",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-cajun-seafood-boil-seasoning",
+        "quantity": 59,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+        "Begin with 12 g per liter of boil water, adjusting to taste before adding seafood. Cook seafood to 145°F/63°C or until appropriate doneness for the shellfish used. The dry mix contains celery and mustard; the prepared seafood dish has its own additional allergens.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-roasted-vegetable-seasoning",
+      "name": "Homemade Roasted Vegetable Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-rosemary",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-roasted-vegetable-seasoning",
+        "quantity": 31,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+        "Toss 5 to 7 g with about 1 pound of vegetables and oil added separately; roast until tender and browned.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mediterranean-fish-seasoning",
+      "name": "Homemade Mediterranean Fish Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 7,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-lemon-peel-dried",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-mediterranean-fish-seasoning",
+        "quantity": 31,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+        "Start with 4 to 6 g per pound of fish; add oil or lemon juice separately and cook fish to 145°F/63°C. Salt separately as needed.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-french-herb-butter-seasoning",
+      "name": "Homemade French-Style Herb Butter Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-chives",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-french-herb-butter-seasoning",
+        "quantity": 21,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+        "Blend about 4 g into 113 g softened butter added separately; refrigerate the prepared butter promptly and use within 3 days. Only the dry seasoning is credited to Pantry; prepared butter contains dairy.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-honey-cinnamon-butter",
+      "name": "Homemade Honey Cinnamon Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-honey",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-honey-cinnamon-butter",
+        "quantity": 146,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Mix softened butter, honey, cinnamon and salt until smooth. Transfer immediately to a clean covered container. Honey is not suitable for infants under 12 months.",
+        "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-vanilla-bean-dessert-sauce",
+      "name": "Homemade Vanilla Bean Dessert Sauce (Eggless)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 45,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-bean-powder-pure",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-vanilla-bean-dessert-sauce",
+        "quantity": 385,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Whisk starch into a portion of the cold measured milk. Warm remaining milk, cream, sugar and vanilla powder until steaming.",
+        "Whisk in the slurry and bring to a gentle bubble while stirring. Cook about 1 minute, until lightly thickened but pourable. Transfer to a shallow clean container and cool over an ice bath.",
+        "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-bourbon-caramel-sauce",
+      "name": "Homemade Bourbon Caramel Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-salted-caramel-sauce",
+          "quantity": 195,
+          "unit": "gram"
+        },
+        {
+          "slug": "bev-bourbon-whiskey",
+          "quantity": 15,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-bourbon-caramel-sauce",
+        "quantity": 210,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Warm caramel sauce gently until pourable. Remove from the heat and away from flames or hot burners before stirring in measured bourbon. Do not flambé.",
+        "Whisk until smooth. Contains residual alcohol; do not serve to children or anyone avoiding alcohol. Cool promptly.",
+        "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-caramel-sauce",
+      "name": "Homemade Chocolate Caramel Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-salted-caramel-sauce",
+          "quantity": 195,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 65,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-dark-chocolate-70-milk-soy-free",
+          "quantity": 25,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-caramel-sauce",
+        "quantity": 285,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Gently warm the caramel and cream until smooth and steaming. Remove from heat, add chopped chocolate and stir until melted and glossy.",
+        "Use as a pourable topping, not a firm frosting. Cool and refrigerate; rewarm gently if needed.",
+        "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-raspberry-dessert-sauce",
+      "name": "Homemade Raspberry Dessert Sauce (Seedless Coulis)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-raspberry",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 45,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 10,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-raspberry-dessert-sauce",
+        "quantity": 280,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Strainer",
+        "Spatula",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Combine berries, sugar and lemon juice in a saucepan and simmer gently until fruit breaks down, stirring frequently.",
+        "Press through a fine mesh strainer with a clean spatula; discard the seeds. Cool promptly in a shallow clean container. Yield varies with fruit and straining.",
+        "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-blueberry-dessert-sauce",
+      "name": "Homemade Blueberry Dessert Sauce (Without Starch)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-blueberry",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 35,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 12,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-blueberry-dessert-sauce",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Combine berries, sugar and lemon juice in a saucepan. Cook gently, crushing some berries, until juices release and the sauce thickens slightly. Leave some whole berries for texture.",
+        "Transfer to a shallow clean container and cool promptly. The sauce thickens slightly on cooling; do not cook to jam consistency.",
+        "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-creme-anglaise",
+      "name": "Homemade Chocolate Crème Anglaise",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-creme-anglaise",
+          "quantity": 345,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-dark-chocolate-70-milk-soy-free",
+          "quantity": 35,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-creme-anglaise",
+        "quantity": 380,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Warm the prepared custard gently while stirring; do not boil or hold warm. Remove from heat when steaming and pour over finely chopped chocolate.",
+        "Whisk until melted and smooth. Serve immediately or cool promptly over an ice bath in a shallow clean container. Keep refrigerated.",
+        "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
