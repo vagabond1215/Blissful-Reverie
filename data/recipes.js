@@ -56203,5 +56203,1226 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/butterscotch-sauce-recipe"
+  },
+  {
+    "id": "homemade-biryani-masala",
+    "admissionVersion": 1,
+    "name": "Homemade Biryani-Style Masala",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of biryani-style masala; estimated 40 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-biryani-masala",
+      "slug": "spice-biryani-masala",
+      "quantity": 40,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-coriander-ground",
+        "item": "Coriander (Ground)",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "Cumin",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-fennel-ground",
+        "item": "Fennel Seed (Ground)",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cardamom-ground",
+        "item": "Cardamom (Ground)",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-star-anise-ground",
+        "item": "Chinese Star Anise (Ground)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "Cloves (Ground)",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-amchur",
+        "item": "Amchur (Dried Mango Powder)",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "Cayenne",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Use 4 to 6 g per cup of uncooked rice in a biryani recipe with separately added aromatics and other ingredients. This simplified ground-spice blend is an adaptation, not a complete biryani masala tradition.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 125,
+      "protein": 5,
+      "carbs": 24,
+      "fat": 5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.indianhealthyrecipes.com/homemade-biryani-masala-powder/"
+  },
+  {
+    "id": "homemade-kabsa-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Kabsa-Style Black Lime Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of kabsa-style black lime seasoning; estimated 35 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-kabsa-seasoning",
+      "slug": "spice-kabsa-seasoning",
+      "quantity": 35,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-black-lime",
+        "item": "Black Lime Powder",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cardamom-ground",
+        "item": "Cardamom (Ground)",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "Cumin",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "Coriander (Ground)",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "Cloves (Ground)",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-turmeric",
+        "item": "Turmeric",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Start with 4 to 6 g per cup of uncooked rice for kabsa, adding tomato, onion, stock and salt separately. Black lime is a distinctive sour aromatic; adjust to taste.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 103,
+      "protein": 4,
+      "carbs": 22,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.recipesaresimple.com/recipe/kabsa-spice-mix/"
+  },
+  {
+    "id": "homemade-jollof-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Jollof-Inspired Rice Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of jollof-inspired rice seasoning; estimated 38 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-jollof-rice-seasoning",
+      "slug": "spice-jollof-rice-seasoning",
+      "quantity": 38,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-thyme",
+        "item": "Thyme (Dried)",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-curry-powder",
+        "item": "Mild Curry Powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "Ginger (Ground)",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "Onion Powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "Paprika",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "Cayenne",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Start with 5 g per cup of uncooked rice in a separately prepared tomato, onion and pepper base. Add salt and cooking liquid separately. This is a convenience blend inspired by jollof, not a substitute for its cooked base.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 116,
+      "protein": 4,
+      "carbs": 22,
+      "fat": 4
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.pbs.org/food/recipes/jollof-rice"
+  },
+  {
+    "id": "homemade-persian-dill-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Persian-Style Dill Rice Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of persian-style dill rice seasoning; estimated 26 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-persian-dill-rice-seasoning",
+      "slug": "spice-persian-dill-rice-seasoning",
+      "quantity": 26,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-dill",
+        "item": "Dill Weed (Dried)",
+        "quantity": 18,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-mint",
+        "item": "Mint (Dried)",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Start with 4 g per cup of uncooked rice. Layer with the rice and cooked fava beans when making a baghali polo-inspired pilaf; add butter or oil separately. This dill-forward dry adaptation does not include beans or saffron.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 62,
+      "protein": 4,
+      "carbs": 12,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.themediterraneandish.com/baghali-polo-persian-dill-rice-with-fava-beans/"
+  },
+  {
+    "id": "homemade-jamaican-rice-and-peas-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Jamaican Rice and Peas Aromatic Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of jamaican rice and peas aromatic seasoning; estimated 31 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-jamaican-rice-and-peas-seasoning",
+      "slug": "spice-jamaican-rice-and-peas-seasoning",
+      "quantity": 31,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-thyme",
+        "item": "Thyme (Dried)",
+        "quantity": 9,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "Allspice (Ground)",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "Onion Powder",
+        "quantity": 7,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "Cayenne",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Start with 4 to 6 g per cup of uncooked rice. Cook with coconut milk, fully cooked kidney beans, scallions and salt as called for in the rice recipe. This dry adaptation uses cayenne; Scotch bonnet may be added separately for its characteristic flavor.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 95,
+      "protein": 3,
+      "carbs": 20,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.thekitchn.com/jamaican-rice-and-peas-recipe-23682408"
+  },
+  {
+    "id": "homemade-coconut-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Coconut Ginger Rice Dry Mix",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of coconut ginger rice dry mix; estimated 43 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-coconut-rice-seasoning",
+      "slug": "spice-coconut-rice-seasoning",
+      "quantity": 43,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-coconut-flakes-unsweetened",
+        "item": "Unsweetened Dried Coconut Flakes",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "Ginger (Ground)",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-lime-zest-dried",
+        "item": "Lime Zest (Commercially Dried)",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Start with 8 g per cup of uncooked rice; stir into the rice and its cooking liquid, adding coconut milk separately for a richer result. Use commercially dried unsweetened coconut, never fresh coconut in the stored blend.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 220,
+      "protein": 3,
+      "carbs": 15,
+      "fat": 20
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.foodiecrush.com/coconut-rice/"
+  },
+  {
+    "id": "homemade-mexican-black-bean-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Mexican-Style Black Bean Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of mexican-style black bean seasoning; estimated 36 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mexican-black-bean-seasoning",
+      "slug": "spice-mexican-black-bean-seasoning",
+      "quantity": 36,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cumin",
+        "item": "Cumin",
+        "quantity": 9,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "Oregano (Dried)",
+        "quantity": 7,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "Onion Powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-jalapeno-powder",
+        "item": "Jalapeño Powder (Commercially Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "Coriander (Ground)",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Start with 4 g per 400 g of cooked black beans. Simmer briefly with a little cooking liquid or broth and finish with fresh lime if desired. Cook dry beans fully before using this finishing seasoning.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 103,
+      "protein": 4,
+      "carbs": 20,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/creamy-black-beans-recipe-1973434"
+  },
+  {
+    "id": "homemade-chipotle-lime-compound-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Chipotle Lime Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of chipotle lime compound butter; estimated 120 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chipotle-lime-compound-butter",
+      "slug": "dairy-chipotle-lime-compound-butter",
+      "quantity": 120,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-chili-lime-seasoning",
+        "item": "Chili Lime Seasoning",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-chipotle-powder",
+        "item": "Chipotle Chile Powder (Pure Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Stir the prepared chili lime seasoning and chipotle powder into softened butter. Shape into a log or spoon into a covered container, then refrigerate. Melt over cooked corn or vegetables.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 830,
+      "protein": 2,
+      "carbs": 4,
+      "fat": 93
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/chipotle-lime-butter-5496765"
+  },
+  {
+    "id": "homemade-sun-dried-tomato-compound-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Sun-Dried Tomato Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of sun-dried tomato compound butter; estimated 137 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sun-dried-tomato-compound-butter",
+      "slug": "dairy-sun-dried-tomato-compound-butter",
+      "quantity": 137,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "veg-sun-dried-tomato-dry",
+        "item": "Sun-Dried Tomatoes (Dry, Not Oil-Packed)",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-basil",
+        "item": "Basil (Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Finely chop soft commercially dried tomatoes (not oil-packed), then blend into softened butter with basil and garlic powder. Cover and refrigerate immediately. Use on cooked pasta or bread.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "cutting-board"
+      },
+      {
+        "token": "chef-knife"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 875,
+      "protein": 4,
+      "carbs": 13,
+      "fat": 93
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.biggerbolderbaking.com/sun-dried-tomato-compound-butter/"
+  },
+  {
+    "id": "homemade-lemon-dill-compound-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Dill Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of lemon dill compound butter; estimated 118 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-dill-compound-butter",
+      "slug": "dairy-lemon-dill-compound-butter",
+      "quantity": 118,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-lemon-dill-seasoning",
+        "item": "Lemon Dill Seasoning",
+        "quantity": 5,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Blend the prepared lemon dill seasoning into softened butter, shape or spoon into a covered container and chill. Serve a thin slice over cooked fish or vegetables.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 825,
+      "protein": 2,
+      "carbs": 3,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/three-compound-butters-1959033"
+  },
+  {
+    "id": "homemade-black-garlic-compound-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Black Garlic Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of black garlic compound butter; estimated 136 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-black-garlic-compound-butter",
+      "slug": "dairy-black-garlic-compound-butter",
+      "quantity": 136,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "fermented-black-garlic",
+        "item": "Black Garlic",
+        "quantity": 22,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Mash commercially prepared peeled black garlic into a paste, stir into softened butter with salt until well distributed, and refrigerate promptly in a covered container.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 850,
+      "protein": 3,
+      "carbs": 9,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://shop.woodlandfoods.com/recipes/black-garlic-compound-butter"
+  },
+  {
+    "id": "homemade-pineapple-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Pineapple Ginger Dessert Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of pineapple ginger dessert sauce; estimated 295 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-pineapple-dessert-sauce",
+      "slug": "baking-pineapple-dessert-sauce",
+      "quantity": 295,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-pineapple",
+        "item": "Pineapple",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lime-juice",
+        "item": "Lime Juice",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "Ginger (Ground)",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Peel and core pineapple before weighing, then dice. Gently simmer with sugar, lime juice and ginger, crushing some fruit until lightly syrupy; retain some pieces. Transfer to a shallow container to cool.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "cutting-board"
+      },
+      {
+        "token": "chef-knife"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 296,
+      "protein": 2,
+      "carbs": 78,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.vpm.org/npr-news/2007-06-05/pineapple-sundae-sauce/"
+  },
+  {
+    "id": "homemade-mango-coulis",
+    "admissionVersion": 1,
+    "name": "Homemade Mango Lime Coulis",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of mango lime coulis; estimated 320 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mango-coulis",
+      "slug": "baking-mango-coulis",
+      "quantity": 320,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-mango",
+        "item": "Mango",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lime-juice",
+        "item": "Lime Juice",
+        "quantity": 15,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Peel and pit mango before weighing. Puree with sugar and lime juice, then press through a fine sieve if fibrous. Warm briefly while stirring if needed to dissolve sugar, then chill. This is a pourable coulis, not a preserved jam.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "cutting-board"
+      },
+      {
+        "token": "chef-knife"
+      },
+      {
+        "token": "blender"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "spatula"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 278,
+      "protein": 2,
+      "carbs": 73,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/guanabana-sorbet-with-mango-lime-coulis-232021"
+  },
+  {
+    "id": "homemade-mixed-berry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Mixed Berry Dessert Sauce (Without Starch)",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of mixed berry dessert sauce (without starch); estimated 300 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mixed-berry-dessert-sauce",
+      "slug": "baking-mixed-berry-dessert-sauce",
+      "quantity": 300,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-strawberry",
+        "item": "Strawberries",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-blueberry",
+        "item": "Blueberries",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-raspberry",
+        "item": "Raspberries",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "Lemon Juice",
+        "quantity": 12,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Hull strawberries before weighing and chop. Combine with blueberries, raspberries, sugar and lemon juice. Simmer gently until berries release juices and sauce is lightly syrupy, retaining some whole berries. Cool promptly.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "cutting-board"
+      },
+      {
+        "token": "chef-knife"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 285,
+      "protein": 3,
+      "carbs": 72,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://fortheloveofcooking.net/2019/12/mixed-berry-dessert-sauce.html"
+  },
+  {
+    "id": "homemade-espresso-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Espresso Vanilla Cream Dessert Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of espresso vanilla cream dessert sauce; estimated 250 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-espresso-dessert-sauce",
+      "slug": "baking-espresso-dessert-sauce",
+      "quantity": 250,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-bean-dessert-sauce",
+        "item": "Vanilla Bean Dessert Sauce (Eggless)",
+        "quantity": 250,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-instant-espresso",
+        "item": "Instant Espresso Powder",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm prepared vanilla bean sauce gently while whisking in instant espresso powder until dissolved. Do not boil. Serve warm or cool promptly; contains caffeine and must be used within the remaining refrigerated life of the base sauce.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 465,
+      "protein": 7,
+      "carbs": 46,
+      "fat": 29
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/espresso-sauce-232216"
   }
 ];

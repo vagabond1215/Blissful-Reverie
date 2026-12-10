@@ -12867,6 +12867,750 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-biryani-masala",
+      "name": "Homemade Biryani-Style Masala",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-fennel-ground",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cardamom-ground",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-star-anise-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-amchur",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-biryani-masala",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Use 4 to 6 g per cup of uncooked rice in a biryani recipe with separately added aromatics and other ingredients. This simplified ground-spice blend is an adaptation, not a complete biryani masala tradition.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-kabsa-seasoning",
+      "name": "Homemade Kabsa-Style Black Lime Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-black-lime",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cardamom-ground",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-turmeric",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-kabsa-seasoning",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Start with 4 to 6 g per cup of uncooked rice for kabsa, adding tomato, onion, stock and salt separately. Black lime is a distinctive sour aromatic; adjust to taste.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-jollof-rice-seasoning",
+      "name": "Homemade Jollof-Inspired Rice Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-curry-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-jollof-rice-seasoning",
+        "quantity": 38,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Start with 5 g per cup of uncooked rice in a separately prepared tomato, onion and pepper base. Add salt and cooking liquid separately. This is a convenience blend inspired by jollof, not a substitute for its cooked base.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-persian-dill-rice-seasoning",
+      "name": "Homemade Persian-Style Dill Rice Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 18,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-mint",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-persian-dill-rice-seasoning",
+        "quantity": 26,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Start with 4 g per cup of uncooked rice. Layer with the rice and cooked fava beans when making a baghali polo-inspired pilaf; add butter or oil separately. This dill-forward dry adaptation does not include beans or saffron.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-jamaican-rice-and-peas-seasoning",
+      "name": "Homemade Jamaican Rice and Peas Aromatic Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 9,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 7,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-jamaican-rice-and-peas-seasoning",
+        "quantity": 31,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Start with 4 to 6 g per cup of uncooked rice. Cook with coconut milk, fully cooked kidney beans, scallions and salt as called for in the rice recipe. This dry adaptation uses cayenne; Scotch bonnet may be added separately for its characteristic flavor.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-coconut-rice-seasoning",
+      "name": "Homemade Coconut Ginger Rice Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-coconut-flakes-unsweetened",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-lime-zest-dried",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-coconut-rice-seasoning",
+        "quantity": 43,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Start with 8 g per cup of uncooked rice; stir into the rice and its cooking liquid, adding coconut milk separately for a richer result. Use commercially dried unsweetened coconut, never fresh coconut in the stored blend.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mexican-black-bean-seasoning",
+      "name": "Homemade Mexican-Style Black Bean Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cumin",
+          "quantity": 9,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 7,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-jalapeno-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-mexican-black-bean-seasoning",
+        "quantity": 36,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Start with 4 g per 400 g of cooked black beans. Simmer briefly with a little cooking liquid or broth and finish with fresh lime if desired. Cook dry beans fully before using this finishing seasoning.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chipotle-lime-compound-butter",
+      "name": "Homemade Chipotle Lime Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-chili-lime-seasoning",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-chipotle-powder",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-chipotle-lime-compound-butter",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Stir the prepared chili lime seasoning and chipotle powder into softened butter. Shape into a log or spoon into a covered container, then refrigerate. Melt over cooked corn or vegetables.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-sun-dried-tomato-compound-butter",
+      "name": "Homemade Sun-Dried Tomato Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "veg-sun-dried-tomato-dry",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-basil",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-sun-dried-tomato-compound-butter",
+        "quantity": 137,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Cutting Board",
+        "Chef's Knife"
+      ],
+      "instructions": [
+        "Finely chop soft commercially dried tomatoes (not oil-packed), then blend into softened butter with basil and garlic powder. Cover and refrigerate immediately. Use on cooked pasta or bread.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-lemon-dill-compound-butter",
+      "name": "Homemade Lemon Dill Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-lemon-dill-seasoning",
+          "quantity": 5,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-lemon-dill-compound-butter",
+        "quantity": 118,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Blend the prepared lemon dill seasoning into softened butter, shape or spoon into a covered container and chill. Serve a thin slice over cooked fish or vegetables.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-black-garlic-compound-butter",
+      "name": "Homemade Black Garlic Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "fermented-black-garlic",
+          "quantity": 22,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-black-garlic-compound-butter",
+        "quantity": 136,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Mash commercially prepared peeled black garlic into a paste, stir into softened butter with salt until well distributed, and refrigerate promptly in a covered container.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-pineapple-dessert-sauce",
+      "name": "Homemade Pineapple Ginger Dessert Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-pineapple",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 35,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lime-juice",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-pineapple-dessert-sauce",
+        "quantity": 295,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator",
+        "Cutting Board",
+        "Chef's Knife"
+      ],
+      "instructions": [
+        "Peel and core pineapple before weighing, then dice. Gently simmer with sugar, lime juice and ginger, crushing some fruit until lightly syrupy; retain some pieces. Transfer to a shallow container to cool.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mango-coulis",
+      "name": "Homemade Mango Lime Coulis",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-mango",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lime-juice",
+          "quantity": 15,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-mango-coulis",
+        "quantity": 320,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator",
+        "Cutting Board",
+        "Chef's Knife",
+        "Blender",
+        "Strainer",
+        "Spatula"
+      ],
+      "instructions": [
+        "Peel and pit mango before weighing. Puree with sugar and lime juice, then press through a fine sieve if fibrous. Warm briefly while stirring if needed to dissolve sugar, then chill. This is a pourable coulis, not a preserved jam.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mixed-berry-dessert-sauce",
+      "name": "Homemade Mixed Berry Dessert Sauce (Without Starch)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-strawberry",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-blueberry",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-raspberry",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 35,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 12,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-mixed-berry-dessert-sauce",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator",
+        "Cutting Board",
+        "Chef's Knife"
+      ],
+      "instructions": [
+        "Hull strawberries before weighing and chop. Combine with blueberries, raspberries, sugar and lemon juice. Simmer gently until berries release juices and sauce is lightly syrupy, retaining some whole berries. Cool promptly.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-espresso-dessert-sauce",
+      "name": "Homemade Espresso Vanilla Cream Dessert Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-bean-dessert-sauce",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-instant-espresso",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-espresso-dessert-sauce",
+        "quantity": 250,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Warm prepared vanilla bean sauce gently while whisking in instant espresso powder until dissolved. Do not boil. Serve warm or cool promptly; contains caffeine and must be used within the remaining refrigerated life of the base sauce.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
