@@ -55281,5 +55281,927 @@ window.BLISSFUL_RECIPES = [
       "peanuts"
     ],
     "sourceUrl": "https://www.foodnetwork.com/recipes/marcela-valladolid/peanut-butter-ice-cream-sauce-3355830"
+  },
+  {
+    "id": "homemade-garlic-butter-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Garlic Rice Seasoning (Add Butter)",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of garlic rice seasoning (add butter); estimated 35 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-garlic-butter-rice-seasoning",
+      "slug": "spice-garlic-butter-rice-seasoning",
+      "quantity": 35,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-garlic-flakes",
+        "item": "Garlic Flakes (Dried)",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "Onion Powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "Parsley (Dried)",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Start with 5 g per cup of uncooked rice. Soften the flakes in a little cooking liquid, then cook with rice according to package directions. Add butter separately for garlic butter rice; the dry blend itself contains no butter.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 90,
+      "protein": 3,
+      "carbs": 19,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.servedfromscratch.com/garlic-butter-rice/"
+  },
+  {
+    "id": "homemade-lemon-herb-couscous-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Mint Couscous Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of lemon mint couscous seasoning; estimated 30 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-herb-couscous-seasoning",
+      "slug": "spice-lemon-herb-couscous-seasoning",
+      "quantity": 30,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "Lemon Peel (Dried)",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-mint",
+        "item": "Mint (Dried)",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "Parsley (Dried)",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "Thyme (Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Start with 4 g per cup of dry couscous; add to the cooking liquid and finish with olive oil and fresh lemon juice separately. Contains no couscous; check the grain separately for wheat and gluten.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 75,
+      "protein": 3,
+      "carbs": 15,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/herbed-couscous-with-lemon-11135"
+  },
+  {
+    "id": "homemade-honey-roasted-carrot-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Honey Ginger Carrot Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of honey ginger carrot seasoning; estimated 39 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-honey-roasted-carrot-seasoning",
+      "slug": "spice-honey-roasted-carrot-seasoning",
+      "quantity": 39,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-honey-powder",
+        "item": "Honey Powder (Honey and Cane Sugar)",
+        "quantity": 24,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "Ginger (Ground)",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-orange-peel-dried",
+        "item": "Orange Peel (Dried)",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Toss carrots with oil, then 5 to 7 g of the blend per pound. Roast until tender, stirring as needed and watching for excessive browning from the honey powder. Add any liquid honey separately.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 137,
+      "protein": 1,
+      "carbs": 34,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.thecookierookie.com/honey-glazed-carrots-with-ginger/"
+  },
+  {
+    "id": "homemade-baked-potato-topping-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Loaded Baked Potato Topping Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of loaded baked potato topping seasoning; estimated 44 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-baked-potato-topping-seasoning",
+      "slug": "spice-baked-potato-topping-seasoning",
+      "quantity": 44,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cheddar-cheese-powder",
+        "item": "Cheddar Cheese Powder (Commercially Dried)",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-sour-cream-powder",
+        "item": "Sour Cream Powder (Commercially Dried)",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-chives",
+        "item": "Chives (Dried)",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+      "Mix 4 to 6 g into sour cream or butter and spoon over a hot baked potato. This is a dry cheese and sour cream blend, without bacon; verify any optional toppings separately.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 181,
+      "protein": 9,
+      "carbs": 15,
+      "fat": 10
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://idahopotato.com/recipes/print/1827"
+  },
+  {
+    "id": "homemade-brown-sugar-cinnamon-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Brown Sugar Cinnamon Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of brown sugar cinnamon compound butter; estimated 140 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-brown-sugar-cinnamon-butter",
+      "slug": "dairy-brown-sugar-cinnamon-butter",
+      "quantity": 140,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "Brown Sugar",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Stir softened butter with finely crumbled brown sugar and cinnamon until evenly blended. Spoon into a covered container and chill. Serve with rolls or sweet potatoes.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 915,
+      "protein": 1,
+      "carbs": 26,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://challengedairy.com/recipes/sauces-and-flavored-butters/brown-sugar-cinnamon-butter"
+  },
+  {
+    "id": "homemade-orange-honey-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Orange Honey Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of orange honey compound butter; estimated 140 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-orange-honey-butter",
+      "slug": "dairy-orange-honey-butter",
+      "quantity": 140,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-honey",
+        "item": "Honey",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-orange-peel-dried",
+        "item": "Orange Peel (Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Crush the finely dried orange peel if coarse. Stir into softened butter with honey, then cover and chill to allow the citrus flavor to develop. Serve with toast or muffins.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 892,
+      "protein": 1,
+      "carbs": 23,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.rachelcooks.com/orange-honey-butter-recipe/"
+  },
+  {
+    "id": "homemade-blue-cheese-compound-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Gorgonzola Chive Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of gorgonzola chive compound butter; estimated 166 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-blue-cheese-compound-butter",
+      "slug": "dairy-blue-cheese-compound-butter",
+      "quantity": 166,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "cheese-gorgonzola",
+        "item": "Gorgonzola Cheese",
+        "quantity": 50,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-chives",
+        "item": "Chives (Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Mash softened butter and crumbled Gorgonzola until spreadable, then mix in chives and pepper. Use cheese made with vegetarian rennet if vegetarian suitability is needed. Chill before serving.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 995,
+      "protein": 12,
+      "carbs": 3,
+      "fat": 106
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://laurenslatest.com/compound-butter-recipes/"
+  },
+  {
+    "id": "homemade-roasted-garlic-compound-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Roasted Garlic Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of roasted garlic compound butter; estimated 140 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-roasted-garlic-compound-butter",
+      "slug": "dairy-roasted-garlic-compound-butter",
+      "quantity": 140,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "veg-garlic",
+        "item": "Garlic",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Wrap peeled garlic cloves in foil and roast at 375°F/190°C until soft, about 30 to 40 minutes. Cool promptly, mash and stir into softened butter with salt. Refrigerate immediately after mixing; do not store garlic butter at room temperature.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 870,
+      "protein": 4,
+      "carbs": 13,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.biggerbolderbaking.com/roasted-garlic-and-herb-compound-butter/"
+  },
+  {
+    "id": "homemade-cherry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Cherry Dessert Sauce (Without Starch)",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of cherry dessert sauce (without starch); estimated 300 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cherry-dessert-sauce",
+      "slug": "baking-cherry-dessert-sauce",
+      "quantity": 300,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-cherry",
+        "item": "Cherries",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "Lemon Juice",
+        "quantity": 12,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Pit cherries before weighing. Simmer with sugar and lemon juice until soft and lightly syrupy, crushing a few cherries to release juice. Leave some fruit intact; avoid cooking to a jam or pastry-filling consistency.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "cutting-board"
+      },
+      {
+        "token": "chef-knife"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 332,
+      "protein": 3,
+      "carbs": 84,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.daringgourmet.com/cherry-dessert-sauce/"
+  },
+  {
+    "id": "homemade-peach-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Peach Brown Sugar Dessert Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of peach brown sugar dessert sauce; estimated 300 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-peach-dessert-sauce",
+      "slug": "baking-peach-dessert-sauce",
+      "quantity": 300,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-peach",
+        "item": "Peach",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "Brown Sugar",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "Lemon Juice",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Pit and peel peaches before weighing, then dice and simmer gently with brown sugar, lemon juice and cinnamon. Stop when the fruit is soft and syrup is pourable; cool promptly.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "cutting-board"
+      },
+      {
+        "token": "chef-knife"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 258,
+      "protein": 3,
+      "carbs": 65,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/katie-lee/roasted-peach-sundae-sauce-5288133"
+  },
+  {
+    "id": "homemade-cinnamon-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Cinnamon Vanilla Cream Dessert Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of cinnamon vanilla cream dessert sauce; estimated 250 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cinnamon-dessert-sauce",
+      "slug": "baking-cinnamon-dessert-sauce",
+      "quantity": 250,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-bean-dessert-sauce",
+        "item": "Vanilla Bean Dessert Sauce (Eggless)",
+        "quantity": 250,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk cinnamon into the prepared vanilla sauce while warming gently. Remove from heat once smooth and steaming; do not boil. Serve warm or cool promptly. Use within the remaining refrigerated life of the base sauce.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 805,
+      "protein": 6,
+      "carbs": 40,
+      "fat": 70
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.bonappetit.com/recipe/cinnamon-butterscotch"
+  },
+  {
+    "id": "homemade-butterscotch-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Brown Sugar Butterscotch Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of brown sugar butterscotch sauce; estimated 270 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-butterscotch-sauce",
+      "slug": "baking-butterscotch-sauce",
+      "quantity": 270,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "Brown Sugar",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "Heavy Cream",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "Vanilla Extract",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Melt butter and brown sugar together over medium-low heat in a deep saucepan. Add cream slowly while whisking, allowing for sputtering, then simmer gently until slightly thickened. Remove from heat and stir in vanilla and salt. Sauce thickens on cooling.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1190,
+      "protein": 4,
+      "carbs": 123,
+      "fat": 82
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/butterscotch-sauce-recipe"
   }
 ];

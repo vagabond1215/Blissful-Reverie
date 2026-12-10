@@ -12320,6 +12320,553 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-garlic-butter-rice-seasoning",
+      "name": "Homemade Garlic Rice Seasoning (Add Butter)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-garlic-flakes",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-garlic-butter-rice-seasoning",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Start with 5 g per cup of uncooked rice. Soften the flakes in a little cooking liquid, then cook with rice according to package directions. Add butter separately for garlic butter rice; the dry blend itself contains no butter.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-lemon-herb-couscous-seasoning",
+      "name": "Homemade Lemon Mint Couscous Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-lemon-peel-dried",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-mint",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-lemon-herb-couscous-seasoning",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Start with 4 g per cup of dry couscous; add to the cooking liquid and finish with olive oil and fresh lemon juice separately. Contains no couscous; check the grain separately for wheat and gluten.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-honey-roasted-carrot-seasoning",
+      "name": "Homemade Honey Ginger Carrot Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-honey-powder",
+          "quantity": 24,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-orange-peel-dried",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-honey-roasted-carrot-seasoning",
+        "quantity": 39,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Toss carrots with oil, then 5 to 7 g of the blend per pound. Roast until tender, stirring as needed and watching for excessive browning from the honey powder. Add any liquid honey separately.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-baked-potato-topping-seasoning",
+      "name": "Homemade Loaded Baked Potato Topping Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cheddar-cheese-powder",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-sour-cream-powder",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-chives",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-baked-potato-topping-seasoning",
+        "quantity": 44,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix thoroughly; check each label for allergens and storage requirements.",
+        "Mix 4 to 6 g into sour cream or butter and spoon over a hot baked potato. This is a dry cheese and sour cream blend, without bacon; verify any optional toppings separately.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-brown-sugar-cinnamon-butter",
+      "name": "Homemade Brown Sugar Cinnamon Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-brown-sugar-cinnamon-butter",
+        "quantity": 140,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Stir softened butter with finely crumbled brown sugar and cinnamon until evenly blended. Spoon into a covered container and chill. Serve with rolls or sweet potatoes.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-orange-honey-butter",
+      "name": "Homemade Orange Honey Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-honey",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-orange-peel-dried",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-orange-honey-butter",
+        "quantity": 140,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Crush the finely dried orange peel if coarse. Stir into softened butter with honey, then cover and chill to allow the citrus flavor to develop. Serve with toast or muffins.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-blue-cheese-compound-butter",
+      "name": "Homemade Gorgonzola Chive Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "cheese-gorgonzola",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-chives",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-blue-cheese-compound-butter",
+        "quantity": 166,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Mash softened butter and crumbled Gorgonzola until spreadable, then mix in chives and pepper. Use cheese made with vegetarian rennet if vegetarian suitability is needed. Chill before serving.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-roasted-garlic-compound-butter",
+      "name": "Homemade Roasted Garlic Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "veg-garlic",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-roasted-garlic-compound-butter",
+        "quantity": 140,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Oven",
+        "Baking Sheet"
+      ],
+      "instructions": [
+        "Wrap peeled garlic cloves in foil and roast at 375°F/190°C until soft, about 30 to 40 minutes. Cool promptly, mash and stir into softened butter with salt. Refrigerate immediately after mixing; do not store garlic butter at room temperature.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cherry-dessert-sauce",
+      "name": "Homemade Cherry Dessert Sauce (Without Starch)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-cherry",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 35,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 12,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cherry-dessert-sauce",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator",
+        "Cutting Board",
+        "Chef's Knife"
+      ],
+      "instructions": [
+        "Pit cherries before weighing. Simmer with sugar and lemon juice until soft and lightly syrupy, crushing a few cherries to release juice. Leave some fruit intact; avoid cooking to a jam or pastry-filling consistency.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-peach-dessert-sauce",
+      "name": "Homemade Peach Brown Sugar Dessert Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-peach",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 35,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-peach-dessert-sauce",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator",
+        "Cutting Board",
+        "Chef's Knife"
+      ],
+      "instructions": [
+        "Pit and peel peaches before weighing, then dice and simmer gently with brown sugar, lemon juice and cinnamon. Stop when the fruit is soft and syrup is pourable; cool promptly.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cinnamon-dessert-sauce",
+      "name": "Homemade Cinnamon Vanilla Cream Dessert Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-bean-dessert-sauce",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cinnamon-dessert-sauce",
+        "quantity": 250,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Whisk cinnamon into the prepared vanilla sauce while warming gently. Remove from heat once smooth and steaming; do not boil. Serve warm or cool promptly. Use within the remaining refrigerated life of the base sauce.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-butterscotch-sauce",
+      "name": "Homemade Brown Sugar Butterscotch Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 45,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-butterscotch-sauce",
+        "quantity": 270,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Melt butter and brown sugar together over medium-low heat in a deep saucepan. Add cream slowly while whisking, allowing for sputtering, then simmer gently until slightly thickened. Remove from heat and stir in vanilla and salt. Sauce thickens on cooling.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
