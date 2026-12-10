@@ -1805,4 +1805,172 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Eggs"
     ]
   },
+  {
+    "slug": "spice-spanish-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Mexican-Style Spanish Rice Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-mexican-street-corn-seasoning",
+    "admissionVersion": 1,
+    "name": "Elote-Inspired Mexican Street Corn Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Nightshade",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "spice-southwest-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Southwest Chipotle Lime Rice Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-mediterranean-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Mediterranean-Style Golden Rice Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-fried-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Fried Rice Dry Aromatic Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-lemon-dill-seasoning",
+    "admissionVersion": 1,
+    "name": "Lemon Dill Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-mushroom-risotto-seasoning",
+    "admissionVersion": 1,
+    "name": "Porcini and Cheese Risotto Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-garlic-herb-compound-butter",
+    "admissionVersion": 1,
+    "name": "Garlic Herb Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-steakhouse-compound-butter",
+    "admissionVersion": 1,
+    "name": "Steakhouse Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Nightshade",
+      "Contains Dairy",
+      "Contains Mustard"
+    ]
+  },
+  {
+    "slug": "dairy-maple-pecan-butter",
+    "admissionVersion": 1,
+    "name": "Maple Pecan Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-strawberry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Strawberry Dessert Sauce (Without Starch)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-blackberry-coulis",
+    "admissionVersion": 1,
+    "name": "Blackberry Coulis (Seedless)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-hot-fudge-sauce",
+    "admissionVersion": 1,
+    "name": "Hot Fudge Dessert Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-white-chocolate-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "White Chocolate Dessert Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Soy"
+    ]
+  },
+  {
+    "slug": "baking-peanut-butter-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Peanut Butter Dessert Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Peanuts"
+    ]
+  },
 ];

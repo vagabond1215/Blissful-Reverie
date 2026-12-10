@@ -11610,6 +11610,716 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-spanish-rice-seasoning",
+      "name": "Homemade Mexican-Style Spanish Rice Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-annatto-ground",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-spanish-rice-seasoning",
+        "quantity": 38,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+        "Toast rice in oil, then start with 5 to 7 g blend per cup of uncooked rice; add tomato sauce or paste and the recipe's liquid separately. Adjust salt if using broth.",
+        "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mexican-street-corn-seasoning",
+      "name": "Homemade Elote-Inspired Mexican Street Corn Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-parmesan-style-cheese-powder",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-chili-lime-seasoning",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-mexican-street-corn-seasoning",
+        "quantity": 33,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+        "Start with 3 to 5 g per ear of cooked corn; add fresh lime and mayonnaise separately if desired. This is a dry cheese-powder adaptation, not a replacement for fresh cotija.",
+        "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-southwest-rice-seasoning",
+      "name": "Homemade Southwest Chipotle Lime Rice Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-chipotle-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-lime-zest-dried",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-southwest-rice-seasoning",
+        "quantity": 39,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+        "Start with 4 to 6 g per cup of uncooked rice; simmer with the recipe's liquid, then finish with fresh lime or cilantro as desired. Chipotle heat varies.",
+        "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mediterranean-rice-seasoning",
+      "name": "Homemade Mediterranean-Style Golden Rice Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-turmeric",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-lemon-peel-dried",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-mediterranean-rice-seasoning",
+        "quantity": 37,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+        "Start with 4 to 6 g per cup of uncooked rice for a golden pilaf; add broth or water according to the rice package and finish with fresh lemon if desired.",
+        "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-fried-rice-seasoning",
+      "name": "Homemade Fried Rice Dry Aromatic Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-porcini-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-fried-rice-seasoning",
+        "quantity": 38,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+        "Start with 3 to 5 g per 2 cups of cooked rice. Add to the hot pan with the rice; add soy sauce and sesame oil separately if desired and check those ingredients for allergens. This dry blend contains no added soy sauce or salt.",
+        "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-lemon-dill-seasoning",
+      "name": "Homemade Lemon Dill Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-lemon-peel-dried",
+          "quantity": 7,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-lemon-dill-seasoning",
+        "quantity": 27,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+        "Start with 3 g per pound of vegetables or fish, or stir a small amount into yogurt dressing. Adjust to taste.",
+        "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mushroom-risotto-seasoning",
+      "name": "Homemade Porcini and Cheese Risotto Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-porcini-powder",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-parmesan-style-cheese-powder",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-mushroom-risotto-seasoning",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+        "Start with 6 to 8 g per cup of uncooked risotto rice; stir in during cooking and add stock gradually. Adjust salt and add fresh cheese if desired. This is a dry seasoning, not instant risotto.",
+        "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-garlic-herb-compound-butter",
+      "name": "Homemade Garlic Herb Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-french-herb-butter-seasoning",
+          "quantity": 5,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-garlic-herb-compound-butter",
+        "quantity": 118,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Mix softened butter with the measured prepared dry herb butter seasoning until evenly distributed. Shape into a log or spoon into a clean covered container; chill before slicing.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-steakhouse-compound-butter",
+      "name": "Homemade Steakhouse Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-steakhouse-dry-rub",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "dairy-steakhouse-compound-butter",
+        "quantity": 116,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Blend the measured teaspoon of prepared steakhouse rub into softened butter. Shape or spoon into a clean covered container and chill; melt a slice over cooked steak or vegetables. The final weight is estimated because the dry rub is measured by volume.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-maple-pecan-butter",
+      "name": "Homemade Maple Pecan Compound Butter",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "nut-pecan",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-maple-syrup",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-maple-pecan-butter",
+        "quantity": 164,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Cutting Board",
+        "Chef's Knife"
+      ],
+      "instructions": [
+        "Chop the pecans finely. Beat softened butter with maple syrup and salt, then fold in pecans. Spoon into a covered container and chill. Serve on pancakes or rolls; this is dairy compound butter, not ground pecan nut butter.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-strawberry-dessert-sauce",
+      "name": "Homemade Strawberry Dessert Sauce (Without Starch)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-strawberry",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 12,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-strawberry-dessert-sauce",
+        "quantity": 310,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Hull and weigh the berries, chop them, then gently simmer with sugar and lemon juice until the fruit softens and the juices become syrupy. Leave some fruit pieces; stop before the consistency becomes jamlike.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-blackberry-coulis",
+      "name": "Homemade Blackberry Coulis (Seedless)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-blackberry",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 12,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-blackberry-coulis",
+        "quantity": 265,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator",
+        "Strainer",
+        "Spatula"
+      ],
+      "instructions": [
+        "Simmer blackberries, sugar and lemon juice until the berries collapse. Press through a fine mesh strainer and discard seeds. The recovered yield varies by fruit; cool in a shallow container.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-hot-fudge-sauce",
+      "name": "Homemade Hot Fudge Dessert Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-dark-chocolate-70-milk-soy-free",
+          "quantity": 60,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-light-corn-syrup",
+          "quantity": 25,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-hot-fudge-sauce",
+        "quantity": 295,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Warm cream, sugar, corn syrup and butter gently while stirring until the sugar dissolves. Whisk in cocoa, remove from heat and stir in chopped chocolate until smooth. Serve warm, not boiling; rewarm small portions gently.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-white-chocolate-dessert-sauce",
+      "name": "Homemade White Chocolate Dessert Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-white-chocolate-soy",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 180,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-white-chocolate-dessert-sauce",
+        "quantity": 275,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Warm cream just until steaming. Remove from heat, add finely chopped white chocolate and whisk until completely smooth. This deliberately cream-rich sauce pours more readily than ganache when gently warmed.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-peanut-butter-dessert-sauce",
+      "name": "Homemade Peanut Butter Dessert Sauce",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "condiment-peanut-butter-smooth",
+          "quantity": 90,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-light-corn-syrup",
+          "quantity": 30,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-peanut-butter-dessert-sauce",
+        "quantity": 235,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Warm cream and corn syrup over low heat, then whisk in smooth peanut butter until evenly blended. Do not boil. Serve warm over ice cream; this is a pourable sweet topping, not frosting or satay sauce.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
