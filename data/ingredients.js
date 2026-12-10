@@ -1105,4 +1105,142 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Coconut"
     ]
   },
+  {
+    "slug": "dairy-sour-cream-powder",
+    "admissionVersion": 1,
+    "name": "Sour Cream Powder (Commercially Dried)",
+    "category": "Dairy",
+    "tags": [
+      "Contains Dairy",
+      "Vegetarian"
+    ]
+  },
+  {
+    "slug": "dairy-cheddar-cheese-powder",
+    "admissionVersion": 1,
+    "name": "Cheddar Cheese Powder (Commercially Dried)",
+    "category": "Dairy",
+    "tags": [
+      "Contains Dairy",
+      "Vegetarian"
+    ]
+  },
+  {
+    "slug": "spice-apple-pie-spice",
+    "admissionVersion": 1,
+    "name": "Apple Pie Spice",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-ginger-forward-pumpkin-spice",
+    "admissionVersion": 1,
+    "name": "Ginger-Forward Pumpkin Spice",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-no-added-salt-taco-seasoning",
+    "admissionVersion": 1,
+    "name": "No-Added-Salt Taco Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-dill-pickle-seasoning",
+    "admissionVersion": 1,
+    "name": "Dill Pickle Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-sour-cream-onion-seasoning",
+    "admissionVersion": 1,
+    "name": "Sour Cream and Onion Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-cheddar-popcorn-seasoning",
+    "admissionVersion": 1,
+    "name": "Cheddar Popcorn Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-brown-sugar-buttercream",
+    "admissionVersion": 1,
+    "name": "Brown Sugar Buttercream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-cinnamon-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Cinnamon Cream Cheese Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-strawberry-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Strawberry Pastry Cream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-lemon-mascarpone-frosting",
+    "admissionVersion": 1,
+    "name": "Lemon Mascarpone Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-coffee-ganache",
+    "admissionVersion": 1,
+    "name": "Coffee Ganache",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
 ];
