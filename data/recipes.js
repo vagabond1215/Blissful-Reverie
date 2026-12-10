@@ -20794,7 +20794,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-chai-spice-blend",
+        "token": "spice-chai-spice",
         "item": "chai spice blend",
         "quantity": 2,
         "unit": "teaspoons"
@@ -48941,5 +48941,3016 @@ window.BLISSFUL_RECIPES = [
       "celery"
     ],
     "sourceUrl": "https://learn.surlatable.com/stock-broth-whats-the-difference/"
+  },
+  {
+    "id": "homemade-cinnamon-sugar",
+    "admissionVersion": 1,
+    "name": "Homemade Cinnamon Sugar",
+    "category": "Seasoning Mixes",
+    "description": "Sweet cinnamon topping for toast, doughnuts and baked goods. Estimated 56 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cinnamon-sugar",
+      "slug": "spice-cinnamon-sugar",
+      "quantity": 56,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 8,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+      "Sprinkle lightly over buttered toast, oatmeal or warm baked goods; use the amount called for in a recipe.",
+      "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 205,
+      "protein": 0,
+      "carbs": 54,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://bakerbettie.com/cinnamon-sugar-mixture/"
+  },
+  {
+    "id": "homemade-chai-spice",
+    "admissionVersion": 1,
+    "name": "Homemade Chai Spice Blend",
+    "category": "Seasoning Mixes",
+    "description": "Cardamom-forward unsweetened warming spice; no tea leaves or sweetener. Estimated 32 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chai-spice",
+      "slug": "spice-chai-spice",
+      "quantity": 32,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cardamom-ground",
+        "item": "ground cardamom",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+      "Start with 1/4 teaspoon per cup of milk tea or use to flavor baking as directed. Add tea and sweetener separately.",
+      "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 89,
+      "protein": 3,
+      "carbs": 20,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://bakerbettie.com/homemade-chai-spice"
+  },
+  {
+    "id": "homemade-gingerbread-spice",
+    "admissionVersion": 1,
+    "name": "Homemade Gingerbread Spice",
+    "category": "Seasoning Mixes",
+    "description": "Ginger-forward baking spice for molasses cookies, gingerbread and oatmeal. Estimated 26 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-gingerbread-spice",
+      "slug": "spice-gingerbread-spice",
+      "quantity": 26,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+      "Use as directed in gingerbread recipes, or start with 1 teaspoon per cup of flour for a warm baking spice.",
+      "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 73,
+      "protein": 2,
+      "carbs": 17,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://greensmoothiegourmet.com/healthy-holiday-spices-stock/"
+  },
+  {
+    "id": "homemade-french-onion-dip-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade French Onion Dip Seasoning (Bouillon-Free)",
+    "category": "Seasoning Mixes",
+    "description": "Onion-forward dip mix without bouillon or dairy powder, distinct from the existing beef-based onion soup mix. Estimated 28 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-french-onion-dip-seasoning",
+      "slug": "spice-french-onion-dip-seasoning",
+      "quantity": 28,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-onion-flakes",
+        "item": "dried minced onion",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+      "For a quick dip, stir about 14 g into 1 cup sour cream or plain yogurt and chill 30 to 60 minutes. Prepared dip contains dairy; refrigerate within 2 hours and use within 3 days. Only the dry mix is credited to Pantry.",
+      "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 86,
+      "protein": 3,
+      "carbs": 19,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.americastestkitchen.com/articles/5736-how-to-make-french-onion-dip-mix"
+  },
+  {
+    "id": "homemade-chili-lime-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Chili Lime Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Tangy chile-and-lime seasoning for fruit, corn and grilled foods; not an exact branded formula. Estimated 25 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chili-lime-seasoning",
+      "slug": "spice-chili-lime-seasoning",
+      "quantity": 25,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-lime-zest-dried",
+        "item": "commercially dried lime zest, finely ground",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+      "Use a light sprinkle on fruit or corn. Do not substitute fresh zest or juice in a stored dry blend.",
+      "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 56,
+      "protein": 2,
+      "carbs": 12,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.diamondcrystal.com/recipes-techniques/homemade-chili-lime-seasoning"
+  },
+  {
+    "id": "homemade-sweet-heat-bbq-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Sweet Heat Barbecue Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Cayenne-forward brown sugar and smoked paprika rub, hotter than the existing general sweet smoky barbecue rub. Estimated 60 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sweet-heat-bbq-seasoning",
+      "slug": "spice-sweet-heat-bbq-seasoning",
+      "quantity": 60,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "brown sugar",
+        "quantity": 32,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+      "Start with 1 to 2 teaspoons per pound of meat or vegetables; apply with a clean spoon. Cook over indirect or moderate heat so sugar does not burn; cook meat to its safe internal temperature.",
+      "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 197,
+      "protein": 3,
+      "carbs": 45,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://sliceofjess.com/sweet-heat-dry-rub/"
+  },
+  {
+    "id": "homemade-dulce-de-leche",
+    "admissionVersion": 1,
+    "name": "Homemade Dulce de Leche",
+    "category": "Frostings & Glazes",
+    "description": "Caramelized sweetened condensed milk made in an open baking dish with a water bath, not by heating a sealed can. Estimated 360 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-dulce-de-leche",
+      "slug": "baking-dulce-de-leche",
+      "quantity": 360,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-sweetened-condensed-milk",
+        "item": "sweetened condensed milk, removed from can",
+        "quantity": 396,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 425°F (220°C). Pour the milk into a heatproof baking dish, cover with foil and set the dish in a roasting pan. Never heat an unopened can.",
+      "Add hot water to the outer pan to about halfway up the dish. Bake about 60 to 90 minutes, checking the water level carefully and replenishing with hot water if needed; continue until thick and caramel-colored. Use oven mitts and avoid spilling hot water.",
+      "Remove the inner dish carefully, uncover away from your face, whisk the warm caramel smooth and cool promptly.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-dish"
+      },
+      {
+        "token": "roasting-pan"
+      },
+      {
+        "token": "oven-mitts"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1275,
+      "protein": 31,
+      "carbs": 215,
+      "fat": 35
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.eaglebrand.ca/en/recipes/toppings/dulce-de-leche"
+  },
+  {
+    "id": "homemade-dulce-de-leche-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Dulce de Leche Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Caramel buttercream using the homemade dulce de leche output. Estimated 356 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-dulce-de-leche-buttercream",
+      "slug": "baking-dulce-de-leche-buttercream",
+      "quantity": 356,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "softened unsalted butter",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-dulce-de-leche",
+        "item": "cooled dulce de leche",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Cream butter until smooth. Beat in cooled dulce de leche a little at a time.",
+      "Add powdered sugar slowly with the mixer on low, then vanilla. Beat briefly until spreadable. Use at cool room temperature; do not add milk to the fixed-yield batch.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1680,
+      "protein": 10,
+      "carbs": 187,
+      "fat": 102
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.justapinch.com/recipes/dessert/other-dessert/dulce-de-leche-buttercream-frosting.html"
+  },
+  {
+    "id": "homemade-butterscotch-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade Butterscotch Ganache-Style Filling",
+    "category": "Frostings & Glazes",
+    "description": "Cream and butterscotch-flavored baking chips form a sweet ganache-style filling, distinct from chocolate ganache. Estimated 240 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-butterscotch-ganache",
+      "slug": "baking-butterscotch-ganache",
+      "quantity": 240,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-butterscotch-chips-milk-soy",
+        "item": "butterscotch baking chips with declared milk and soy; check label for other allergens",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 60,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm cream until steaming but not boiling. Pour over the chips in a heatproof bowl, cover briefly, and stir gently until smooth. If needed, warm the bowl gently over a pan of hot water and stir; avoid overheating.",
+      "Cool until thick enough to spread or pipe. Do not add other ingredients unless recording the modified batch manually.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1120,
+      "protein": 7,
+      "carbs": 129,
+      "fat": 64
+    },
+    "allergens": [
+      "dairy",
+      "soy"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/blog/2019/02/13/how-to-make-ganache"
+  },
+  {
+    "id": "homemade-butterscotch-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Butterscotch Pastry Cream",
+    "category": "Frostings & Glazes",
+    "description": "Cooked brown sugar and butter custard for chilled pastry filling, distinguished from the existing caramel pastry cream. Estimated 465 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-butterscotch-pastry-cream",
+      "slug": "baking-butterscotch-pastry-cream",
+      "quantity": 465,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "brown sugar",
+        "quantity": 75,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks, weighed out of shell",
+        "quantity": 54,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 22,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Heat milk until steaming. Whisk yolks, brown sugar and cornstarch together until smooth; temper with some hot milk while whisking.",
+      "Return everything to the saucepan. Whisk continuously over medium heat until bubbling throughout, then cook for 1 minute; verify 190–200°F (88–93°C). Remove from heat and whisk in butter, vanilla and salt.",
+      "Strain into a shallow container. Cool promptly over an ice bath, cover the surface and refrigerate.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1020,
+      "protein": 18,
+      "carbs": 113,
+      "fat": 53
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/butterscotch-pudding-recipe"
+  },
+  {
+    "id": "homemade-chocolate-marshmallow-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Marshmallow Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Cocoa-flavored marshmallow-creme buttercream using the existing egg-based marshmallow creme. Estimated 347 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-marshmallow-frosting",
+      "slug": "baking-chocolate-marshmallow-frosting",
+      "quantity": 347,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "softened unsalted butter",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-marshmallow-creme",
+        "item": "egg-based marshmallow creme",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 110,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "unsweetened cocoa powder",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat the butter until smooth. Incorporate marshmallow creme and vanilla.",
+      "Sift cocoa and powdered sugar together; add gradually at low speed, then beat until fluffy. Spread or pipe soft swirls.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1660,
+      "protein": 6,
+      "carbs": 205,
+      "fat": 94
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.poetryandpies.com/home/chocolate-marshmallow-buttercream"
+  },
+  {
+    "id": "homemade-maple-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Maple Cream Cheese Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Tangy maple-flavored frosting for spice cake, carrot cake and cinnamon rolls. Estimated 475 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-maple-cream-cheese-frosting",
+      "slug": "baking-maple-cream-cheese-frosting",
+      "quantity": 475,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-cheese",
+        "item": "full-fat block cream cheese, softened briefly",
+        "quantity": 227,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "softened unsalted butter",
+        "quantity": 56,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-maple-syrup",
+        "item": "pure maple syrup",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat butter and powdered sugar until creamy, then beat in the maple syrup and vanilla.",
+      "Add the cream cheese in pieces and mix briefly just until smooth; avoid overbeating. Chill to firm if necessary.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1880,
+      "protein": 14,
+      "carbs": 195,
+      "fat": 119
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.savoryexperiments.com/maple-cream-cheese-frosting/"
+  },
+  {
+    "id": "homemade-toasted-coconut-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Toasted Coconut Pastry Filling",
+    "category": "Frostings & Glazes",
+    "description": "Textured coconut custard filling using the existing coconut pastry cream and toasted unsweetened flakes. Estimated 463 g batch weight and whole-batch nutrition; formula and yield have not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-toasted-coconut-pastry-filling",
+      "slug": "baking-toasted-coconut-pastry-filling",
+      "quantity": 463,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-coconut-pastry-cream",
+        "item": "prepared chilled coconut pastry cream",
+        "quantity": 430,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-coconut-flakes-unsweetened",
+        "item": "commercially dried unsweetened coconut flakes",
+        "quantity": 35,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Spread the dry coconut flakes on a baking sheet. Toast at 325°F (163°C), stirring frequently until lightly golden; watch carefully to prevent scorching. Cool completely on a clean tray.",
+      "Whisk chilled coconut pastry cream until smooth, then fold in the cooled flakes. Use in chilled pastries. Contains coconut; avoid serving to anyone allergic to coconut.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "oven-mitts"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "spatula"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1475,
+      "protein": 18,
+      "carbs": 103,
+      "fat": 116
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://bakerbettie.com/coconut-cream-pie-recipe/"
+  },
+  {
+    "id": "homemade-apple-pie-spice",
+    "admissionVersion": 1,
+    "name": "Homemade Apple Pie Spice",
+    "category": "Seasoning Mixes",
+    "description": "Cinnamon-forward baking blend carried forward from the apple pie spice candidate in PR #214, expressed as a weighed batch. Estimated 20 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-apple-pie-spice",
+      "slug": "spice-apple-pie-spice",
+      "quantity": 20,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+      "Use in apple pies, crisps and oatmeal, starting with the amount called for by the recipe.",
+      "Transfer to a labeled airtight jar. Store cool, dark and dry; use a clean dry spoon. Use within 3 months for best quality or sooner if a component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 51,
+      "protein": 1,
+      "carbs": 15,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://marisamoore.com/homemade-apple-pie-spice/"
+  },
+  {
+    "id": "homemade-ginger-forward-pumpkin-spice",
+    "admissionVersion": 1,
+    "name": "Homemade Ginger-Forward Pumpkin Spice",
+    "category": "Seasoning Mixes",
+    "description": "More pungent five-spice variant of the existing pumpkin pie spice, with added allspice and a stronger ginger note. Estimated 24 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-ginger-forward-pumpkin-spice",
+      "slug": "spice-ginger-forward-pumpkin-spice",
+      "quantity": 24,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "ground ginger",
+        "quantity": 9,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-allspice-ground",
+        "item": "ground allspice",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-clove-ground",
+        "item": "ground cloves",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+      "Use for pumpkin bread, lattes and squash; start with less than the usual pumpkin pie spice amount and adjust to taste.",
+      "Transfer to a labeled airtight jar. Store cool, dark and dry; use a clean dry spoon. Use within 3 months for best quality or sooner if a component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 67,
+      "protein": 1,
+      "carbs": 17,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.thekitchn.com/how-to-make-pumpkin-pie-spice-cooking-lessons-from-the-kitchn-69245"
+  },
+  {
+    "id": "homemade-no-added-salt-taco-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade No-Added-Salt Taco Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Unsalted ground-spice blend distinct from the existing mild taco seasoning. Not a verified sodium-free formulation. Estimated 36 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-no-added-salt-taco-seasoning",
+      "slug": "spice-no-added-salt-taco-seasoning",
+      "quantity": 36,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "plain sweet paprika",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "plain garlic powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "plain onion powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+      "Use 10 to 15 g per pound of meat or beans. Choose single-ingredient spices without added salt; sodium varies by label. Season the finished dish separately if needed.",
+      "Transfer to a labeled airtight jar. Store cool, dark and dry; use a clean dry spoon. Use within 3 months for best quality or sooner if a component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 108,
+      "protein": 5,
+      "carbs": 21,
+      "fat": 4
+    },
+    "allergens": [],
+    "sourceUrl": "https://saltsanity.com/salt-free-taco-seasoning/"
+  },
+  {
+    "id": "homemade-dill-pickle-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Dill Pickle Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Tangy dry snack blend using the existing corn-carrier white vinegar powder. Estimated 34 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-dill-pickle-seasoning",
+      "slug": "spice-dill-pickle-seasoning",
+      "quantity": 34,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-vinegar-powder",
+        "item": "white vinegar powder, corn-based carrier",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-dill",
+        "item": "dried dill weed",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+      "Sprinkle sparingly over popcorn, fries or roasted vegetables. Vinegar powder strength varies; do not substitute liquid vinegar in the stored blend.",
+      "Transfer to a labeled airtight jar. Store cool, dark and dry; use a clean dry spoon. Use within 3 months for best quality or sooner if a component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 98,
+      "protein": 2,
+      "carbs": 23,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://vegandollhouse.com/recipes/pickle-seasoning/"
+  },
+  {
+    "id": "homemade-sour-cream-onion-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Sour Cream and Onion Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Commercial dairy-powder snack seasoning distinct from ranch and bouillon-free onion dip mixes. Estimated 51 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sour-cream-onion-seasoning",
+      "slug": "spice-sour-cream-onion-seasoning",
+      "quantity": 51,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-sour-cream-powder",
+        "item": "commercial shelf-stable sour cream powder (milk only as declared allergen)",
+        "quantity": 24,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-buttermilk-powder",
+        "item": "commercial shelf-stable buttermilk powder",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-chives",
+        "item": "dried chives",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+      "Shake onto freshly popped popcorn or hot fries. Check dairy powder labels for other allergens; if formulations differ, record a modified batch manually.",
+      "Use only commercially dried dairy powders whose labels permit room-temperature storage after opening; never use fresh dairy or homemade dehydrated cheese or cream. Store in a clean, labeled airtight container in a cool dry cupboard only if every component label permits it. Follow the shortest opened-package storage instructions and use within 1 month for best quality. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 210,
+      "protein": 7,
+      "carbs": 23,
+      "fat": 11
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.kitchen-concoctions.com/2017/02/sour-cream-and-onion-popcorn/"
+  },
+  {
+    "id": "homemade-cheddar-popcorn-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Cheddar Popcorn Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Savory powdered cheddar blend for popcorn and roasted snacks; no fresh cheese or butter in the stored mix. Estimated 48 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cheddar-popcorn-seasoning",
+      "slug": "spice-cheddar-popcorn-seasoning",
+      "quantity": 48,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cheddar-cheese-powder",
+        "item": "commercial shelf-stable cheddar powder, microbial or vegetarian enzymes, milk only as declared allergen",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+      "Toss a small amount with warm popcorn lightly coated in melted butter or oil, added separately. Check cheese powder labels for other allergens and sodium before use.",
+      "Use only commercially dried dairy powders whose labels permit room-temperature storage after opening; never use fresh dairy or homemade dehydrated cheese or cream. Store in a clean, labeled airtight container in a cool dry cupboard only if every component label permits it. Follow the shortest opened-package storage instructions and use within 1 month for best quality. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 210,
+      "protein": 10,
+      "carbs": 17,
+      "fat": 12
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.thekitchn.com/cheese-popcorn-recipe-23278995"
+  },
+  {
+    "id": "homemade-brown-sugar-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Brown Sugar Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Cooked brown-sugar frosting with a dissolved sugar base rather than browned butter or salted caramel sauce. Estimated 420 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-brown-sugar-buttercream",
+      "slug": "baking-brown-sugar-buttercream",
+      "quantity": 420,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "light brown sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Melt butter with brown sugar in a saucepan over medium-low heat, stirring until smooth. Gradually stir in milk; bring to a gentle boil and cook for about 1 minute while stirring. Avoid splashes from hot sugar.",
+      "Transfer to a heatproof mixing bowl and cool until lukewarm, not hot. Add powdered sugar in stages with mixer on low, then vanilla. Beat until spreadable; use promptly or chill.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1960,
+      "protein": 2,
+      "carbs": 278,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://blog.wilton.com/how-to-make-brown-sugar-buttercream-frosting/"
+  },
+  {
+    "id": "homemade-cinnamon-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Cinnamon Cream Cheese Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Spiced, spreadable frosting distinct from the existing thin cinnamon-roll cream cheese glaze. Estimated 470 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cinnamon-cream-cheese-frosting",
+      "slug": "baking-cinnamon-cream-cheese-frosting",
+      "quantity": 470,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-cheese",
+        "item": "full-fat block cream cheese, briefly softened",
+        "quantity": 227,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "softened unsalted butter",
+        "quantity": 56,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Beat butter with powdered sugar, cinnamon and vanilla until creamy.",
+      "Add cream cheese in pieces and mix briefly until smooth. Do not overbeat; chill to firm before piping.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1840,
+      "protein": 14,
+      "carbs": 204,
+      "fat": 118
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://littlesunnykitchen.com/cinnamon-cream-cheese-frosting/"
+  },
+  {
+    "id": "homemade-strawberry-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Strawberry Pastry Cream",
+    "category": "Frostings & Glazes",
+    "description": "Cooked strawberry custard, distinct from the existing fruit-only strawberry pastry filling. Estimated 490 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-strawberry-pastry-cream",
+      "slug": "baking-strawberry-pastry-cream",
+      "quantity": 490,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-strawberry",
+        "item": "washed hulled strawberries, weighed after trimming",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 220,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 65,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-egg-yolks",
+        "item": "egg yolks, weighed out of shell",
+        "quantity": 54,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "vanilla extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Puree strawberries until smooth. Heat the puree and milk in a saucepan until steaming, whisking to combine.",
+      "Whisk yolks, sugar and cornstarch until smooth. Gradually whisk in a portion of the hot mixture to temper, then return to the pan. Stir continuously over medium heat until bubbling throughout; cook 1 minute and verify 190–200°F (88–93°C). Remove from heat and whisk in butter and vanilla.",
+      "Strain if desired into a shallow clean container, cover the surface, and cool promptly in an ice bath before refrigerating.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "blender"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 860,
+      "protein": 17,
+      "carbs": 109,
+      "fat": 41
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://goodthingsbaking.com/strawberry-pastry-cream/"
+  },
+  {
+    "id": "homemade-lemon-mascarpone-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Mascarpone Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Light chilled mascarpone frosting incorporating the existing homemade lemon curd. Estimated 505 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-mascarpone-frosting",
+      "slug": "baking-lemon-mascarpone-frosting",
+      "quantity": 505,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cheese-mascarpone",
+        "item": "cold mascarpone",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy cream",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-lemon-curd",
+        "item": "prepared cold lemon curd",
+        "quantity": 80,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 25,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Mix mascarpone and cold lemon curd gently until smooth. In a separate chilled bowl, whip cream with powdered sugar to medium peaks.",
+      "Fold whipped cream into the mascarpone mixture in stages until uniform. Do not overmix; refrigerate before using.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1850,
+      "protein": 13,
+      "carbs": 77,
+      "fat": 166
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://sweetlycakes.com/en/lemon-mascarpone-frosting/"
+  },
+  {
+    "id": "homemade-coffee-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade Coffee Ganache",
+    "category": "Frostings & Glazes",
+    "description": "Espresso-flavored semisweet chocolate ganache for cakes and chilled pastry filling. Estimated 284 g batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-coffee-ganache",
+      "slug": "baking-coffee-ganache",
+      "quantity": 284,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-chocolate-semisweet-milk-soy-free",
+        "item": "semisweet baking chocolate, milk- and soy-free formulation",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-instant-espresso",
+        "item": "instant espresso powder",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm cream until steaming. Whisk in espresso powder until dissolved.",
+      "Pour hot cream over finely chopped chocolate, rest briefly and stir gently until smooth. Cool until spreadable, then refrigerate. Contains caffeine; intensity depends on the espresso powder.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1270,
+      "protein": 11,
+      "carbs": 100,
+      "fat": 94
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.performancefoodservice.com/get-inspired/recipes/espresso-ganache"
+  },
+  {
+    "id": "homemade-garlic-parmesan-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Garlic Parmesan-Style Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Dry cheese, garlic and herb sprinkle for popcorn, fries or roasted vegetables. Estimated 41 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-garlic-parmesan-seasoning",
+      "slug": "spice-garlic-parmesan-seasoning",
+      "quantity": 41,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-parmesan-style-cheese-powder",
+        "item": "commercial Parmesan-style cheese powder made with microbial or vegetarian enzymes, milk only as declared allergen",
+        "quantity": 32,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+      "Sprinkle lightly over hot popcorn or cooked vegetables. Choose cheese powder labeled for the intended use, not freshly grated cheese; add butter or oil separately.",
+      "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 170,
+      "protein": 12,
+      "carbs": 9,
+      "fat": 10
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://thisoldbaker.com/27-savory-popcorn-seasonings/"
+  },
+  {
+    "id": "homemade-buffalo-ranch-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Buffalo Ranch Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Combines existing dry Buffalo wing and ranch mixes, with a tangy cayenne kick. Estimated 15 tsp batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-buffalo-ranch-seasoning",
+      "slug": "spice-buffalo-ranch-seasoning",
+      "quantity": 15,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-ranch-seasoning",
+        "item": "prepared dry buttermilk ranch mix",
+        "quantity": 10,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-buffalo-wing-dry-seasoning",
+        "item": "prepared dry Buffalo wing mix",
+        "quantity": 5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+      "Start with 1 teaspoon over cooked chicken or popcorn. For a creamy dip, stir into sour cream to taste and refrigerate the prepared dip promptly; use within 3 days. Only the dry mix is credited to Pantry.",
+      "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 72,
+      "protein": 3,
+      "carbs": 13,
+      "fat": 1
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://thisoldbaker.com/27-savory-popcorn-seasonings/"
+  },
+  {
+    "id": "homemade-nacho-cheese-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Nacho Cheese Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Cheddar powder with cumin and coriander for a taco-inspired flavor distinct from the existing cheddar popcorn seasoning. Estimated 53 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-nacho-cheese-seasoning",
+      "slug": "spice-nacho-cheese-seasoning",
+      "quantity": 53,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cheddar-cheese-powder",
+        "item": "commercial shelf-stable cheddar powder, vegetarian enzymes, milk only as declared allergen",
+        "quantity": 36,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+      "Sprinkle over cooked tortilla chips or popcorn; add oil separately. Not an exact branded formula.",
+      "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 220,
+      "protein": 11,
+      "carbs": 24,
+      "fat": 11
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.amyscookingadventures.com/2026/01/nacho-cheese-popcorn-seasoning.html"
+  },
+  {
+    "id": "homemade-jalapeno-cheddar-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Jalapeño Cheddar Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Green chile and cheese snack seasoning using commercially dried jalapeño powder. Estimated 48 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-jalapeno-cheddar-seasoning",
+      "slug": "spice-jalapeno-cheddar-seasoning",
+      "quantity": 48,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cheddar-cheese-powder",
+        "item": "commercial shelf-stable cheddar powder, vegetarian enzymes, milk only as declared allergen",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-jalapeno-powder",
+        "item": "commercial dried jalapeño powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+      "Start with a light sprinkle on cooked popcorn, potatoes or crackers. Jalapeño powders vary in heat; avoid breathing the dust. Do not use fresh chile in the stored blend.",
+      "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 205,
+      "protein": 10,
+      "carbs": 16,
+      "fat": 12
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://thisoldbaker.com/27-savory-popcorn-seasonings/"
+  },
+  {
+    "id": "homemade-vegetable-dip-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Garden Vegetable Dip Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Herb-forward dairy-free dry blend for vegetable dips, distinct from ranch and onion-forward dip mixes. Estimated 27 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vegetable-dip-seasoning",
+      "slug": "spice-vegetable-dip-seasoning",
+      "quantity": 27,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-dill",
+        "item": "dried dill",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-basil",
+        "item": "dried basil",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-chives",
+        "item": "dried chives",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-onion-flakes",
+        "item": "dried minced onion",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+      "Mix about 8 g into 1 cup sour cream or plain yogurt; chill 30 minutes and adjust to taste. The prepared dairy dip contains milk, must be refrigerated and used within 3 days. Only the dry mix is credited to Pantry.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 70,
+      "protein": 3,
+      "carbs": 14,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.dfamilk.com/stories-inspiration/recipes/vegetable-dip-mix"
+  },
+  {
+    "id": "homemade-mushroom-umami-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Mushroom Umami Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Porcini-based savory cooking seasoning; no added salt or bouillon. Estimated 35 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mushroom-umami-seasoning",
+      "slug": "spice-mushroom-umami-seasoning",
+      "quantity": 35,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-porcini-powder",
+        "item": "commercially dried pure porcini powder",
+        "quantity": 24,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+      "Stir 1 to 2 teaspoons into soups, stocks, gravies or sauces during cooking; bring to a simmer and follow the mushroom powder's cooking directions. Do not use for uncooked sprinkle applications unless the manufacturer specifically identifies the powder as ready-to-eat.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 105,
+      "protein": 8,
+      "carbs": 20,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.inspiredtaste.net/52603/MUSHROOM-POWDER/"
+  },
+  {
+    "id": "homemade-everything-ranch-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Everything Ranch Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Combines existing everything bagel seasoning with buttermilk ranch; a textured seed and herb blend. Estimated 15 tsp batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-everything-ranch-seasoning",
+      "slug": "spice-everything-ranch-seasoning",
+      "quantity": 15,
+      "unit": "tsp"
+    },
+    "ingredients": [
+      {
+        "token": "spice-ranch-seasoning",
+        "item": "prepared dry buttermilk ranch mix",
+        "quantity": 10,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-everything-bagel-seasoning",
+        "item": "prepared everything bagel seasoning",
+        "quantity": 5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+      "Use on cooked potatoes or in dips. Stir before measuring because seeds settle. For dairy dip, refrigerate promptly and use within 3 days.",
+      "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 115,
+      "protein": 5,
+      "carbs": 12,
+      "fat": 5
+    },
+    "allergens": [
+      "dairy",
+      "sesame"
+    ],
+    "sourceUrl": "https://www.lordbyronskitchen.com/popcorn-seasoning-blends/"
+  },
+  {
+    "id": "homemade-mexican-hot-chocolate-spice",
+    "admissionVersion": 1,
+    "name": "Homemade Mexican Hot Chocolate-Inspired Spice",
+    "category": "Seasoning Mixes",
+    "description": "Unsweetened cinnamon-forward cocoa flavoring spice, not a complete hot cocoa mix or traditional chocolate tablet. Estimated 15 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mexican-hot-chocolate-spice",
+      "slug": "spice-mexican-hot-chocolate-spice",
+      "quantity": 15,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "ground nutmeg",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+      "Start with a small pinch per mug of hot chocolate, prepared separately with cocoa, milk and sugar as desired. Whisk into the hot drink; cayenne heat varies.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 39,
+      "protein": 1,
+      "carbs": 10,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.thespicehouse.com/blogs/recipes/mexican-hot-chocolate"
+  },
+  {
+    "id": "homemade-peanut-butter-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Peanut Butter Pastry Cream",
+    "category": "Frostings & Glazes",
+    "description": "Creamy nut-flavored custard based on cooked vanilla pastry cream. Estimated 550 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-peanut-butter-pastry-cream",
+      "slug": "baking-peanut-butter-pastry-cream",
+      "quantity": 550,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-pastry-cream",
+        "item": "prepared chilled vanilla pastry cream",
+        "quantity": 465,
+        "unit": "gram"
+      },
+      {
+        "token": "condiment-peanut-butter-smooth",
+        "item": "smooth stabilized peanut butter; check label for additional allergens",
+        "quantity": 85,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Let the custard and peanut butter soften briefly while keeping them cool. Whisk peanut butter until smooth.",
+      "Whisk in a little custard at a time until uniform. Use as a chilled pastry filling; do not add unmeasured milk.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1740,
+      "protein": 39,
+      "carbs": 112,
+      "fat": 128
+    },
+    "allergens": [
+      "dairy",
+      "eggs",
+      "peanuts"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/pastry-cream-creme-patissiere-recipe"
+  },
+  {
+    "id": "homemade-strawberry-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Strawberry Cream Cheese Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Concentrated berry frosting using freeze-dried strawberry powder and existing cream cheese frosting. Estimated 419 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-strawberry-cream-cheese-frosting",
+      "slug": "baking-strawberry-cream-cheese-frosting",
+      "quantity": 419,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-cream-cheese-frosting",
+        "item": "prepared chilled cream cheese frosting",
+        "quantity": 399,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-strawberry-freeze-dried-powder",
+        "item": "pure freeze-dried strawberry powder, sifted",
+        "quantity": 20,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Let frosting soften briefly until workable but still cool. Sift strawberry powder over it in stages.",
+      "Mix gently until evenly pink and smooth; chill to firm before spreading or piping.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1600,
+      "protein": 8,
+      "carbs": 251,
+      "fat": 64
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.ambitiouskitchen.com/strawberry-cream-cheese-frosting/"
+  },
+  {
+    "id": "homemade-raspberry-mascarpone-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Raspberry Mascarpone Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Soft chilled mascarpone cream flavored with existing raspberry curd. Estimated 505 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-raspberry-mascarpone-frosting",
+      "slug": "baking-raspberry-mascarpone-frosting",
+      "quantity": 505,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cheese-mascarpone",
+        "item": "cold mascarpone",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "cold heavy cream",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-raspberry-curd",
+        "item": "prepared chilled raspberry curd",
+        "quantity": 80,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "sifted powdered sugar",
+        "quantity": 25,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Stir mascarpone with cold raspberry curd gently until smooth. Separately whip cream and powdered sugar to medium peaks in a chilled bowl.",
+      "Fold the whipped cream into the mascarpone mixture in stages until uniform; avoid overmixing. Chill before use.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1850,
+      "protein": 13,
+      "carbs": 80,
+      "fat": 166
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://www.bushelandberry.com/recipebox/raspberry-curd"
+  },
+  {
+    "id": "homemade-pistachio-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Homemade Pistachio Pastry Cream",
+    "category": "Frostings & Glazes",
+    "description": "Vanilla custard flavored with pure unsweetened pistachio paste, distinct from pistachio buttercream. Estimated 525 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-pistachio-pastry-cream",
+      "slug": "baking-pistachio-pastry-cream",
+      "quantity": 525,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-pastry-cream",
+        "item": "prepared chilled vanilla pastry cream",
+        "quantity": 465,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-pistachio-paste-pure",
+        "item": "pure unsweetened pistachio paste",
+        "quantity": 60,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk pistachio paste with a small amount of the custard to loosen it.",
+      "Gradually whisk the remaining chilled custard into the mixture until smooth and uniform. Chill before filling pastries.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1600,
+      "protein": 32,
+      "carbs": 110,
+      "fat": 114
+    },
+    "allergens": [
+      "dairy",
+      "eggs",
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://aww.americanpistachios.org/recipes-and-snacking/recipes/pistachio-pastry-cream"
+  },
+  {
+    "id": "homemade-almond-buttercream",
+    "admissionVersion": 1,
+    "name": "Homemade Almond Buttercream",
+    "category": "Frostings & Glazes",
+    "description": "Nut-enriched buttercream using pure unsweetened almond paste, not almond flavoring alone. Estimated 413 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-almond-buttercream",
+      "slug": "baking-almond-buttercream",
+      "quantity": 413,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-vanilla-buttercream",
+        "item": "prepared vanilla buttercream",
+        "quantity": 358,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-almond-paste-pure",
+        "item": "smooth pure almond paste, unsweetened",
+        "quantity": 55,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Stir the smooth almond paste first. Beat the prepared buttercream briefly until pliable, then add the paste in small portions.",
+      "Mix on low until smooth, then whip briefly. If the mixture is too stiff, record any additional ingredients as a modified batch.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1970,
+      "protein": 14,
+      "carbs": 212,
+      "fat": 123
+    },
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://sweetlycakes.com/en/pistachio-buttercream/"
+  },
+  {
+    "id": "homemade-orange-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Homemade Orange Cream Cheese Frosting",
+    "category": "Frostings & Glazes",
+    "description": "Citrus-flavored cream cheese frosting using orange extract rather than juice. Estimated 402 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-orange-cream-cheese-frosting",
+      "slug": "baking-orange-cream-cheese-frosting",
+      "quantity": 402,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-cream-cheese-frosting",
+        "item": "prepared chilled cream cheese frosting",
+        "quantity": 399,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-orange-extract",
+        "item": "orange extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Allow prepared frosting to soften briefly but keep it cool. Mix in orange extract on low speed.",
+      "Beat just until smooth; chill before piping. Extract strengths vary; any changes should be recorded manually.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "anyOf": [
+          "hand-mixer",
+          "stand-mixer"
+        ]
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1520,
+      "protein": 8,
+      "carbs": 234,
+      "fat": 64
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://wilton.com/orange-cream-cheese-frosting/wlrecip-311/"
+  },
+  {
+    "id": "homemade-cookies-and-cream-ganache",
+    "admissionVersion": 1,
+    "name": "Homemade Cookies and Cream Ganache",
+    "category": "Frostings & Glazes",
+    "description": "White chocolate ganache with crushed chocolate sandwich cookies for a textured filling. Estimated 280 gram batch yield and whole-batch nutrition; formula has not been physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cookies-and-cream-ganache",
+      "slug": "baking-cookies-and-cream-ganache",
+      "quantity": 280,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-white-chocolate-ganache",
+        "item": "prepared white chocolate ganache containing milk and soy",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-chocolate-sandwich-cookies",
+        "item": "finely crushed chocolate sandwich cookies containing wheat and soy",
+        "quantity": 40,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Allow the prepared ganache to soften briefly until stirrable; warm very gently only if needed. Do not add more cream.",
+      "Fold in finely crushed cookies. Use as a spreadable filling; chill until set. Cookie pieces soften during storage.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+      "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1360,
+      "protein": 13,
+      "carbs": 141,
+      "fat": 83
+    },
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat",
+      "soy"
+    ],
+    "sourceUrl": "https://houseofnasheats.com/cookies-and-cream-macarons/"
   }
 ];
