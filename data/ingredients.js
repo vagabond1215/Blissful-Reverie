@@ -930,4 +930,179 @@ window.BLISSFUL_INGREDIENTS = [
       "Dry Chicken Gravy Mix"
     ]
   },
+  {
+    "slug": "spice-lime-zest-dried",
+    "admissionVersion": 1,
+    "name": "Lime Zest (Commercially Dried)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-butterscotch-chips-milk-soy",
+    "admissionVersion": 1,
+    "name": "Butterscotch Baking Chips (Milk and Soy)",
+    "category": "Baking",
+    "tags": [
+      "Contains Dairy",
+      "Contains Soy",
+      "Vegetarian"
+    ]
+  },
+  {
+    "slug": "baking-coconut-flakes-unsweetened",
+    "admissionVersion": 1,
+    "name": "Unsweetened Dried Coconut Flakes",
+    "category": "Baking",
+    "tags": [
+      "Contains Coconut",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "aliases": [
+      "Unsweetened Shredded Coconut"
+    ]
+  },
+  {
+    "slug": "spice-cinnamon-sugar",
+    "admissionVersion": 1,
+    "name": "Cinnamon Sugar",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-chai-spice",
+    "admissionVersion": 1,
+    "name": "Chai Spice Blend",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-gingerbread-spice",
+    "admissionVersion": 1,
+    "name": "Gingerbread Spice",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-french-onion-dip-seasoning",
+    "admissionVersion": 1,
+    "name": "French Onion Dip Seasoning (Bouillon-Free)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Dry Mix"
+    ]
+  },
+  {
+    "slug": "spice-chili-lime-seasoning",
+    "admissionVersion": 1,
+    "name": "Chili Lime Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-sweet-heat-bbq-seasoning",
+    "admissionVersion": 1,
+    "name": "Sweet Heat Barbecue Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-dulce-de-leche",
+    "admissionVersion": 1,
+    "name": "Dulce de Leche",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-dulce-de-leche-buttercream",
+    "admissionVersion": 1,
+    "name": "Dulce de Leche Buttercream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-butterscotch-ganache",
+    "admissionVersion": 1,
+    "name": "Butterscotch Ganache-Style Filling",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Soy"
+    ]
+  },
+  {
+    "slug": "baking-butterscotch-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Butterscotch Pastry Cream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-marshmallow-frosting",
+    "admissionVersion": 1,
+    "name": "Chocolate Marshmallow Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-maple-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Maple Cream Cheese Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-toasted-coconut-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Toasted Coconut Pastry Filling",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs",
+      "Contains Coconut"
+    ]
+  },
 ];
