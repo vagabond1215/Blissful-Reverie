@@ -1630,4 +1630,179 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Dairy"
     ]
   },
+  {
+    "slug": "baking-vanilla-bean-powder-pure",
+    "admissionVersion": 1,
+    "name": "Pure Ground Vanilla Bean Powder",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "bev-bourbon-whiskey",
+    "admissionVersion": 1,
+    "name": "Bourbon Whiskey (Unflavored)",
+    "category": "Beverage",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Alcohol"
+    ]
+  },
+  {
+    "slug": "spice-brazilian-churrasco-seasoning",
+    "admissionVersion": 1,
+    "name": "Brazilian Steakhouse-Inspired Churrasco Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-cuban-mojo-dry-seasoning",
+    "admissionVersion": 1,
+    "name": "Cuban Mojo-Inspired Dry Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-montreal-chicken-seasoning",
+    "admissionVersion": 1,
+    "name": "Montreal-Style Chicken Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-cajun-seafood-boil-seasoning",
+    "admissionVersion": 1,
+    "name": "Cajun Seafood Boil Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade",
+      "Contains Mustard",
+      "Contains Celery"
+    ]
+  },
+  {
+    "slug": "spice-roasted-vegetable-seasoning",
+    "admissionVersion": 1,
+    "name": "Roasted Vegetable Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-mediterranean-fish-seasoning",
+    "admissionVersion": 1,
+    "name": "Mediterranean Fish Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-french-herb-butter-seasoning",
+    "admissionVersion": 1,
+    "name": "French-Style Herb Butter Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "dairy-honey-cinnamon-butter",
+    "admissionVersion": 1,
+    "name": "Honey Cinnamon Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-vanilla-bean-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Vanilla Bean Dessert Sauce (Eggless)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-bourbon-caramel-sauce",
+    "admissionVersion": 1,
+    "name": "Bourbon Caramel Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Alcohol"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-caramel-sauce",
+    "admissionVersion": 1,
+    "name": "Chocolate Caramel Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-raspberry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Raspberry Dessert Sauce (Seedless Coulis)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-blueberry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Blueberry Dessert Sauce (Without Starch)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-creme-anglaise",
+    "admissionVersion": 1,
+    "name": "Chocolate Crème Anglaise",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
 ];

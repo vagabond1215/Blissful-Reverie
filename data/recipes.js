@@ -52939,5 +52939,1166 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.isugarcoatit.com/2016/05/salted-caramel-ganache-dark-chocolate.html/"
+  },
+  {
+    "id": "homemade-brazilian-churrasco-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Brazilian Steakhouse-Inspired Churrasco Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Coarse salt, garlic and herbs in a steakhouse-inspired finishing rub; traditional Brazilian churrasco often uses only coarse salt. Estimated 35 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-brazilian-churrasco-seasoning",
+      "slug": "spice-brazilian-churrasco-seasoning",
+      "quantity": 35,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-kosher-salt",
+        "item": "coarse kosher salt",
+        "quantity": 24,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "coarsely ground black pepper",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-rosemary",
+        "item": "crushed dried rosemary",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+      "Use sparingly, starting with 3 to 5 g per pound of beef. Grill or roast using suitable heat and cook whole beef cuts to at least 145°F/63°C with a 3-minute rest; do not return any rub that contacted raw meat to the jar.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 32,
+      "protein": 1,
+      "carbs": 7,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.easyanddelish.com/picanha-vegetables-en-papillote/"
+  },
+  {
+    "id": "homemade-cuban-mojo-dry-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Cuban Mojo-Inspired Dry Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Citrus and garlic dry adaptation of mojo; not a complete traditional liquid marinade. Estimated 40 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cuban-mojo-dry-seasoning",
+      "slug": "spice-cuban-mojo-dry-seasoning",
+      "quantity": 40,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-orange-peel-dried",
+        "item": "commercial dried orange peel, ground",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-lime-zest-dried",
+        "item": "commercial dried lime zest, ground",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "ground cumin",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+      "Start with 6 to 10 g per pound of pork or chicken. For a fresh marinade, combine the measured mix with citrus juice and oil added separately and refrigerate while marinating. Discard marinade that contacted raw meat; do not return it to the dry jar.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 110,
+      "protein": 4,
+      "carbs": 23,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://barbecuebible.com/recipe/cuban-mojo/"
+  },
+  {
+    "id": "homemade-montreal-chicken-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Montreal-Style Chicken Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Orange peel, rosemary and coriander poultry blend distinct from Montreal steak seasoning. Estimated 45 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-montreal-chicken-seasoning",
+      "slug": "spice-montreal-chicken-seasoning",
+      "quantity": 45,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-garlic-flakes",
+        "item": "dried garlic pieces",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-onion-flakes",
+        "item": "dried onion flakes",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "coarsely ground black pepper",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-rosemary",
+        "item": "crushed dried rosemary",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-orange-peel-dried",
+        "item": "commercial dried orange peel",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+      "Start with 5 to 8 g per pound of chicken; cook poultry to 165°F/74°C. This is a homemade adaptation rather than an exact commercial formula.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 107,
+      "protein": 4,
+      "carbs": 23,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://thecookful.com/montreal-chicken-seasoning-copycat-recipe/"
+  },
+  {
+    "id": "homemade-cajun-seafood-boil-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Cajun Seafood Boil Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Peppery boil-water blend with mustard and celery seed, distinct from the existing Old Bay-style seafood sprinkle. Estimated 59 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cajun-seafood-boil-seasoning",
+      "slug": "spice-cajun-seafood-boil-seasoning",
+      "quantity": 59,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 14,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cayenne",
+        "item": "ground cayenne",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-mustard-powder",
+        "item": "mustard powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-celery-seed-ground",
+        "item": "ground celery seed",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+      "Begin with 12 g per liter of boil water, adjusting to taste before adding seafood. Cook seafood to 145°F/63°C or until appropriate doneness for the shellfish used. The dry mix contains celery and mustard; the prepared seafood dish has its own additional allergens.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 147,
+      "protein": 6,
+      "carbs": 28,
+      "fat": 5
+    },
+    "allergens": [
+      "celery",
+      "mustard"
+    ],
+    "sourceUrl": "https://intentionalhospitality.com/seafood-boil-seasoning-recipe/"
+  },
+  {
+    "id": "homemade-roasted-vegetable-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Roasted Vegetable Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Rosemary, thyme and smoked paprika blend intended for sheet-pan vegetables. Estimated 31 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-roasted-vegetable-seasoning",
+      "slug": "spice-roasted-vegetable-seasoning",
+      "quantity": 31,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-rosemary",
+        "item": "crushed dried rosemary",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "smoked paprika",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+      "Toss 5 to 7 g with about 1 pound of vegetables and oil added separately; roast until tender and browned.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 77,
+      "protein": 3,
+      "carbs": 15,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.laurafuentes.com/roasted-vegetable-seasoning/comment-page-1/"
+  },
+  {
+    "id": "homemade-mediterranean-fish-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Mediterranean Fish Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Dill, lemon peel and coriander-led fish seasoning with no added salt; distinct from general Greek and lemon herb chicken blends. Estimated 31 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mediterranean-fish-seasoning",
+      "slug": "spice-mediterranean-fish-seasoning",
+      "quantity": 31,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-dill",
+        "item": "dried dill weed",
+        "quantity": 7,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "commercial dried lemon peel, ground",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "ground coriander",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "dried oregano",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-paprika",
+        "item": "sweet paprika",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+      "Start with 4 to 6 g per pound of fish; add oil or lemon juice separately and cook fish to 145°F/63°C. Salt separately as needed.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 87,
+      "protein": 4,
+      "carbs": 18,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.themediterraneandish.com/seafood-seasoning-blend/"
+  },
+  {
+    "id": "homemade-french-herb-butter-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade French-Style Herb Butter Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Parsley, chive and thyme dry blend designed for finishing butter; no dairy in the dry mix. Estimated 21 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-french-herb-butter-seasoning",
+      "slug": "spice-french-herb-butter-seasoning",
+      "quantity": 21,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-parsley",
+        "item": "dried parsley",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-chives",
+        "item": "dried chives",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-dill",
+        "item": "dried dill",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact and storage instructions.",
+      "Blend about 4 g into 113 g softened butter added separately; refrigerate the prepared butter promptly and use within 3 days. Only the dry seasoning is credited to Pantry; prepared butter contains dairy.",
+      "Store in a clean labeled airtight jar in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or sooner if any component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 58,
+      "protein": 3,
+      "carbs": 11,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://altonbrown.com/recipes/compound-herb-butter/"
+  },
+  {
+    "id": "homemade-honey-cinnamon-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Honey Cinnamon Butter",
+    "category": "Homemade Sauces",
+    "description": "Sweet compound finishing butter for rolls, waffles and toast, not a powdered-sugar frosting. Estimated 146 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-honey-cinnamon-butter",
+      "slug": "dairy-honey-cinnamon-butter",
+      "quantity": 146,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "softened unsalted butter",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-honey",
+        "item": "honey",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "ground cinnamon",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "fine table salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Mix softened butter, honey, cinnamon and salt until smooth. Transfer immediately to a clean covered container. Honey is not suitable for infants under 12 months.",
+      "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 916,
+      "protein": 1,
+      "carbs": 27,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://shewearsmanyhats.com/yummy-compound-butter/comment-page-1/"
+  },
+  {
+    "id": "homemade-vanilla-bean-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Vanilla Bean Dessert Sauce (Eggless)",
+    "category": "Frostings & Glazes",
+    "description": "Pourable starch-thickened vanilla cream sauce distinct from egg-based crème anglaise and thick pastry cream. Estimated 385 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vanilla-bean-dessert-sauce",
+      "slug": "baking-vanilla-bean-dessert-sauce",
+      "quantity": 385,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 250,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "cornstarch",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-bean-powder-pure",
+        "item": "pure ground vanilla bean powder",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Whisk starch into a portion of the cold measured milk. Warm remaining milk, cream, sugar and vanilla powder until steaming.",
+      "Whisk in the slurry and bring to a gentle bubble while stirring. Cook about 1 minute, until lightly thickened but pourable. Transfer to a shallow clean container and cool over an ice bath.",
+      "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 700,
+      "protein": 10,
+      "carbs": 67,
+      "fat": 45
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.chefkunalkapur.com/recipe/eggless-vanilla-sauce/"
+  },
+  {
+    "id": "homemade-bourbon-caramel-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Bourbon Caramel Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Prepared salted caramel sauce flavored with bourbon; alcohol remains in the finished topping. Estimated 210 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-bourbon-caramel-sauce",
+      "slug": "baking-bourbon-caramel-sauce",
+      "quantity": 210,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-salted-caramel-sauce",
+        "item": "prepared salted caramel sauce",
+        "quantity": 195,
+        "unit": "gram"
+      },
+      {
+        "token": "bev-bourbon-whiskey",
+        "item": "unflavored bourbon whiskey",
+        "quantity": 15,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm caramel sauce gently until pourable. Remove from the heat and away from flames or hot burners before stirring in measured bourbon. Do not flambé.",
+      "Whisk until smooth. Contains residual alcohol; do not serve to children or anyone avoiding alcohol. Cool promptly.",
+      "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 955,
+      "protein": 1,
+      "carbs": 100,
+      "fat": 53
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://milkmeansmore.org/recipes/bourbon-caramel-sauce/"
+  },
+  {
+    "id": "homemade-chocolate-caramel-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Caramel Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Pourable caramel-chocolate topping with less chocolate than ganache, using existing salted caramel. Estimated 285 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-caramel-sauce",
+      "slug": "baking-chocolate-caramel-sauce",
+      "quantity": 285,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-salted-caramel-sauce",
+        "item": "prepared salted caramel sauce",
+        "quantity": 195,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "heavy cream",
+        "quantity": 65,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-dark-chocolate-70-milk-soy-free",
+        "item": "finely chopped 70% dark chocolate, milk- and soy-free formulation",
+        "quantity": 25,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Gently warm the caramel and cream until smooth and steaming. Remove from heat, add chopped chocolate and stir until melted and glossy.",
+      "Use as a pourable topping, not a firm frosting. Cool and refrigerate; rewarm gently if needed.",
+      "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1285,
+      "protein": 4,
+      "carbs": 114,
+      "fat": 86
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/chocolate-caramel-raspberry-sauce-recipe-2104239"
+  },
+  {
+    "id": "homemade-raspberry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Raspberry Dessert Sauce (Seedless Coulis)",
+    "category": "Frostings & Glazes",
+    "description": "Strained, pourable fruit sauce without cornstarch, distinct from the existing thick raspberry pastry filling. Estimated 280 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-raspberry-dessert-sauce",
+      "slug": "baking-raspberry-dessert-sauce",
+      "quantity": 280,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-raspberry",
+        "item": "raspberries, weighed after sorting",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 10,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Combine berries, sugar and lemon juice in a saucepan and simmer gently until fruit breaks down, stirring frequently.",
+      "Press through a fine mesh strainer with a clean spatula; discard the seeds. Cool promptly in a shallow clean container. Yield varies with fruit and straining.",
+      "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "spatula"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 339,
+      "protein": 3,
+      "carbs": 80,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/cooked-raspberry-sauce-51201820"
+  },
+  {
+    "id": "homemade-blueberry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Blueberry Dessert Sauce (Without Starch)",
+    "category": "Frostings & Glazes",
+    "description": "Loose blueberry topping reduced without starch, distinct from thick blueberry pastry filling. Estimated 300 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-blueberry-dessert-sauce",
+      "slug": "baking-blueberry-dessert-sauce",
+      "quantity": 300,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-blueberry",
+        "item": "blueberries, weighed after sorting",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "granulated sugar",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "lemon juice",
+        "quantity": 12,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Combine berries, sugar and lemon juice in a saucepan. Cook gently, crushing some berries, until juices release and the sauce thickens slightly. Leave some whole berries for texture.",
+      "Transfer to a shallow clean container and cool promptly. The sauce thickens slightly on cooling; do not cook to jam consistency.",
+      "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 313,
+      "protein": 2,
+      "carbs": 79,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.keepingitsimpleblog.com/food/easy-3-ingredient-homemade-blueberry-sauce/"
+  },
+  {
+    "id": "homemade-chocolate-creme-anglaise",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Crème Anglaise",
+    "category": "Frostings & Glazes",
+    "description": "Pourable chocolate custard made by enriching existing classic crème anglaise; softer than chocolate crémeux. Estimated 380 g batch yield and whole-batch nutrition; original adaptation, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-creme-anglaise",
+      "slug": "baking-chocolate-creme-anglaise",
+      "quantity": 380,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-creme-anglaise",
+        "item": "prepared chilled classic crème anglaise",
+        "quantity": 345,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-dark-chocolate-70-milk-soy-free",
+        "item": "finely chopped 70% dark chocolate, milk- and soy-free formulation",
+        "quantity": 35,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm the prepared custard gently while stirring; do not boil or hold warm. Remove from heat when steaming and pour over finely chopped chocolate.",
+      "Whisk until melted and smooth. Serve immediately or cool promptly over an ice bath in a shallow clean container. Keep refrigerated.",
+      "Cool promptly if warmed. Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 760,
+      "protein": 16,
+      "carbs": 65,
+      "fat": 52
+    },
+    "allergens": [
+      "dairy",
+      "eggs"
+    ],
+    "sourceUrl": "https://sunset.com/recipe/chocolate-crme-anglaise"
   }
 ];

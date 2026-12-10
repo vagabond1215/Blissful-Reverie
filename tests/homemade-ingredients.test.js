@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 210);
+assert.equal(recipes.length, 224);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -1932,4 +1932,159 @@ for(const [baseId,finalId] of [
  assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
 }
 
-console.log('Verified all 210 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 21: regional dry blends, finishing butter and dessert sauces.
+const wave21 = [
+  {
+    "id": "homemade-brazilian-churrasco-seasoning",
+    "slug": "spice-brazilian-churrasco-seasoning",
+    "quantity": 35,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-cuban-mojo-dry-seasoning",
+    "slug": "spice-cuban-mojo-dry-seasoning",
+    "quantity": 40,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-montreal-chicken-seasoning",
+    "slug": "spice-montreal-chicken-seasoning",
+    "quantity": 45,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-cajun-seafood-boil-seasoning",
+    "slug": "spice-cajun-seafood-boil-seasoning",
+    "quantity": 59,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "celery",
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-roasted-vegetable-seasoning",
+    "slug": "spice-roasted-vegetable-seasoning",
+    "quantity": 31,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mediterranean-fish-seasoning",
+    "slug": "spice-mediterranean-fish-seasoning",
+    "quantity": 31,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-french-herb-butter-seasoning",
+    "slug": "spice-french-herb-butter-seasoning",
+    "quantity": 21,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-honey-cinnamon-butter",
+    "slug": "dairy-honey-cinnamon-butter",
+    "quantity": 146,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-vanilla-bean-dessert-sauce",
+    "slug": "baking-vanilla-bean-dessert-sauce",
+    "quantity": 385,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-bourbon-caramel-sauce",
+    "slug": "baking-bourbon-caramel-sauce",
+    "quantity": 210,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-caramel-sauce",
+    "slug": "baking-chocolate-caramel-sauce",
+    "quantity": 285,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-raspberry-dessert-sauce",
+    "slug": "baking-raspberry-dessert-sauce",
+    "quantity": 280,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-blueberry-dessert-sauce",
+    "slug": "baking-blueberry-dessert-sauce",
+    "quantity": 300,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-chocolate-creme-anglaise",
+    "slug": "baking-chocolate-creme-anglaise",
+    "quantity": 380,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  }
+];
+for(const expected of wave21) {
+ const recipe=recipes.find(entry=>entry.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(line=>line.unit==='gram'));
+ const mass=recipe.ingredients.reduce((sum,line)=>sum+line.quantity,0);
+ assert(recipe.makes.quantity<=mass);
+ if(recipe.category==='Seasoning Mixes') {
+   assert.equal(recipe.makes.quantity,mass);
+   assert(recipe.instructions.some(step=>step.includes('not a tested shelf life')));
+ } else assert(recipe.instructions.some(step=>step.includes('Not shelf-stable')));
+}
+assert(canonical.get('baking-bourbon-caramel-sauce').tags.includes('Contains Alcohol'));
+assert(canonical.get('spice-cajun-seafood-boil-seasoning').tags.includes('Contains Mustard'));
+assert(canonical.get('spice-cajun-seafood-boil-seasoning').tags.includes('Contains Celery'));
+assert(recipes.find(entry=>entry.id==='homemade-bourbon-caramel-sauce').instructions.some(step=>step.includes('residual alcohol')));
+for(const id of ['homemade-raspberry-dessert-sauce','homemade-blueberry-dessert-sauce']) assert(!recipes.find(entry=>entry.id===id).ingredients.some(line=>line.token==='baking-cornstarch'));
+assert(recipes.some(entry=>entry.id==='homemade-chimichurri-dry-mix'));
+assert(recipes.some(entry=>entry.id==='homemade-creme-anglaise'));
+for(const [baseId,finalId] of [
+ ['homemade-salted-caramel-sauce','homemade-bourbon-caramel-sauce'],
+ ['homemade-salted-caramel-sauce','homemade-chocolate-caramel-sauce'],
+ ['homemade-creme-anglaise','homemade-chocolate-creme-anglaise'],
+]) {
+ const base=processById.get(baseId),final=processById.get(finalId);
+ const consumed=final.inputs.find(input=>input.slug===base.output.slug);
+ assert(consumed && consumed.unit===base.output.unit && consumed.quantity<=base.output.quantity,finalId);
+ const stock={};
+ for(const input of [...base.inputs,...final.inputs.filter(input=>input.slug!==base.output.slug)]) {
+   if(stock[input.slug]) {assert.equal(stock[input.slug].unit,input.unit);stock[input.slug].quantity+=input.quantity;}
+   else stock[input.slug]={quantity:input.quantity,unit:input.unit};
+ }
+ const first=inventoryUnits.executeProcess({inventory:stock,process:base});assert(first.ok,baseId);
+ const next=inventoryUnits.executeProcess({inventory:first.inventory,process:final});assert(next.ok,finalId);
+ assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
+ assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
+}
+
+console.log('Verified all 224 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
