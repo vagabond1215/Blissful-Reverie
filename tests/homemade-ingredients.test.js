@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 159);
+assert.equal(recipes.length, 166);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -1284,4 +1284,53 @@ for (const [id, slug, bouillon] of [
   assert.deepEqual(third.inventory,second.inventory);
 }
 
-console.log('Verified all 159 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// CF-03A: weighed specialty dry mixes; sauce preparation is not dry crafting.
+for (const [key,grams,dose,allergens] of [
+  ['turkey-gravy-mix',72,18,['celery']],
+  ['pork-gravy-mix',72,18,['celery']],
+  ['country-white-gravy-mix',128,32,['gluten','dairy']],
+  ['peppered-country-gravy-mix',128,32,['gluten','dairy']],
+  ['mushroom-gravy-mix',80,20,[]],
+  ['onion-gravy-mix',80,20,[]],
+  ['au-jus-mix',36,9,['celery']],
+]) {
+  const id = 'homemade-'+key, slug='spice-'+key;
+  const recipe=recipes.find(r=>r.id===id), process=processById.get(id);
+  assert(recipe && process,id);
+  assert.deepEqual(recipe.makes,{processId:id,slug,quantity:grams,unit:'gram'});
+  assert.deepEqual(process.output,{slug,quantity:grams,unit:'gram'});
+  assert.equal(recipe.category,'Seasoning Mixes');
+  assert(recipe.tags.includes('Dry Mix') && recipe.tags.includes('Gravy Mix'));
+  assert.deepEqual(recipe.allergens,allergens);
+  for(const a of allergens) assert(canonical.get(slug).tags.includes({gluten:'Contains Gluten',dairy:'Contains Dairy',celery:'Contains Celery'}[a]));
+  assert(recipe.ingredients.every(i=>i.unit==='gram' && i.quantity>0 && !i.pantryExempt));
+  assert.equal(recipe.ingredients.reduce((n,i)=>n+i.quantity,0),grams);
+  assert.equal(dose*4,grams);
+  assert(recipe.instructions.some(s=>s.includes(dose+' g of mix into 1 cup cold water')));
+  assert(recipe.instructions.some(s=>s.includes('not a tested shelf life')));
+  assert(recipe.instructions.some(s=>s.includes('not shelf-stable')));
+  assert.deepEqual(process.instructions,recipe.instructions);
+  assert.deepEqual(process.inputs,recipe.ingredients.map(({token:slug,quantity,unit})=>({slug,quantity,unit})));
+  const stock=Object.fromEntries(process.inputs.map(({slug,quantity,unit})=>[slug,{quantity:quantity*2,unit}]));
+  const first=inventoryUnits.executeProcess({inventory:stock,process});
+  assert(first.ok,id+': '+first.reason);
+  assert.deepEqual(first.inventory[slug],{quantity:grams,unit:'gram'});
+  const second=inventoryUnits.executeProcess({inventory:first.inventory,process});
+  assert(second.ok,id+': '+second.reason);
+  assert.deepEqual(second.inventory[slug],{quantity:grams*2,unit:'gram'});
+  const third=inventoryUnits.executeProcess({inventory:second.inventory,process});
+  assert(!third.ok,id);
+  assert.deepEqual(third.inventory,second.inventory);
+}
+for (const key of ['turkey','pork']) {
+  const recipe=recipes.find(r=>r.id==='homemade-'+key+'-gravy-mix');
+  assert(recipe.ingredients.some(i=>i.token==='bev-'+key+'-bouillon' && i.quantity===16));
+}
+const mild=recipes.find(r=>r.id==='homemade-country-white-gravy-mix');
+const peppered=recipes.find(r=>r.id==='homemade-peppered-country-gravy-mix');
+assert(peppered.ingredients.find(i=>i.token==='spice-black-pepper').quantity > mild.ingredients.find(i=>i.token==='spice-black-pepper').quantity);
+for(const recipe of [mild,peppered]) assert(recipe.instructions.some(s=>s.includes('cook the raw flour fully')));
+const jus=recipes.find(r=>r.id==='homemade-au-jus-mix');
+assert(jus.ingredients.find(i=>i.token==='baking-cornstarch').quantity < 48);
+assert(jus.instructions.some(s=>s.includes('pourable and thin')));
+console.log('Verified all 166 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

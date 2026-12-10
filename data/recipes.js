@@ -48941,5 +48941,624 @@ window.BLISSFUL_RECIPES = [
       "celery"
     ],
     "sourceUrl": "https://learn.surlatable.com/stock-broth-whats-the-difference/"
+  },
+  {
+    "id": "homemade-turkey-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Turkey Gravy Mix",
+    "category": "Seasoning Mixes",
+    "description": "A weighed dry pantry blend for savory turkey and sage gravy for poultry and stuffing. Estimated 72 g dry batch; 18 g plus 1 cup water yields approximately 1 cup prepared sauce, about 4 cups per batch. Nutrition estimates apply to the full dry batch only. Sodium and allergens depend on the specified bouillon.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-turkey-gravy-mix",
+      "slug": "spice-turkey-gravy-mix",
+      "quantity": 72,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "bev-turkey-bouillon",
+        "item": "commercial dry turkey bouillon powder (label dilution 4 g per cup; choose a room-temperature-stable formulation containing celery but no other declared allergens including wheat, milk or soy)",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-sage",
+        "item": "finely ground dried sage",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Use the specified bouillon dilution and allergen profile; other formulas change seasoning and allergen content. Check all ingredient labels for allergens, dates and storage directions.",
+      "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "To prepare approximately 1 cup gravy, whisk 18 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and cook about 1 minute until the starch thickens. Adjust consistency with water as needed. Taste before adding salt. The 72 g batch makes approximately 4 cups.",
+      "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+      "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 72 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix"
+    ],
+    "nutritionPerServing": {
+      "calories": 240,
+      "protein": 2,
+      "carbs": 54,
+      "fat": 2
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://forktospoon.com/copycat-mccormick-turkey-gravy-mix-no-drippings/"
+  },
+  {
+    "id": "homemade-pork-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Pork Gravy Mix",
+    "category": "Seasoning Mixes",
+    "description": "A weighed dry pantry blend for pork-flavored gravy for chops and roasts. Estimated 72 g dry batch; 18 g plus 1 cup water yields approximately 1 cup prepared sauce, about 4 cups per batch. Nutrition estimates apply to the full dry batch only. Sodium and allergens depend on the specified bouillon.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-pork-gravy-mix",
+      "slug": "spice-pork-gravy-mix",
+      "quantity": 72,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "bev-pork-bouillon",
+        "item": "commercial dry pork bouillon powder (label dilution 4 g per cup; choose a room-temperature-stable formulation containing celery but no other declared allergens including wheat, milk or soy)",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "finely ground dried thyme",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Use the specified bouillon dilution and allergen profile; other formulas change seasoning and allergen content. Check all ingredient labels for allergens, dates and storage directions.",
+      "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "To prepare approximately 1 cup gravy, whisk 18 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and cook about 1 minute until the starch thickens. Adjust consistency with water as needed. Taste before adding salt. The 72 g batch makes approximately 4 cups.",
+      "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+      "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 72 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix"
+    ],
+    "nutritionPerServing": {
+      "calories": 240,
+      "protein": 2,
+      "carbs": 54,
+      "fat": 2
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://thisoldbaker.com/homemade-pork-gravy-mix/"
+  },
+  {
+    "id": "homemade-country-white-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Country White Gravy Mix",
+    "category": "Seasoning Mixes",
+    "description": "A weighed dry pantry blend for mild creamy white gravy for biscuits and potatoes. Estimated 128 g dry batch; 32 g plus 1 cup water yields approximately 1 cup prepared sauce, about 4 cups per batch. Nutrition estimates apply to the full dry batch only. Contains dairy and wheat.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-country-white-gravy-mix",
+      "slug": "spice-country-white-gravy-mix",
+      "quantity": 128,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-powdered-milk",
+        "item": "commercial nonfat dry milk powder",
+        "quantity": 64,
+        "unit": "gram"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose wheat flour",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt, weighed",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Check all ingredient labels for allergens, dates and storage directions.",
+      "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "To prepare approximately 1 cup gravy, whisk 32 g of mix into 1 cup cold water until smooth. Heat over medium heat while whisking until bubbling, then simmer for 5 to 7 minutes, stirring, to cook the raw flour fully. For richer gravy, stir in 1 tablespoon butter after cooking (optional; not included in dry mix or nutrition). Do not taste uncooked flour mixture. Adjust consistency with water and taste before adding salt. The 128 g batch makes approximately 4 cups.",
+      "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+      "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 128 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 445,
+      "protein": 26,
+      "carbs": 82,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "sourceUrl": "https://cookingwithcarlee.com/homemade-white-gravy-mix/"
+  },
+  {
+    "id": "homemade-peppered-country-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Peppered Country Gravy Mix",
+    "category": "Seasoning Mixes",
+    "description": "A weighed dry pantry blend for assertively black-peppered white gravy for biscuits and country-fried dishes. Estimated 128 g dry batch; 32 g plus 1 cup water yields approximately 1 cup prepared sauce, about 4 cups per batch. Nutrition estimates apply to the full dry batch only. Contains dairy and wheat.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-peppered-country-gravy-mix",
+      "slug": "spice-peppered-country-gravy-mix",
+      "quantity": 128,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-powdered-milk",
+        "item": "commercial nonfat dry milk powder",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose wheat flour",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt, weighed",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Check all ingredient labels for allergens, dates and storage directions.",
+      "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "To prepare approximately 1 cup gravy, whisk 32 g of mix into 1 cup cold water until smooth. Heat over medium heat while whisking until bubbling, then simmer for 5 to 7 minutes, stirring, to cook the raw flour fully. For richer gravy, stir in 1 tablespoon butter after cooking (optional; not included in dry mix or nutrition). Do not taste uncooked flour mixture. Adjust consistency with water and taste before adding salt. The 128 g batch makes approximately 4 cups.",
+      "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+      "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 128 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 440,
+      "protein": 24,
+      "carbs": 82,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "sourceUrl": "https://thisoldbaker.com/country-gravy-mix/"
+  },
+  {
+    "id": "homemade-mushroom-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Mushroom Gravy Mix",
+    "category": "Seasoning Mixes",
+    "description": "A weighed dry pantry blend for earthy plant-based mushroom gravy. Estimated 80 g dry batch; 20 g plus 1 cup water yields approximately 1 cup prepared sauce, about 4 cups per batch. Nutrition estimates apply to the full dry batch only. Check component labels for cross-contact.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mushroom-gravy-mix",
+      "slug": "spice-mushroom-gravy-mix",
+      "quantity": 80,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-mushroom-powder",
+        "item": "commercial plain dried edible mushroom powder, no added seasoning",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt, weighed",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "finely ground dried thyme",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Check all ingredient labels for allergens, dates and storage directions.",
+      "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "To prepare approximately 1 cup gravy, whisk 20 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and cook about 1 minute until the starch thickens. Adjust consistency with water as needed. Taste before adding salt. The 80 g batch makes approximately 4 cups.",
+      "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+      "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 80 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 260,
+      "protein": 5,
+      "carbs": 60,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://hungerandthirstforlife.blogspot.com/2013/03/homemade-instant-mushroom-gravy.html"
+  },
+  {
+    "id": "homemade-onion-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Onion Gravy Mix",
+    "category": "Seasoning Mixes",
+    "description": "A weighed dry pantry blend for plant-based onion gravy with softened onion flakes. Estimated 80 g dry batch; 20 g plus 1 cup water yields approximately 1 cup prepared sauce, about 4 cups per batch. Nutrition estimates apply to the full dry batch only. Check component labels for cross-contact.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-onion-gravy-mix",
+      "slug": "spice-onion-gravy-mix",
+      "quantity": 80,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-onion-flakes",
+        "item": "commercial dried minced onion flakes",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt, weighed",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "finely ground dried thyme",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Check all ingredient labels for allergens, dates and storage directions.",
+      "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "To prepare approximately 1 cup gravy, whisk 20 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and simmer for 5 to 8 minutes to soften onion flakes. Adjust consistency with water as needed. Taste before adding salt. The 80 g batch makes approximately 4 cups.",
+      "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+      "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 80 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 275,
+      "protein": 3,
+      "carbs": 65,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://godairyfree.org/recipes/homemade-dairy-free-gravy-mix"
+  },
+  {
+    "id": "homemade-au-jus-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Au Jus Mix",
+    "category": "Seasoning Mixes",
+    "description": "A weighed dry pantry blend for lightly thickened beef dipping jus, not a thick brown gravy. Estimated 36 g dry batch; 9 g plus 1 cup water yields approximately 1 cup prepared sauce, about 4 cups per batch. Nutrition estimates apply to the full dry batch only. Sodium and allergens depend on the specified bouillon.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-au-jus-mix",
+      "slug": "spice-au-jus-mix",
+      "quantity": 36,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "bev-beef-bouillon",
+        "item": "commercial dry beef bouillon powder (label dilution 4 g per cup; choose a room-temperature-stable formulation containing celery but no other declared allergens including wheat, milk or soy)",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "finely ground dried thyme",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Use the specified bouillon dilution and allergen profile; other formulas change seasoning and allergen content. Check all ingredient labels for allergens, dates and storage directions.",
+      "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "To prepare approximately 1 cup dipping jus, whisk 9 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and cook about 1 minute until the starch thickens. Keep it pourable and thin; add water if necessary. Taste before adding salt. The 36 g batch makes approximately 4 cups.",
+      "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+      "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 36 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix",
+      "Au Jus"
+    ],
+    "nutritionPerServing": {
+      "calories": 100,
+      "protein": 2,
+      "carbs": 19,
+      "fat": 2
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://www.simplyscratch.com/homemade-au-jus-gravy-mix/"
   }
 ];
