@@ -934,4 +934,5 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"bev-beef-broth","admissionVersion":1,"name":"Beef Broth","category":"Beverage","tags":["Broth","May Contain Celery"]},
   {"slug":"bev-vegetable-broth","admissionVersion":1,"name":"Vegetable Broth","category":"Beverage","tags":["Broth","May Contain Celery","Vegetarian","Vegan"]},
   {"slug":"bev-chicken-broth-low-sodium","admissionVersion":1,"name":"Low-Sodium Chicken Broth","category":"Beverage","tags":["Broth","May Contain Celery"]},
+  {"slug":"bev-turkey-broth","admissionVersion":1,"name":"Turkey Broth","category":"Beverage","tags":["Broth","May Contain Celery"]},
 ];
