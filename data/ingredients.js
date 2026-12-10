@@ -935,4 +935,533 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"bev-vegetable-broth","admissionVersion":1,"name":"Vegetable Broth","category":"Beverage","tags":["Broth","May Contain Celery","Vegetarian","Vegan"]},
   {"slug":"bev-chicken-broth-low-sodium","admissionVersion":1,"name":"Low-Sodium Chicken Broth","category":"Beverage","tags":["Broth","May Contain Celery"]},
   {"slug":"bev-turkey-broth","admissionVersion":1,"name":"Turkey Broth","category":"Beverage","tags":["Broth","May Contain Celery"]},
+  {
+    "slug": "spice-lime-zest-dried",
+    "admissionVersion": 1,
+    "name": "Lime Zest (Commercially Dried)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-butterscotch-chips-milk-soy",
+    "admissionVersion": 1,
+    "name": "Butterscotch Baking Chips (Milk and Soy)",
+    "category": "Baking",
+    "tags": [
+      "Contains Dairy",
+      "Contains Soy",
+      "Vegetarian"
+    ]
+  },
+  {
+    "slug": "baking-coconut-flakes-unsweetened",
+    "admissionVersion": 1,
+    "name": "Unsweetened Dried Coconut Flakes",
+    "category": "Baking",
+    "tags": [
+      "Contains Coconut",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "aliases": [
+      "Unsweetened Shredded Coconut"
+    ]
+  },
+  {
+    "slug": "spice-cinnamon-sugar",
+    "admissionVersion": 1,
+    "name": "Cinnamon Sugar",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-chai-spice",
+    "admissionVersion": 1,
+    "name": "Chai Spice Blend",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-gingerbread-spice",
+    "admissionVersion": 1,
+    "name": "Gingerbread Spice",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-french-onion-dip-seasoning",
+    "admissionVersion": 1,
+    "name": "French Onion Dip Seasoning (Bouillon-Free)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Dry Mix"
+    ]
+  },
+  {
+    "slug": "spice-chili-lime-seasoning",
+    "admissionVersion": 1,
+    "name": "Chili Lime Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-sweet-heat-bbq-seasoning",
+    "admissionVersion": 1,
+    "name": "Sweet Heat Barbecue Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-dulce-de-leche",
+    "admissionVersion": 1,
+    "name": "Dulce de Leche",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-dulce-de-leche-buttercream",
+    "admissionVersion": 1,
+    "name": "Dulce de Leche Buttercream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-butterscotch-ganache",
+    "admissionVersion": 1,
+    "name": "Butterscotch Ganache-Style Filling",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Soy"
+    ]
+  },
+  {
+    "slug": "baking-butterscotch-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Butterscotch Pastry Cream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-marshmallow-frosting",
+    "admissionVersion": 1,
+    "name": "Chocolate Marshmallow Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-maple-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Maple Cream Cheese Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-toasted-coconut-pastry-filling",
+    "admissionVersion": 1,
+    "name": "Toasted Coconut Pastry Filling",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs",
+      "Contains Coconut"
+    ]
+  },
+  {
+    "slug": "dairy-sour-cream-powder",
+    "admissionVersion": 1,
+    "name": "Sour Cream Powder (Commercially Dried)",
+    "category": "Dairy",
+    "tags": [
+      "Contains Dairy",
+      "Vegetarian"
+    ]
+  },
+  {
+    "slug": "dairy-cheddar-cheese-powder",
+    "admissionVersion": 1,
+    "name": "Cheddar Cheese Powder (Commercially Dried)",
+    "category": "Dairy",
+    "tags": [
+      "Contains Dairy",
+      "Vegetarian"
+    ]
+  },
+  {
+    "slug": "spice-apple-pie-spice",
+    "admissionVersion": 1,
+    "name": "Apple Pie Spice",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-ginger-forward-pumpkin-spice",
+    "admissionVersion": 1,
+    "name": "Ginger-Forward Pumpkin Spice",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-no-added-salt-taco-seasoning",
+    "admissionVersion": 1,
+    "name": "No-Added-Salt Taco Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-dill-pickle-seasoning",
+    "admissionVersion": 1,
+    "name": "Dill Pickle Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-sour-cream-onion-seasoning",
+    "admissionVersion": 1,
+    "name": "Sour Cream and Onion Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-cheddar-popcorn-seasoning",
+    "admissionVersion": 1,
+    "name": "Cheddar Popcorn Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-brown-sugar-buttercream",
+    "admissionVersion": 1,
+    "name": "Brown Sugar Buttercream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-cinnamon-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Cinnamon Cream Cheese Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-strawberry-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Strawberry Pastry Cream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-lemon-mascarpone-frosting",
+    "admissionVersion": 1,
+    "name": "Lemon Mascarpone Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-coffee-ganache",
+    "admissionVersion": 1,
+    "name": "Coffee Ganache",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-parmesan-style-cheese-powder",
+    "admissionVersion": 1,
+    "name": "Parmesan-Style Cheese Powder (Commercially Dried)",
+    "category": "Dairy",
+    "tags": [
+      "Contains Dairy",
+      "Vegetarian"
+    ]
+  },
+  {
+    "slug": "spice-jalapeno-powder",
+    "admissionVersion": 1,
+    "name": "Jalapeño Powder (Commercially Dried)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-porcini-powder",
+    "admissionVersion": 1,
+    "name": "Porcini Mushroom Powder (Commercially Dried)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-almond-paste-pure",
+    "admissionVersion": 1,
+    "name": "Pure Unsweetened Almond Paste",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "spice-garlic-parmesan-seasoning",
+    "admissionVersion": 1,
+    "name": "Garlic Parmesan-Style Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-buffalo-ranch-seasoning",
+    "admissionVersion": 1,
+    "name": "Buffalo Ranch Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-nacho-cheese-seasoning",
+    "admissionVersion": 1,
+    "name": "Nacho Cheese Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-jalapeno-cheddar-seasoning",
+    "admissionVersion": 1,
+    "name": "Jalapeño Cheddar Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-vegetable-dip-seasoning",
+    "admissionVersion": 1,
+    "name": "Garden Vegetable Dip Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-mushroom-umami-seasoning",
+    "admissionVersion": 1,
+    "name": "Mushroom Umami Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-everything-ranch-seasoning",
+    "admissionVersion": 1,
+    "name": "Everything Ranch Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Sesame",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-mexican-hot-chocolate-spice",
+    "admissionVersion": 1,
+    "name": "Mexican Hot Chocolate-Inspired Spice",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-peanut-butter-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Peanut Butter Pastry Cream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs",
+      "Contains Peanuts"
+    ]
+  },
+  {
+    "slug": "baking-strawberry-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Strawberry Cream Cheese Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-raspberry-mascarpone-frosting",
+    "admissionVersion": 1,
+    "name": "Raspberry Mascarpone Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-pistachio-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Pistachio Pastry Cream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-almond-buttercream",
+    "admissionVersion": 1,
+    "name": "Almond Buttercream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-orange-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Orange Cream Cheese Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-cookies-and-cream-ganache",
+    "admissionVersion": 1,
+    "name": "Cookies and Cream Ganache",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Contains Soy"
+    ]
+  },
 ];
