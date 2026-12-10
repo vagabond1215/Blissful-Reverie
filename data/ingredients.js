@@ -1243,4 +1243,220 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Dairy"
     ]
   },
+  {
+    "slug": "dairy-parmesan-style-cheese-powder",
+    "admissionVersion": 1,
+    "name": "Parmesan-Style Cheese Powder (Commercially Dried)",
+    "category": "Dairy",
+    "tags": [
+      "Contains Dairy",
+      "Vegetarian"
+    ]
+  },
+  {
+    "slug": "spice-jalapeno-powder",
+    "admissionVersion": 1,
+    "name": "Jalapeño Powder (Commercially Dried)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-porcini-powder",
+    "admissionVersion": 1,
+    "name": "Porcini Mushroom Powder (Commercially Dried)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-almond-paste-pure",
+    "admissionVersion": 1,
+    "name": "Pure Unsweetened Almond Paste",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "spice-garlic-parmesan-seasoning",
+    "admissionVersion": 1,
+    "name": "Garlic Parmesan-Style Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-buffalo-ranch-seasoning",
+    "admissionVersion": 1,
+    "name": "Buffalo Ranch Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-nacho-cheese-seasoning",
+    "admissionVersion": 1,
+    "name": "Nacho Cheese Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-jalapeno-cheddar-seasoning",
+    "admissionVersion": 1,
+    "name": "Jalapeño Cheddar Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-vegetable-dip-seasoning",
+    "admissionVersion": 1,
+    "name": "Garden Vegetable Dip Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-mushroom-umami-seasoning",
+    "admissionVersion": 1,
+    "name": "Mushroom Umami Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-everything-ranch-seasoning",
+    "admissionVersion": 1,
+    "name": "Everything Ranch Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Sesame",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-mexican-hot-chocolate-spice",
+    "admissionVersion": 1,
+    "name": "Mexican Hot Chocolate-Inspired Spice",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-peanut-butter-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Peanut Butter Pastry Cream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs",
+      "Contains Peanuts"
+    ]
+  },
+  {
+    "slug": "baking-strawberry-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Strawberry Cream Cheese Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-raspberry-mascarpone-frosting",
+    "admissionVersion": 1,
+    "name": "Raspberry Mascarpone Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs"
+    ]
+  },
+  {
+    "slug": "baking-pistachio-pastry-cream",
+    "admissionVersion": 1,
+    "name": "Pistachio Pastry Cream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Eggs",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-almond-buttercream",
+    "admissionVersion": 1,
+    "name": "Almond Buttercream",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-orange-cream-cheese-frosting",
+    "admissionVersion": 1,
+    "name": "Orange Cream Cheese Frosting",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-cookies-and-cream-ganache",
+    "admissionVersion": 1,
+    "name": "Cookies and Cream Ganache",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Contains Soy"
+    ]
+  },
 ];
