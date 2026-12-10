@@ -57424,5 +57424,617 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.epicurious.com/recipes/food/views/espresso-sauce-232216"
+  },
+  {
+    "id": "homemade-panch-phoron",
+    "admissionVersion": 1,
+    "name": "Homemade Panch Phoron (Bengali Five-Seed Blend)",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of panch phoron (bengali five-seed blend); estimated 46 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-panch-phoron",
+      "slug": "spice-panch-phoron",
+      "quantity": 46,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-cumin-seed-whole",
+        "item": "Whole Cumin Seeds",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-fennel-seed-whole",
+        "item": "Whole Fennel Seeds",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-mustard-seed-yellow",
+        "item": "Yellow Mustard Seeds",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "nuts-nigella-seeds",
+        "item": "Nigella Seeds",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-fenugreek-seed",
+        "item": "Fenugreek Seeds",
+        "quantity": 6,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Check each label for allergens and storage requirements.",
+      "Mix whole seeds without grinding. Temper about 3 g in cooking oil until fragrant before adding vegetables or lentils; watch closely to avoid burning. Yellow mustard and the reduced fenugreek proportion are this adaptation's choices.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 174,
+      "protein": 8,
+      "carbs": 22,
+      "fat": 9
+    },
+    "allergens": [
+      "mustard"
+    ],
+    "sourceUrl": "https://www.vegrecipesofindia.com/panch-phoran-bengali-recipe/"
+  },
+  {
+    "id": "homemade-dukkah",
+    "admissionVersion": 1,
+    "name": "Homemade Egyptian-Style Hazelnut Dukkah",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of egyptian-style hazelnut dukkah; estimated 78 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-dukkah",
+      "slug": "spice-dukkah",
+      "quantity": 78,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "nut-hazelnut",
+        "item": "Hazelnuts",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "seed-sesame",
+        "item": "Sesame Seeds",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-coriander-ground",
+        "item": "Coriander (Ground)",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "Cumin",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Check each label for allergens and storage requirements.",
+      "Use commercially roasted unsalted hazelnuts and commercially toasted sesame. Crush coarsely in a mortar and mix with dry ground spices and salt; do not grind to a paste. Sprinkle over roasted vegetables or serve with bread and oil separately.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 2 weeks for best quality or earlier if any component label requires it; nuts and crushed seeds can become rancid. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "mortar-and-pestle"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 438,
+      "protein": 12,
+      "carbs": 20,
+      "fat": 37
+    },
+    "allergens": [
+      "nuts",
+      "sesame",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://www.saveur.com/article/recipes/dukkah/"
+  },
+  {
+    "id": "homemade-gomashio",
+    "admissionVersion": 1,
+    "name": "Homemade Gomashio (Japanese Sesame Salt)",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of gomashio (japanese sesame salt); estimated 55 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-gomashio",
+      "slug": "spice-gomashio",
+      "quantity": 55,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "seed-sesame",
+        "item": "Sesame Seeds",
+        "quantity": 50,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 5,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Check each label for allergens and storage requirements.",
+      "Use commercially toasted unsalted sesame seeds. Crush lightly with salt using a dry mortar; retain some whole seeds. Sprinkle sparingly over cooked greens or rice.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 2 weeks for best quality or earlier if any component label requires it; nuts and crushed seeds can become rancid. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "mortar-and-pestle"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 287,
+      "protein": 9,
+      "carbs": 12,
+      "fat": 25
+    },
+    "allergens": [
+      "sesame"
+    ],
+    "sourceUrl": "https://www.wholefoodsmarket.com/recipes/japanese-style-sesame-seasoning"
+  },
+  {
+    "id": "homemade-whipped-tahini-feta-spread",
+    "admissionVersion": 1,
+    "name": "Homemade Whipped Tahini Feta Spread",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of whipped tahini feta spread; estimated 225 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-whipped-tahini-feta-spread",
+      "slug": "condiment-whipped-tahini-feta-spread",
+      "quantity": 225,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cheese-feta",
+        "item": "Feta Cheese",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-cheese",
+        "item": "Cream Cheese",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "condiment-tahini",
+        "item": "Tahini",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "Lemon Juice",
+        "quantity": 10,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Use feta made with vegetarian rennet if needed. Blend feta, softened cream cheese, measured tahini and lemon juice until smooth, scraping the bowl as necessary. Transfer to a covered container and refrigerate promptly. Yield varies with tahini density.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "food-processor"
+      },
+      {
+        "token": "measuring-cups"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 740,
+      "protein": 23,
+      "carbs": 15,
+      "fat": 66
+    },
+    "allergens": [
+      "dairy",
+      "sesame"
+    ],
+    "sourceUrl": "https://soomfoods.com/blogs/recipes/whipped-tahini-feta-dip"
+  },
+  {
+    "id": "homemade-chocolate-hazelnut-spread",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Hazelnut Spread (No Added Dairy)",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of chocolate hazelnut spread (no added dairy); estimated 172 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-hazelnut-spread",
+      "slug": "condiment-chocolate-hazelnut-spread",
+      "quantity": 172,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "nuts-hazelnut-butter",
+        "item": "Hazelnut Butter",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "Cocoa Powder",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-maple-syrup",
+        "item": "Maple Syrup",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "Vanilla Extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Stir smooth hazelnut butter with cocoa, maple syrup and vanilla until evenly blended; check package labels for milk and other allergens. This spread is not ganache and contains no added cream. Refrigerate in a clean covered jar.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 870,
+      "protein": 19,
+      "carbs": 50,
+      "fat": 73
+    },
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://traditionalcookingschool.com/food-preparation/recipes/sweet-chocolate-hazelnut-or-almond-spread/"
+  },
+  {
+    "id": "homemade-orange-vanilla-dessert-syrup",
+    "admissionVersion": 1,
+    "name": "Homemade Orange Vanilla Dessert Syrup",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of orange vanilla dessert syrup; estimated 235 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-orange-vanilla-dessert-syrup",
+      "slug": "baking-orange-vanilla-dessert-syrup",
+      "quantity": 235,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-orange-juice",
+        "item": "Orange Juice (Unsweetened)",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "Vanilla Extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Simmer orange juice and sugar gently in a saucepan, stirring until dissolved and lightly syrupy. Remove from heat, stir in vanilla, and cool promptly. Drizzle over cakes or pancakes.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 477,
+      "protein": 1,
+      "carbs": 118,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.gastronomblog.com/orange-vanilla-simple-syrup/"
+  },
+  {
+    "id": "homemade-lemon-ginger-dessert-syrup",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Ginger Dessert Syrup",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of lemon ginger dessert syrup; estimated 175 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-ginger-dessert-syrup",
+      "slug": "baking-lemon-ginger-dessert-syrup",
+      "quantity": 175,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-lemon-juice",
+        "item": "Lemon Juice",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "Ginger (Ground)",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Combine lemon juice, sugar and ground ginger over low heat, stirring until sugar dissolves; simmer briefly until lightly syrupy. Cool promptly; use a little over fruit or pancakes. This concentrated juice-based adaptation is tart.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 414,
+      "protein": 1,
+      "carbs": 107,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/lemon-ginger-syrup-238967"
+  },
+  {
+    "id": "homemade-brown-sugar-pancake-syrup",
+    "admissionVersion": 1,
+    "name": "Homemade Brown Sugar Vanilla Pancake Syrup",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of brown sugar vanilla pancake syrup; estimated 210 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-brown-sugar-pancake-syrup",
+      "slug": "baking-brown-sugar-pancake-syrup",
+      "quantity": 210,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-simple-syrup",
+        "item": "Simple Syrup (1:1)",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "Brown Sugar",
+        "quantity": 75,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "Vanilla Extract",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm the prepared simple syrup with brown sugar over low heat, stirring until dissolved. Simmer briefly, remove from heat and stir in vanilla. This syrup contains no butter or cream and is not butterscotch or maple syrup. Yield varies with base syrup density.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "measuring-cups"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 530,
+      "protein": 0,
+      "carbs": 132,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://projectbread.org/recipes/brown-sugar-pancake-syrup"
   }
 ];

@@ -13611,6 +13611,359 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-panch-phoron",
+      "name": "Homemade Panch Phoron (Bengali Five-Seed Blend)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cumin-seed-whole",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-fennel-seed-whole",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-mustard-seed-yellow",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "nuts-nigella-seeds",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-fenugreek-seed",
+          "quantity": 6,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-panch-phoron",
+        "quantity": 46,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Check each label for allergens and storage requirements.",
+        "Mix whole seeds without grinding. Temper about 3 g in cooking oil until fragrant before adding vegetables or lentils; watch closely to avoid burning. Yellow mustard and the reduced fenugreek proportion are this adaptation's choices.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-dukkah",
+      "name": "Homemade Egyptian-Style Hazelnut Dukkah",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "nut-hazelnut",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "seed-sesame",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-dukkah",
+        "quantity": 78,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Mortar and Pestle"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Check each label for allergens and storage requirements.",
+        "Use commercially roasted unsalted hazelnuts and commercially toasted sesame. Crush coarsely in a mortar and mix with dry ground spices and salt; do not grind to a paste. Sprinkle over roasted vegetables or serve with bread and oil separately.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 2 weeks for best quality or earlier if any component label requires it; nuts and crushed seeds can become rancid. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-gomashio",
+      "name": "Homemade Gomashio (Japanese Sesame Salt)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "seed-sesame",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 5,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-gomashio",
+        "quantity": 55,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Mortar and Pestle"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Check each label for allergens and storage requirements.",
+        "Use commercially toasted unsalted sesame seeds. Crush lightly with salt using a dry mortar; retain some whole seeds. Sprinkle sparingly over cooked greens or rice.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 2 weeks for best quality or earlier if any component label requires it; nuts and crushed seeds can become rancid. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-whipped-tahini-feta-spread",
+      "name": "Homemade Whipped Tahini Feta Spread",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cheese-feta",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 60,
+          "unit": "gram"
+        },
+        {
+          "slug": "condiment-tahini",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 10,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "condiment-whipped-tahini-feta-spread",
+        "quantity": 225,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Food Processor",
+        "Measuring Cups"
+      ],
+      "instructions": [
+        "Use feta made with vegetarian rennet if needed. Blend feta, softened cream cheese, measured tahini and lemon juice until smooth, scraping the bowl as necessary. Transfer to a covered container and refrigerate promptly. Yield varies with tahini density.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-hazelnut-spread",
+      "name": "Homemade Chocolate Hazelnut Spread (No Added Dairy)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "nuts-hazelnut-butter",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-maple-syrup",
+          "quantity": 35,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "condiment-chocolate-hazelnut-spread",
+        "quantity": 172,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Stir smooth hazelnut butter with cocoa, maple syrup and vanilla until evenly blended; check package labels for milk and other allergens. This spread is not ganache and contains no added cream. Refrigerate in a clean covered jar.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-orange-vanilla-dessert-syrup",
+      "name": "Homemade Orange Vanilla Dessert Syrup",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-orange-juice",
+          "quantity": 180,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-orange-vanilla-dessert-syrup",
+        "quantity": 235,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Simmer orange juice and sugar gently in a saucepan, stirring until dissolved and lightly syrupy. Remove from heat, stir in vanilla, and cool promptly. Drizzle over cakes or pancakes.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-lemon-ginger-dessert-syrup",
+      "name": "Homemade Lemon Ginger Dessert Syrup",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-lemon-juice",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-lemon-ginger-dessert-syrup",
+        "quantity": 175,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Combine lemon juice, sugar and ground ginger over low heat, stirring until sugar dissolves; simmer briefly until lightly syrupy. Cool promptly; use a little over fruit or pancakes. This concentrated juice-based adaptation is tart.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-brown-sugar-pancake-syrup",
+      "name": "Homemade Brown Sugar Vanilla Pancake Syrup",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-simple-syrup",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 75,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-brown-sugar-pancake-syrup",
+        "quantity": 210,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator",
+        "Measuring Cups"
+      ],
+      "instructions": [
+        "Warm the prepared simple syrup with brown sugar over low heat, stirring until dissolved. Simmer briefly, remove from heat and stir in vanilla. This syrup contains no butter or cream and is not butterscotch or maple syrup. Yield varies with base syrup density.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

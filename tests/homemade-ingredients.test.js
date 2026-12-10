@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 266);
+assert.equal(recipes.length, 274);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -2531,4 +2531,110 @@ for(const [baseId,finalId] of [
  assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
  assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
 }
-console.log('Verified all 266 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 25: vegetable blends, spreads and dessert syrups.
+const wave25 = [
+  {
+    "id": "homemade-panch-phoron",
+    "slug": "spice-panch-phoron",
+    "quantity": 46,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-dukkah",
+    "slug": "spice-dukkah",
+    "quantity": 78,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "nuts",
+      "sesame",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-gomashio",
+    "slug": "spice-gomashio",
+    "quantity": 55,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "sesame"
+    ]
+  },
+  {
+    "id": "homemade-whipped-tahini-feta-spread",
+    "slug": "condiment-whipped-tahini-feta-spread",
+    "quantity": 225,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy",
+      "sesame"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-hazelnut-spread",
+    "slug": "condiment-chocolate-hazelnut-spread",
+    "quantity": 172,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-orange-vanilla-dessert-syrup",
+    "slug": "baking-orange-vanilla-dessert-syrup",
+    "quantity": 235,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-lemon-ginger-dessert-syrup",
+    "slug": "baking-lemon-ginger-dessert-syrup",
+    "quantity": 175,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-brown-sugar-pancake-syrup",
+    "slug": "baking-brown-sugar-pancake-syrup",
+    "quantity": 210,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  }
+];
+for (const expected of wave25) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ if(recipe.ingredients.every(line=>line.unit==='gram')) {
+  const mass=recipe.ingredients.reduce((sum,line)=>sum+line.quantity,0);
+  assert(recipe.makes.quantity<=mass);
+  if(recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,mass);
+ }
+ assert(recipe.instructions.some(step=>step.includes(recipe.category==='Seasoning Mixes'?'not a tested shelf life':'Not shelf-stable')));
+}
+assert(canonical.get('spice-dukkah').tags.includes('Contains Tree Nuts'));
+assert(canonical.get('spice-gomashio').tags.includes('Sesame'));
+assert(canonical.get('spice-panch-phoron').tags.includes('Contains Mustard'));
+for(const [baseId,finalId] of [
+ ['homemade-tahini','homemade-whipped-tahini-feta-spread'],
+ ['homemade-simple-syrup','homemade-brown-sugar-pancake-syrup']
+]) {
+ const base=processById.get(baseId),final=processById.get(finalId);
+ const consumed=final.inputs.find(i=>i.slug===base.output.slug);
+ assert(consumed && consumed.unit===base.output.unit && consumed.quantity<=base.output.quantity,finalId);
+ const stock={};
+ for(const input of [...base.inputs,...final.inputs.filter(i=>i.slug!==base.output.slug)]) {
+  if(stock[input.slug]) {assert.equal(stock[input.slug].unit,input.unit);stock[input.slug].quantity+=input.quantity;}
+  else stock[input.slug]={quantity:input.quantity,unit:input.unit};
+ }
+ const first=inventoryUnits.executeProcess({inventory:stock,process:base});assert(first.ok,baseId);
+ const next=inventoryUnits.executeProcess({inventory:first.inventory,process:final});assert(next.ok,finalId);
+ assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
+ assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
+}
+console.log('Verified all 274 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

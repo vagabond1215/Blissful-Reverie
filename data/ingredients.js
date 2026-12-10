@@ -2273,4 +2273,118 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Dairy"
     ]
   },
+  {
+    "slug": "spice-cumin-seed-whole",
+    "admissionVersion": 1,
+    "name": "Whole Cumin Seeds",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "aliases": [
+      "Cumin Seeds (Whole)"
+    ]
+  },
+  {
+    "slug": "spice-fennel-seed-whole",
+    "admissionVersion": 1,
+    "name": "Whole Fennel Seeds",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "aliases": [
+      "Fennel Seeds (Whole)"
+    ]
+  },
+  {
+    "slug": "spice-panch-phoron",
+    "admissionVersion": 1,
+    "name": "Panch Phoron (Bengali Five-Seed Blend)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Mustard"
+    ]
+  },
+  {
+    "slug": "spice-dukkah",
+    "admissionVersion": 1,
+    "name": "Egyptian-Style Hazelnut Dukkah",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Sesame",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "spice-gomashio",
+    "admissionVersion": 1,
+    "name": "Gomashio (Japanese Sesame Salt)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Sesame"
+    ]
+  },
+  {
+    "slug": "condiment-whipped-tahini-feta-spread",
+    "admissionVersion": 1,
+    "name": "Whipped Tahini Feta Spread",
+    "category": "Condiment/Sauce",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Sesame"
+    ]
+  },
+  {
+    "slug": "condiment-chocolate-hazelnut-spread",
+    "admissionVersion": 1,
+    "name": "Chocolate Hazelnut Spread (No Added Dairy)",
+    "category": "Condiment/Sauce",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-orange-vanilla-dessert-syrup",
+    "admissionVersion": 1,
+    "name": "Orange Vanilla Dessert Syrup",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-lemon-ginger-dessert-syrup",
+    "admissionVersion": 1,
+    "name": "Lemon Ginger Dessert Syrup",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-brown-sugar-pancake-syrup",
+    "admissionVersion": 1,
+    "name": "Brown Sugar Vanilla Pancake Syrup",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
 ];
