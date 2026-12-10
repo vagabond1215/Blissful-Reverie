@@ -901,4 +901,33 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"baking-chocolate-hazelnut-ganache","admissionVersion":1,"name":"Chocolate Hazelnut Ganache","category":"Baking","tags":["Contains Dairy","Vegetarian","Contains Nuts","Contains Tree Nuts"]},
   {"slug":"baking-white-chocolate-ganache","admissionVersion":1,"name":"White Chocolate Ganache","category":"Baking","tags":["Contains Dairy","Vegetarian","Contains Soy"]},
   {"slug":"baking-caramel-pastry-cream","admissionVersion":1,"name":"Caramel Pastry Cream","category":"Baking","tags":["Contains Dairy","Vegetarian","Contains Eggs"]},
+  {
+    "slug": "spice-brown-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Brown (Beef) Gravy Mix",
+    "category": "Spice",
+    "tags": [
+      "Dry Mix",
+      "Gravy Mix",
+      "Contains Celery"
+    ],
+    "aliases": [
+      "Brown Gravy Mix",
+      "Beef Gravy Mix"
+    ]
+  },
+  {
+    "slug": "spice-chicken-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Chicken Gravy Mix",
+    "category": "Spice",
+    "tags": [
+      "Dry Mix",
+      "Gravy Mix",
+      "Contains Celery"
+    ],
+    "aliases": [
+      "Dry Chicken Gravy Mix"
+    ]
+  },
 ];

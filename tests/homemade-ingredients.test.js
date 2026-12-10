@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 152);
+assert.equal(recipes.length, 154);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -1255,4 +1255,33 @@ assert.deepEqual(finalCustard16.inventory[caramelCustard16.output.slug],{quantit
 assert.deepEqual(finalCustard16.inventory[caramelBase16.output.slug],{quantity:115,unit:'gram'});
 assert.equal(finalCustard16.inventory[custardBase16.output.slug]?.quantity||0,0);
 
-console.log('Verified all 152 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// CF-01: Dry gravy mixes are distinct from prepared gravy. Weigh all inputs and the recovered batch.
+for (const [id, slug, bouillon] of [
+  ['homemade-brown-gravy-mix', 'spice-brown-gravy-mix', 'bev-beef-bouillon'],
+  ['homemade-chicken-gravy-mix', 'spice-chicken-gravy-mix', 'bev-chicken-bouillon'],
+]) {
+  const recipe = recipes.find((entry) => entry.id === id);
+  assert(recipe, id);
+  assert.deepEqual(recipe.makes, {processId:id, slug, quantity:72, unit:'gram'});
+  assert.equal(recipe.category, 'Seasoning Mixes');
+  assert(recipe.tags.includes('Dry Mix') && recipe.tags.includes('Gravy Mix'));
+  assert(canonical.get(slug).tags.includes('Contains Celery'));
+  assert.deepEqual(recipe.allergens, ['celery']);
+  assert(recipe.ingredients.every((line) => line.unit === 'gram'));
+  assert.equal(recipe.ingredients.reduce((sum, line) => sum + line.quantity, 0), 72);
+  assert(recipe.ingredients.some((line) => line.token === bouillon && line.quantity === 16));
+  assert(recipe.instructions.some((step) => step.includes('18 g of mix into 1 cup cold water')));
+  assert(recipe.instructions.some((step) => step.includes('not a tested shelf life')));
+  const process = processById.get(id);
+  const stock = Object.fromEntries(process.inputs.map(({slug,quantity,unit}) => [slug,{quantity:quantity*2,unit}]));
+  const first = inventoryUnits.executeProcess({inventory:stock,process});
+  assert(first.ok);
+  const second = inventoryUnits.executeProcess({inventory:first.inventory,process});
+  assert(second.ok);
+  assert.deepEqual(second.inventory[slug],{quantity:144,unit:'gram'});
+  const third = inventoryUnits.executeProcess({inventory:second.inventory,process});
+  assert(!third.ok);
+  assert.deepEqual(third.inventory,second.inventory);
+}
+
+console.log('Verified all 154 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
