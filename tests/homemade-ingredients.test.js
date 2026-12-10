@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 224);
+assert.equal(recipes.length, 239);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -2087,4 +2087,166 @@ for(const [baseId,finalId] of [
  assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
 }
 
-console.log('Verified all 224 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 22: regional rice and vegetable blends, compound butters, dessert sauces.
+const wave22 = [
+  {
+    "id": "homemade-spanish-rice-seasoning",
+    "slug": "spice-spanish-rice-seasoning",
+    "quantity": 38,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mexican-street-corn-seasoning",
+    "slug": "spice-mexican-street-corn-seasoning",
+    "quantity": 33,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-southwest-rice-seasoning",
+    "slug": "spice-southwest-rice-seasoning",
+    "quantity": 39,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mediterranean-rice-seasoning",
+    "slug": "spice-mediterranean-rice-seasoning",
+    "quantity": 37,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-fried-rice-seasoning",
+    "slug": "spice-fried-rice-seasoning",
+    "quantity": 38,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-lemon-dill-seasoning",
+    "slug": "spice-lemon-dill-seasoning",
+    "quantity": 27,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mushroom-risotto-seasoning",
+    "slug": "spice-mushroom-risotto-seasoning",
+    "quantity": 45,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-garlic-herb-compound-butter",
+    "slug": "dairy-garlic-herb-compound-butter",
+    "quantity": 118,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-steakhouse-compound-butter",
+    "slug": "dairy-steakhouse-compound-butter",
+    "quantity": 116,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy",
+      "mustard"
+    ]
+  },
+  {
+    "id": "homemade-maple-pecan-butter",
+    "slug": "dairy-maple-pecan-butter",
+    "quantity": 164,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-strawberry-dessert-sauce",
+    "slug": "baking-strawberry-dessert-sauce",
+    "quantity": 310,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-blackberry-coulis",
+    "slug": "baking-blackberry-coulis",
+    "quantity": 265,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-hot-fudge-sauce",
+    "slug": "baking-hot-fudge-sauce",
+    "quantity": 295,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-white-chocolate-dessert-sauce",
+    "slug": "baking-white-chocolate-dessert-sauce",
+    "quantity": 275,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy",
+      "soy"
+    ]
+  },
+  {
+    "id": "homemade-peanut-butter-dessert-sauce",
+    "slug": "baking-peanut-butter-dessert-sauce",
+    "quantity": 235,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ]
+  }
+];
+for (const expected of wave22) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ if (recipe.ingredients.every(line=>line.unit==='gram')) {
+   const mass=recipe.ingredients.reduce((sum,line)=>sum+line.quantity,0);
+   assert(recipe.makes.quantity<=mass);
+   if(recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,mass);
+ }
+ assert(recipe.instructions.some(step=>step.includes(recipe.category==='Seasoning Mixes'?'not a tested shelf life':'Not shelf-stable')));
+}
+for (const [baseId, finalId] of [
+ ['homemade-chili-lime-seasoning','homemade-mexican-street-corn-seasoning'],
+ ['homemade-french-herb-butter-seasoning','homemade-garlic-herb-compound-butter'],
+ ['homemade-steakhouse-dry-rub','homemade-steakhouse-compound-butter']
+]) {
+ const base=processById.get(baseId), final=processById.get(finalId);
+ const consumed=final.inputs.find(i=>i.slug===base.output.slug);
+ assert(consumed && consumed.unit===base.output.unit && consumed.quantity<=base.output.quantity,finalId);
+ const stock={};
+ for(const input of [...base.inputs,...final.inputs.filter(i=>i.slug!==base.output.slug)]) {
+  if(stock[input.slug]) {assert.equal(stock[input.slug].unit,input.unit);stock[input.slug].quantity+=input.quantity;}
+  else stock[input.slug]={quantity:input.quantity,unit:input.unit};
+ }
+ const first=inventoryUnits.executeProcess({inventory:stock,process:base});assert(first.ok,baseId);
+ const next=inventoryUnits.executeProcess({inventory:first.inventory,process:final});assert(next.ok,finalId);
+ assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
+ assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
+}
+assert(canonical.get('dairy-maple-pecan-butter').tags.includes('Contains Tree Nuts'));
+assert(canonical.get('baking-white-chocolate-dessert-sauce').tags.includes('Contains Soy'));
+console.log('Verified all 239 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

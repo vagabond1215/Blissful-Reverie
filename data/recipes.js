@@ -54100,5 +54100,1186 @@ window.BLISSFUL_RECIPES = [
       "eggs"
     ],
     "sourceUrl": "https://sunset.com/recipe/chocolate-crme-anglaise"
+  },
+  {
+    "id": "homemade-spanish-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Mexican-Style Spanish Rice Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of mexican-style spanish rice seasoning; estimated 38 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-spanish-rice-seasoning",
+      "slug": "spice-spanish-rice-seasoning",
+      "quantity": 38,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-paprika",
+        "item": "Paprika",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-annatto-ground",
+        "item": "Annatto (Ground)",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "Onion Powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "Cumin",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "Oregano (Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+      "Toast rice in oil, then start with 5 to 7 g blend per cup of uncooked rice; add tomato sauce or paste and the recipe's liquid separately. Adjust salt if using broth.",
+      "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 109,
+      "protein": 4,
+      "carbs": 22,
+      "fat": 3
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.inspiredtaste.net/66533/mexican-rice/"
+  },
+  {
+    "id": "homemade-mexican-street-corn-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Elote-Inspired Mexican Street Corn Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of elote-inspired mexican street corn seasoning; estimated 33 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mexican-street-corn-seasoning",
+      "slug": "spice-mexican-street-corn-seasoning",
+      "quantity": 33,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-parmesan-style-cheese-powder",
+        "item": "Parmesan-Style Cheese Powder (Commercially Dried)",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-chili-lime-seasoning",
+        "item": "Chili Lime Seasoning",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "Paprika (Smoked)",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+      "Start with 3 to 5 g per ear of cooked corn; add fresh lime and mayonnaise separately if desired. This is a dry cheese-powder adaptation, not a replacement for fresh cotija.",
+      "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 124,
+      "protein": 8,
+      "carbs": 10,
+      "fat": 6
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.chilipeppermadness.com/recipes/elote-seasoning/"
+  },
+  {
+    "id": "homemade-southwest-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Southwest Chipotle Lime Rice Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of southwest chipotle lime rice seasoning; estimated 39 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-southwest-rice-seasoning",
+      "slug": "spice-southwest-rice-seasoning",
+      "quantity": 39,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-chipotle-powder",
+        "item": "Chipotle Chile Powder (Pure Dried)",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "Cumin",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-smoked-paprika",
+        "item": "Paprika (Smoked)",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "Onion Powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-lime-zest-dried",
+        "item": "Lime Zest (Commercially Dried)",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+      "Start with 4 to 6 g per cup of uncooked rice; simmer with the recipe's liquid, then finish with fresh lime or cilantro as desired. Chipotle heat varies.",
+      "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 111,
+      "protein": 4,
+      "carbs": 22,
+      "fat": 4
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.budgetbytes.com/chipotle-lime-chicken-and-rice/"
+  },
+  {
+    "id": "homemade-mediterranean-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Mediterranean-Style Golden Rice Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of mediterranean-style golden rice seasoning; estimated 37 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mediterranean-rice-seasoning",
+      "slug": "spice-mediterranean-rice-seasoning",
+      "quantity": 37,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-turmeric",
+        "item": "Turmeric",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "Lemon Peel (Dried)",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "Onion Powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "Parsley (Dried)",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cumin",
+        "item": "Cumin",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+      "Start with 4 to 6 g per cup of uncooked rice for a golden pilaf; add broth or water according to the rice package and finish with fresh lemon if desired.",
+      "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 100,
+      "protein": 3,
+      "carbs": 22,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.themediterraneandish.com/turmeric-rice/"
+  },
+  {
+    "id": "homemade-fried-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Fried Rice Dry Aromatic Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of fried rice dry aromatic seasoning; estimated 38 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-fried-rice-seasoning",
+      "slug": "spice-fried-rice-seasoning",
+      "quantity": 38,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "Onion Powder",
+        "quantity": 10,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "Ginger (Ground)",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-porcini-powder",
+        "item": "Porcini Mushroom Powder (Commercially Dried)",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+      "Start with 3 to 5 g per 2 cups of cooked rice. Add to the hot pan with the rice; add soy sauce and sesame oil separately if desired and check those ingredients for allergens. This dry blend contains no added soy sauce or salt.",
+      "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 127,
+      "protein": 5,
+      "carbs": 28,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.food.com/recipe/fried-rice-spice-535952"
+  },
+  {
+    "id": "homemade-lemon-dill-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Dill Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of lemon dill seasoning; estimated 27 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-dill-seasoning",
+      "slug": "spice-lemon-dill-seasoning",
+      "quantity": 27,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-dried-dill",
+        "item": "Dill Weed (Dried)",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "Lemon Peel (Dried)",
+        "quantity": 7,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "Parsley (Dried)",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+      "Start with 3 g per pound of vegetables or fish, or stir a small amount into yogurt dressing. Adjust to taste.",
+      "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 74,
+      "protein": 3,
+      "carbs": 16,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://thespicetrain.com/dill-seasoning/"
+  },
+  {
+    "id": "homemade-mushroom-risotto-seasoning",
+    "admissionVersion": 1,
+    "name": "Homemade Porcini and Cheese Risotto Seasoning",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of porcini and cheese risotto seasoning; estimated 45 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mushroom-risotto-seasoning",
+      "slug": "spice-mushroom-risotto-seasoning",
+      "quantity": 45,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-porcini-powder",
+        "item": "Porcini Mushroom Powder (Commercially Dried)",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-parmesan-style-cheese-powder",
+        "item": "Parmesan-Style Cheese Powder (Commercially Dried)",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "Onion Powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "Thyme (Dried)",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable inputs into a clean, completely dry bowl. Mix thoroughly and break up clumps; review ingredient labels for allergens and storage directions.",
+      "Start with 6 to 8 g per cup of uncooked risotto rice; stir in during cooking and add stock gradually. Adjust salt and add fresh cheese if desired. This is a dry seasoning, not instant risotto.",
+      "Store airtight in a cool dry cupboard with a clean dry spoon. Use within 3 months for best quality or earlier if any ingredient label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 152,
+      "protein": 12,
+      "carbs": 21,
+      "fat": 5
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.bonappetit.com/recipe/porcini-mushroom-risotto"
+  },
+  {
+    "id": "homemade-garlic-herb-compound-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Garlic Herb Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of garlic herb compound butter; estimated 118 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-garlic-herb-compound-butter",
+      "slug": "dairy-garlic-herb-compound-butter",
+      "quantity": 118,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-french-herb-butter-seasoning",
+        "item": "French-Style Herb Butter Seasoning",
+        "quantity": 5,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Mix softened butter with the measured prepared dry herb butter seasoning until evenly distributed. Shape into a log or spoon into a clean covered container; chill before slicing.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 825,
+      "protein": 2,
+      "carbs": 3,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://madeincookware.com/recipes/herbed-compound-butter"
+  },
+  {
+    "id": "homemade-steakhouse-compound-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Steakhouse Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of steakhouse compound butter; estimated 116 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-steakhouse-compound-butter",
+      "slug": "dairy-steakhouse-compound-butter",
+      "quantity": 116,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-steakhouse-dry-rub",
+        "item": "Steakhouse Dry Rub",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Blend the measured teaspoon of prepared steakhouse rub into softened butter. Shape or spoon into a clean covered container and chill; melt a slice over cooked steak or vegetables. The final weight is estimated because the dry rub is measured by volume.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "measuring-spoons"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 815,
+      "protein": 1,
+      "carbs": 2,
+      "fat": 92
+    },
+    "allergens": [
+      "dairy",
+      "mustard"
+    ],
+    "sourceUrl": "https://www.grillseeker.com/BEST-COMPOUND-BUTTER-FOR-STEAK/"
+  },
+  {
+    "id": "homemade-maple-pecan-butter",
+    "admissionVersion": 1,
+    "name": "Homemade Maple Pecan Compound Butter",
+    "category": "Homemade Sauces",
+    "description": "Original home-kitchen adaptation of maple pecan compound butter; estimated 164 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-maple-pecan-butter",
+      "slug": "dairy-maple-pecan-butter",
+      "quantity": 164,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 113,
+        "unit": "gram"
+      },
+      {
+        "token": "nut-pecan",
+        "item": "Pecans",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-maple-syrup",
+        "item": "Maple Syrup",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Chop the pecans finely. Beat softened butter with maple syrup and salt, then fold in pecans. Spoon into a covered container and chill. Serve on pancakes or rolls; this is dairy compound butter, not ground pecan nut butter.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "cutting-board"
+      },
+      {
+        "token": "chef-knife"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1070,
+      "protein": 4,
+      "carbs": 18,
+      "fat": 114
+    },
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://www.biggerbolderbaking.com/maple-pecan-compound-butter/"
+  },
+  {
+    "id": "homemade-strawberry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Strawberry Dessert Sauce (Without Starch)",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of strawberry dessert sauce (without starch); estimated 310 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-strawberry-dessert-sauce",
+      "slug": "baking-strawberry-dessert-sauce",
+      "quantity": 310,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-strawberry",
+        "item": "Strawberries",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "Lemon Juice",
+        "quantity": 12,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Hull and weigh the berries, chop them, then gently simmer with sugar and lemon juice until the fruit softens and the juices become syrupy. Leave some fruit pieces; stop before the consistency becomes jamlike.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 255,
+      "protein": 2,
+      "carbs": 64,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/strawberry-sauce-3362698"
+  },
+  {
+    "id": "homemade-blackberry-coulis",
+    "admissionVersion": 1,
+    "name": "Homemade Blackberry Coulis (Seedless)",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of blackberry coulis (seedless); estimated 265 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-blackberry-coulis",
+      "slug": "baking-blackberry-coulis",
+      "quantity": 265,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "fruit-blackberry",
+        "item": "Blackberries",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "fruit-lemon-juice",
+        "item": "Lemon Juice",
+        "quantity": 12,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Simmer blackberries, sugar and lemon juice until the berries collapse. Press through a fine mesh strainer and discard seeds. The recovered yield varies by fruit; cool in a shallow container.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "strainer"
+      },
+      {
+        "token": "spatula"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 285,
+      "protein": 4,
+      "carbs": 69,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/blackberry-coulis"
+  },
+  {
+    "id": "homemade-hot-fudge-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Hot Fudge Dessert Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of hot fudge dessert sauce; estimated 295 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-hot-fudge-sauce",
+      "slug": "baking-hot-fudge-sauce",
+      "quantity": 295,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-cream-heavy",
+        "item": "Heavy Cream",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-dark-chocolate-70-milk-soy-free",
+        "item": "Dark Baking Chocolate (70%, Milk- and Soy-Free)",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "Cocoa Powder",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-light-corn-syrup",
+        "item": "Light Corn Syrup",
+        "quantity": 25,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm cream, sugar, corn syrup and butter gently while stirring until the sugar dissolves. Whisk in cocoa, remove from heat and stir in chopped chocolate until smooth. Serve warm, not boiling; rewarm small portions gently.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1280,
+      "protein": 12,
+      "carbs": 107,
+      "fat": 94
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/hot-fudge-sauce-3362931"
+  },
+  {
+    "id": "homemade-white-chocolate-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade White Chocolate Dessert Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of white chocolate dessert sauce; estimated 275 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-white-chocolate-dessert-sauce",
+      "slug": "baking-white-chocolate-dessert-sauce",
+      "quantity": 275,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-white-chocolate-soy",
+        "item": "White Baking Chocolate (Milk and Soy)",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "Heavy Cream",
+        "quantity": 180,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm cream just until steaming. Remove from heat, add finely chopped white chocolate and whisk until completely smooth. This deliberately cream-rich sauce pours more readily than ganache when gently warmed.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1150,
+      "protein": 11,
+      "carbs": 61,
+      "fat": 96
+    },
+    "allergens": [
+      "dairy",
+      "soy"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/white-chocolate-sauce-recipe-2129566"
+  },
+  {
+    "id": "homemade-peanut-butter-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Homemade Peanut Butter Dessert Sauce",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of peanut butter dessert sauce; estimated 235 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-peanut-butter-dessert-sauce",
+      "slug": "baking-peanut-butter-dessert-sauce",
+      "quantity": 235,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "condiment-peanut-butter-smooth",
+        "item": "Smooth Peanut Butter",
+        "quantity": 90,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-cream-heavy",
+        "item": "Heavy Cream",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-light-corn-syrup",
+        "item": "Light Corn Syrup",
+        "quantity": 30,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Warm cream and corn syrup over low heat, then whisk in smooth peanut butter until evenly blended. Do not boil. Serve warm over ice cream; this is a pourable sweet topping, not frosting or satay sauce.",
+      "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "refrigerator"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1030,
+      "protein": 25,
+      "carbs": 46,
+      "fat": 90
+    },
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/marcela-valladolid/peanut-butter-ice-cream-sauce-3355830"
   }
 ];
