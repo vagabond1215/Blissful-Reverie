@@ -1973,4 +1973,127 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Peanuts"
     ]
   },
+  {
+    "slug": "spice-garlic-butter-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Garlic Rice Seasoning (Add Butter)",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-lemon-herb-couscous-seasoning",
+    "admissionVersion": 1,
+    "name": "Lemon Mint Couscous Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-honey-roasted-carrot-seasoning",
+    "admissionVersion": 1,
+    "name": "Honey Ginger Carrot Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian"
+    ]
+  },
+  {
+    "slug": "spice-baked-potato-topping-seasoning",
+    "admissionVersion": 1,
+    "name": "Loaded Baked Potato Topping Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-brown-sugar-cinnamon-butter",
+    "admissionVersion": 1,
+    "name": "Brown Sugar Cinnamon Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-orange-honey-butter",
+    "admissionVersion": 1,
+    "name": "Orange Honey Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-blue-cheese-compound-butter",
+    "admissionVersion": 1,
+    "name": "Gorgonzola Chive Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-roasted-garlic-compound-butter",
+    "admissionVersion": 1,
+    "name": "Roasted Garlic Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-cherry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Cherry Dessert Sauce (Without Starch)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-peach-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Peach Brown Sugar Dessert Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-cinnamon-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Cinnamon Vanilla Cream Dessert Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-butterscotch-sauce",
+    "admissionVersion": 1,
+    "name": "Brown Sugar Butterscotch Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
 ];

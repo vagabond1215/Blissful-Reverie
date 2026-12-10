@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 239);
+assert.equal(recipes.length, 251);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -2249,4 +2249,134 @@ for (const [baseId, finalId] of [
 }
 assert(canonical.get('dairy-maple-pecan-butter').tags.includes('Contains Tree Nuts'));
 assert(canonical.get('baking-white-chocolate-dessert-sauce').tags.includes('Contains Soy'));
-console.log('Verified all 239 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 23: side-dish blends, finishing butters and dessert toppings.
+const wave23 = [
+  {
+    "id": "homemade-garlic-butter-rice-seasoning",
+    "slug": "spice-garlic-butter-rice-seasoning",
+    "quantity": 35,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-lemon-herb-couscous-seasoning",
+    "slug": "spice-lemon-herb-couscous-seasoning",
+    "quantity": 30,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-honey-roasted-carrot-seasoning",
+    "slug": "spice-honey-roasted-carrot-seasoning",
+    "quantity": 39,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-baked-potato-topping-seasoning",
+    "slug": "spice-baked-potato-topping-seasoning",
+    "quantity": 44,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-brown-sugar-cinnamon-butter",
+    "slug": "dairy-brown-sugar-cinnamon-butter",
+    "quantity": 140,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-orange-honey-butter",
+    "slug": "dairy-orange-honey-butter",
+    "quantity": 140,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-blue-cheese-compound-butter",
+    "slug": "dairy-blue-cheese-compound-butter",
+    "quantity": 166,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-roasted-garlic-compound-butter",
+    "slug": "dairy-roasted-garlic-compound-butter",
+    "quantity": 140,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-cherry-dessert-sauce",
+    "slug": "baking-cherry-dessert-sauce",
+    "quantity": 300,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-peach-dessert-sauce",
+    "slug": "baking-peach-dessert-sauce",
+    "quantity": 300,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-cinnamon-dessert-sauce",
+    "slug": "baking-cinnamon-dessert-sauce",
+    "quantity": 250,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-butterscotch-sauce",
+    "slug": "baking-butterscotch-sauce",
+    "quantity": 270,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy"
+    ]
+  }
+];
+for (const expected of wave23) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(line=>line.unit==='gram'));
+ const mass=recipe.ingredients.reduce((sum,line)=>sum+line.quantity,0);
+ assert(recipe.makes.quantity<=mass);
+ if(recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,mass);
+ assert(recipe.instructions.some(step=>step.includes(recipe.category==='Seasoning Mixes'?'not a tested shelf life':'Not shelf-stable')));
+}
+assert(!canonical.get('spice-honey-roasted-carrot-seasoning').tags.includes('Vegan'));
+assert(!recipes.find(r=>r.id==='homemade-honey-roasted-carrot-seasoning').tags.includes('Vegan'));
+for(const id of ['homemade-cherry-dessert-sauce','homemade-peach-dessert-sauce']) assert(!recipes.find(r=>r.id===id).ingredients.some(i=>i.token==='baking-cornstarch'));
+{
+ const base=processById.get('homemade-vanilla-bean-dessert-sauce'),final=processById.get('homemade-cinnamon-dessert-sauce');
+ const consumed=final.inputs.find(i=>i.slug===base.output.slug);
+ assert(consumed && consumed.unit===base.output.unit && consumed.quantity<=base.output.quantity);
+ const stock={};
+ for(const input of [...base.inputs,...final.inputs.filter(i=>i.slug!==base.output.slug)]) {
+  if(stock[input.slug]) {assert.equal(stock[input.slug].unit,input.unit);stock[input.slug].quantity+=input.quantity;}
+  else stock[input.slug]={quantity:input.quantity,unit:input.unit};
+ }
+ const first=inventoryUnits.executeProcess({inventory:stock,process:base});assert(first.ok);
+ const next=inventoryUnits.executeProcess({inventory:first.inventory,process:final});assert(next.ok);
+ assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
+ assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
+}
+console.log('Verified all 251 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
