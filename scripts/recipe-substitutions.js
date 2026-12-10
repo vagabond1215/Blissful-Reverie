@@ -55,7 +55,7 @@
       dietNames: [],
       reviewedIngredients: [
         'recipe-ingredient-chicken-cutlets', 'veg-mushroom', 'veg-shallot', 'veg-garlic',
-        'recipe-ingredient-marsala-wine', 'recipe-ingredient-chicken-broth', 'dairy-butter-unsalted',
+        'recipe-ingredient-marsala-wine', 'bev-chicken-broth', 'dairy-butter-unsalted',
         'oil-olive-extra-virgin', 'herb-thyme', 'grain-cornmeal', 'dairy-milk-whole',
         'recipe-ingredient-water', 'dairy-cheese-parmesan', 'spice-kosher-salt', 'spice-black-pepper',
       ],
