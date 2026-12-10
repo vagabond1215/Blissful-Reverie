@@ -60,7 +60,7 @@ for (const [kind, cups, waterCups, plantBased, celery] of [
 }
 assert.equal(ingredients.get('meat-beef-soup-bones').admissionVersion, 1);
 assert(recipes.some((recipe) => !recipe.makes && recipe.ingredients.some(({ token }) => token === 'bev-chicken-stock')));
-assert(recipes.some((recipe) => !recipe.makes && recipe.ingredients.some(({ token }) => token === 'recipe-ingredient-low-sodium-chicken-broth')));
+assert(recipes.some((recipe) => !recipe.makes && recipe.ingredients.some(({ token }) => token === 'bev-chicken-broth-low-sodium')));
 const turkeyStock = stockCards.find(({id}) => id === 'homemade-turkey-stock');
 assert(turkeyStock.ingredients.some(({token,quantity,unit}) => token === 'meat-turkey-drumstick' && quantity === 2 && unit === 'lb'));
 assert.deepEqual(turkeyStock.allergens,['celery']);
@@ -83,13 +83,81 @@ for (const [slug,name] of [
   assert.equal(processes.filter(p => p.output.slug === slug).length, slug === 'bev-chicken-broth-low-sodium' ? 0 : 1);
 }
 assert.notEqual(ingredients.get('bev-chicken-broth-low-sodium').slug,ingredients.get('bev-chicken-broth').slug);
-for (const [token,count] of [
-  ['recipe-ingredient-chicken-broth',34],
-  ['recipe-ingredient-vegetable-broth',7],
-  ['recipe-ingredient-beef-broth',5],
-  ['recipe-ingredient-low-sodium-chicken-broth',2],
-]) {
-  assert.equal(recipes.flatMap(r=>r.ingredients).filter(line=>line.token===token).length,count,'Legacy broth lines stay unchanged until reviewed migration');
+// CF-02C: preserve the reviewed consumer set, exact measurements, and distinct identities.
+const matching = require('../scripts/ingredient-matching.js');
+const {assessStock} = require('../scripts/planner-stock.js');
+const canonicalIngredients = [...ingredients.values()];
+const reviewedBrothLines = [
+  ["roasted-vegetable-quinoa-bowls","bev-vegetable-broth",3,"cups"],
+  ["spiced-lentil-vegetable-soup","bev-vegetable-broth",6,"cups"],
+  ["moroccan-chickpea-red-lentil-stew","bev-vegetable-broth",6,"cups"],
+  ["crispy-black-eyed-pea-tostadas","bev-vegetable-broth",1,"cup"],
+  ["chicken-noodle-soup","bev-chicken-broth",8,"cups"],
+  ["smoky-chicken-chili","bev-chicken-broth",3,"cups"],
+  ["chicken-marsala-polenta","bev-chicken-broth",1,"cup"],
+  ["chicken-pot-pie-hand-pies","bev-chicken-broth",1.5,"cups"],
+  ["lemon-chicken-orzo-soup","bev-chicken-broth",8,"cups"],
+  ["creamy-chicken-gnocchi-bake","bev-chicken-broth",2,"cups"],
+  ["moroccan-apricot-chicken-tagine","bev-chicken-broth",2,"cups"],
+  ["herb-roasted-turkey-breast","bev-chicken-broth",1,"cup"],
+  ["turkey-shepherds-pie","bev-chicken-broth",1,"cup"],
+  ["cajun-turkey-jambalaya","bev-chicken-broth",4,"cups"],
+  ["turkey-soba-noodle-soup","bev-chicken-broth",6,"cups"],
+  ["smoked-turkey-white-bean-soup","bev-chicken-broth",8,"cups"],
+  ["herb-butter-spatchcocked-turkey","bev-chicken-broth",1,"cup"],
+  ["turkey-skillet-pot-pie-biscuits","bev-chicken-broth",3,"cups"],
+  ["southwestern-turkey-chilaquiles","bev-chicken-broth",1,"cup"],
+  ["wild-rice-turkey-stuffed-squash","bev-chicken-broth",0.5,"cup"],
+  ["ginger-turkey-ramen-bowls","bev-chicken-broth-low-sodium",8,"cups"],
+  ["chipotle-turkey-corn-chowder","bev-chicken-broth",6,"cups"],
+  ["turkey-pesto-orzo-skillet","bev-chicken-broth",3.5,"cups"],
+  ["smoky-turkey-tortilla-soup","bev-chicken-broth",6,"cups"],
+  ["turkey-mole-enchiladas","bev-chicken-broth",3,"cups"],
+  ["coconut-turkey-cauliflower-curry","bev-chicken-broth",1,"cup"],
+  ["turkey-pozole-verde","bev-chicken-broth",7,"cups"],
+  ["turkey-bolognese-polenta","bev-chicken-broth",3,"cups"],
+  ["turkey-marsala-skillet","bev-chicken-broth",1,"cup"],
+  ["turkey-black-eyed-pea-stew","bev-chicken-broth",4,"cups"],
+  ["lemon-herb-turkey-orzo-soup","bev-chicken-broth",8,"cups"],
+  ["turkey-apple-butternut-soup","bev-chicken-broth",6,"cups"],
+  ["rustic-potato-chowder","bev-chicken-broth",6,"cups"],
+  ["warm-german-potato-salad","bev-chicken-broth",0.5,"cup"],
+  ["curried-potato-cauliflower-stew","bev-vegetable-broth",4,"cups"],
+  ["classic-beef-stew","bev-beef-broth",4,"cups"],
+  ["beef-stroganoff","bev-beef-broth",1.5,"cups"],
+  ["beef-ramen-soup","bev-beef-broth",6,"cups"],
+  ["slow-cooker-barbacoa-beef","bev-beef-broth",1,"cup"],
+  ["pork-ramen-bok-choy","bev-chicken-broth",6,"cups"],
+  ["herb-butter-roasted-turkey","bev-chicken-broth",2,"cups"],
+  ["classic-green-bean-casserole","bev-chicken-broth",2,"cups"],
+  ["sage-sausage-stuffing","bev-chicken-broth-low-sodium",3,"cups"],
+  ["citrus-herb-turkey-breast","bev-chicken-broth",1,"cup"],
+  ["shrimp-and-grits-breakfast","bev-chicken-broth",3,"cups"],
+  ["french-dip-au-jus","bev-beef-broth",4,"cups"],
+  ["grilled-cheese-tomato-soup-combo","bev-vegetable-broth",3,"cups"],
+  ["warm-spring-farro-salad","bev-vegetable-broth",3,"cups"],
+];
+for (const token of ["recipe-ingredient-chicken-broth","recipe-ingredient-vegetable-broth","recipe-ingredient-beef-broth","recipe-ingredient-low-sodium-chicken-broth"]) {
+  assert(!recipes.some(r=>r.ingredients.some(line=>line.token===token)),token);
+}
+const brothSlugs = new Set(reviewedBrothLines.map(([,slug])=>slug));
+assert.deepEqual(recipes.flatMap(r=>r.ingredients.filter(i=>brothSlugs.has(i.token)).map(i=>[r.id,i.token,i.quantity,i.unit])),reviewedBrothLines);
+const index = matching.createIngredientMatcherIndex(canonicalIngredients);
+const mapped = matching.mapRecipesToIngredientMatches(recipes,index).recipeIngredientMatches;
+for (const [id,slug,quantity,unit] of reviewedBrothLines) {
+  const recipe = recipes.find(r=>r.id===id);
+  const entry = recipe.ingredients.find(i=>i.token===slug);
+  assert(mapped.get(id).has(slug),id);
+  assert.equal(inventory.mapRecipeEntryToSlug(entry,canonicalIngredients,matching),slug);
+  assert.equal(inventory.normalizeRecipeUnit(unit,quantity).unit,'cup');
+  assert(ingredients.get(slug).tags.includes('May Contain Celery'),slug);
+  const request = {lines:[{slug,quantity,unit}],allowSubstitute:()=>false};
+  const assess = (pantryInventory) => assessStock({requests:[request],pantryInventory,substitutionGraph:new Map()})[0];
+  assert.deepEqual(assess({[slug]:{quantity:quantity*16,unit:'tbsp'}}).missing,[],id);
+  assert.deepEqual(assess({[slug]:{quantity:quantity/2,unit:'cup'}}).missing,[slug],id);
+  assert.deepEqual(assess({'bev-chicken-stock':{quantity:99,unit:'cup'}}).missing,[slug],id);
+  if (slug==='bev-chicken-broth-low-sodium') assert.deepEqual(assess({'bev-chicken-broth':{quantity:99,unit:'cup'}}).missing,[slug],id);
+  if (slug==='bev-chicken-broth') assert.deepEqual(assess({'bev-chicken-broth-low-sodium':{quantity:99,unit:'cup'}}).missing,[slug],id);
 }
 // CF-02B: four seasoned broths with distinct outputs, not stock aliases.
 for (const [kind, waterCups, meatSlug] of [
@@ -142,4 +210,4 @@ for (const [kind, waterCups, meatSlug] of [
   assert(!third.ok);
   assert.deepEqual(third.inventory,second.inventory);
 }
-console.log('Verified five stocks and four seasoned broths, distinct canonical identities, measured water, safe storage and atomic Pantry processes.');
+console.log('Verified five stocks, four broths, 48 migrated consumer lines, distinct identities, quantities and atomic Pantry processes.');

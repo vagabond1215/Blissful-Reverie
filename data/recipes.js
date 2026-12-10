@@ -67,7 +67,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-vegetable-broth",
+        "token": "bev-vegetable-broth",
         "item": "vegetable broth",
         "quantity": 3,
         "unit": "cups"
@@ -339,7 +339,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-vegetable-broth",
+        "token": "bev-vegetable-broth",
         "item": "vegetable broth",
         "quantity": 6,
         "unit": "cups"
@@ -619,7 +619,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-vegetable-broth",
+        "token": "bev-vegetable-broth",
         "item": "vegetable broth",
         "quantity": 6,
         "unit": "cups"
@@ -749,7 +749,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-vegetable-broth",
+        "token": "bev-vegetable-broth",
         "item": "vegetable broth",
         "quantity": 1,
         "unit": "cup"
@@ -2069,7 +2069,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 8,
         "unit": "cups"
@@ -2395,7 +2395,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "peppers"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 3,
         "unit": "cups"
@@ -3056,7 +3056,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 1,
         "unit": "cup"
@@ -3430,7 +3430,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 1.5,
         "unit": "cups"
@@ -3988,7 +3988,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 8,
         "unit": "cups"
@@ -4241,7 +4241,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 2,
         "unit": "cups"
@@ -4525,7 +4525,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 2,
         "unit": "cups"
@@ -5012,7 +5012,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "teaspoon"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 1,
         "unit": "cup"
@@ -5323,7 +5323,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoon"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 1,
         "unit": "cup"
@@ -6189,7 +6189,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "can (14.5 ounces)"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 4,
         "unit": "cups"
@@ -6589,7 +6589,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 6,
         "unit": "cups"
@@ -7610,7 +7610,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "leaves"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 8,
         "unit": "cups"
@@ -7858,7 +7858,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 1,
         "unit": "cup"
@@ -8231,7 +8231,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 3,
         "unit": "cups"
@@ -8397,7 +8397,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "can (15 ounces)"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 1,
         "unit": "cup"
@@ -8560,7 +8560,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoon"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 0.5,
         "unit": "cup"
@@ -9180,7 +9180,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-low-sodium-chicken-broth",
+        "token": "bev-chicken-broth-low-sodium",
         "item": "low-sodium chicken broth",
         "quantity": 8,
         "unit": "cups"
@@ -9482,7 +9482,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 6,
         "unit": "cups"
@@ -9596,7 +9596,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 3.5,
         "unit": "cups"
@@ -10139,7 +10139,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 6,
         "unit": "cups"
@@ -10378,7 +10378,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "chiles"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 3,
         "unit": "cups"
@@ -10690,7 +10690,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "can (13.5 ounces)"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 1,
         "unit": "cup"
@@ -11467,7 +11467,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "pepper"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 7,
         "unit": "cups"
@@ -11659,7 +11659,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 3,
         "unit": "cups"
@@ -12145,7 +12145,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 1,
         "unit": "cup"
@@ -12399,7 +12399,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 4,
         "unit": "cups"
@@ -12987,7 +12987,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 8,
         "unit": "cups"
@@ -13669,7 +13669,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 6,
         "unit": "cups"
@@ -14151,7 +14151,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 6,
         "unit": "cups"
@@ -15140,7 +15140,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoon"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 0.5,
         "unit": "cup"
@@ -15570,7 +15570,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "can (13.5 ounces)"
       },
       {
-        "token": "recipe-ingredient-vegetable-broth",
+        "token": "bev-vegetable-broth",
         "item": "vegetable broth",
         "quantity": 4,
         "unit": "cups"
@@ -15742,7 +15742,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-beef-broth",
+        "token": "bev-beef-broth",
         "item": "beef broth",
         "quantity": 4,
         "unit": "cups"
@@ -15967,7 +15967,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cloves"
       },
       {
-        "token": "recipe-ingredient-beef-broth",
+        "token": "bev-beef-broth",
         "item": "beef broth",
         "quantity": 1.5,
         "unit": "cups"
@@ -16472,7 +16472,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-beef-broth",
+        "token": "bev-beef-broth",
         "item": "beef broth",
         "quantity": 6,
         "unit": "cups"
@@ -16666,7 +16666,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-beef-broth",
+        "token": "bev-beef-broth",
         "item": "beef broth",
         "quantity": 1,
         "unit": "cup"
@@ -17379,7 +17379,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "small"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 6,
         "unit": "cups"
@@ -21619,7 +21619,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "stalks"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 2,
         "unit": "cups"
@@ -21885,7 +21885,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 2,
         "unit": "cups"
@@ -22029,7 +22029,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "tablespoons"
       },
       {
-        "token": "recipe-ingredient-low-sodium-chicken-broth",
+        "token": "bev-chicken-broth-low-sodium",
         "item": "low-sodium chicken broth",
         "quantity": 3,
         "unit": "cups"
@@ -22371,7 +22371,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "teaspoon"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 1,
         "unit": "cup"
@@ -24313,7 +24313,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cup"
       },
       {
-        "token": "recipe-ingredient-chicken-broth",
+        "token": "bev-chicken-broth",
         "item": "chicken broth",
         "quantity": 3,
         "unit": "cups"
@@ -26572,7 +26572,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "slices"
       },
       {
-        "token": "recipe-ingredient-beef-broth",
+        "token": "bev-beef-broth",
         "item": "beef broth",
         "quantity": 4,
         "unit": "cups"
@@ -26894,7 +26894,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cans (14.5 ounces)"
       },
       {
-        "token": "recipe-ingredient-vegetable-broth",
+        "token": "bev-vegetable-broth",
         "item": "vegetable broth",
         "quantity": 3,
         "unit": "cups"
@@ -27819,7 +27819,7 @@ window.BLISSFUL_RECIPES = [
         "unit": "cups"
       },
       {
-        "token": "recipe-ingredient-vegetable-broth",
+        "token": "bev-vegetable-broth",
         "item": "vegetable broth",
         "quantity": 3,
         "unit": "cups"
