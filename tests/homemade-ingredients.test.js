@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 198);
+assert.equal(recipes.length, 210);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -1724,4 +1724,212 @@ for(const [baseId,finalId] of [
  assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
 }
 
-console.log('Verified all 198 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 20: measured seasoning and bakery components, plus legacy seafood consumer reconciliation.
+const wave20 = [
+  {
+    "id": "homemade-breakfast-potato-seasoning",
+    "slug": "spice-breakfast-potato-seasoning",
+    "quantity": 32,
+    "allergens": []
+  },
+  {
+    "id": "homemade-greek-gyro-seasoning",
+    "slug": "spice-greek-gyro-seasoning",
+    "quantity": 37,
+    "allergens": []
+  },
+  {
+    "id": "homemade-smoky-chipotle-seasoning",
+    "slug": "spice-smoky-chipotle-seasoning",
+    "quantity": 38,
+    "allergens": []
+  },
+  {
+    "id": "homemade-honey-barbecue-seasoning",
+    "slug": "spice-honey-barbecue-seasoning",
+    "quantity": 52,
+    "allergens": []
+  },
+  {
+    "id": "homemade-hazelnut-buttercream",
+    "slug": "baking-hazelnut-buttercream",
+    "quantity": 418,
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-honey-buttercream",
+    "slug": "baking-honey-buttercream",
+    "quantity": 341,
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-malted-chocolate-frosting",
+    "slug": "baking-malted-chocolate-frosting",
+    "quantity": 433,
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ]
+  },
+  {
+    "id": "homemade-mocha-cream-cheese-frosting",
+    "slug": "baking-mocha-cream-cheese-frosting",
+    "quantity": 381,
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-banana-pastry-cream",
+    "slug": "baking-banana-pastry-cream",
+    "quantity": 510,
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-lemon-diplomat-cream",
+    "slug": "baking-lemon-diplomat-cream",
+    "quantity": 360,
+    "allergens": [
+      "dairy",
+      "eggs"
+    ]
+  },
+  {
+    "id": "homemade-dark-chocolate-raspberry-ganache",
+    "slug": "baking-dark-chocolate-raspberry-ganache",
+    "quantity": 287,
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-salted-caramel-ganache",
+    "slug": "baking-salted-caramel-ganache",
+    "quantity": 300,
+    "allergens": [
+      "dairy"
+    ]
+  }
+];
+for(const expected of wave20) {
+ const recipe=recipes.find(entry=>entry.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(line=>line.unit==='gram'));
+ const mass=recipe.ingredients.reduce((sum,line)=>sum+line.quantity,0);
+ assert(recipe.makes.quantity<=mass);
+ if(recipe.category==='Seasoning Mixes') {
+   assert.equal(recipe.makes.quantity,mass);
+   assert(recipe.instructions.some(step=>step.includes('not a tested shelf life')));
+ } else assert(recipe.instructions.some(step=>step.includes('Not shelf-stable')));
+}
+assert(canonical.get('nuts-hazelnut-butter').tags.includes('Contains Tree Nuts'));
+assert(canonical.get('baking-malted-chocolate-frosting').tags.includes('Contains Wheat'));
+assert(!recipes.find(entry=>entry.id==='homemade-honey-barbecue-seasoning').tags.includes('Vegan'));
+const seafood20 = [
+  {
+    "id": "mini-crab-cakes-remoulade",
+    "quantity": 2,
+    "unit": "teaspoons",
+    "allergens": [
+      "shellfish",
+      "gluten",
+      "eggs",
+      "celery",
+      "mustard"
+    ]
+  },
+  {
+    "id": "shrimp-cocktail-platter",
+    "quantity": 1,
+    "unit": "tablespoon",
+    "allergens": [
+      "shellfish",
+      "celery",
+      "mustard"
+    ]
+  },
+  {
+    "id": "fried-calamari-marinara",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "allergens": [
+      "gluten",
+      "shellfish",
+      "dairy",
+      "celery",
+      "mustard"
+    ]
+  },
+  {
+    "id": "lobster-mac-cheese-bites",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs",
+      "shellfish",
+      "celery",
+      "mustard"
+    ]
+  },
+  {
+    "id": "deviled-crab-dip",
+    "quantity": 1.5,
+    "unit": "teaspoons",
+    "allergens": [
+      "shellfish",
+      "dairy",
+      "gluten",
+      "celery",
+      "mustard"
+    ]
+  }
+];
+for(const expected of seafood20) {
+ const recipe=global.BLISSFUL_RECIPES.find(entry=>entry.id===expected.id);
+ assert(recipe,expected.id);
+ const lines=recipe.ingredients.filter(line=>line.token==='spice-old-bay-style-seasoning');
+ assert.equal(lines.length,1);
+ assert.equal(lines[0].quantity,expected.quantity);
+ assert.equal(lines[0].unit,expected.unit);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(!recipe.ingredients.some(line=>line.token==='recipe-ingredient-old-bay-seasoning'));
+ const matches=matching.mapRecipesToIngredientMatches([recipe],matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS)).recipeIngredientMatches;
+ assert(matches.get(recipe.id).has('spice-old-bay-style-seasoning'));
+}
+assert(!global.BLISSFUL_RECIPES.some(entry=>entry.ingredients.some(line=>line.token==='recipe-ingredient-old-bay-seasoning')));
+for(const [baseId,finalId] of [
+ ['homemade-vanilla-buttercream','homemade-hazelnut-buttercream'],
+ ['homemade-chocolate-buttercream','homemade-malted-chocolate-frosting'],
+ ['homemade-chocolate-cream-cheese-frosting','homemade-mocha-cream-cheese-frosting'],
+ ['homemade-lemon-curd','homemade-lemon-diplomat-cream'],
+ ['homemade-salted-caramel-sauce','homemade-salted-caramel-ganache'],
+]) {
+ const base=processById.get(baseId),final=processById.get(finalId);
+ const consumed=final.inputs.find(input=>input.slug===base.output.slug);
+ assert(consumed && consumed.unit===base.output.unit && consumed.quantity<=base.output.quantity,finalId);
+ const stock={};
+ for(const input of [...base.inputs,...final.inputs.filter(input=>input.slug!==base.output.slug)]) {
+   if(stock[input.slug]) {assert.equal(stock[input.slug].unit,input.unit);stock[input.slug].quantity+=input.quantity;}
+   else stock[input.slug]={quantity:input.quantity,unit:input.unit};
+ }
+ const first=inventoryUnits.executeProcess({inventory:stock,process:base});assert(first.ok,baseId);
+ const next=inventoryUnits.executeProcess({inventory:first.inventory,process:final});assert(next.ok,finalId);
+ assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
+ assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
+}
+
+console.log('Verified all 210 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
