@@ -8514,6 +8514,1801 @@
         "Cool promptly in shallow containers, using an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below and use within 3 to 4 days, or freeze in measured portions. Reheat to 165°F/74°C and bring to a boil. This broth is not shelf-stable."
       ]
     },
+    {
+      "id": "homemade-cinnamon-sugar",
+      "name": "Homemade Cinnamon Sugar",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 8,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-cinnamon-sugar",
+        "quantity": 56,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+        "Sprinkle lightly over buttered toast, oatmeal or warm baked goods; use the amount called for in a recipe.",
+        "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chai-spice",
+      "name": "Homemade Chai Spice Blend",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cardamom-ground",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-chai-spice",
+        "quantity": 32,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+        "Start with 1/4 teaspoon per cup of milk tea or use to flavor baking as directed. Add tea and sweetener separately.",
+        "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-gingerbread-spice",
+      "name": "Homemade Gingerbread Spice",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-gingerbread-spice",
+        "quantity": 26,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+        "Use as directed in gingerbread recipes, or start with 1 teaspoon per cup of flour for a warm baking spice.",
+        "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-french-onion-dip-seasoning",
+      "name": "Homemade French Onion Dip Seasoning (Bouillon-Free)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-onion-flakes",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-french-onion-dip-seasoning",
+        "quantity": 28,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+        "For a quick dip, stir about 14 g into 1 cup sour cream or plain yogurt and chill 30 to 60 minutes. Prepared dip contains dairy; refrigerate within 2 hours and use within 3 days. Only the dry mix is credited to Pantry.",
+        "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chili-lime-seasoning",
+      "name": "Homemade Chili Lime Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-lime-zest-dried",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-chili-lime-seasoning",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+        "Use a light sprinkle on fruit or corn. Do not substitute fresh zest or juice in a stored dry blend.",
+        "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-sweet-heat-bbq-seasoning",
+      "name": "Homemade Sweet Heat Barbecue Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 32,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-smoked-paprika",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-sweet-heat-bbq-seasoning",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Mix thoroughly and break up clumps. Check labels for allergens and storage instructions.",
+        "Start with 1 to 2 teaspoons per pound of meat or vegetables; apply with a clean spoon. Cook over indirect or moderate heat so sugar does not burn; cook meat to its safe internal temperature.",
+        "Store in a clean, labeled, airtight jar in a cool, dry cupboard. Use a dry spoon; do not return mix that has contacted raw food. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-dulce-de-leche",
+      "name": "Homemade Dulce de Leche",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-sweetened-condensed-milk",
+          "quantity": 396,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-dulce-de-leche",
+        "quantity": 360,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Oven",
+        "Baking Dish",
+        "Roasting Pan",
+        "Oven Mitts",
+        "Whisk",
+        "Digital Kitchen Scale",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Preheat the oven to 425°F (220°C). Pour the milk into a heatproof baking dish, cover with foil and set the dish in a roasting pan. Never heat an unopened can.",
+        "Add hot water to the outer pan to about halfway up the dish. Bake about 60 to 90 minutes, checking the water level carefully and replenishing with hot water if needed; continue until thick and caramel-colored. Use oven mitts and avoid spilling hot water.",
+        "Remove the inner dish carefully, uncover away from your face, whisk the warm caramel smooth and cool promptly.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-dulce-de-leche-buttercream",
+      "name": "Homemade Dulce de Leche Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-dulce-de-leche",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-dulce-de-leche-buttercream",
+        "quantity": 356,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Cream butter until smooth. Beat in cooled dulce de leche a little at a time.",
+        "Add powdered sugar slowly with the mixer on low, then vanilla. Beat briefly until spreadable. Use at cool room temperature; do not add milk to the fixed-yield batch.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-butterscotch-ganache",
+      "name": "Homemade Butterscotch Ganache-Style Filling",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-butterscotch-chips-milk-soy",
+          "quantity": 180,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 60,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-butterscotch-ganache",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Warm cream until steaming but not boiling. Pour over the chips in a heatproof bowl, cover briefly, and stir gently until smooth. If needed, warm the bowl gently over a pan of hot water and stir; avoid overheating.",
+        "Cool until thick enough to spread or pipe. Do not add other ingredients unless recording the modified batch manually.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-butterscotch-pastry-cream",
+      "name": "Homemade Butterscotch Pastry Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 75,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-egg-yolks",
+          "quantity": 54,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 22,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 35,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-butterscotch-pastry-cream",
+        "quantity": 465,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Instant-Read Thermometer",
+        "Strainer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Heat milk until steaming. Whisk yolks, brown sugar and cornstarch together until smooth; temper with some hot milk while whisking.",
+        "Return everything to the saucepan. Whisk continuously over medium heat until bubbling throughout, then cook for 1 minute; verify 190–200°F (88–93°C). Remove from heat and whisk in butter, vanilla and salt.",
+        "Strain into a shallow container. Cool promptly over an ice bath, cover the surface and refrigerate.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-marshmallow-frosting",
+      "name": "Homemade Chocolate Marshmallow Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-marshmallow-creme",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 110,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-marshmallow-frosting",
+        "quantity": 347,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat the butter until smooth. Incorporate marshmallow creme and vanilla.",
+        "Sift cocoa and powdered sugar together; add gradually at low speed, then beat until fluffy. Spread or pipe soft swirls.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-maple-cream-cheese-frosting",
+      "name": "Homemade Maple Cream Cheese Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 227,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 56,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-maple-syrup",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-maple-cream-cheese-frosting",
+        "quantity": 475,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat butter and powdered sugar until creamy, then beat in the maple syrup and vanilla.",
+        "Add the cream cheese in pieces and mix briefly just until smooth; avoid overbeating. Chill to firm if necessary.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-toasted-coconut-pastry-filling",
+      "name": "Homemade Toasted Coconut Pastry Filling",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-coconut-pastry-cream",
+          "quantity": 430,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-coconut-flakes-unsweetened",
+          "quantity": 35,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-toasted-coconut-pastry-filling",
+        "quantity": 463,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Oven",
+        "Baking Sheet",
+        "Oven Mitts",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Spatula",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Spread the dry coconut flakes on a baking sheet. Toast at 325°F (163°C), stirring frequently until lightly golden; watch carefully to prevent scorching. Cool completely on a clean tray.",
+        "Whisk chilled coconut pastry cream until smooth, then fold in the cooled flakes. Use in chilled pastries. Contains coconut; avoid serving to anyone allergic to coconut.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) and use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If the yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-apple-pie-spice",
+      "name": "Homemade Apple Pie Spice",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-apple-pie-spice",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+        "Use in apple pies, crisps and oatmeal, starting with the amount called for by the recipe.",
+        "Transfer to a labeled airtight jar. Store cool, dark and dry; use a clean dry spoon. Use within 3 months for best quality or sooner if a component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-ginger-forward-pumpkin-spice",
+      "name": "Homemade Ginger-Forward Pumpkin Spice",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 9,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-allspice-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-clove-ground",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-ginger-forward-pumpkin-spice",
+        "quantity": 24,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+        "Use for pumpkin bread, lattes and squash; start with less than the usual pumpkin pie spice amount and adjust to taste.",
+        "Transfer to a labeled airtight jar. Store cool, dark and dry; use a clean dry spoon. Use within 3 months for best quality or sooner if a component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-no-added-salt-taco-seasoning",
+      "name": "Homemade No-Added-Salt Taco Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-paprika",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-no-added-salt-taco-seasoning",
+        "quantity": 36,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+        "Use 10 to 15 g per pound of meat or beans. Choose single-ingredient spices without added salt; sodium varies by label. Season the finished dish separately if needed.",
+        "Transfer to a labeled airtight jar. Store cool, dark and dry; use a clean dry spoon. Use within 3 months for best quality or sooner if a component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-dill-pickle-seasoning",
+      "name": "Homemade Dill Pickle Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-vinegar-powder",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-dill-pickle-seasoning",
+        "quantity": 34,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+        "Sprinkle sparingly over popcorn, fries or roasted vegetables. Vinegar powder strength varies; do not substitute liquid vinegar in the stored blend.",
+        "Transfer to a labeled airtight jar. Store cool, dark and dry; use a clean dry spoon. Use within 3 months for best quality or sooner if a component label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-sour-cream-onion-seasoning",
+      "name": "Homemade Sour Cream and Onion Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-sour-cream-powder",
+          "quantity": 24,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-buttermilk-powder",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-chives",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-sour-cream-onion-seasoning",
+        "quantity": 51,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+        "Shake onto freshly popped popcorn or hot fries. Check dairy powder labels for other allergens; if formulations differ, record a modified batch manually.",
+        "Use only commercially dried dairy powders whose labels permit room-temperature storage after opening; never use fresh dairy or homemade dehydrated cheese or cream. Store in a clean, labeled airtight container in a cool dry cupboard only if every component label permits it. Follow the shortest opened-package storage instructions and use within 1 month for best quality. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cheddar-popcorn-seasoning",
+      "name": "Homemade Cheddar Popcorn Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cheddar-cheese-powder",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-cheddar-popcorn-seasoning",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check each package for ingredients, allergens, cross-contact, storage instructions and dates.",
+        "Toss a small amount with warm popcorn lightly coated in melted butter or oil, added separately. Check cheese powder labels for other allergens and sodium before use.",
+        "Use only commercially dried dairy powders whose labels permit room-temperature storage after opening; never use fresh dairy or homemade dehydrated cheese or cream. Store in a clean, labeled airtight container in a cool dry cupboard only if every component label permits it. Follow the shortest opened-package storage instructions and use within 1 month for best quality. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-brown-sugar-buttercream",
+      "name": "Homemade Brown Sugar Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 113,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 180,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-brown-sugar-buttercream",
+        "quantity": 420,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator",
+        "Saucepan",
+        "Stovetop"
+      ],
+      "instructions": [
+        "Melt butter with brown sugar in a saucepan over medium-low heat, stirring until smooth. Gradually stir in milk; bring to a gentle boil and cook for about 1 minute while stirring. Avoid splashes from hot sugar.",
+        "Transfer to a heatproof mixing bowl and cool until lukewarm, not hot. Add powdered sugar in stages with mixer on low, then vanilla. Beat until spreadable; use promptly or chill.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cinnamon-cream-cheese-frosting",
+      "name": "Homemade Cinnamon Cream Cheese Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 227,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 56,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 180,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cinnamon-cream-cheese-frosting",
+        "quantity": 470,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Beat butter with powdered sugar, cinnamon and vanilla until creamy.",
+        "Add cream cheese in pieces and mix briefly until smooth. Do not overbeat; chill to firm before piping.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-strawberry-pastry-cream",
+      "name": "Homemade Strawberry Pastry Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "fruit-strawberry",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 220,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 65,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-egg-yolks",
+          "quantity": 54,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-vanilla-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-strawberry-pastry-cream",
+        "quantity": 490,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Instant-Read Thermometer",
+        "Strainer",
+        "Refrigerator",
+        "Blender"
+      ],
+      "instructions": [
+        "Puree strawberries until smooth. Heat the puree and milk in a saucepan until steaming, whisking to combine.",
+        "Whisk yolks, sugar and cornstarch until smooth. Gradually whisk in a portion of the hot mixture to temper, then return to the pan. Stir continuously over medium heat until bubbling throughout; cook 1 minute and verify 190–200°F (88–93°C). Remove from heat and whisk in butter and vanilla.",
+        "Strain if desired into a shallow clean container, cover the surface, and cool promptly in an ice bath before refrigerating.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-lemon-mascarpone-frosting",
+      "name": "Homemade Lemon Mascarpone Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cheese-mascarpone",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-lemon-curd",
+          "quantity": 80,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 25,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-lemon-mascarpone-frosting",
+        "quantity": 505,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Mix mascarpone and cold lemon curd gently until smooth. In a separate chilled bowl, whip cream with powdered sugar to medium peaks.",
+        "Fold whipped cream into the mascarpone mixture in stages until uniform. Do not overmix; refrigerate before using.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-coffee-ganache",
+      "name": "Homemade Coffee Ganache",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-chocolate-semisweet-milk-soy-free",
+          "quantity": 180,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-instant-espresso",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-coffee-ganache",
+        "quantity": 284,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Saucepan",
+        "Stovetop",
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Warm cream until steaming. Whisk in espresso powder until dissolved.",
+        "Pour hot cream over finely chopped chocolate, rest briefly and stir gently until smooth. Cool until spreadable, then refrigerate. Contains caffeine; intensity depends on the espresso powder.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually instead of using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-garlic-parmesan-seasoning",
+      "name": "Homemade Garlic Parmesan-Style Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-parmesan-style-cheese-powder",
+          "quantity": 32,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-garlic-parmesan-seasoning",
+        "quantity": 41,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+        "Sprinkle lightly over hot popcorn or cooked vegetables. Choose cheese powder labeled for the intended use, not freshly grated cheese; add butter or oil separately.",
+        "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-buffalo-ranch-seasoning",
+      "name": "Homemade Buffalo Ranch Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-ranch-seasoning",
+          "quantity": 10,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-buffalo-wing-dry-seasoning",
+          "quantity": 5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-buffalo-ranch-seasoning",
+        "quantity": 15,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+        "Start with 1 teaspoon over cooked chicken or popcorn. For a creamy dip, stir into sour cream to taste and refrigerate the prepared dip promptly; use within 3 days. Only the dry mix is credited to Pantry.",
+        "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-nacho-cheese-seasoning",
+      "name": "Homemade Nacho Cheese Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cheddar-cheese-powder",
+          "quantity": 36,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-coriander-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-nacho-cheese-seasoning",
+        "quantity": 53,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+        "Sprinkle over cooked tortilla chips or popcorn; add oil separately. Not an exact branded formula.",
+        "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-jalapeno-cheddar-seasoning",
+      "name": "Homemade Jalapeño Cheddar Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cheddar-cheese-powder",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-jalapeno-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-jalapeno-cheddar-seasoning",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+        "Start with a light sprinkle on cooked popcorn, potatoes or crackers. Jalapeño powders vary in heat; avoid breathing the dust. Do not use fresh chile in the stored blend.",
+        "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-vegetable-dip-seasoning",
+      "name": "Homemade Garden Vegetable Dip Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-basil",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-chives",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-onion-flakes",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-vegetable-dip-seasoning",
+        "quantity": 27,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+        "Mix about 8 g into 1 cup sour cream or plain yogurt; chill 30 minutes and adjust to taste. The prepared dairy dip contains milk, must be refrigerated and used within 3 days. Only the dry mix is credited to Pantry.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mushroom-umami-seasoning",
+      "name": "Homemade Mushroom Umami Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-porcini-powder",
+          "quantity": 24,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-mushroom-umami-seasoning",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+        "Stir 1 to 2 teaspoons into soups, stocks, gravies or sauces during cooking; bring to a simmer and follow the mushroom powder's cooking directions. Do not use for uncooked sprinkle applications unless the manufacturer specifically identifies the powder as ready-to-eat.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-everything-ranch-seasoning",
+      "name": "Homemade Everything Ranch Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-ranch-seasoning",
+          "quantity": 10,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-everything-bagel-seasoning",
+          "quantity": 5,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "spice-everything-ranch-seasoning",
+        "quantity": 15,
+        "unit": "tsp"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Measuring Spoons",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+        "Use on cooked potatoes or in dips. Stir before measuring because seeds settle. For dairy dip, refrigerate promptly and use within 3 days.",
+        "Use only commercially dried dairy powders and prepared dry blends whose ingredient labels permit room-temperature storage after opening; never use fresh dairy or home-dehydrated cheese. Store in a clean labeled airtight container according to the strictest opened-package directions (refrigerate if required). Use within 1 month for best quality or the shortest remaining storage life of an input. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mexican-hot-chocolate-spice",
+      "name": "Homemade Mexican Hot Chocolate-Inspired Spice",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-mexican-hot-chocolate-spice",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Measure commercially dried shelf-stable ingredients into a clean, completely dry mixing bowl. Stir thoroughly and break up clumps. Check package labels for allergens, cross-contact, and storage directions.",
+        "Start with a small pinch per mug of hot chocolate, prepared separately with cocoa, milk and sugar as desired. Whisk into the hot drink; cayenne heat varies.",
+        "Store in a clean labeled airtight jar in a cool dry cupboard; use a dry spoon. Use within 3 months for best quality or sooner if any ingredient label requires it. This is a quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-peanut-butter-pastry-cream",
+      "name": "Homemade Peanut Butter Pastry Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-pastry-cream",
+          "quantity": 465,
+          "unit": "gram"
+        },
+        {
+          "slug": "condiment-peanut-butter-smooth",
+          "quantity": 85,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-peanut-butter-pastry-cream",
+        "quantity": 550,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Let the custard and peanut butter soften briefly while keeping them cool. Whisk peanut butter until smooth.",
+        "Whisk in a little custard at a time until uniform. Use as a chilled pastry filling; do not add unmeasured milk.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-strawberry-cream-cheese-frosting",
+      "name": "Homemade Strawberry Cream Cheese Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cream-cheese-frosting",
+          "quantity": 399,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-strawberry-freeze-dried-powder",
+          "quantity": 20,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-strawberry-cream-cheese-frosting",
+        "quantity": 419,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Let frosting soften briefly until workable but still cool. Sift strawberry powder over it in stages.",
+        "Mix gently until evenly pink and smooth; chill to firm before spreading or piping.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-raspberry-mascarpone-frosting",
+      "name": "Homemade Raspberry Mascarpone Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cheese-mascarpone",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cream-heavy",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-raspberry-curd",
+          "quantity": 80,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-powdered-sugar",
+          "quantity": 25,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-raspberry-mascarpone-frosting",
+        "quantity": 505,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Stir mascarpone with cold raspberry curd gently until smooth. Separately whip cream and powdered sugar to medium peaks in a chilled bowl.",
+        "Fold the whipped cream into the mascarpone mixture in stages until uniform; avoid overmixing. Chill before use.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-pistachio-pastry-cream",
+      "name": "Homemade Pistachio Pastry Cream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-pastry-cream",
+          "quantity": 465,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-pistachio-paste-pure",
+          "quantity": 60,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-pistachio-pastry-cream",
+        "quantity": 525,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Whisk pistachio paste with a small amount of the custard to loosen it.",
+        "Gradually whisk the remaining chilled custard into the mixture until smooth and uniform. Chill before filling pastries.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-almond-buttercream",
+      "name": "Homemade Almond Buttercream",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-buttercream",
+          "quantity": 358,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-almond-paste-pure",
+          "quantity": 55,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-almond-buttercream",
+        "quantity": 413,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Stir the smooth almond paste first. Beat the prepared buttercream briefly until pliable, then add the paste in small portions.",
+        "Mix on low until smooth, then whip briefly. If the mixture is too stiff, record any additional ingredients as a modified batch.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-orange-cream-cheese-frosting",
+      "name": "Homemade Orange Cream Cheese Frosting",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cream-cheese-frosting",
+          "quantity": 399,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-orange-extract",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-orange-cream-cheese-frosting",
+        "quantity": 402,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Hand Mixer or Stand Mixer",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Allow prepared frosting to soften briefly but keep it cool. Mix in orange extract on low speed.",
+        "Beat just until smooth; chill before piping. Extract strengths vary; any changes should be recorded manually.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cookies-and-cream-ganache",
+      "name": "Homemade Cookies and Cream Ganache",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-white-chocolate-ganache",
+          "quantity": 240,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-chocolate-sandwich-cookies",
+          "quantity": 40,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cookies-and-cream-ganache",
+        "quantity": 280,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Allow the prepared ganache to soften briefly until stirrable; warm very gently only if needed. Do not add more cream.",
+        "Fold in finely crushed cookies. Use as a spreadable filling; chill until set. Cookie pieces soften during storage.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining refrigerated life of any prepared ingredient. Keep filled or frosted desserts refrigerated. Not shelf-stable.",
+        "Measure the recovered batch in the stated output unit. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
