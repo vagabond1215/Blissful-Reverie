@@ -2096,4 +2096,181 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Dairy"
     ]
   },
+  {
+    "slug": "veg-sun-dried-tomato-dry",
+    "admissionVersion": 1,
+    "name": "Sun-Dried Tomatoes (Dry, Not Oil-Packed)",
+    "category": "Vegetable",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ],
+    "aliases": [
+      "Dry-Packed Sun-Dried Tomatoes"
+    ]
+  },
+  {
+    "slug": "spice-biryani-masala",
+    "admissionVersion": 1,
+    "name": "Biryani-Style Masala",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-kabsa-seasoning",
+    "admissionVersion": 1,
+    "name": "Kabsa-Style Black Lime Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-jollof-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Jollof-Inspired Rice Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-persian-dill-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Persian-Style Dill Rice Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "spice-jamaican-rice-and-peas-seasoning",
+    "admissionVersion": 1,
+    "name": "Jamaican Rice and Peas Aromatic Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-coconut-rice-seasoning",
+    "admissionVersion": 1,
+    "name": "Coconut Ginger Rice Dry Mix",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Coconut"
+    ]
+  },
+  {
+    "slug": "spice-mexican-black-bean-seasoning",
+    "admissionVersion": 1,
+    "name": "Mexican-Style Black Bean Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "dairy-chipotle-lime-compound-butter",
+    "admissionVersion": 1,
+    "name": "Chipotle Lime Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Nightshade",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-sun-dried-tomato-compound-butter",
+    "admissionVersion": 1,
+    "name": "Sun-Dried Tomato Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Nightshade",
+      "Allium",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-lemon-dill-compound-butter",
+    "admissionVersion": 1,
+    "name": "Lemon Dill Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-black-garlic-compound-butter",
+    "admissionVersion": 1,
+    "name": "Black Garlic Compound Butter",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-pineapple-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Pineapple Ginger Dessert Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-mango-coulis",
+    "admissionVersion": 1,
+    "name": "Mango Lime Coulis",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-mixed-berry-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Mixed Berry Dessert Sauce (Without Starch)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-espresso-dessert-sauce",
+    "admissionVersion": 1,
+    "name": "Espresso Vanilla Cream Dessert Sauce",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
 ];

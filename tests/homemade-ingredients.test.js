@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 251);
+assert.equal(recipes.length, 266);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -2379,4 +2379,156 @@ for(const id of ['homemade-cherry-dessert-sauce','homemade-peach-dessert-sauce']
  assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
  assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
 }
-console.log('Verified all 251 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 24: international grain blends, compound butters, fruit and coffee sauces.
+const wave24 = [
+  {
+    "id": "homemade-biryani-masala",
+    "slug": "spice-biryani-masala",
+    "quantity": 40,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-kabsa-seasoning",
+    "slug": "spice-kabsa-seasoning",
+    "quantity": 35,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-jollof-rice-seasoning",
+    "slug": "spice-jollof-rice-seasoning",
+    "quantity": 38,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-persian-dill-rice-seasoning",
+    "slug": "spice-persian-dill-rice-seasoning",
+    "quantity": 26,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-jamaican-rice-and-peas-seasoning",
+    "slug": "spice-jamaican-rice-and-peas-seasoning",
+    "quantity": 31,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-coconut-rice-seasoning",
+    "slug": "spice-coconut-rice-seasoning",
+    "quantity": 43,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mexican-black-bean-seasoning",
+    "slug": "spice-mexican-black-bean-seasoning",
+    "quantity": 36,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-chipotle-lime-compound-butter",
+    "slug": "dairy-chipotle-lime-compound-butter",
+    "quantity": 120,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-sun-dried-tomato-compound-butter",
+    "slug": "dairy-sun-dried-tomato-compound-butter",
+    "quantity": 137,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-lemon-dill-compound-butter",
+    "slug": "dairy-lemon-dill-compound-butter",
+    "quantity": 118,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-black-garlic-compound-butter",
+    "slug": "dairy-black-garlic-compound-butter",
+    "quantity": 136,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-pineapple-dessert-sauce",
+    "slug": "baking-pineapple-dessert-sauce",
+    "quantity": 295,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mango-coulis",
+    "slug": "baking-mango-coulis",
+    "quantity": 320,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mixed-berry-dessert-sauce",
+    "slug": "baking-mixed-berry-dessert-sauce",
+    "quantity": 300,
+    "category": "Frostings & Glazes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-espresso-dessert-sauce",
+    "slug": "baking-espresso-dessert-sauce",
+    "quantity": 250,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy"
+    ]
+  }
+];
+for (const expected of wave24) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(line=>line.unit==='gram'));
+ const mass=recipe.ingredients.reduce((sum,line)=>sum+line.quantity,0);
+ assert(recipe.makes.quantity<=mass);
+ if(recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,mass);
+ assert(recipe.instructions.some(step=>step.includes(recipe.category==='Seasoning Mixes'?'not a tested shelf life':'Not shelf-stable')));
+}
+assert(canonical.get('spice-coconut-rice-seasoning').tags.includes('Contains Coconut'));
+assert(canonical.get('veg-sun-dried-tomato-dry').tags.includes('Nightshade'));
+assert(recipes.find(r=>r.id==='homemade-kabsa-seasoning').ingredients.some(i=>i.token==='spice-black-lime'));
+assert(recipes.find(r=>r.id==='homemade-espresso-dessert-sauce').instructions.some(step=>step.includes('caffeine')));
+for(const [baseId,finalId] of [
+ ['homemade-chili-lime-seasoning','homemade-chipotle-lime-compound-butter'],
+ ['homemade-lemon-dill-seasoning','homemade-lemon-dill-compound-butter'],
+ ['homemade-vanilla-bean-dessert-sauce','homemade-espresso-dessert-sauce']
+]) {
+ const base=processById.get(baseId),final=processById.get(finalId);
+ const consumed=final.inputs.find(i=>i.slug===base.output.slug);
+ assert(consumed && consumed.unit===base.output.unit && consumed.quantity<=base.output.quantity,finalId);
+ const stock={};
+ for(const input of [...base.inputs,...final.inputs.filter(i=>i.slug!==base.output.slug)]) {
+  if(stock[input.slug]) {assert.equal(stock[input.slug].unit,input.unit);stock[input.slug].quantity+=input.quantity;}
+  else stock[input.slug]={quantity:input.quantity,unit:input.unit};
+ }
+ const first=inventoryUnits.executeProcess({inventory:stock,process:base});assert(first.ok,baseId);
+ const next=inventoryUnits.executeProcess({inventory:first.inventory,process:final});assert(next.ok,finalId);
+ assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
+ assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
+}
+console.log('Verified all 266 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
