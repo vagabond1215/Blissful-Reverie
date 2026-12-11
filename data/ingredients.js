@@ -945,4 +945,9 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"spice-mushroom-gravy-mix","name":"Mushroom Gravy Mix","category":"Spice","tags":["Dry Mix","Gravy Mix","Vegetarian","Vegan"],"admissionVersion":1},
   {"slug":"spice-onion-gravy-mix","name":"Onion Gravy Mix","category":"Spice","tags":["Dry Mix","Gravy Mix","Vegetarian","Vegan"],"admissionVersion":1},
   {"slug":"spice-au-jus-mix","name":"Au Jus Mix","category":"Spice","tags":["Dry Mix","Gravy Mix","Contains Celery","Au Jus"],"admissionVersion":1},
+  {"slug":"spice-nutritional-yeast-unsalted","name":"Nutritional Yeast (Plain, Unsalted)","category":"Spice","tags":["Vegetarian","Vegan"],"admissionVersion":1},
+  {"slug":"spice-sausage-gravy-base-mix","name":"Sausage Gravy Base Mix","category":"Spice","tags":["Dry Mix","Gravy Mix","Contains Gluten","Contains Dairy"],"admissionVersion":1},
+  {"slug":"spice-garlic-herb-gravy-mix","name":"Garlic and Herb Gravy Mix","category":"Spice","tags":["Dry Mix","Gravy Mix","Contains Celery"],"admissionVersion":1},
+  {"slug":"spice-onion-mushroom-gravy-mix","name":"Onion and Mushroom Gravy Mix","category":"Spice","tags":["Dry Mix","Gravy Mix","Contains Celery"],"admissionVersion":1},
+  {"slug":"spice-vegetarian-brown-gravy-mix-no-added-salt","name":"Vegetarian Brown Gravy Mix (No Added Salt)","category":"Spice","tags":["Dry Mix","Gravy Mix","Vegetarian","Vegan"],"admissionVersion":1},
 ];

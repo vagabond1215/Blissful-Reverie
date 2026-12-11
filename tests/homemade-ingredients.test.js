@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 166);
+assert.equal(recipes.length, 170);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -1333,4 +1333,73 @@ for(const recipe of [mild,peppered]) assert(recipe.instructions.some(s=>s.includ
 const jus=recipes.find(r=>r.id==='homemade-au-jus-mix');
 assert(jus.ingredients.find(i=>i.token==='baking-cornstarch').quantity < 48);
 assert(jus.instructions.some(s=>s.includes('pourable and thin')));
-console.log('Verified all 166 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// CF-03B: distinct weighed specialty dry mixes, exact inputs and atomic crafting.
+for (const [key,grams,dose,allergens] of [
+  [
+    "sausage-gravy-base-mix",
+    136,
+    34,
+    [
+      "gluten",
+      "dairy"
+    ]
+  ],
+  [
+    "garlic-herb-gravy-mix",
+    80,
+    20,
+    [
+      "celery"
+    ]
+  ],
+  [
+    "onion-mushroom-gravy-mix",
+    96,
+    24,
+    [
+      "celery"
+    ]
+  ],
+  [
+    "vegetarian-brown-gravy-mix-no-added-salt",
+    92,
+    23,
+    []
+  ]
+]) {
+  const id='homemade-'+key, slug='spice-'+key;
+  const recipe=recipes.find(r=>r.id===id), process=processById.get(id);
+  assert(recipe && process,id);
+  assert.deepEqual(recipe.makes,{processId:id,slug,quantity:grams,unit:'gram'});
+  assert.deepEqual(process.output,{slug,quantity:grams,unit:'gram'});
+  assert.equal(recipe.category,'Seasoning Mixes');
+  assert(recipe.tags.includes('Dry Mix') && recipe.tags.includes('Gravy Mix'));
+  assert.deepEqual(recipe.allergens,allergens);
+  for(const a of allergens) assert(canonical.get(slug).tags.includes({gluten:'Contains Gluten',dairy:'Contains Dairy',celery:'Contains Celery'}[a]));
+  assert(recipe.ingredients.every(i=>i.unit==='gram' && i.quantity>0 && !i.pantryExempt));
+  assert.equal(recipe.ingredients.reduce((n,i)=>n+i.quantity,0),grams);
+  assert.equal(dose*4,grams);
+  assert(recipe.instructions.some(s=>s.includes(dose+' g of mix into 1 cup cold water')));
+  assert(recipe.instructions.some(s=>s.includes('not a tested shelf life')));
+  assert(recipe.instructions.some(s=>s.includes('not shelf-stable')));
+  assert.deepEqual(process.instructions,recipe.instructions);
+  assert.deepEqual(process.inputs,recipe.ingredients.map(({token:slug,quantity,unit})=>({slug,quantity,unit})));
+  const stock=Object.fromEntries(process.inputs.map(({slug,quantity,unit})=>[slug,{quantity:quantity*2,unit}]));
+  const first=inventoryUnits.executeProcess({inventory:stock,process}); assert(first.ok,id);
+  assert.deepEqual(first.inventory[slug],{quantity:grams,unit:'gram'});
+  const second=inventoryUnits.executeProcess({inventory:first.inventory,process}); assert(second.ok,id);
+  assert.deepEqual(second.inventory[slug],{quantity:grams*2,unit:'gram'});
+  const third=inventoryUnits.executeProcess({inventory:second.inventory,process}); assert(!third.ok,id);
+  assert.deepEqual(third.inventory,second.inventory);
+}
+const sausageBaseCF03B=recipes.find(r=>r.id==='homemade-sausage-gravy-base-mix');
+assert(!sausageBaseCF03B.ingredients.some(i=>/sausage|pork/.test(i.token)));
+assert(sausageBaseCF03B.instructions.some(s=>s.includes('160°F')));
+assert(sausageBaseCF03B.instructions.some(s=>s.includes('cook the raw flour fully')));
+const unsaltedCF03B=recipes.find(r=>r.id==='homemade-vegetarian-brown-gravy-mix-no-added-salt');
+assert(!unsaltedCF03B.ingredients.some(i=>/bouillon|salt$/.test(i.token)&&i.token!=='spice-nutritional-yeast-unsalted'));
+assert(unsaltedCF03B.ingredients.some(i=>i.token==='spice-nutritional-yeast-unsalted'));
+assert(unsaltedCF03B.description.includes('not a verified low-sodium claim'));
+assert(!unsaltedCF03B.tags.includes('Low Sodium'));
+
+console.log('Verified all 170 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

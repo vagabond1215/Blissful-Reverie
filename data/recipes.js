@@ -49560,5 +49560,392 @@ window.BLISSFUL_RECIPES = [
       "celery"
     ],
     "sourceUrl": "https://www.simplyscratch.com/homemade-au-jus-gravy-mix/"
+  },
+  {
+    "id": "homemade-sausage-gravy-base-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Sausage Gravy Base Mix",
+    "category": "Seasoning Mixes",
+    "description": "Sage-and-fennel seasoned white gravy base for adding freshly cooked breakfast sausage. Dry base contains no meat; the prepared gravy with sausage is not vegetarian. Estimated 136 g dry batch, 34 g per cup of cold water. Nutrition estimates apply to the full dry batch only; adapted formulation not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sausage-gravy-base-mix",
+      "slug": "spice-sausage-gravy-base-mix",
+      "quantity": 136,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "dairy-powdered-milk",
+        "item": "commercial nonfat dry milk powder",
+        "quantity": 64,
+        "unit": "gram"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose wheat flour",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-kosher-salt",
+        "item": "kosher salt, weighed",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-sage",
+        "item": "finely ground dried sage",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-fennel-ground",
+        "item": "ground fennel seed",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined and break up clumps. Use only dry shelf-stable ingredients; do not store liquid, fresh ingredients, drippings or added fat in the mix. Check labels for dates, storage directions, allergens and cross-contact.",
+      "Transfer to a clean dry airtight container, label the date and allergens, and store cool, dark and dry. Stir before weighing and use a dry spoon. Use within 3 months for best quality or earlier if a component label requires it; not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Whisk 34 g of mix into 1 cup cold water. Separately brown 2 oz plain ground pork breakfast sausage to 160°F/71°C; drain excess fat. Stir the liquid mix into the cooked sausage, bring to a gentle boil, then simmer 5 to 7 minutes while stirring to cook the raw flour fully. Do not taste uncooked flour mixture. Adjust consistency with water. Sausage is added only when cooking, and is not included in the dry batch or its nutrition. The dry batch yields about 4 cups of base before sausage is added.",
+      "Cool cooked gravy promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+      "Weigh the recovered batch. Use Make & add to Pantry for the measured 136 g dry batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix"
+    ],
+    "nutritionPerServing": {
+      "calories": 470,
+      "protein": 26,
+      "carbs": 88,
+      "fat": 3
+    },
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "sourceUrl": "https://thisoldbaker.com/country-gravy-mix/"
+  },
+  {
+    "id": "homemade-garlic-herb-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Garlic and Herb Gravy Mix",
+    "category": "Seasoning Mixes",
+    "description": "Chicken-based garlic-forward gravy with parsley, thyme and rosemary, distinct from plain chicken gravy. Estimated 80 g dry batch, 20 g per cup of cold water. Nutrition estimates apply to the full dry batch only; adapted formulation not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-garlic-herb-gravy-mix",
+      "slug": "spice-garlic-herb-gravy-mix",
+      "quantity": 80,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "bev-chicken-bouillon",
+        "item": "commercial dry chicken bouillon powder (label dilution 4 g per cup; choose a shelf-stable formulation containing celery but no other declared allergens including wheat, milk or soy)",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-parsley",
+        "item": "finely ground dried parsley",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "finely ground dried thyme",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-rosemary",
+        "item": "finely ground dried rosemary",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined and break up clumps. Use only dry shelf-stable ingredients; do not store liquid, fresh ingredients, drippings or added fat in the mix. Check labels for dates, storage directions, allergens and cross-contact. Use bouillon with the specified dilution and allergen profile; other products change the formulation.",
+      "Transfer to a clean dry airtight container, label the date and allergens, and store cool, dark and dry. Stir before weighing and use a dry spoon. Use within 3 months for best quality or earlier if a component label requires it; not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Whisk 20 g of mix into 1 cup cold water. Bring to a gentle boil while whisking, then cook about 1 minute until thickened. Adjust consistency with water and taste before adding salt. The 80 g batch yields approximately 4 cups.",
+      "Cool cooked gravy promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+      "Weigh the recovered batch. Use Make & add to Pantry for the measured 80 g dry batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix"
+    ],
+    "nutritionPerServing": {
+      "calories": 270,
+      "protein": 3,
+      "carbs": 62,
+      "fat": 2
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://www.savoryexperiments.com/homemade-gravy-mix-recipe/"
+  },
+  {
+    "id": "homemade-onion-mushroom-gravy-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Onion and Mushroom Gravy Mix",
+    "category": "Seasoning Mixes",
+    "description": "Beef-based gravy with dried onion pieces and mushroom powder, distinct from the plant-based onion and mushroom mixes. Estimated 96 g dry batch, 24 g per cup of cold water. Nutrition estimates apply to the full dry batch only; adapted formulation not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-onion-mushroom-gravy-mix",
+      "slug": "spice-onion-mushroom-gravy-mix",
+      "quantity": 96,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "bev-beef-bouillon",
+        "item": "commercial dry beef bouillon powder (label dilution 4 g per cup; choose a shelf-stable formulation containing celery but no other declared allergens including wheat, milk or soy)",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-onion-flakes",
+        "item": "commercial dried minced onion flakes",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-mushroom-powder",
+        "item": "commercial plain dried edible mushroom powder, no added seasoning or salt",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "finely ground dried thyme",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined and break up clumps. Use only dry shelf-stable ingredients; do not store liquid, fresh ingredients, drippings or added fat in the mix. Check labels for dates, storage directions, allergens and cross-contact. Use bouillon with the specified dilution and allergen profile; other products change the formulation.",
+      "Transfer to a clean dry airtight container, label the date and allergens, and store cool, dark and dry. Stir before weighing and use a dry spoon. Use within 3 months for best quality or earlier if a component label requires it; not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Whisk 24 g of mix into 1 cup cold water. Bring to a gentle boil while whisking, then simmer 5 to 8 minutes to soften onion flakes. Adjust consistency with water and taste before adding salt. The 96 g batch yields approximately 4 cups.",
+      "Cool cooked gravy promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+      "Weigh the recovered batch. Use Make & add to Pantry for the measured 96 g dry batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix"
+    ],
+    "nutritionPerServing": {
+      "calories": 310,
+      "protein": 6,
+      "carbs": 69,
+      "fat": 2
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://hungerandthirstforlife.blogspot.com/2013/03/homemade-instant-mushroom-gravy.html"
+  },
+  {
+    "id": "homemade-vegetarian-brown-gravy-mix-no-added-salt",
+    "admissionVersion": 1,
+    "name": "Homemade Vegetarian Brown Gravy Mix (No Added Salt)",
+    "category": "Seasoning Mixes",
+    "description": "Plant-based savory brown gravy base with mushroom powder and inactive nutritional yeast. Use plain unsalted ingredients. No salt added to the dry formulation; not a verified low-sodium claim. Estimated 92 g dry batch, 23 g per cup of cold water. Nutrition estimates apply to the full dry batch only; adapted formulation not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-vegetarian-brown-gravy-mix-no-added-salt",
+      "slug": "spice-vegetarian-brown-gravy-mix-no-added-salt",
+      "quantity": 92,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-cornstarch",
+        "item": "plain cornstarch",
+        "quantity": 48,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-mushroom-powder",
+        "item": "commercial plain dried edible mushroom powder, no added seasoning or salt",
+        "quantity": 16,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutritional-yeast-unsalted",
+        "item": "commercial plain inactive nutritional yeast flakes, no added salt, finely ground",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-onion-powder",
+        "item": "onion powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "garlic powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "finely ground dried thyme",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "finely ground black pepper",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined and break up clumps. Use only dry shelf-stable ingredients; do not store liquid, fresh ingredients, drippings or added fat in the mix. Check labels for dates, storage directions, allergens and cross-contact.",
+      "Transfer to a clean dry airtight container, label the date and allergens, and store cool, dark and dry. Stir before weighing and use a dry spoon. Use within 3 months for best quality or earlier if a component label requires it; not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Whisk 23 g of mix into 1 cup cold water. Bring to a gentle boil while whisking, then cook about 1 minute until thickened. Adjust consistency with water. Season only after cooking if desired; any added salt changes the prepared gravy. The 92 g batch yields approximately 4 cups.",
+      "Cool cooked gravy promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+      "Weigh the recovered batch. Use Make & add to Pantry for the measured 92 g dry batch; record actual quantities manually if recovered weight or ingredients differ materially."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Dry Mix",
+      "Gravy Mix",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 310,
+      "protein": 9,
+      "carbs": 64,
+      "fat": 2
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.wholefoodsmarket.com/recipes/vegan-mushroom-gravy"
   }
 ];

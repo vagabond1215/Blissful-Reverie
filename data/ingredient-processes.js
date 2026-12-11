@@ -8909,6 +8909,261 @@
         "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 36 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
       ]
     },
+    {
+      "id": "homemade-sausage-gravy-base-mix",
+      "name": "Homemade Sausage Gravy Base Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-powdered-milk",
+          "quantity": 64,
+          "unit": "gram"
+        },
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-sage",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-fennel-ground",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-sausage-gravy-base-mix",
+        "quantity": 136,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined and break up clumps. Use only dry shelf-stable ingredients; do not store liquid, fresh ingredients, drippings or added fat in the mix. Check labels for dates, storage directions, allergens and cross-contact.",
+        "Transfer to a clean dry airtight container, label the date and allergens, and store cool, dark and dry. Stir before weighing and use a dry spoon. Use within 3 months for best quality or earlier if a component label requires it; not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Whisk 34 g of mix into 1 cup cold water. Separately brown 2 oz plain ground pork breakfast sausage to 160°F/71°C; drain excess fat. Stir the liquid mix into the cooked sausage, bring to a gentle boil, then simmer 5 to 7 minutes while stirring to cook the raw flour fully. Do not taste uncooked flour mixture. Adjust consistency with water. Sausage is added only when cooking, and is not included in the dry batch or its nutrition. The dry batch yields about 4 cups of base before sausage is added.",
+        "Cool cooked gravy promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+        "Weigh the recovered batch. Use Make & add to Pantry for the measured 136 g dry batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
+    {
+      "id": "homemade-garlic-herb-gravy-mix",
+      "name": "Homemade Garlic and Herb Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "bev-chicken-bouillon",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-rosemary",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-garlic-herb-gravy-mix",
+        "quantity": 80,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined and break up clumps. Use only dry shelf-stable ingredients; do not store liquid, fresh ingredients, drippings or added fat in the mix. Check labels for dates, storage directions, allergens and cross-contact. Use bouillon with the specified dilution and allergen profile; other products change the formulation.",
+        "Transfer to a clean dry airtight container, label the date and allergens, and store cool, dark and dry. Stir before weighing and use a dry spoon. Use within 3 months for best quality or earlier if a component label requires it; not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Whisk 20 g of mix into 1 cup cold water. Bring to a gentle boil while whisking, then cook about 1 minute until thickened. Adjust consistency with water and taste before adding salt. The 80 g batch yields approximately 4 cups.",
+        "Cool cooked gravy promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+        "Weigh the recovered batch. Use Make & add to Pantry for the measured 80 g dry batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
+    {
+      "id": "homemade-onion-mushroom-gravy-mix",
+      "name": "Homemade Onion and Mushroom Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "bev-beef-bouillon",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-onion-flakes",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-mushroom-powder",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-onion-mushroom-gravy-mix",
+        "quantity": 96,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined and break up clumps. Use only dry shelf-stable ingredients; do not store liquid, fresh ingredients, drippings or added fat in the mix. Check labels for dates, storage directions, allergens and cross-contact. Use bouillon with the specified dilution and allergen profile; other products change the formulation.",
+        "Transfer to a clean dry airtight container, label the date and allergens, and store cool, dark and dry. Stir before weighing and use a dry spoon. Use within 3 months for best quality or earlier if a component label requires it; not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Whisk 24 g of mix into 1 cup cold water. Bring to a gentle boil while whisking, then simmer 5 to 8 minutes to soften onion flakes. Adjust consistency with water and taste before adding salt. The 96 g batch yields approximately 4 cups.",
+        "Cool cooked gravy promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+        "Weigh the recovered batch. Use Make & add to Pantry for the measured 96 g dry batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
+    {
+      "id": "homemade-vegetarian-brown-gravy-mix-no-added-salt",
+      "name": "Homemade Vegetarian Brown Gravy Mix (No Added Salt)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-mushroom-powder",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-nutritional-yeast-unsalted",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-vegetarian-brown-gravy-mix-no-added-salt",
+        "quantity": 92,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined and break up clumps. Use only dry shelf-stable ingredients; do not store liquid, fresh ingredients, drippings or added fat in the mix. Check labels for dates, storage directions, allergens and cross-contact.",
+        "Transfer to a clean dry airtight container, label the date and allergens, and store cool, dark and dry. Stir before weighing and use a dry spoon. Use within 3 months for best quality or earlier if a component label requires it; not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Whisk 23 g of mix into 1 cup cold water. Bring to a gentle boil while whisking, then cook about 1 minute until thickened. Adjust consistency with water. Season only after cooking if desired; any added salt changes the prepared gravy. The 92 g batch yields approximately 4 cups.",
+        "Cool cooked gravy promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable.",
+        "Weigh the recovered batch. Use Make & add to Pantry for the measured 92 g dry batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
