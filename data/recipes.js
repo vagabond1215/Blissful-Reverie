@@ -50800,5 +50800,413 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.foodnetwork.com/recipes/sausage-gravy-2145820"
+  },
+  {
+    "id": "homemade-prepared-mushroom-gravy",
+    "admissionVersion": 1,
+    "name": "Prepared Mushroom Gravy (Plant-Based) (From Dry Mix)",
+    "category": "Homemade Sauces",
+    "description": "A smooth mushroom gravy using dried mushroom powder; distinct from the fresh mushroom butter-and-flour roux gravy. Estimated 1 cup yield; nutrition estimate for the full batch derived from one quarter of the corresponding dry mix. Not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-prepared-mushroom-gravy",
+      "slug": "sauce-mushroom-gravy",
+      "quantity": 1,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "spice-mushroom-gravy-mix",
+        "item": "Mushroom Gravy Mix (weighed dry)",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 1,
+        "unit": "cup",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Weigh 20 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+      "Bring to a gentle boil while whisking; cook about 1 minute until thickened.",
+      "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 65,
+      "protein": 1.3,
+      "carbs": 15,
+      "fat": 0.3
+    },
+    "allergens": [],
+    "sourceUrl": "https://hungerandthirstforlife.blogspot.com/2013/03/homemade-instant-mushroom-gravy.html"
+  },
+  {
+    "id": "homemade-prepared-onion-gravy",
+    "admissionVersion": 1,
+    "name": "Prepared Onion Gravy (Plant-Based) (From Dry Mix)",
+    "category": "Homemade Sauces",
+    "description": "A savory onion gravy with softened dried onion pieces. Estimated 1 cup yield; nutrition estimate for the full batch derived from one quarter of the corresponding dry mix. Not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-prepared-onion-gravy",
+      "slug": "sauce-onion-gravy",
+      "quantity": 1,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "spice-onion-gravy-mix",
+        "item": "Onion Gravy Mix (weighed dry)",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 1,
+        "unit": "cup",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Weigh 20 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+      "Bring to a gentle boil while whisking, then simmer for 5 to 8 minutes to soften onion flakes.",
+      "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 68.8,
+      "protein": 0.8,
+      "carbs": 16.3,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://godairyfree.org/recipes/homemade-dairy-free-gravy-mix"
+  },
+  {
+    "id": "homemade-prepared-au-jus",
+    "admissionVersion": 1,
+    "name": "Prepared Beef Au Jus (From Dry Mix)",
+    "category": "Homemade Sauces",
+    "description": "A light beef dipping jus, not thick brown gravy. Estimated 1 cup yield; nutrition estimate for the full batch derived from one quarter of the corresponding dry mix. Not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-prepared-au-jus",
+      "slug": "sauce-au-jus",
+      "quantity": 1,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "spice-au-jus-mix",
+        "item": "Au Jus Mix (weighed dry)",
+        "quantity": 9,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 1,
+        "unit": "cup",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Weigh 9 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+      "Bring to a gentle boil while whisking; cook about 1 minute. Keep the jus thin and pourable.",
+      "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Au Jus"
+    ],
+    "nutritionPerServing": {
+      "calories": 25,
+      "protein": 0.5,
+      "carbs": 4.8,
+      "fat": 0.5
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://www.simplyscratch.com/homemade-au-jus-gravy-mix/"
+  },
+  {
+    "id": "homemade-prepared-garlic-herb-gravy",
+    "admissionVersion": 1,
+    "name": "Prepared Garlic and Herb Chicken Gravy (From Dry Mix)",
+    "category": "Homemade Sauces",
+    "description": "Chicken gravy seasoned with garlic, parsley, thyme and rosemary. Estimated 1 cup yield; nutrition estimate for the full batch derived from one quarter of the corresponding dry mix. Not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-prepared-garlic-herb-gravy",
+      "slug": "sauce-garlic-herb-gravy",
+      "quantity": 1,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "spice-garlic-herb-gravy-mix",
+        "item": "Garlic and Herb Gravy Mix (weighed dry)",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 1,
+        "unit": "cup",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Weigh 20 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+      "Bring to a gentle boil while whisking; cook about 1 minute until thickened.",
+      "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy"
+    ],
+    "nutritionPerServing": {
+      "calories": 67.5,
+      "protein": 0.8,
+      "carbs": 15.5,
+      "fat": 0.5
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://www.savoryexperiments.com/homemade-gravy-mix-recipe/"
+  },
+  {
+    "id": "homemade-prepared-onion-mushroom-gravy",
+    "admissionVersion": 1,
+    "name": "Prepared Beef Onion and Mushroom Gravy (From Dry Mix)",
+    "category": "Homemade Sauces",
+    "description": "Beef-based onion and mushroom gravy with softened onion pieces. Estimated 1 cup yield; nutrition estimate for the full batch derived from one quarter of the corresponding dry mix. Not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-prepared-onion-mushroom-gravy",
+      "slug": "sauce-onion-mushroom-gravy",
+      "quantity": 1,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "spice-onion-mushroom-gravy-mix",
+        "item": "Onion and Mushroom Gravy Mix (weighed dry)",
+        "quantity": 24,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 1,
+        "unit": "cup",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Weigh 24 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+      "Bring to a gentle boil while whisking, then simmer for 5 to 8 minutes to soften onion flakes.",
+      "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy"
+    ],
+    "nutritionPerServing": {
+      "calories": 77.5,
+      "protein": 1.5,
+      "carbs": 17.3,
+      "fat": 0.5
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://hungerandthirstforlife.blogspot.com/2013/03/homemade-instant-mushroom-gravy.html"
+  },
+  {
+    "id": "homemade-prepared-vegetarian-brown-gravy-no-added-salt",
+    "admissionVersion": 1,
+    "name": "Prepared Vegetarian Brown Gravy (No Added Salt) (From Dry Mix)",
+    "category": "Homemade Sauces",
+    "description": "Mushroom and nutritional yeast brown gravy made without added salt; not a verified low-sodium product. Estimated 1 cup yield; nutrition estimate for the full batch derived from one quarter of the corresponding dry mix. Not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-prepared-vegetarian-brown-gravy-no-added-salt",
+      "slug": "sauce-vegetarian-brown-gravy-no-added-salt",
+      "quantity": 1,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "spice-vegetarian-brown-gravy-mix-no-added-salt",
+        "item": "Vegetarian Brown Gravy Mix (No Added Salt) (weighed dry)",
+        "quantity": 23,
+        "unit": "gram"
+      },
+      {
+        "token": "recipe-ingredient-water",
+        "item": "cold tap water",
+        "quantity": 1,
+        "unit": "cup",
+        "pantryExempt": true
+      }
+    ],
+    "instructions": [
+      "Weigh 23 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+      "Bring to a gentle boil while whisking; cook about 1 minute until thickened.",
+      "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Do not add salt to the recorded batch. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 77.5,
+      "protein": 2.3,
+      "carbs": 16,
+      "fat": 0.5
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.wholefoodsmarket.com/recipes/vegan-mushroom-gravy"
   }
 ];

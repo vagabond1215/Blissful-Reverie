@@ -962,4 +962,10 @@ window.BLISSFUL_INGREDIENTS = [
   {"slug":"sauce-turkey-roux-gravy","name":"Turkey Stock Roux Gravy","category":"Condiment/Sauce","tags":["Gravy","Contains Gluten","Contains Wheat","Contains Dairy","Contains Celery"],"admissionVersion":1},
   {"slug":"sauce-mushroom-roux-gravy","name":"Fresh Mushroom Roux Gravy","category":"Condiment/Sauce","tags":["Gravy","Contains Gluten","Contains Wheat","Contains Dairy","Vegetarian"],"admissionVersion":1},
   {"slug":"sauce-southern-sausage-gravy","name":"Southern Sausage Gravy","category":"Condiment/Sauce","tags":["Gravy","Contains Gluten","Contains Wheat","Contains Dairy"],"admissionVersion":1},
+  {"slug":"sauce-mushroom-gravy","name":"Prepared Mushroom Gravy (Plant-Based)","category":"Condiment/Sauce","tags":["Gravy","Vegetarian","Vegan"],"admissionVersion":1},
+  {"slug":"sauce-onion-gravy","name":"Prepared Onion Gravy (Plant-Based)","category":"Condiment/Sauce","tags":["Gravy","Vegetarian","Vegan"],"admissionVersion":1},
+  {"slug":"sauce-au-jus","name":"Prepared Beef Au Jus","category":"Condiment/Sauce","tags":["Au Jus","Contains Celery"],"admissionVersion":1},
+  {"slug":"sauce-garlic-herb-gravy","name":"Prepared Garlic and Herb Chicken Gravy","category":"Condiment/Sauce","tags":["Gravy","Contains Celery"],"admissionVersion":1},
+  {"slug":"sauce-onion-mushroom-gravy","name":"Prepared Beef Onion and Mushroom Gravy","category":"Condiment/Sauce","tags":["Gravy","Contains Celery"],"admissionVersion":1},
+  {"slug":"sauce-vegetarian-brown-gravy-no-added-salt","name":"Prepared Vegetarian Brown Gravy (No Added Salt)","category":"Condiment/Sauce","tags":["Gravy","Vegetarian","Vegan"],"admissionVersion":1},
 ];

@@ -9598,6 +9598,192 @@
         "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
       ]
     },
+    {
+      "id": "homemade-prepared-mushroom-gravy",
+      "name": "Prepared Mushroom Gravy (Plant-Based) (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-mushroom-gravy-mix",
+          "quantity": 20,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-mushroom-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 20 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+        "Bring to a gentle boil while whisking; cook about 1 minute until thickened.",
+        "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-onion-gravy",
+      "name": "Prepared Onion Gravy (Plant-Based) (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-onion-gravy-mix",
+          "quantity": 20,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-onion-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 20 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+        "Bring to a gentle boil while whisking, then simmer for 5 to 8 minutes to soften onion flakes.",
+        "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-au-jus",
+      "name": "Prepared Beef Au Jus (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-au-jus-mix",
+          "quantity": 9,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-au-jus",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 9 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+        "Bring to a gentle boil while whisking; cook about 1 minute. Keep the jus thin and pourable.",
+        "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-garlic-herb-gravy",
+      "name": "Prepared Garlic and Herb Chicken Gravy (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-garlic-herb-gravy-mix",
+          "quantity": 20,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-garlic-herb-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 20 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+        "Bring to a gentle boil while whisking; cook about 1 minute until thickened.",
+        "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-onion-mushroom-gravy",
+      "name": "Prepared Beef Onion and Mushroom Gravy (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-onion-mushroom-gravy-mix",
+          "quantity": 24,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-onion-mushroom-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 24 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+        "Bring to a gentle boil while whisking, then simmer for 5 to 8 minutes to soften onion flakes.",
+        "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-vegetarian-brown-gravy-no-added-salt",
+      "name": "Prepared Vegetarian Brown Gravy (No Added Salt) (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-vegetarian-brown-gravy-mix-no-added-salt",
+          "quantity": 23,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-vegetarian-brown-gravy-no-added-salt",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 23 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels for allergens and cross-contact. Do not substitute another mix by volume.",
+        "Bring to a gentle boil while whisking; cook about 1 minute until thickened.",
+        "Measure the cooked batch; adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Do not add salt to the recorded batch. The recorded batch contains only the measured mix and water; if yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

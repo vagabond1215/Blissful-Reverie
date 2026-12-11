@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 181);
+assert.equal(recipes.length, 187);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -1470,4 +1470,37 @@ for(const key of ['country-white','peppered-country','sausage-gravy-base']) {
  assert(canonical.get(recipe.makes.slug).tags.includes('Contains Wheat'));
 }
 
-console.log('Verified all 181 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// CF-04C: specialty mixes yield measured cooked sauces with distinct dietary identities.
+for(const [key,mix,dose,plant] of [["mushroom-gravy","mushroom-gravy-mix",20,true],["onion-gravy","onion-gravy-mix",20,true],["au-jus","au-jus-mix",9,false],["garlic-herb-gravy","garlic-herb-gravy-mix",20,false],["onion-mushroom-gravy","onion-mushroom-gravy-mix",24,false],["vegetarian-brown-gravy-no-added-salt","vegetarian-brown-gravy-mix-no-added-salt",23,true]]){
+ const dry=processById.get('homemade-'+mix);
+ const id='homemade-prepared-'+key, recipe=recipes.find(r=>r.id===id), cooked=processById.get(id);
+ assert(dry && recipe && cooked,id);
+ assert.deepEqual(cooked.inputs,[{slug:dry.output.slug,quantity:dose,unit:'gram'}]);
+ assert.deepEqual(cooked.output,{slug:'sauce-'+key,quantity:1,unit:'cup'});
+ assert.equal(dry.output.quantity,4*dose);
+ assert.deepEqual(recipe.ingredients.filter(i=>i.pantryExempt),[{token:'recipe-ingredient-water',item:'cold tap water',quantity:1,unit:'cup',pantryExempt:true}]);
+ assert.deepEqual(recipe.allergens,plant?[]:['celery']);
+ assert.equal(recipe.tags.includes('Vegan'),plant);
+ assert.equal(canonical.get(cooked.output.slug).tags.includes('Vegan'),plant);
+ assert(recipe.instructions.some(s=>s.includes('not shelf-stable')));
+ assert(recipe.instructions.some(s=>s.includes('165°F')));
+ const raw=Object.fromEntries(dry.inputs.map(({slug,quantity,unit})=>[slug,{quantity,unit}]));
+ const made=inventoryUnits.executeProcess({inventory:raw,process:dry}); assert(made.ok,id);
+ const snapshot=structuredClone(made.inventory);
+ let current=made;
+ for(let n=1;n<=4;n++){
+   current=inventoryUnits.executeProcess({inventory:current.inventory,process:cooked}); assert(current.ok,id);
+   assert.deepEqual(current.inventory[cooked.output.slug],{quantity:n,unit:'cup'});
+   assert.equal(current.inventory[dry.output.slug]?.quantity||0,(4-n)*dose);
+   assert(!current.inventory['recipe-ingredient-water']);
+ }
+ assert.deepEqual(made.inventory,snapshot);
+ const failed=inventoryUnits.executeProcess({inventory:current.inventory,process:cooked}); assert(!failed.ok,id);
+ assert.deepEqual(failed.inventory,current.inventory);
+}
+const jusCF04C=recipes.find(r=>r.id==='homemade-prepared-au-jus');
+assert(jusCF04C.tags.includes('Au Jus') && !jusCF04C.tags.includes('Gravy'));
+assert(jusCF04C.instructions.some(s=>s.includes('thin and pourable')));
+assert(recipes.find(r=>r.id==='homemade-prepared-vegetarian-brown-gravy-no-added-salt').description.includes('not a verified low-sodium'));
+
+console.log('Verified all 187 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
