@@ -61946,5 +61946,659 @@ window.BLISSFUL_RECIPES = [
       "wheat"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/pajeon-korean-scallion-pancakes-recipe"
+  },
+  {
+    "id": "homemade-banana-quick-bread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Banana Quick Bread Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 378 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-banana-quick-bread-dry-mix",
+      "slug": "baking-banana-quick-bread-dry-mix",
+      "quantity": 378,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 125,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "Baking Soda",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Stir 300 g mashed ripe banana, two eggs and 80 g neutral oil together. Fold in the full dry batch, transfer to a greased 9-by-5-inch loaf pan and bake at 350°F/177°C for about 50–65 minutes, until a tester comes out without wet batter. Added eggs are an allergen.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1382,
+      "protein": 25,
+      "carbs": 309,
+      "fat": 3
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/banana-bread-recipe"
+  },
+  {
+    "id": "homemade-pumpkin-quick-bread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Pumpkin Spice Quick Bread Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 408 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-pumpkin-quick-bread-dry-mix",
+      "slug": "baking-pumpkin-quick-bread-dry-mix",
+      "quantity": 408,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "Baking Soda",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-ginger-ground",
+        "item": "Ginger (Ground)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "Nutmeg (Ground)",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk 250 g plain canned pumpkin puree (not pie filling), two eggs and 90 g neutral oil. Fold in the full batch; bake in a greased 9-by-5-inch loaf pan at 350°F/177°C for about 50–65 minutes, until a tester comes out without wet batter. Added eggs are an allergen.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1490,
+      "protein": 25,
+      "carbs": 339,
+      "fat": 3
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/easy-pumpkin-bread-recipe"
+  },
+  {
+    "id": "homemade-lemon-poppy-seed-quick-bread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Poppy Seed Quick Bread Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 416 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-poppy-seed-quick-bread-dry-mix",
+      "slug": "baking-lemon-poppy-seed-quick-bread-dry-mix",
+      "quantity": 416,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "seed-poppy",
+        "item": "Poppy Seeds",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk two eggs, 150 g plain yogurt, 75 g neutral oil, 30 g lemon juice and the zest of one washed lemon. Fold in the full batch, transfer to a greased loaf pan and bake at 350°F/177°C for about 45–60 minutes until fully baked. Added egg and yogurt contain egg and dairy allergens.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1555,
+      "protein": 28,
+      "carbs": 339,
+      "fat": 9
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/lemon-poppy-seed-muffins-recipe"
+  },
+  {
+    "id": "homemade-apple-pie-filling-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Cinnamon Apple Pie Filling Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 130 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-apple-pie-filling-dry-mix",
+      "slug": "baking-apple-pie-filling-dry-mix",
+      "quantity": 130,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "Cornstarch",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "Nutmeg (Ground)",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Toss 850 g peeled sliced apples with 25 g lemon juice and the full dry mix. Fill an unbaked pie shell and cover or vent as appropriate. Bake according to the crust recipe, ensuring juices bubble in the center and apples are tender before removing; cool to set. Adjust sugar or starch manually for unusually juicy fruit. This is a dry filling base, not a complete filling. Check crust allergens separately.",
+      "Refrigerate prepared filling or filled dessert in covered portions within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 days. Not shelf-stable or intended for canning. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 505,
+      "protein": 0,
+      "carbs": 128,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/apple-pie-recipe"
+  },
+  {
+    "id": "homemade-lemon-pie-filling-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Pie Filling Dry Mix (Eggless Base)",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 196 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-pie-filling-dry-mix",
+      "slug": "baking-lemon-pie-filling-dry-mix",
+      "quantity": 196,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "Cornstarch",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk the full mix into 280 g cold water in a saucepan. Heat while stirring until bubbling and thick, cook about 1 minute, remove from heat and stir in 90 g lemon juice and finely grated zest of one washed lemon. Pour into a fully baked pie shell or dessert cups and chill until set. This is an eggless starch-set lemon filling adaptation, not lemon curd. Check crust allergens separately.",
+      "Refrigerate prepared filling or filled dessert in covered portions within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 days. Not shelf-stable or intended for canning. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 752,
+      "protein": 0,
+      "carbs": 192,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/classic-lemon-meringue-pie-recipe"
+  },
+  {
+    "id": "homemade-corn-fritter-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Australian-Style Corn Fritter Dry Mix",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 133 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-corn-fritter-dry-mix",
+      "slug": "baking-corn-fritter-dry-mix",
+      "quantity": 133,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cornstarch",
+        "item": "Cornstarch",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Combine one beaten egg, 60 g milk, 300 g drained corn kernels and sliced scallions, then fold in the dry batch; adjust with a little water if necessary. Pan-fry small spoonfuls in oil until golden on both sides and cooked through. Added milk and egg are allergens.",
+      "Do not taste raw batter. Keep the stored mix away from wet ingredients and contaminated utensils; discard unused wet batter. Preparation additions and cooking oil are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 466,
+      "protein": 10,
+      "carbs": 100,
+      "fat": 1
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.recipetineats.com/crispy-corn-fritters/"
+  },
+  {
+    "id": "homemade-accra-banana-fritter-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Cameroonian-Style Accra Banana Fritter Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 177 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-accra-banana-fritter-dry-mix",
+      "slug": "baking-accra-banana-fritter-dry-mix",
+      "quantity": 177,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-cornmeal",
+        "item": "Cornmeal",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "Nutmeg (Ground)",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Mix the full batch into 300 g mashed very ripe banana, adjusting with a spoonful of water if needed to form a thick scoopable batter. Fry small portions at about 350°F/177°C until golden and cooked through; drain and serve warm. This cornmeal-and-wheat variation is a home adaptation of accra banana.",
+      "Do not taste raw batter. Keep the stored mix away from wet ingredients and contaminated utensils; discard unused wet batter. Preparation additions and cooking oil are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 646,
+      "protein": 13,
+      "carbs": 138,
+      "fat": 4
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.africanbites.com/accra-banana/comment-page-1/"
+  },
+  {
+    "id": "homemade-greek-zucchini-fritter-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Greek-Style Zucchini Fritter Dry Mix",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 134 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-greek-zucchini-fritter-dry-mix",
+      "slug": "baking-greek-zucchini-fritter-dry-mix",
+      "quantity": 134,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-breadcrumbs-plain",
+        "item": "Plain Dry Breadcrumbs",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "Oregano (Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "Black Pepper",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Use plain dry breadcrumbs labeled wheat without other allergen or animal-derived ingredients. Squeeze excess moisture from 400 g grated zucchini; combine with 100 g crumbled feta, one egg, fresh dill, mint and scallions. Add the dry mix gradually to form scoopable patties; pan-fry until golden and fully cooked. Added egg and feta contain egg and dairy allergens.",
+      "Do not taste raw batter. Keep the stored mix away from wet ingredients and contaminated utensils; discard unused wet batter. Preparation additions and cooking oil are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 490,
+      "protein": 14,
+      "carbs": 100,
+      "fat": 3
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://thegreekfoodie.com/greek-zucchini-and-feta-fritters/"
   }
 ];
