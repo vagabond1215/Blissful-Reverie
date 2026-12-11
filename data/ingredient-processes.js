@@ -16679,6 +16679,386 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-vanilla-cake-dry-mix",
+      "name": "Homemade Vanilla Cake Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 220,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 180,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-vanilla-cake-dry-mix",
+        "quantity": 431,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk two eggs with 170 g milk, 85 g neutral oil and 8 g vanilla extract. Add the full dry batch and mix just until smooth. Bake in a greased 9-inch round pan at 350°F/177°C for about 30–40 minutes until a tester comes out clean. Added milk and eggs contain dairy and egg allergens.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-gingerbread-cake-dry-mix",
+      "name": "Homemade Gingerbread Cake Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 240,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 75,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-soda",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-ginger-ground",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-nutmeg-ground",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-gingerbread-cake-dry-mix",
+        "quantity": 335,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk one egg, 120 g molasses, 150 g milk and 85 g melted butter; stir into the full dry batch just until combined. Bake in a greased 9-inch square pan at 350°F/177°C for 30–40 minutes until fully baked. Added butter, milk and egg contain dairy and egg allergens.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-all-butter-pie-crust-dry-mix",
+      "name": "Homemade Classic Pie Crust Dry Mix (Add Butter)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 5,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-all-butter-pie-crust-dry-mix",
+        "quantity": 305,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Cut 225 g cold unsalted butter into the full mix, leaving some pea-sized pieces. Stir in 90–120 g ice water gradually until dough holds together. Divide in two, wrap and chill before rolling. Makes two 9-inch crusts; bake fully according to the chosen filling or blind-baking instructions. Added butter contains dairy.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-almond-pie-crust-dry-mix",
+      "name": "Homemade Almond Wheat Pie Crust Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "alt-flour-almond",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-almond-pie-crust-dry-mix",
+        "quantity": 172,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Cut 110 g cold unsalted butter into the full mix, then add 50–70 g ice water gradually until dough holds together. Chill, roll and line one 9-inch pie plate; bake according to the filling or blind-baking instructions until fully cooked. Almond is a tree nut; added butter contains dairy.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-vanilla-cheesecake-filling-dry-base",
+      "name": "Homemade Vanilla Baked Cheesecake Filling Dry Base",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 125,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-vanilla-cheesecake-filling-dry-base",
+        "quantity": 138,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Beat 450 g softened cream cheese with the full dry mix and 5 g vanilla extract. Mix in two eggs just until incorporated. Pour into a prepared 9-inch crust and bake at 325°F/163°C until the outer portion is set and the center reaches 160°F/71°C; begin checking at 35 minutes. Added cream cheese and eggs contain dairy and egg allergens; check crust allergens separately.",
+        "Do not taste raw filling. Cool baked cheesecake promptly and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 days. Preparation additions and crust are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-cheesecake-filling-dry-base",
+      "name": "Homemade Chocolate Baked Cheesecake Filling Dry Base",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 145,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-cheesecake-filling-dry-base",
+        "quantity": 184,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Beat 450 g softened cream cheese with the sifted full dry batch, then mix in 60 g sour cream, 5 g vanilla extract and two eggs just until incorporated. Pour into a prepared 9-inch crust and bake at 325°F/163°C until outer portion is set and center reaches 160°F/71°C; begin checking at 35 minutes. Added dairy and eggs are allergens; check crust separately. Cocoa adaptation of a baked cheesecake base.",
+        "Do not taste raw filling. Cool baked cheesecake promptly and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 days. Preparation additions and crust are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cheddar-chive-biscuit-dry-mix",
+      "name": "Homemade Cheddar Chive Biscuit Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 240,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-cheddar-cheese-powder",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-chives",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cheddar-chive-biscuit-dry-mix",
+        "quantity": 286,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Use cheddar powder labeled milk without other allergens and made with vegetarian-compatible ingredients. Cut 80 g cold butter into the mix, stir in about 175 g cold milk and drop spoonfuls onto a lined tray. Bake at 425°F/218°C for 12–17 minutes until golden and cooked through. The mix and added milk and butter contain dairy.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-dill-herb-scone-dry-mix",
+      "name": "Homemade Dill Chive Savory Scone Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-chives",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 8,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-dill-herb-scone-dry-mix",
+        "quantity": 277,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Cut 85 g cold butter into the mix; stir in one egg and about 115 g heavy cream. Shape a disc, cut wedges and chill briefly; bake at 400°F/204°C for 18–24 minutes until golden and cooked through. Added cream, butter and egg contain dairy and egg allergens.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

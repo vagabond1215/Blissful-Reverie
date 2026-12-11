@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 333);
+assert.equal(recipes.length, 341);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -3447,4 +3447,113 @@ for (const expected of wave32) {
  }
  assert(!recipe.allergens.includes('dairy')&&!recipe.allergens.includes('eggs'));
 }
-console.log('Verified all 333 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 33: cake, pastry crust, cheesecake filling and savory baking mixes.
+const wave33 = [
+  {
+    "id": "homemade-vanilla-cake-dry-mix",
+    "slug": "baking-vanilla-cake-dry-mix",
+    "quantity": 431,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "cake"
+  },
+  {
+    "id": "homemade-gingerbread-cake-dry-mix",
+    "slug": "baking-gingerbread-cake-dry-mix",
+    "quantity": 335,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "cake"
+  },
+  {
+    "id": "homemade-all-butter-pie-crust-dry-mix",
+    "slug": "baking-all-butter-pie-crust-dry-mix",
+    "quantity": 305,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "crust"
+  },
+  {
+    "id": "homemade-almond-pie-crust-dry-mix",
+    "slug": "baking-almond-pie-crust-dry-mix",
+    "quantity": 172,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat",
+      "nuts",
+      "tree nuts"
+    ],
+    "type": "crust"
+  },
+  {
+    "id": "homemade-vanilla-cheesecake-filling-dry-base",
+    "slug": "baking-vanilla-cheesecake-filling-dry-base",
+    "quantity": 138,
+    "category": "Baking Basics",
+    "allergens": [],
+    "type": "cheesecake"
+  },
+  {
+    "id": "homemade-chocolate-cheesecake-filling-dry-base",
+    "slug": "baking-chocolate-cheesecake-filling-dry-base",
+    "quantity": 184,
+    "category": "Baking Basics",
+    "allergens": [],
+    "type": "cheesecake"
+  },
+  {
+    "id": "homemade-cheddar-chive-biscuit-dry-mix",
+    "slug": "baking-cheddar-chive-biscuit-dry-mix",
+    "quantity": 286,
+    "category": "Baking Basics",
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "type": "savory"
+  },
+  {
+    "id": "homemade-dill-herb-scone-dry-mix",
+    "slug": "baking-dill-herb-scone-dry-mix",
+    "quantity": 277,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "savory"
+  }
+];
+for (const expected of wave33) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(i=>i.unit==='gram'));
+ assert.equal(recipe.ingredients.reduce((sum,i)=>sum+i.quantity,0),expected.quantity);
+ assert(recipe.instructions.some(s=>s.includes('not a tested shelf life')));
+ assert(recipe.instructions.some(s=>s.includes('separate from dry-mix nutrition and Pantry deductions')));
+ const tags=canonical.get(expected.slug).tags;
+ if(expected.allergens.includes('wheat')) assert(tags.includes('Contains Wheat'));
+ if(expected.allergens.includes('tree nuts')) assert(tags.includes('Contains Tree Nuts'));
+ if(expected.allergens.includes('dairy')) {assert(tags.includes('Contains Dairy'));assert(!recipe.tags.includes('Vegan'));}
+ assert(recipe.instructions.some(s=>s.includes('Do not taste raw')));
+ if(expected.type==='cheesecake') {
+  assert(recipe.instructions.some(s=>s.includes('160°F/71°C')));
+  assert(recipe.instructions.some(s=>s.includes('refrigerate within 2 hours')));
+  assert(!recipe.allergens.includes('dairy')&&!recipe.allergens.includes('eggs'));
+ }
+}
+console.log('Verified all 341 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
