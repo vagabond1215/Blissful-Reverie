@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 309);
+assert.equal(recipes.length, 317);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -3125,4 +3125,120 @@ for (const expected of wave29) {
   assert(!recipe.allergens.includes('fish'));
  }
 }
-console.log('Verified all 309 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 30: specialty baking mixes, dessert bases and savory coatings.
+const wave30 = [
+  {
+    "id": "homemade-buttermilk-biscuit-dry-mix",
+    "slug": "baking-buttermilk-biscuit-dry-mix",
+    "quantity": 280,
+    "category": "Baking Basics",
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "type": "bake"
+  },
+  {
+    "id": "homemade-sweet-scone-dry-mix",
+    "slug": "baking-sweet-scone-dry-mix",
+    "quantity": 318,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bake"
+  },
+  {
+    "id": "homemade-waffle-dry-mix",
+    "slug": "baking-waffle-dry-mix",
+    "quantity": 277,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bake"
+  },
+  {
+    "id": "homemade-cinnamon-graham-crust-dry-mix",
+    "slug": "baking-cinnamon-graham-crust-dry-mix",
+    "quantity": 177,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "crust"
+  },
+  {
+    "id": "homemade-fruit-juice-gelatin-dessert-dry-base",
+    "slug": "baking-fruit-juice-gelatin-dessert-dry-base",
+    "quantity": 37,
+    "category": "Baking Basics",
+    "allergens": [],
+    "type": "gelatin"
+  },
+  {
+    "id": "homemade-seasoned-chicken-fry-flour",
+    "slug": "baking-seasoned-chicken-fry-flour",
+    "quantity": 199,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "coat"
+  },
+  {
+    "id": "homemade-sesame-panko-coating",
+    "slug": "baking-sesame-panko-coating",
+    "quantity": 140,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat",
+      "sesame"
+    ],
+    "type": "coat"
+  },
+  {
+    "id": "homemade-coconut-panko-coating",
+    "slug": "baking-coconut-panko-coating",
+    "quantity": 143,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "coat"
+  }
+];
+for (const expected of wave30) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(i=>i.unit==='gram'));
+ assert.equal(recipe.ingredients.reduce((sum,i)=>sum+i.quantity,0),expected.quantity);
+ assert(recipe.instructions.some(s=>s.includes('not a tested shelf life')));
+ assert(recipe.instructions.some(s=>s.includes('separate from dry-mix nutrition and Pantry deductions')));
+ const tags=canonical.get(expected.slug).tags;
+ if(expected.allergens.includes('wheat')) assert(tags.includes('Contains Wheat'));
+ if(expected.allergens.includes('dairy')) {assert(tags.includes('Contains Dairy'));assert(!recipe.tags.includes('Vegan'));}
+ if(expected.allergens.includes('sesame')) assert(tags.includes('Sesame'));
+ if(expected.id==='homemade-coconut-panko-coating') {assert(tags.includes('Contains Coconut'));assert(recipe.description.includes('Contains coconut'));}
+ if(expected.type==='bake') assert(recipe.instructions.some(s=>s.includes('Do not taste raw dough or batter')));
+ if(expected.type==='coat') {
+  assert(recipe.instructions.some(s=>s.includes('Discard any portion that has contacted raw')));
+  assert(!recipe.allergens.includes('eggs'));
+ }
+ if(expected.type==='gelatin') {
+  assert(tags.includes('Contains Gelatin'));
+  assert(!recipe.tags.includes('Vegetarian')&&!recipe.tags.includes('Vegan'));
+  assert(recipe.instructions.some(s=>s.includes('Refrigerate the prepared dessert')));
+ }
+}
+console.log('Verified all 317 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

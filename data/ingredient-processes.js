@@ -15524,6 +15524,381 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-buttermilk-biscuit-dry-mix",
+      "name": "Homemade Buttermilk Biscuit Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 240,
+          "unit": "gram"
+        },
+        {
+          "slug": "dairy-buttermilk-powder",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-soda",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-buttermilk-biscuit-dry-mix",
+        "quantity": 280,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Cut 85 g cold butter into the batch, stir in about 165 g cold water until a shaggy dough forms. Pat and fold gently, cut biscuits and bake at 425°F/218°C for 12–18 minutes until golden and baked through. Added butter contains dairy.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-sweet-scone-dry-mix",
+      "name": "Homemade Sweet Cream Scone Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 55,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-sweet-scone-dry-mix",
+        "quantity": 318,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Cut 85 g cold butter into the mix, then stir in one egg and 100 g cold heavy cream; add a little more cream if dry. Pat into a disc, cut wedges, chill briefly and bake at 400°F/204°C for 18–24 minutes until golden and fully baked. Added ingredients contain egg and dairy.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-waffle-dry-mix",
+      "name": "Homemade Crisp Waffle Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 9,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-waffle-dry-mix",
+        "quantity": 277,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk two eggs with 300 g milk and 60 g neutral oil; stir into the full batch until just combined. Cook in a preheated waffle iron according to its instructions until golden, crisp and fully cooked. Added ingredients contain egg and dairy.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cinnamon-graham-crust-dry-mix",
+      "name": "Homemade Cinnamon Graham Cracker Crust Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-graham-crumbs",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cinnamon-graham-crust-dry-mix",
+        "quantity": 177,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Use plain ready-to-eat graham crumbs whose label lists wheat but no other allergens or nonvegetarian ingredients. Stir the batch with 75 g melted butter, press into a 9-inch pie plate and bake at 350°F/177°C for about 8–10 minutes until fragrant and set; cool before filling. Added butter contains dairy; the dry mix does not include it.",
+        "Use the prepared crust according to the filling recipe; refrigerate perishable fillings promptly. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-fruit-juice-gelatin-dessert-dry-base",
+      "name": "Homemade Fruit Juice Gelatin Dessert Dry Base",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-gelatin-powder",
+          "quantity": 7,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-fruit-juice-gelatin-dessert-dry-base",
+        "quantity": 37,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Sprinkle the batch evenly over 120 g cold pasteurized fruit juice, let stand 5 minutes, then stir in 360 g hot juice until completely dissolved. Use juice such as grape or apple; avoid fresh pineapple, kiwi and papaya because their enzymes can prevent setting. Portion and chill until set. Gelatin is animal-derived; this base is not vegetarian or vegan.",
+        "Refrigerate the prepared dessert in covered portions within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below and use within 3 days. Juice and other preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-seasoned-chicken-fry-flour",
+      "name": "Homemade Seasoned Chicken Fry Flour Dry Coating",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 5,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-seasoned-chicken-fry-flour",
+        "quantity": 199,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Portion out coating, dip chicken in buttermilk, dredge in the seasoned flour and fry in neutral oil until fully cooked; chicken must reach 165°F/74°C. Added buttermilk contains dairy; the dry blend contains no chicken or dairy ingredient.",
+        "Do not taste raw coating or batter. Discard any portion that has contacted raw meat, seafood, eggs or contaminated utensils; never return used coating to stored mix. Preparation additions and oil are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-sesame-panko-coating",
+      "name": "Homemade Sesame Panko Dry Coating",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-panko-breadcrumbs",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "seed-sesame",
+          "quantity": 35,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-sesame-panko-coating",
+        "quantity": 140,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Use plain panko verified by its label to contain wheat without additional allergen or animal-derived ingredients. Portion out mix, dip chicken or vegetables in beaten egg and press into crumbs; bake or fry until cooked, with chicken reaching 165°F/74°C. Added egg is an allergen.",
+        "Do not taste raw coating or batter. Discard any portion that has contacted raw meat, seafood, eggs or contaminated utensils; never return used coating to stored mix. Preparation additions and oil are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-coconut-panko-coating",
+      "name": "Homemade Coconut Panko Dry Coating",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-panko-breadcrumbs",
+          "quantity": 80,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-coconut-flakes-unsweetened",
+          "quantity": 60,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-coconut-panko-coating",
+        "quantity": 143,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Use plain panko verified by its label to contain wheat without additional allergen or animal-derived ingredients, and unsweetened commercially dried coconut. Portion out mix, dip chicken or shrimp in beaten egg and press into crumbs; bake or fry until cooked, with chicken reaching 165°F/74°C and shrimp flesh pearly and opaque. Added egg and shrimp (shellfish) are separate allergens.",
+        "Do not taste raw coating or batter. Discard any portion that has contacted raw meat, seafood, eggs or contaminated utensils; never return used coating to stored mix. Preparation additions and oil are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
