@@ -15899,6 +15899,376 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-pizza-crust-dry-mix",
+      "name": "Homemade Pizza Crust Dry Mix (Add Yeast)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 6,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-pizza-crust-dry-mix",
+        "quantity": 311,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Dissolve 5 g active dry yeast in 190 g warm water according to its package instructions. Mix with the dry batch and 15 g olive oil; knead until smooth, cover and let rise until roughly doubled. Shape one large pizza or two small pizzas, top and bake at 450°F/232°C until crust is browned and fully baked, about 12–18 minutes. Yeast is a separate addition, not included in the stored mix.",
+        "Do not taste raw dough. Preparation additions, including any separately added yeast, are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-rosemary-focaccia-dry-mix",
+      "name": "Homemade Rosemary Focaccia Dry Mix (Add Yeast)",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 360,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 7,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-rosemary",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-rosemary-focaccia-dry-mix",
+        "quantity": 370,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Dissolve 6 g active dry yeast in 280 g warm water according to package instructions. Mix into the batch with 20 g olive oil, cover and allow to rise until puffy. Spread into a well-oiled 9-by-13-inch pan and let rise again until bubbly. Dimple with oiled fingertips, drizzle with olive oil and bake at 425°F/218°C for 20–28 minutes until golden and cooked through. Yeast is a separate addition, not included in the stored mix.",
+        "Do not taste raw dough. Preparation additions, including any separately added yeast, are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-irish-style-soda-bread-dry-mix",
+      "name": "Homemade Irish-Style Soda Bread Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 400,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-soda",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 5,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-irish-style-soda-bread-dry-mix",
+        "quantity": 410,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Stir in about 320–350 g buttermilk until a soft, shaggy dough forms. Shape a round without overkneading, slash the top and bake on a parchment-lined tray at 425°F/218°C for about 35–45 minutes until golden and baked through. Added buttermilk contains dairy. Bake promptly after mixing.",
+        "Do not taste raw dough. Preparation additions, including any separately added yeast, are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-syrup-dry-base",
+      "name": "Homemade Chocolate Syrup Dry Base",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 45,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-syrup-dry-base",
+        "quantity": 196,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk the full batch into 150 g water in a saucepan. Bring to a gentle simmer while stirring and cook for about 2 minutes until dissolved and slightly thickened. Remove from heat, add 5 g vanilla extract if desired and cool; it will thicken further. This is a pourable cocoa syrup, not a dairy hot fudge sauce.",
+        "Refrigerate prepared sauce in a clean covered container within 2 hours (1 hour above 90°F/32°C), at 40°F/4°C or below and use within 3 days; not shelf-stable. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-brown-sugar-dessert-sauce-dry-base",
+      "name": "Homemade Brown Sugar Dessert Sauce Dry Base",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-brown-sugar",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-brown-sugar-dessert-sauce-dry-base",
+        "quantity": 111,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Break up any normal brown-sugar lumps and whisk the full batch into 200 g cold water. Bring to a gentle boil while stirring and cook until glossy and thickened, about 1 minute. Remove from heat and whisk in 20 g butter and 5 g vanilla extract. Added butter contains dairy. This is a starch-thickened sauce, not caramelized sugar.",
+        "Refrigerate prepared sauce in a clean covered container within 2 hours (1 hour above 90°F/32°C), at 40°F/4°C or below and use within 3 days; not shelf-stable. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-pakora-batter-dry-mix",
+      "name": "Homemade Pakora Chickpea Batter Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "legume-chickpea-flour",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cumin",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-turmeric",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cayenne",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-pakora-batter-dry-mix",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk the full mix with 150–180 g cold water to a thick, coating consistency. Fold in sliced onion or coat dry vegetable pieces, then fry small portions in oil at about 350°F/177°C until crisp and the batter is cooked through. Do not overcrowd the pan. Check chickpea flour and starch labels for wheat cross-contact if relevant.",
+        "Do not taste raw batter. Discard any batter that has contacted raw eggs, seafood or contaminated utensils; do not return it to stored mix. Preparation additions and cooking oil are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-hush-puppy-dry-mix",
+      "name": "Homemade Southern Hush Puppy Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-cornmeal",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 75,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 12,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-soda",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-hush-puppy-dry-mix",
+        "quantity": 249,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Stir in one egg, about 160 g buttermilk and 50 g finely chopped onion to form a thick spoonable batter. Let rest briefly, then fry small spoonfuls in oil at about 350°F/177°C until golden and fully cooked inside. Added egg and buttermilk contain egg and dairy allergens.",
+        "Do not taste raw batter. Discard any batter that has contacted raw eggs, seafood or contaminated utensils; do not return it to stored mix. Preparation additions and cooking oil are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-pajeon-batter-dry-mix",
+      "name": "Homemade Korean Pajeon Scallion Pancake Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-pajeon-batter-dry-mix",
+        "quantity": 160,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk the mix with about 180 g ice-cold water, adjusting to a thin pourable batter. Fold in sliced scallions, then spread a thin layer in a hot oiled skillet. Cook both sides until crisp, golden and fully set. Optional egg, seafood or soy-based dipping sauce introduce separate allergens and are not included in this dry mix.",
+        "Do not taste raw batter. Discard any batter that has contacted raw eggs, seafood or contaminated utensils; do not return it to stored mix. Preparation additions and cooking oil are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

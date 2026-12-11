@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 317);
+assert.equal(recipes.length, 325);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -3241,4 +3241,107 @@ for (const expected of wave30) {
   assert(recipe.instructions.some(s=>s.includes('Refrigerate the prepared dessert')));
  }
 }
-console.log('Verified all 317 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 31: bread, dessert sauce bases and regional batters.
+const wave31 = [
+  {
+    "id": "homemade-pizza-crust-dry-mix",
+    "slug": "baking-pizza-crust-dry-mix",
+    "quantity": 311,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bread"
+  },
+  {
+    "id": "homemade-rosemary-focaccia-dry-mix",
+    "slug": "baking-rosemary-focaccia-dry-mix",
+    "quantity": 370,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bread"
+  },
+  {
+    "id": "homemade-irish-style-soda-bread-dry-mix",
+    "slug": "baking-irish-style-soda-bread-dry-mix",
+    "quantity": 410,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bread"
+  },
+  {
+    "id": "homemade-chocolate-syrup-dry-base",
+    "slug": "baking-chocolate-syrup-dry-base",
+    "quantity": 196,
+    "category": "Frostings & Glazes",
+    "allergens": [],
+    "type": "sauce"
+  },
+  {
+    "id": "homemade-brown-sugar-dessert-sauce-dry-base",
+    "slug": "baking-brown-sugar-dessert-sauce-dry-base",
+    "quantity": 111,
+    "category": "Frostings & Glazes",
+    "allergens": [],
+    "type": "sauce"
+  },
+  {
+    "id": "homemade-pakora-batter-dry-mix",
+    "slug": "baking-pakora-batter-dry-mix",
+    "quantity": 180,
+    "category": "Seasoning Mixes",
+    "allergens": [],
+    "type": "batter"
+  },
+  {
+    "id": "homemade-hush-puppy-dry-mix",
+    "slug": "baking-hush-puppy-dry-mix",
+    "quantity": 249,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "batter"
+  },
+  {
+    "id": "homemade-pajeon-batter-dry-mix",
+    "slug": "baking-pajeon-batter-dry-mix",
+    "quantity": 160,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "batter"
+  }
+];
+for (const expected of wave31) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(i=>i.unit==='gram'));
+ assert.equal(recipe.ingredients.reduce((sum,i)=>sum+i.quantity,0),expected.quantity);
+ assert(recipe.instructions.some(s=>s.includes('not a tested shelf life')));
+ assert(recipe.instructions.some(s=>s.includes('separate from dry-mix nutrition and Pantry deductions')));
+ if(expected.allergens.includes('wheat')) assert(canonical.get(expected.slug).tags.includes('Contains Wheat'));
+ if(expected.type==='bread') assert(recipe.instructions.some(s=>s.includes('Do not taste raw dough')));
+ if(expected.type==='sauce') assert(recipe.instructions.some(s=>s.includes('Refrigerate prepared sauce')));
+ if(expected.type==='batter') assert(recipe.instructions.some(s=>s.includes('Do not taste raw batter')));
+ assert(!recipe.allergens.includes('dairy')&&!recipe.allergens.includes('eggs'));
+}
+for(const id of ['homemade-pizza-crust-dry-mix','homemade-rosemary-focaccia-dry-mix']) {
+ const recipe=recipes.find(r=>r.id===id);
+ assert(!recipe.ingredients.some(i=>i.token==='baking-yeast-active-dry'));
+ assert(recipe.instructions.some(s=>s.includes('Yeast is a separate addition')));
+}
+console.log('Verified all 325 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
