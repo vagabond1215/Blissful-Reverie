@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 341);
+assert.equal(recipes.length, 349);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -3556,4 +3556,116 @@ for (const expected of wave33) {
   assert(!recipe.allergens.includes('dairy')&&!recipe.allergens.includes('eggs'));
  }
 }
-console.log('Verified all 341 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 34: cookies, dessert bar bases, breakfast and crackers.
+const wave34 = [
+  {
+    "id": "homemade-snickerdoodle-dry-mix",
+    "slug": "baking-snickerdoodle-dry-mix",
+    "quantity": 401,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "cookie"
+  },
+  {
+    "id": "homemade-oatmeal-raisin-cookie-dry-mix",
+    "slug": "baking-oatmeal-raisin-cookie-dry-mix",
+    "quantity": 428,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "cookie"
+  },
+  {
+    "id": "homemade-brown-sugar-blondie-dry-mix",
+    "slug": "baking-brown-sugar-blondie-dry-mix",
+    "quantity": 355,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bar"
+  },
+  {
+    "id": "homemade-lemon-bar-shortbread-crust-dry-mix",
+    "slug": "baking-lemon-bar-shortbread-crust-dry-mix",
+    "quantity": 201,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bar"
+  },
+  {
+    "id": "homemade-sweet-crepe-dry-mix",
+    "slug": "baking-sweet-crepe-dry-mix",
+    "quantity": 167,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "breakfast"
+  },
+  {
+    "id": "homemade-apple-cinnamon-baked-oatmeal-dry-mix",
+    "slug": "baking-apple-cinnamon-baked-oatmeal-dry-mix",
+    "quantity": 230,
+    "category": "Baking Basics",
+    "allergens": [],
+    "type": "oat"
+  },
+  {
+    "id": "homemade-rosemary-cracker-dry-mix",
+    "slug": "baking-rosemary-cracker-dry-mix",
+    "quantity": 208,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "cracker"
+  },
+  {
+    "id": "homemade-sesame-cracker-dry-mix",
+    "slug": "baking-sesame-cracker-dry-mix",
+    "quantity": 220,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat",
+      "sesame"
+    ],
+    "type": "cracker"
+  }
+];
+for (const expected of wave34) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(i=>i.unit==='gram'));
+ assert.equal(recipe.ingredients.reduce((sum,i)=>sum+i.quantity,0),expected.quantity);
+ assert(recipe.instructions.some(s=>s.includes('not a tested shelf life')));
+ assert(recipe.instructions.some(s=>s.includes('separate from dry-mix nutrition and Pantry deductions')));
+ const tags=canonical.get(expected.slug).tags;
+ if(expected.allergens.includes('wheat')) assert(tags.includes('Contains Wheat'));
+ if(expected.allergens.includes('sesame')) assert(tags.includes('Sesame'));
+ assert(recipe.instructions.some(s=>s.includes('Do not taste raw')));
+ assert(!recipe.allergens.includes('eggs')&&!recipe.allergens.includes('dairy'));
+ if(expected.type==='oat') {
+  assert(recipe.ingredients.some(i=>i.token==='grain-oats-gf'));
+  assert(recipe.instructions.some(s=>s.includes('160°F/71°C')));
+ }
+}
+const raisinMix34=recipes.find(r=>r.id==='homemade-oatmeal-raisin-cookie-dry-mix');
+assert(!raisinMix34.ingredients.some(i=>i.token==='fruit-raisins'));
+assert(raisinMix34.instructions.some(s=>s.includes('Raisins are added separately')));
+console.log('Verified all 349 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
