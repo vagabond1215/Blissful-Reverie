@@ -39,7 +39,7 @@ details. UIR-01 documents the design; it does not change the running app.
 - [Acceptance criteria](ui-revision-acceptance.md) — regression and browser gates.
 - [Desktop reference reconstruction](design/blissful-reverie-desktop-reference.svg) — documentation-only wireframe of the approved composition; not the original generated screenshot.
 
-Current UIR pass: **UIR-02 — baseline and dependency audit (partial)**. See [source audit and remaining evidence checklist](ui-revision-baseline-audit.md). Source ownership and fixture protocol are documented; fresh browser screenshots, executed historical restore and performance/lifecycle measurements remain blocked until a repository-capable Node 24/browser environment is available. Do not mark UIR-02 complete or begin runtime UIR-03 on the basis of this source audit alone. Continue using a repository-capable
+Current UIR pass: **UIR-02 — baseline and dependency audit (partial)**. See [source audit and remaining evidence checklist](ui-revision-baseline-audit.md). Source ownership and fixture protocol are documented. Existing main and PR #254 Validate passed (36 browser tests, Node 24); this does not satisfy new baseline measurements. UIR-02B proposes isolated hosted diagnostic tooling in PR #254; fresh evidence and historical restore remain outstanding until actual artifacts are reviewed. Do not mark UIR-02 complete or begin runtime UIR-03 on the basis of this source audit alone. Continue using a repository-capable
 local browser/runtime environment. Record a fresh main SHA, screenshots, owning
 renderers, stylesheet/script dependencies, historical backup fixture and repeatable
 performance baselines before changing presentation. Retain the existing Pantry
