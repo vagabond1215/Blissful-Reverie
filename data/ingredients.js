@@ -2793,4 +2793,101 @@ window.BLISSFUL_INGREDIENTS = [
       "Allium"
     ]
   },
+  {
+    "slug": "baking-buttermilk-biscuit-dry-mix",
+    "admissionVersion": 1,
+    "name": "Buttermilk Biscuit Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-sweet-scone-dry-mix",
+    "admissionVersion": 1,
+    "name": "Sweet Cream Scone Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-waffle-dry-mix",
+    "admissionVersion": 1,
+    "name": "Crisp Waffle Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-cinnamon-graham-crust-dry-mix",
+    "admissionVersion": 1,
+    "name": "Cinnamon Graham Cracker Crust Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-fruit-juice-gelatin-dessert-dry-base",
+    "admissionVersion": 1,
+    "name": "Fruit Juice Gelatin Dessert Dry Base",
+    "category": "Baking",
+    "tags": [
+      "Contains Gelatin"
+    ]
+  },
+  {
+    "slug": "baking-seasoned-chicken-fry-flour",
+    "admissionVersion": 1,
+    "name": "Seasoned Chicken Fry Flour Dry Coating",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-sesame-panko-coating",
+    "admissionVersion": 1,
+    "name": "Sesame Panko Dry Coating",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Sesame",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "baking-coconut-panko-coating",
+    "admissionVersion": 1,
+    "name": "Coconut Panko Dry Coating",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Contains Coconut"
+    ]
+  },
 ];
