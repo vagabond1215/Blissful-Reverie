@@ -3073,4 +3073,100 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Wheat"
     ]
   },
+  {
+    "slug": "baking-vanilla-cake-dry-mix",
+    "admissionVersion": 1,
+    "name": "Vanilla Cake Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-gingerbread-cake-dry-mix",
+    "admissionVersion": 1,
+    "name": "Gingerbread Cake Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-all-butter-pie-crust-dry-mix",
+    "admissionVersion": 1,
+    "name": "Classic Pie Crust Dry Mix (Add Butter)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-almond-pie-crust-dry-mix",
+    "admissionVersion": 1,
+    "name": "Almond Wheat Pie Crust Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-vanilla-cheesecake-filling-dry-base",
+    "admissionVersion": 1,
+    "name": "Vanilla Baked Cheesecake Filling Dry Base",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-cheesecake-filling-dry-base",
+    "admissionVersion": 1,
+    "name": "Chocolate Baked Cheesecake Filling Dry Base",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-cheddar-chive-biscuit-dry-mix",
+    "admissionVersion": 1,
+    "name": "Cheddar Chive Biscuit Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Contains Dairy",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "baking-dill-herb-scone-dry-mix",
+    "admissionVersion": 1,
+    "name": "Dill Chive Savory Scone Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Allium"
+    ]
+  },
 ];
