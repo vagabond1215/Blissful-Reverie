@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 325);
+assert.equal(recipes.length, 333);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -3344,4 +3344,107 @@ for(const id of ['homemade-pizza-crust-dry-mix','homemade-rosemary-focaccia-dry-
  assert(!recipe.ingredients.some(i=>i.token==='baking-yeast-active-dry'));
  assert(recipe.instructions.some(s=>s.includes('Yeast is a separate addition')));
 }
-console.log('Verified all 325 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 32: quick breads, pie filling bases and international fritters.
+const wave32 = [
+  {
+    "id": "homemade-banana-quick-bread-dry-mix",
+    "slug": "baking-banana-quick-bread-dry-mix",
+    "quantity": 378,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bread"
+  },
+  {
+    "id": "homemade-pumpkin-quick-bread-dry-mix",
+    "slug": "baking-pumpkin-quick-bread-dry-mix",
+    "quantity": 408,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bread"
+  },
+  {
+    "id": "homemade-lemon-poppy-seed-quick-bread-dry-mix",
+    "slug": "baking-lemon-poppy-seed-quick-bread-dry-mix",
+    "quantity": 416,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bread"
+  },
+  {
+    "id": "homemade-apple-pie-filling-dry-mix",
+    "slug": "baking-apple-pie-filling-dry-mix",
+    "quantity": 130,
+    "category": "Baking Basics",
+    "allergens": [],
+    "type": "filling"
+  },
+  {
+    "id": "homemade-lemon-pie-filling-dry-mix",
+    "slug": "baking-lemon-pie-filling-dry-mix",
+    "quantity": 196,
+    "category": "Baking Basics",
+    "allergens": [],
+    "type": "filling"
+  },
+  {
+    "id": "homemade-corn-fritter-dry-mix",
+    "slug": "baking-corn-fritter-dry-mix",
+    "quantity": 133,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "fritter"
+  },
+  {
+    "id": "homemade-accra-banana-fritter-dry-mix",
+    "slug": "baking-accra-banana-fritter-dry-mix",
+    "quantity": 177,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "sweet-fritter"
+  },
+  {
+    "id": "homemade-greek-zucchini-fritter-dry-mix",
+    "slug": "baking-greek-zucchini-fritter-dry-mix",
+    "quantity": 134,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "fritter"
+  }
+];
+for (const expected of wave32) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(i=>i.unit==='gram'));
+ assert.equal(recipe.ingredients.reduce((sum,i)=>sum+i.quantity,0),expected.quantity);
+ assert(recipe.instructions.some(s=>s.includes('not a tested shelf life')));
+ assert(recipe.instructions.some(s=>s.includes('separate from dry-mix nutrition and Pantry deductions')));
+ if(expected.allergens.includes('wheat')) assert(canonical.get(expected.slug).tags.includes('Contains Wheat'));
+ if(expected.type==='bread'||expected.type.includes('fritter')) assert(recipe.instructions.some(s=>/Do not taste raw/.test(s)));
+ if(expected.type==='filling') {
+  assert(recipe.instructions.some(s=>s.includes('Refrigerate prepared filling')));
+  assert(recipe.instructions.some(s=>s.includes('Not shelf-stable or intended for canning')));
+ }
+ assert(!recipe.allergens.includes('dairy')&&!recipe.allergens.includes('eggs'));
+}
+console.log('Verified all 333 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

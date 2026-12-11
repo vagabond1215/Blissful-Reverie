@@ -2981,4 +2981,96 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Wheat"
     ]
   },
+  {
+    "slug": "baking-banana-quick-bread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Banana Quick Bread Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-pumpkin-quick-bread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Pumpkin Spice Quick Bread Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-lemon-poppy-seed-quick-bread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Lemon Poppy Seed Quick Bread Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-apple-pie-filling-dry-mix",
+    "admissionVersion": 1,
+    "name": "Cinnamon Apple Pie Filling Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-lemon-pie-filling-dry-mix",
+    "admissionVersion": 1,
+    "name": "Lemon Pie Filling Dry Mix (Eggless Base)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-corn-fritter-dry-mix",
+    "admissionVersion": 1,
+    "name": "Australian-Style Corn Fritter Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-accra-banana-fritter-dry-mix",
+    "admissionVersion": 1,
+    "name": "Cameroonian-Style Accra Banana Fritter Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-greek-zucchini-fritter-dry-mix",
+    "admissionVersion": 1,
+    "name": "Greek-Style Zucchini Fritter Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
 ];
