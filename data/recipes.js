@@ -59514,5 +59514,603 @@ window.BLISSFUL_RECIPES = [
       "dairy"
     ],
     "sourceUrl": "https://www.bakinglikeachef.com/streusel-topping-recipe/"
+  },
+  {
+    "id": "homemade-orange-cardamom-finishing-sugar",
+    "admissionVersion": 1,
+    "name": "Homemade Orange Cardamom Finishing Sugar",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of orange cardamom finishing sugar; estimated 57 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-orange-cardamom-finishing-sugar",
+      "slug": "spice-orange-cardamom-finishing-sugar",
+      "quantity": 57,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 50,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-orange-peel-dried",
+        "item": "Orange Peel (Dried)",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cardamom-ground",
+        "item": "Cardamom (Ground)",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean completely dry bowl. Check labels for allergens and storage requirements.",
+      "Crush commercially dried orange peel finely and mix with sugar and cardamom. Sprinkle lightly on baked cookies, fruit or warm toast. Do not use fresh zest in the stored blend.",
+      "Store airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier if any component label requires a shorter storage period; follow any refrigeration requirement on the component labels. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mortar-and-pestle"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 222,
+      "protein": 0,
+      "carbs": 57,
+      "fat": 0
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.bonappetit.com/recipe/oranges-in-cardamom-syrup"
+  },
+  {
+    "id": "homemade-buttermilk-pancake-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Buttermilk Pancake Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen adaptation of buttermilk pancake dry mix; estimated 309 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-buttermilk-pancake-dry-mix",
+      "slug": "baking-buttermilk-pancake-dry-mix",
+      "quantity": 309,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-buttermilk-powder",
+        "item": "Buttermilk Powder",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "Baking Soda",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean completely dry bowl. Check labels for allergens and storage requirements.",
+      "Whisk to distribute the dry ingredients evenly. Label as one batch of mix, not ready-to-eat pancakes. Suggested untested preparation: whisk two eggs, 360 g water and 30 g melted butter separately, then fold into the full batch of mix. Adjust batter consistency with water as needed and cook on a greased griddle until both sides are golden and centers fully set. Wet additions are separate from mix nutrition and Pantry deductions and contain egg and dairy. Do not taste raw batter.",
+      "Store airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier if any component label requires a shorter storage period; follow any refrigeration requirement on the component labels. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1062,
+      "protein": 32,
+      "carbs": 222,
+      "fat": 4
+    },
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.completelydelicious.com/homemade-buttermilk-pancake-mix/"
+  },
+  {
+    "id": "homemade-cornbread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Cornbread Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen adaptation of cornbread dry mix; estimated 281 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cornbread-dry-mix",
+      "slug": "baking-cornbread-dry-mix",
+      "quantity": 281,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-cornmeal",
+        "item": "Cornmeal",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean completely dry bowl. Check labels for allergens and storage requirements.",
+      "Whisk the dry ingredients and label as one batch. Suggested untested preparation: combine the whole batch with one egg, 240 g milk and 45 g neutral oil. Bake in a greased 8-inch square pan at 400°F/204°C for about 20 to 25 minutes until golden and a tester comes out clean. Wet additions are separate from mix nutrition and Pantry deductions and contain egg and dairy. Do not taste raw batter.",
+      "Store airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier if any component label requires a shorter storage period; follow any refrigeration requirement on the component labels. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 995,
+      "protein": 20,
+      "carbs": 211,
+      "fat": 6
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.ndsu.edu/agriculture/extension/recipes/homemade-cornbread-mix"
+  },
+  {
+    "id": "homemade-fudge-brownie-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Fudge Brownie Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen adaptation of fudge brownie dry mix; estimated 362 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-fudge-brownie-dry-mix",
+      "slug": "baking-fudge-brownie-dry-mix",
+      "quantity": 362,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "Cocoa Powder",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean completely dry bowl. Check labels for allergens and storage requirements.",
+      "Whisk dry ingredients until cocoa is evenly dispersed and label as one batch. Suggested untested preparation: stir the full batch with two eggs, 115 g melted butter and 5 g vanilla extract; spread in a parchment-lined 8-inch square pan. Bake at 350°F/177°C for about 22 to 30 minutes until edges are set and a tester shows moist crumbs, not liquid batter. Cool before cutting. Wet additions are separate from mix nutrition and Pantry deductions and contain egg and dairy. Do not taste raw batter.",
+      "Store airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier if any component label requires a shorter storage period; follow any refrigeration requirement on the component labels. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1275,
+      "protein": 23,
+      "carbs": 315,
+      "fat": 10
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.pbs.org/food/stories/diy-brownie-mix"
+  },
+  {
+    "id": "homemade-eggless-marzipan",
+    "admissionVersion": 1,
+    "name": "Homemade Eggless Marzipan",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen adaptation of eggless marzipan; estimated 255 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-eggless-marzipan",
+      "slug": "baking-eggless-marzipan",
+      "quantity": 255,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "alt-flour-almond",
+        "item": "Almond Flour",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "Powdered Sugar",
+        "quantity": 125,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-light-corn-syrup",
+        "item": "Light Corn Syrup",
+        "quantity": 30,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Use commercially blanched almond flour labeled suitable for ready-to-eat use. Pulse with powdered sugar in a food processor, then add corn syrup gradually until a smooth moldable dough forms. Knead with clean hands, wrap and refrigerate. This sweet modeling confection differs from unsweetened almond paste; no raw egg is used.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "food-processor"
+      },
+      {
+        "token": "spatula"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1170,
+      "protein": 21,
+      "carbs": 170,
+      "fat": 51
+    },
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://www.internationaldessertsblog.com/easy-homemade-marzipan-recipe-eggless-no-cook/"
+  },
+  {
+    "id": "homemade-sweet-black-sesame-paste",
+    "admissionVersion": 1,
+    "name": "Homemade Sweet Black Sesame Confectionery Paste",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen adaptation of sweet black sesame confectionery paste; estimated 150 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sweet-black-sesame-paste",
+      "slug": "baking-sweet-black-sesame-paste",
+      "quantity": 150,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "nuts-black-sesame",
+        "item": "Black Sesame Seeds",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "Powdered Sugar",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "oil-sesame",
+        "item": "Sesame Oil",
+        "quantity": 10,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Use commercially toasted black sesame seeds labeled ready to eat. Grind in a food processor rated for seeds until fine, pausing to scrape and protect the motor. Add powdered sugar and sesame oil and blend to a thick paste. Use in dessert fillings or ice cream; this sweet paste differs from plain tahini.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "food-processor"
+      },
+      {
+        "token": "spatula"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 814,
+      "protein": 18,
+      "carbs": 63,
+      "fat": 60
+    },
+    "allergens": [
+      "sesame"
+    ],
+    "sourceUrl": "https://www.justonecookbook.com/how-to-make-black-sesame-paste/"
+  },
+  {
+    "id": "homemade-sesame-caramel-crunch",
+    "admissionVersion": 1,
+    "name": "Homemade Sesame Caramel Crunch",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of sesame caramel crunch; estimated 175 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sesame-caramel-crunch",
+      "slug": "baking-sesame-caramel-crunch",
+      "quantity": 175,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "seed-sesame",
+        "item": "Sesame Seeds",
+        "quantity": 80,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 100,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Prepare a parchment-lined metal tray on a heatproof surface. Use commercially toasted unsalted sesame seeds. Melt sugar in a heavy dry saucepan over medium-low heat, swirling carefully until amber. Remove from heat and carefully fold in seeds with a heat-resistant spatula. Spread thinly on the tray and cool completely before breaking. Hot caramel can cause severe burns; do not touch or taste until cool.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "spatula"
+      },
+      {
+        "token": "oven-mitts"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 845,
+      "protein": 14,
+      "carbs": 119,
+      "fat": 40
+    },
+    "allergens": [
+      "sesame"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/sesame-brittle-recipe-1909765"
+  },
+  {
+    "id": "homemade-chocolate-marzipan-candy-center",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Marzipan Candy Center",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of chocolate marzipan candy center; estimated 170 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-marzipan-candy-center",
+      "slug": "baking-chocolate-marzipan-candy-center",
+      "quantity": 170,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-eggless-marzipan",
+        "item": "Eggless Marzipan",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "Cocoa Powder",
+        "quantity": 12,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-light-corn-syrup",
+        "item": "Light Corn Syrup",
+        "quantity": 8,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Use cocoa powder suitable for ready-to-eat preparations. Knead prepared eggless marzipan with cocoa and measured corn syrup until evenly colored and pliable. Shape into small centers for coated confectionery. Cover and refrigerate promptly; use within the remaining refrigerated life of the marzipan. This is a moldable candy center, not frosting.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 739,
+      "protein": 14,
+      "carbs": 111,
+      "fat": 31
+    },
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://elavegan.com/homemade-marzipan-recipe/"
   }
 ];

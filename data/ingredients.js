@@ -2606,4 +2606,96 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Dairy"
     ]
   },
+  {
+    "slug": "spice-orange-cardamom-finishing-sugar",
+    "admissionVersion": 1,
+    "name": "Orange Cardamom Finishing Sugar",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-buttermilk-pancake-dry-mix",
+    "admissionVersion": 1,
+    "name": "Buttermilk Pancake Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-cornbread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Cornbread Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-fudge-brownie-dry-mix",
+    "admissionVersion": 1,
+    "name": "Fudge Brownie Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-eggless-marzipan",
+    "admissionVersion": 1,
+    "name": "Eggless Marzipan",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-sweet-black-sesame-paste",
+    "admissionVersion": 1,
+    "name": "Sweet Black Sesame Confectionery Paste",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Sesame"
+    ]
+  },
+  {
+    "slug": "baking-sesame-caramel-crunch",
+    "admissionVersion": 1,
+    "name": "Sesame Caramel Crunch",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Sesame"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-marzipan-candy-center",
+    "admissionVersion": 1,
+    "name": "Chocolate Marzipan Candy Center",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
 ];

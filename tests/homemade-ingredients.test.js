@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 293);
+assert.equal(recipes.length, 301);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -2893,4 +2893,126 @@ for(const id of ['homemade-baked-cinnamon-streusel','homemade-baked-chocolate-cr
  assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
  assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
 }
-console.log('Verified all 293 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 28: baking dry mixes, finishing sugar and confectionery components.
+const wave28 = [
+  {
+    "id": "homemade-orange-cardamom-finishing-sugar",
+    "slug": "spice-orange-cardamom-finishing-sugar",
+    "quantity": 57,
+    "category": "Seasoning Mixes",
+    "allergens": [],
+    "isDry": true
+  },
+  {
+    "id": "homemade-buttermilk-pancake-dry-mix",
+    "slug": "baking-buttermilk-pancake-dry-mix",
+    "quantity": 309,
+    "category": "Baking Basics",
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "isDry": true
+  },
+  {
+    "id": "homemade-cornbread-dry-mix",
+    "slug": "baking-cornbread-dry-mix",
+    "quantity": 281,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "isDry": true
+  },
+  {
+    "id": "homemade-fudge-brownie-dry-mix",
+    "slug": "baking-fudge-brownie-dry-mix",
+    "quantity": 362,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "isDry": true
+  },
+  {
+    "id": "homemade-eggless-marzipan",
+    "slug": "baking-eggless-marzipan",
+    "quantity": 255,
+    "category": "Baking Basics",
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ],
+    "isDry": false
+  },
+  {
+    "id": "homemade-sweet-black-sesame-paste",
+    "slug": "baking-sweet-black-sesame-paste",
+    "quantity": 150,
+    "category": "Baking Basics",
+    "allergens": [
+      "sesame"
+    ],
+    "isDry": false
+  },
+  {
+    "id": "homemade-sesame-caramel-crunch",
+    "slug": "baking-sesame-caramel-crunch",
+    "quantity": 175,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "sesame"
+    ],
+    "isDry": false
+  },
+  {
+    "id": "homemade-chocolate-marzipan-candy-center",
+    "slug": "baking-chocolate-marzipan-candy-center",
+    "quantity": 170,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ],
+    "isDry": false
+  }
+];
+for (const expected of wave28) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(line=>line.unit==='gram'));
+ const mass=recipe.ingredients.reduce((sum,line)=>sum+line.quantity,0);
+ assert(recipe.makes.quantity<=mass);
+ if(expected.isDry) assert.equal(recipe.makes.quantity,mass);
+ assert(recipe.instructions.some(step=>step.includes(expected.isDry?'not a tested shelf life':'Not shelf-stable')));
+}
+for(const id of ['homemade-buttermilk-pancake-dry-mix','homemade-cornbread-dry-mix','homemade-fudge-brownie-dry-mix']) {
+ const recipe=recipes.find(r=>r.id===id);
+ assert(recipe.instructions.some(step=>step.includes('Do not taste raw batter')));
+ assert(canonical.get(recipe.makes.slug).tags.includes('Contains Wheat'));
+ assert(!recipe.allergens.includes('eggs'));
+ assert(recipe.instructions.some(step=>/egg and dairy/i.test(step)));
+}
+assert(canonical.get('baking-sweet-black-sesame-paste').tags.includes('Sesame'));
+assert(canonical.get('baking-eggless-marzipan').tags.includes('Contains Tree Nuts'));
+{
+ const base=processById.get('homemade-eggless-marzipan'),final=processById.get('homemade-chocolate-marzipan-candy-center');
+ const consumed=final.inputs.find(i=>i.slug===base.output.slug);
+ assert(consumed && consumed.unit===base.output.unit && consumed.quantity<=base.output.quantity);
+ const stock={};
+ for(const input of [...base.inputs,...final.inputs.filter(i=>i.slug!==base.output.slug)]) {
+  if(stock[input.slug]) {assert.equal(stock[input.slug].unit,input.unit);stock[input.slug].quantity+=input.quantity;}
+  else stock[input.slug]={quantity:input.quantity,unit:input.unit};
+ }
+ const first=inventoryUnits.executeProcess({inventory:stock,process:base});assert(first.ok);
+ const next=inventoryUnits.executeProcess({inventory:first.inventory,process:final});assert(next.ok);
+ assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
+ assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
+}
+console.log('Verified all 301 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
