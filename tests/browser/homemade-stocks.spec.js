@@ -80,3 +80,62 @@ test('new stock and dressing ingredients honor saved celery and mustard allergie
   await member.click();
   await expect(dressing).toBeVisible();
 });
+
+test('homemade broth covers a migrated meal but not a low-sodium broth requirement', async ({ page }) => {
+  test.setTimeout(75_000);
+  const broth = processes.find(entry => entry.id === 'homemade-chicken-broth');
+  expect(broth).toBeDefined();
+  const raw = Object.fromEntries(broth.inputs.map(({slug,quantity,unit}) => [slug,{quantity,unit}]));
+  await page.clock.setFixedTime(new Date('2026-12-07T12:00:00Z'));
+  await page.addInitScript((inventory) => {
+    if (localStorage.getItem('blissful-app-state')) return;
+    localStorage.setItem('blissful-app-state', JSON.stringify({
+      activeView:'pantry',pantryInventory:inventory,mealFilters:{search:'Homemade Chicken Broth'},
+    }));
+    localStorage.setItem('blissful-meal-plan', JSON.stringify({
+      '2026-12-07':[
+        {id:'regular-broth-consumer',type:'meal',recipeId:'chicken-marsala-polenta',title:'Chicken Marsala with Parmesan Polenta'},
+        {id:'low-sodium-broth-consumer',type:'meal',recipeId:'ginger-turkey-ramen-bowls',title:'Ginger Turkey Ramen Bowls'},
+      ],
+    }));
+  },raw);
+  await page.goto('/');
+  const before = await smartShopping(page);
+  await expect(before.panel.getByText('Chicken Broth',{exact:true})).toBeVisible();
+  await expect(before.panel.getByText('Low-Sodium Chicken Broth',{exact:true})).toBeVisible();
+  await before.lists.getByRole('button',{name:/close/i}).click();
+  await nav(page,'meals').click();
+  const card = page.locator('#meal-grid .meal-card[data-recipe-id="homemade-chicken-broth"]');
+  await expect(card).toBeVisible();
+  await card.getByRole('button',{name:'Make & add to Pantry'}).click();
+  await expect(card.locator('.recipe-inventory-action__status')).toContainText(/added .* to Pantry/);
+  await page.reload();
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('blissful-app-state')).pantryInventory);
+  expect(Number(saved['bev-chicken-broth'].quantity)).toBeCloseTo(6,6);
+  expect(saved['bev-chicken-broth-low-sodium']).toBeUndefined();
+  expect(saved['bev-chicken-stock']).toBeUndefined();
+  expect(saved['recipe-ingredient-water']).toBeUndefined();
+  await nav(page,'pantry').click();
+  const after = await smartShopping(page);
+  await expect(after.panel.getByText('Chicken Broth',{exact:true})).toHaveCount(0);
+  await expect(after.panel.getByText('Low-Sodium Chicken Broth',{exact:true})).toBeVisible();
+});
+
+test('migrated broth consumer honors saved celery allergy metadata', async ({ page }) => {
+  await page.addInitScript(() => {
+    if (localStorage.getItem('blissful-app-state')) return;
+    localStorage.setItem('blissful-app-state',JSON.stringify({
+      activeView:'meals',
+      familyMembers:[{id:'kit',name:'Kit',allergies:['celery']}],
+      mealFilters:{search:'Chicken Marsala with Parmesan Polenta'},
+    }));
+  });
+  await page.goto('/');
+  const card = page.locator('#meal-grid [data-recipe-id="chicken-marsala-polenta"]');
+  const member = page.getByRole('button',{name:/^Filter recipes for Kit/});
+  await expect(card).toBeVisible();
+  await member.click();
+  await expect(card).toHaveCount(0);
+  await member.click();
+  await expect(card).toBeVisible();
+});
