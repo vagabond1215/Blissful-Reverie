@@ -63836,5 +63836,629 @@ window.BLISSFUL_RECIPES = [
       "sesame"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/sesame-crisps-recipe"
+  },
+  {
+    "id": "homemade-buttermilk-cake-doughnut-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Buttermilk Cake Doughnut Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 379 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-buttermilk-cake-doughnut-dry-mix",
+      "slug": "baking-buttermilk-cake-doughnut-dry-mix",
+      "quantity": 379,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-buttermilk-powder",
+        "item": "Buttermilk Powder",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "Baking Soda",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-nutmeg-ground",
+        "item": "Nutmeg (Ground)",
+        "quantity": 1,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk two eggs with 160 g water, 60 g melted butter and 5 g vanilla extract. Stir in the full batch just until combined. Spoon into greased doughnut molds and bake at 375°F/191°C for about 10–15 minutes until the tops spring back and a tester comes out clean. Added butter and eggs contain dairy and egg allergens; the dry mix already contains dairy.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1350,
+      "protein": 34,
+      "carbs": 281,
+      "fat": 4
+    },
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/baked-doughnuts-recipe"
+  },
+  {
+    "id": "homemade-chocolate-cake-doughnut-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Cake Doughnut Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 354 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-cake-doughnut-dry-mix",
+      "slug": "baking-chocolate-cake-doughnut-dry-mix",
+      "quantity": 354,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "Cocoa Powder",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 130,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk two eggs with 160 g milk, 60 g neutral oil and 5 g vanilla extract. Mix in the dry batch just until smooth; fill greased doughnut molds about two-thirds full and bake at 350°F/177°C for 12–16 minutes until a tester comes out clean. Added milk and eggs contain dairy and egg allergens.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1260,
+      "protein": 26,
+      "carbs": 280,
+      "fat": 6
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/chocolate-fudge-cake-doughnuts-recipe"
+  },
+  {
+    "id": "homemade-sweet-tart-shell-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Sweet Tart Shell Dry Mix (Pâte Sucrée)",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 272 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sweet-tart-shell-dry-mix",
+      "slug": "baking-sweet-tart-shell-dry-mix",
+      "quantity": 272,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "Powdered Sugar",
+        "quantity": 70,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Work 120 g softened unsalted butter into the dry batch, then mix in one egg until the dough holds together. Flatten, wrap and refrigerate until firm. Roll and line a 9-inch tart pan, chill again, then blind bake at 350°F/177°C with parchment and pie weights until set; remove weights and continue until fully baked and golden if the filling requires a fully baked shell. Added butter and egg contain dairy and egg allergens.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 998,
+      "protein": 21,
+      "carbs": 221,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/pate-sucree-recipe"
+  },
+  {
+    "id": "homemade-cinnamon-roll-dough-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Cinnamon Roll Dough Dry Mix (Add Yeast)",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 410 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cinnamon-roll-dough-dry-mix",
+      "slug": "baking-cinnamon-roll-dough-dry-mix",
+      "quantity": 410,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 360,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 5,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Activate 6 g active dry yeast in 180 g warm milk according to its label. Mix with the dry batch, one egg and 60 g softened butter, knead until smooth and allow to rise until puffy. Roll out, spread with a separate filling of softened butter, brown sugar and cinnamon, roll up and slice. Let rise again and bake at 350°F/177°C for about 22–30 minutes until cooked through. Yeast and filling are separate additions; milk, butter and egg contain dairy and egg allergens.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1490,
+      "protein": 37,
+      "carbs": 320,
+      "fat": 4
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/cinnamon-rolls-recipe"
+  },
+  {
+    "id": "homemade-biscuit-cobbler-topping-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Sweet Biscuit Cobbler Topping Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 234 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-biscuit-cobbler-topping-dry-mix",
+      "slug": "baking-biscuit-cobbler-topping-dry-mix",
+      "quantity": 234,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 7,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Cut 70 g cold butter into the dry batch and stir in about 120 g milk to make soft drop-biscuit dough. Spoon over a separately prepared fruit filling in a baking dish. Bake at 375°F/191°C for about 30–45 minutes until the fruit bubbles and the biscuits are golden and baked through. Added butter and milk contain dairy.",
+      "Do not taste raw dough or batter. Refrigerate prepared cobbler in covered portions within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 days. Preparation additions and fruit filling are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 835,
+      "protein": 19,
+      "carbs": 183,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/classic-peach-cobbler-recipe"
+  },
+  {
+    "id": "homemade-cake-cobbler-topping-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Brown Sugar Cake-Style Cobbler Topping Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 290 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-cake-cobbler-topping-dry-mix",
+      "slug": "baking-cake-cobbler-topping-dry-mix",
+      "quantity": 290,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "Brown Sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Stir the batch with 180 g milk and 65 g melted butter until just combined. Spread over separately prepared fruit in a greased baking dish and bake at 350°F/177°C for about 35–50 minutes until the fruit bubbles and the cake topping tests done. Added milk and butter contain dairy. This is topping only, not a fruit filling.",
+      "Do not taste raw dough or batter. Refrigerate prepared cobbler in covered portions within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 days. Preparation additions and fruit filling are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1038,
+      "protein": 19,
+      "carbs": 236,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/easy-cake-style-fruit-cobbler-recipe"
+  },
+  {
+    "id": "homemade-naan-flatbread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Naan-Style Flatbread Dry Mix (Add Yeast)",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 313 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-naan-flatbread-dry-mix",
+      "slug": "baking-naan-flatbread-dry-mix",
+      "quantity": 313,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 300,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 5,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Activate 4 g active dry yeast in 105 g warm water according to its package instructions. Mix with the dry batch, 100 g plain yogurt and 15 g neutral oil; knead until smooth and let rise until puffy. Divide into six balls, roll into ovals and cook on a hot skillet on both sides until puffed, browned and fully cooked. Yeast is a separate addition; yogurt contains dairy.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1124,
+      "protein": 31,
+      "carbs": 237,
+      "fat": 3
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/naan-recipe"
+  },
+  {
+    "id": "homemade-garlic-herb-skillet-flatbread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Garlic Herb Skillet Flatbread Dry Mix (No Yeast)",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 269 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-garlic-herb-skillet-flatbread-dry-mix",
+      "slug": "baking-garlic-herb-skillet-flatbread-dry-mix",
+      "quantity": 269,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 250,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 8,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-garlic-powder",
+        "item": "Garlic Powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-oregano",
+        "item": "Oregano (Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-rosemary",
+        "item": "Rosemary (Dried)",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 4,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Stir the batch with about 155 g water and 25 g olive oil; knead briefly into a soft dough. Rest covered for 15 minutes, divide into six balls and roll thinly. Cook in a preheated skillet on both sides until browned and fully cooked, adjusting heat to prevent burning. No yeast is needed.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 934,
+      "protein": 27,
+      "carbs": 197,
+      "fat": 3
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/skillet-flatbreads-recipe"
   }
 ];
