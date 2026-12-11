@@ -1,6 +1,6 @@
-# UIR-02 — baseline and dependency audit (source pass)
+# UIR-02 — baseline and dependency audit
 
-Status: **PARTIAL / browser evidence outstanding**, December 11, 2026. Scope only Blissful Reverie; follow [AGENTS](../AGENTS.md), [handoff](current-project-handoff.md), [roadmap](ui-revision-roadmap.md), [quality gates](QUALITY_GATES.md) and [performance budget](PERFORMANCE_BUDGET.md). No runtime, catalog, schema, workflow or test changes in this source pass.
+Status: **MEASURED BASELINE RECORDED / final evidence review outstanding**, December 11, 2026. Scope only Blissful Reverie; follow [AGENTS](../AGENTS.md), [handoff](current-project-handoff.md), [roadmap](ui-revision-roadmap.md), [quality gates](QUALITY_GATES.md) and [performance budget](PERFORMANCE_BUDGET.md). No runtime, catalog, schema, workflow or test changes in this source pass.
 
 ## Evidence and repository state
 
@@ -80,3 +80,47 @@ To obtain additional evidence independently of the normal test suite, isolated c
 UIR-02B [diagnostic run 1](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48886067541) failed with partial evidence, not a production regression. Node 24.22.3, Chromium 159.0.8154.6 and dependencies succeeded. The [46 screenshots and report archive](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48886067541/artifacts/16574981367) includes 40/80 matrix captures (all fresh-state combinations); artifact expires January 10, 2027. At 412x915 both themes, the More Pantry actions button is visible but the topbar #pantry-topbar-search intercepts its center hit and blocks normal Playwright pointer clicks. This is the existing confirmed issue, not fixed in this pass. No timings, populated matrix or backup results were produced. The collector timed out in a schedule lookup after favorite rerender and on the hidden source #filter-search (Recipes uses #recipe-topbar-search-input). Existing [Validate run 558](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48886067240) completed successfully.
 
 UIR-02C corrects the test-only collector: uses visible workspace search controls, checks propagated search state, schedules through the actual card action without the unnecessary favorite rerender, seeds a real favorite and valid leap-day date, independently exports a fixture even if individual steps fail, records planned dates and list membership, checks restored plans/favorites/shopping, resets browse filters before measurements, isolates each measurement and records CDP DOM/listener counters plus overlay focus return. The previous evidence remains intact. New collector syntax was parsed; execution results must be reviewed separately. Genuine historical-version export remains outstanding; current seed/export is not historical evidence. No production or catalog changes. Keep UIR-03 gated. The PR-specific hosted workflow is used because this chat has no Codex task launch capability.
+
+
+## UIR-02D — measured baseline review (December 11, 2026)
+
+Read actual completed job logs for [diagnostic run 2](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48887573307) and [Validate 559](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48887573327). Both succeeded at head `15b1a87ac0df71c7694437c46f8fccd83298c890`. Node 24.22.3, Chromium 159.0.8154.6, ubuntu-latest hosted runner, UTC fixed synthetic date December 7, 2026. npm ci, npm test, Chromium install and all 36 existing browser tests passed (browser suite 4.4 minutes). Data validation: 794 ingredients, 502 curated recipes, 22 persistence keys. Observed runtime Recipes total 1,050, 24 mounted cards. No production runtime/catalog modifications in PR #254.
+
+Evidence: [run 2 artifact](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48887573307/artifacts/16575692519), 8,757,391 bytes, SHA256 9fa31e627b29b74e90c8f661691a7c491125209d2aa3ece519aad784ed816c69, expires January 10, 2027. Contains 93 screenshots, all 80 planned workspace matrix captures, report.json, asset snapshots and synthetic backup files. This review inspected log summaries, not individual screenshot pixels or raw artifact contents; archive evidence durably before expiration. The successful collector exit confirms its explicit gates, not every manual acceptance criterion.
+
+### Desktop interaction baseline
+
+1440x900, light, synthetic populated context, 3 warm-ups and 10 measured repetitions per group, Node performance.now around Playwright action(s) and two animation frames where applicable. Times include automation/action overhead, not pure renderer or network timing. Reload to grid is not a cold-start/first-paint benchmark. No hard performance budget is established.
+
+| Action | Median ms | Min ms | Max ms |
+| --- | ---: | ---: | ---: |
+| Recipes search | 80.3 | 71.6 | 121.1 |
+| Favorite filter toggle | 107.5 | 91.9 | 156.8 |
+| Recipe next page | 112.7 | 97.9 | 128.9 |
+| Recipe detail open | 91.7 | 79.5 | 115.8 |
+| Reload to recipe grid | 352.9 | 309.6 | 518.0 |
+| Pantry search | 940.1 | 417.8 | 1183.4 |
+| Smart Shopping open | 3171.7 | 2456.1 | 3855.3 |
+
+Prioritize profiling Pantry search and Smart Shopping in their owning later passes, not optimizing from these timings alone. Re-run equivalent fixture, environment and method for comparisons; document catalog drift.
+
+### Lifecycle and persistence
+
+13 navigation/Lists cycles: all returned focus to trigger, zero visible dialogs after closure, 36,156 document elements at each observation, 24 recipe cards and zero open recipe disclosures. CDP nodes fluctuated 276,075–562,654 and JS event listeners 6,387–7,339; final observation 350,709 nodes / 6,471 listeners, two documents throughout. No monotonic increase demonstrated; no garbage-collection normalization or heap snapshots, so this does not prove leak absence. Collector pantryRows is immediate grid children (36 groups), not a count of individual pantry entries. Heap metric unavailable. Broader overlay/lifecycle checks remain unperformed in this collector.
+
+Current-version synthetic backup: exact registered values immediately after restore; malformed app-state rejected without mutation; unknown key excluded; no changed exported keys after reload; plan and favorites equal; restored shopping region rendered. Successful exit establishes three scheduled dates and reviewed-recipe identity per collector gates, not the exact saved swap semantics or historical schema compatibility. Existing reviewed-swap browser tests passed. Need inspect fixture payload and actual saved adaptation/guest/units, and restore a real historical-version export from pinned older revision. No private data used.
+
+### Known defect and residual gates
+
+All four fresh/populated light/dark 412x915 cases reproduce the Pantry overflow interception. Button center hits #pantry-topbar-search; normal click times out. Do not change runtime in UIR-02. Preserve known Lists workaround, route fix to UIR-17 or separately authorized browser-verified correction.
+
+- [x] Hosted Node 24 environment, locked installs, full automated regression/browser tests.
+- [x] Fresh and populated 80/80 screenshot capture and actual timings; current-version synthetic backup round trip.
+- [x] Lifecycle observations and known mobile defect reproduction.
+- [ ] Visually inspect captures and review raw CSSOM/computed token/resource snapshots; preserve evidence beyond artifact expiry. First paint and custom/holiday theme precedence not established.
+- [ ] Confirm fixture completeness; generate/restore genuine historical export; verify actual normalized state and reviewed substitutions. Broader overlay/keyboard checks (Restock, item settings, discovery, Family, backup UI) and first-run coverage remain to be reviewed.
+- [ ] Record accepted baseline and close outstanding gates or explicit owner-approved deferrals before runtime UIR-03.
+
+### Tool routing and next bounded pass
+
+GitHub connector for routine inspection, documentation, PR administration and small reversible corrections; repository-capable Codex or existing hosted diagnostic runner only for actual runtime/browser work. No separate Codex task was launched here. UIR-02E: review archived evidence, perform outstanding historical fixture/visual checks in a capable environment and retire the temporary PR-only workflow before merging the baseline PR. Connector may prepare the UIR-03 token ownership checklist but must not modify production CSS/JS until acceptance. Existing CF and seasonings/dessert waves remain independent.

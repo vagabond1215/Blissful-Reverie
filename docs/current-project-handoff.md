@@ -39,14 +39,7 @@ details. UIR-01 documents the design; it does not change the running app.
 - [Acceptance criteria](ui-revision-acceptance.md) — regression and browser gates.
 - [Desktop reference reconstruction](design/blissful-reverie-desktop-reference.svg) — documentation-only wireframe of the approved composition; not the original generated screenshot.
 
-Current UIR pass: **UIR-02 — baseline and dependency audit (partial)**. See [source audit and remaining evidence checklist](ui-revision-baseline-audit.md). Source ownership and fixture protocol are documented. Existing main and PR #254 Validate passed (36 browser tests, Node 24); this does not satisfy new baseline measurements. UIR-02B hosted collector captured all 40 fresh-state matrix screenshots (46 total) and reproduced the 412px Pantry overflow in both themes, but failed fixture scheduling and hidden search interaction. UIR-02C corrects diagnostic tooling on PR #254; populated screenshots, measurements and historical restore still require actual evidence review. Do not mark UIR-02 complete or begin runtime UIR-03 on the basis of this source audit alone. Continue using a repository-capable
-local browser/runtime environment. Record a fresh main SHA, screenshots, owning
-renderers, stylesheet/script dependencies, historical backup fixture and repeatable
-performance baselines before changing presentation. Retain the existing Pantry
-overflow issue and generated-recipe separation follow-up below; UIR-01 does not
-resolve either. Catalog CF and seasonings/dessert waves remain independent; check
-live main/open PRs/Validate before each continuation. No catalog PRs were merged,
-rebased or renumbered as part of UIR-01.
+Current UIR pass: **UIR-02D — measured baseline recorded; final evidence review outstanding**. See [baseline audit](ui-revision-baseline-audit.md). UIR-01 is merged (#253). PR #254 diagnostic run 2 and Validate 559 passed: 93 screenshots (80/80 workspace matrix), 36 browser tests, seven timing groups, 13 navigation/Lists cycles and current-version synthetic backup round trip. 794 ingredients, 502 curated recipes, 1,050 runtime recipe matches observed; 22 registry keys. Pantry search median 940ms and Smart Shopping opening 3.17s under the documented method. The 412px Pantry overflow defect reproduced in all four state/theme cases; not fixed. Raw screenshot/CSSOM review, historical backup and remaining overlay checks are outstanding. Do not begin runtime UIR-03 until acceptance or explicit deferrals. Next: UIR-02E final evidence review, archive artifacts before expiry and retire temporary CI trigger. GitHub connector for documentation, source inspection, PR administration and tiny safe edits; Codex or hosted runner only for execution-dependent work. Catalog pipelines remain independent; check live main and open PRs before each pass. Existing generated-recipe separation remains a distinct follow-up.
 
 ## Primary application destinations
 
