@@ -1,8 +1,8 @@
 # UIR-02 — baseline and dependency audit
 
-Status: **MEASURED BASELINE AND ARCHIVE REVIEW RECORDED / targeted execution gates outstanding**, December 11, 2026. Scope only Blissful Reverie; follow [AGENTS](../AGENTS.md), [handoff](current-project-handoff.md), [roadmap](ui-revision-roadmap.md), [quality gates](QUALITY_GATES.md) and [performance budget](PERFORMANCE_BUDGET.md). No runtime, catalog, schema, workflow or test changes in this source pass.
+**UIR-02F, December 11, 2026 — execution recorded, acceptance on hold.** See [current results](#uir-02f-results) for the decision and evidence. Earlier checklists and environment limitations below describe their respective passes.
 
-## Evidence and repository state
+## Initial evidence and repository state
 
 - Audited main SHA `86ac2ca40a6b6345eb3746218e587fc6d9e9613b` (UIR-01 squash merge, PR #253). UIR-01 PR Validate run 555 succeeded; main run 556 (48882103284) was in progress at inspection. Check again before further implementation.
 - Open catalog PRs include CF-04B/C (#251, #252), Waves 29–35 (#243–249) and earlier waves; untouched. Recheck actual main and PRs before proceeding; do not import unmerged catalogs into the baseline.
@@ -139,3 +139,95 @@ Raw current-version fixture verifies 11 exported keys, stable synthetic member I
 Historical source identified by repository commit history: `73ab0c95eb75a112b9c9f75dace2a48b4f87c998` (parent of August 14, 2026 registry centralization `96c143f51d84306efb8c9fa1a143d14458db2130`). Read its productivity-tools.js and productivity-backup.js: original createBackup/restoreBackup and export/import UI exist; this is a genuine candidate predating the centralized registry. Still requires execution, not an exported fixture yet. Use an isolated checkout/worktree of that SHA, create synthetic state using valid IDs for that revision, export through original UI/API, then restore into current app in separate context and compare documented supported fields and migrations. Record unsupported historical keys and exact normalization. No production checkout/storage mutation.
 
 Connector-safe UIR-02E source work complete. Remaining execution: historical export/restore, missing overlay/keyboard/first-run capture, actual initial paint/resource timing, custom/holiday palette precedence. See [UIR-03 implementation preparation](ui-revision-token-work-order.md) for the next bounded source plan; no runtime token changes are authorized by this review. Preserve artifact before January 10, 2027; the archive was downloaded and verified, not committed to Git. Record any approved deferrals explicitly before closing UIR-02. Temporary diagnostic workflow remains on PR #254 until required execution completes, then remove or intentionally retain under review.
+
+## UIR-02F results
+
+**Decision on December 11, 2026 — hold UIR-03 runtime work for owner review.** The targeted checks found existing compatibility, appearance and keyboard defects. No deferrals have been approved. The 412px Pantry overflow remains reproducible in the earlier four captures. Keep the Lists workaround. This pass leaves production, catalogs and Validate unchanged.
+
+### Scope and reproduction
+
+The PR #254 starting head was `801d2756f8947ccf38069be79bfb5f17357c6db7`. Its application files matched main `86ac2ca40a6b6345eb3746218e587fc6d9e9613b`. Main Validate [48882103284](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48882103284), PR Validate [48890795703](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48890795703) and diagnostic [48890795698](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48890795698) succeeded before this pass. The temporary branch workflow was retired. Retain the earlier 02D/02E measurements. The downloaded UIR-02D.zip matched the SHA-256 above.
+
+Windows 10.0.26300, Node v24.14.1, locked Playwright 1.65.2, Chromium 159.0.8154.6, localhost only. UTC calendar fixed to December 7 at noon or December 25 for holiday tests. Desktop 1440×900 and touch emulation 375×812. Fresh isolated contexts with synthetic data only. Run from the repository root with an unused ignored checkout path.
+
+```sh
+node --version
+npm ci
+npx playwright install --with-deps chromium
+npm test
+npm run test:browser
+git clone --local --no-checkout . work.local/old
+git -C work.local/old checkout --detach 73ab0c95eb75a112b9c9f75dace2a48b4f87c998
+node tests/diagnostics/uir-02f.cjs
+```
+
+Locked install and browser install succeeded. All npm test groups passed with the existing warning about 418 ingredients unused before runtime generation. The sandbox redirected Playwright's cache, so the first browser attempt failed at launch. Using the installed browser, **36/36 passed** in 7.0 minutes. Run the collector after the browser suite because Playwright clears test-results. [Collector](../tests/diagnostics/uir-02f.cjs) sections can run separately. It shares navigation and fixture helpers with 02B. Its exit status reports collection errors. Review the measurements for product failures even after a clean exit.
+
+### Pre-registry compatibility
+
+The [historical fixture](../tests/diagnostics/fixtures/73ab0c9-backup.json) came from a clean detached clone at the SHA above. Original v1 createBackup ran in that page, including its runtime extensions. The seed supplied synthetic family, filters, stock, favorites, metric and holiday settings. The old UI scheduled the meals, checked equipment, assigned a list and switched mode. The current swap filter hid the old recipe, so the historical case used plain title search. IDs of newly scheduled entries vary on regeneration. No reviewed swap exists in this export. The archived current fixture remains the swap reference.
+
+- All ten exported strings matched immediately in an isolated current context. The external sentinel survived import and reload. An unknown overwrite in a copy was ignored. Invalid app-state JSON in a separate copy was rejected with zero storage changes.
+- December 6–8 entries retained entry IDs, `crispy-smashed-potatoes-herb-butter`, both synthetic members, servings and the December 8 guest. The day dialog showed both attendees enabled with no conflict message despite Sam's Vegan diet and the as-written butter recipe. Do not infer a reviewed adaptation or general conflict safety. Smart Shopping rendered missing ingredients.
+- Family IDs, leap-day date, diet and legacy dislike text survived. Air fryer, both favorites, metric, dark palettes, Christmas settings, Instacart membership for pasta-chickpea and the unit schema marker survived. The **old app** had already normalized two cups unsalted butter to four sticks. Vegan butter stayed 0.25 cup and cauliflower zero cups.
+- Reload added empty meal categories and as-written family diet mode plus Kitchen categories, everyday scope and empty specialty. The current export also contained the target's onboarding dismissal and legacy-unit marker, omitted by the old exporter. Explicit custom unit profiles and structured dislikes were absent from this fixture.
+- **Loss on reload** in blissful-shopping-item-profiles affected dairy-butter-unsalted, dairy-butter-salted and dairy-buttermilk. Each lost purchaseMode=package and packageSize=4, retaining store. No equivalent replacement was verified. Preserve the original file for review. The first shopping capture timed out after import. Replaying the same file with a longer automation timeout produced the shopping evidence.
+
+### Theme precedence
+
+Each viewport yielded 24 state observations. Fresh load used light with no stored theme. Settings switched to dark, wrote both palettes and retained dark after reload. Mode-only and saved default palettes resolved correctly. Missing fields used independent defaults. Legacy primary beat main, dark main worked, and background/accent/accentSecondary mapped to neutral/accent1/accent2. Short hex expanded to uppercase six-digit values. Unsupported mode and malformed JSON fell back to light. Invalid hex fell back per field while valid #ABCDEF survived. Reading malformed JSON left the original string intact. Mode, pressed control and computed color scheme agreed across all observations.
+
+**Two separate defects** affect customization. Advanced appearance computed to `display: none` in both modes (base-theme.css). The diagnostic dispatched change on hidden text inputs to exercise the actual handler. Visible editing remains blocked. Both saved palettes, inline values and Settings inputs reflected the edits. Reload and isolated backup import preserved the exported values. Normal inline declarations lost to the following important aliases and semantic definitions in theme-foundation.css, verified by matching root CSSOM rules and resolved values.
+
+| Alias → owner | Light inline → computed | Dark inline → computed |
+| --- | --- | --- |
+| --brand → --brand-primary | #13579B → #6D3B58 | #ABD123 → #D29AB9 |
+| --neutral → --surface-page | #FEAABC → #F6F0E5 | #154365 → #181412 |
+| --accent-1 → --brand-success-soft | #127755 → #DDE9DD | #987654 → #2D4230 |
+| --accent-2 → --brand-accent-soft | #BC2356 → #F4DED3 | #ACDEFF → #4C2E24 |
+
+Enabled and allowed Christmas set christmas-day metadata and default preset inline values through a dark-to-light switch. Saved custom colors and base inputs remained intact. Disabled, New Year only and ordinary-day cases left metadata absent and applied the custom inline values. Computed colors stayed mode-specific throughout.
+
+Sampled light/dark solid text contrast ratios were 13.32/15.98 on body, 14.87/12.54 on selected Recipes, 14.76/14.80 on Plan & shop, 11.20/11.27 on the curated badge and 12.69/13.26 on selected mode. Plan & shop border versus fill measured 1.55/1.62 and selected Recipes 2.70/2.42. Review where the boundary carries meaning. These samples do not establish whole-page accessibility.
+
+### Initial paint and assets
+
+One native load per cell. Each returned **44 CSS and 57 JS resource entries** with path, initiator, start, response end, duration and transfer size. The collector fixes Date alone, leaves Performance and timers native, and expands the resource buffer. First paint and first contentful paint coincided in every sample. Values below are milliseconds from navigation start, rounded. These are observations under local test load, without a performance threshold.
+
+| Viewport and storage | FP / FCP | First observed theme mutation | app.js response end | theme-foundation.css response end |
+| --- | ---: | ---: | ---: | ---: |
+| 1440 fresh | 172 | 392 light | 40 | 168 |
+| 1440 dark | 160 | 364 dark | 54 | 156 |
+| 1440 custom dark | 204 | 399 dark | 48 | 198 |
+| 375 fresh | 144 | 345 light | 50 | 139 |
+| 375 dark | 132 | 327 dark | 42 | 132 |
+| 375 custom dark | 148 | 320 dark | 63 | 150 |
+
+Separate controlled loads held JS requests for a screenshot and CSS sample, then released them. All six pre-init documents were light with --brand #111827 and no BlissfulApp. Persisted dark and custom dark finished dark. Native paint preceded the observed dark switch by about 172–204 ms. This establishes a light-first risk. The held screenshot illustrates the pre-script state and does not measure the duration or exact pixels of the native first frame.
+
+### Keyboard, focus and scroll
+
+The dialog probe focused the visible opener, used Enter then Space on successive cycles, sampled focus after opening, tested Tab from the last enabled control and Shift+Tab from the first, then pressed Escape. Each cycle recorded root count, visible dialogs after closure, exact trigger focus and window scrollY. A separate light-mode probe at each width pressed Escape immediately, including the 21st visible item settings button to exercise nonzero scroll.
+
+Direct Escape preserved scroll in all ten observations, including item settings at 258 and 797 px. Discovery ended on BODY, while Restock opened from Add Item returned focus to the separate Restock launch control. Item settings, Manage Family and the native dislike picker restored trigger focus. In the picker, Tab at the end left the document, then the next Tab returned inside the modal at both widths. This differs from reaching interactive page content behind an overlay.
+
+| Dialog | Boundary navigation and Escape outcome |
+| --- | --- |
+| Discovery | Focus escaped both ways. No trigger return. Mobile scroll moved from 260 to 794 px. |
+| Restock | Focus reached background controls. Shift+Tab moved the page from zero to 20,768 px desktop or 41,471 px mobile. Escape left it there. |
+| Item settings | Both boundaries wrapped inside. Focus and scroll returned. |
+| Manage Family | Focus escaped both ways. Trigger focus returned but mobile scroll ended at 636 px from 0 or 258 px. |
+| Dislike picker | Native modal with document focus transition described above. Focus and scroll returned. |
+
+Across 40 dialog cycles (five dialogs × two widths × two modes × two keys), initial focus entered each dialog, one root existed per target, Escape closed it and zero visible dialogs remained. Exact trigger return succeeded in 24/40. These results describe Chromium keyboard behavior, without a screen reader or physical touch device.
+
+- Settings and Local backup are disclosures. Eight keyboard exports and file chooser imports succeeded. Each trial removed the theme key before import, then confirmed successful reload, restored mode and zero changed exported values. One backup disclosure per trial. Escape after export left Settings open without restoring focus to its summary. Reload landed on BODY at 0 px desktop or 250 px mobile.
+- First-run setup is an inline card. Two independent fresh contexts per width and mode tested Skip and Save via Enter. Dark mode was selected after the card mounted. Escape left the card visible. All eight trials showed one card and none after dismissal or save plus reload. Save retained Synthetic Home. Focus fell to BODY. Mobile scroll stayed at 342 px on Skip and moved to 5 px on Save.
+
+### Evidence and disposition
+
+The delivered UIR-02F.zip (SHA-256 `dc8eb0543c6f207f7961c112b93d756d1c80ae84ab5761d0e7c0a991bb7e4a9a`) contains 69 PNGs, 60 JSON files and two passing-suite logs. The original UIR-02D.zip is separate. The archives are handoff files outside Git. The original export is also committed under tests/diagnostics/fixtures. New runs write test-results/uir-02f.
+
+- historical-backup, origin, restore, historical-checks and historical-*.png cover provenance, immediate and re-exported storage, negative tests, attendance and shopping. The initial historical-run timeout is superseded by verifyHistorical-run for the same file.
+- Width-prefixed themes and direct JSON files cover palette states and immediate Escape. The before/released pairs are controlled captures. Native files contain independent unblocked timings. Width-mode-surface files record repeated keyboard cycles and screenshots. The 69 new images exclude the earlier archive.
+- Retain the palette, initial paint, shopping metadata and keyboard findings for explicit owner disposition. The baseline is ready for connector review. UIR-03 implementation remains gated. No changes to the expansion pipelines or unrelated PRs.

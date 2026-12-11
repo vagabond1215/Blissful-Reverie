@@ -39,7 +39,7 @@ details. UIR-01 documents the design; it does not change the running app.
 - [Acceptance criteria](ui-revision-acceptance.md) — regression and browser gates.
 - [Desktop reference reconstruction](design/blissful-reverie-desktop-reference.svg) — documentation-only wireframe of the approved composition; not the original generated screenshot.
 
-Current UIR pass: **UIR-02E — archive and source review completed; targeted execution gates outstanding**. See [baseline audit](ui-revision-baseline-audit.md). UIR-01 is merged (#253). PR #254 diagnostic run 2 and Validate 559 passed: 93 screenshots (80/80 workspace matrix), 36 browser tests, seven timing groups, 13 navigation/Lists cycles and current-version synthetic backup round trip. 794 ingredients, 502 curated recipes, 1,050 runtime recipe matches observed; 22 registry keys. Pantry search median 940ms and Smart Shopping opening 3.17s under the documented method. The 412px Pantry overflow defect reproduced in all four state/theme cases; not fixed. All 93 screenshot captures, raw CSSOM/token snapshots and current synthetic backup reviewed; resource timing absent and historical backup, first-run, remaining overlay/keyboard and custom/holiday checks outstanding. Historical pre-registry candidate SHA 73ab0c9 verified by source; execution still required. Do not begin runtime UIR-03 until acceptance or explicit deferrals. Next: targeted historical/visual execution or explicit approved deferrals; archive evidence before expiry and retire temporary CI trigger. [UIR-03 source-only work order](ui-revision-token-work-order.md) now includes the exact four-field palette compatibility contract, legacy names, proposed token mapping, holiday semantics and before/after test matrix (UIR-03P); not implemented. Next required work is UIR-02F targeted execution rather than additional speculative planning. Preserve all valid saved palettes; stored defaults cannot be distinguished from deliberate custom colors without provenance. GitHub connector for documentation, source inspection, PR administration and tiny safe edits; Codex or hosted runner only for execution-dependent work. Catalog pipelines remain independent; check live main and open PRs before each pass. Existing generated-recipe separation remains a distinct follow-up.
+Current UIR pass **UIR-02F — execution recorded on PR #254, UIR-03 held for review**. See the [measured baseline and decision](ui-revision-baseline-audit.md#uir-02f-results) and [token work order](ui-revision-token-work-order.md). UIR-01 merged in #253. The archived 93 screenshots, seven timing groups, 13 navigation cycles and current backup round trip remain the comparison set. The pre-registry export restored all ten keys immediately. Reload dropped package metadata. Hidden appearance controls, overridden custom colors, a light first paint before saved dark mode and modal keyboard defects need explicit disposition. Preserve the 412px Pantry issue and the Lists workaround. Review evidence through the connector before authorizing runtime work. Keep both catalog pipelines and generated-recipe separation independent.
 
 ## Primary application destinations
 
@@ -175,12 +175,10 @@ The final 1440/375 light/dark matrix was completed on the integrated branch:
 
 ## Immediate next step
 
-Require the stabilization PR's `Validate` check before merging. The mobile Chromium
+The mobile Chromium
 pass found the sticky top bar can intercept the Pantry overflow trigger at 412 CSS
 px; use the separate Lists button in the top bar for Smart Shopping. The new tests
-cover that route, not the overflow defect. Triage the layout separately, and add a
-populated historical backup/restore fixture before extracting planner or shopping
-logic. Re-run the browser smoke matrix after any UI change.
+cover that route, not the overflow defect. Triage the layout separately. Reuse the [historical fixture](../tests/diagnostics/fixtures/73ab0c9-backup.json) and resolve the package metadata finding before extracting planner or shopping logic. Re-run the browser smoke matrix after any UI change.
 
 Generated `Ingredient Spotlight` / `Spotlight Skillet` entries still share the runtime recipe catalog path. Separating generated ideas from the trusted curated catalog remains a follow-up because that change affects planning, matching, and shopping behavior beyond this render-scale integration.
 
