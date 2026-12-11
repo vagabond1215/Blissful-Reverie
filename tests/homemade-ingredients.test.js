@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 349);
+assert.equal(recipes.length, 357);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -3668,4 +3668,121 @@ for (const expected of wave34) {
 const raisinMix34=recipes.find(r=>r.id==='homemade-oatmeal-raisin-cookie-dry-mix');
 assert(!raisinMix34.ingredients.some(i=>i.token==='fruit-raisins'));
 assert(raisinMix34.instructions.some(s=>s.includes('Raisins are added separately')));
-console.log('Verified all 349 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 35: doughnut, pastry, cobbler and flatbread mixes.
+const wave35 = [
+  {
+    "id": "homemade-buttermilk-cake-doughnut-dry-mix",
+    "slug": "baking-buttermilk-cake-doughnut-dry-mix",
+    "quantity": 379,
+    "category": "Baking Basics",
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "type": "doughnut"
+  },
+  {
+    "id": "homemade-chocolate-cake-doughnut-dry-mix",
+    "slug": "baking-chocolate-cake-doughnut-dry-mix",
+    "quantity": 354,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "doughnut"
+  },
+  {
+    "id": "homemade-sweet-tart-shell-dry-mix",
+    "slug": "baking-sweet-tart-shell-dry-mix",
+    "quantity": 272,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "pastry"
+  },
+  {
+    "id": "homemade-cinnamon-roll-dough-dry-mix",
+    "slug": "baking-cinnamon-roll-dough-dry-mix",
+    "quantity": 410,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "pastry"
+  },
+  {
+    "id": "homemade-biscuit-cobbler-topping-dry-mix",
+    "slug": "baking-biscuit-cobbler-topping-dry-mix",
+    "quantity": 234,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "cobbler"
+  },
+  {
+    "id": "homemade-cake-cobbler-topping-dry-mix",
+    "slug": "baking-cake-cobbler-topping-dry-mix",
+    "quantity": 290,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "cobbler"
+  },
+  {
+    "id": "homemade-naan-flatbread-dry-mix",
+    "slug": "baking-naan-flatbread-dry-mix",
+    "quantity": 313,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "flatbread"
+  },
+  {
+    "id": "homemade-garlic-herb-skillet-flatbread-dry-mix",
+    "slug": "baking-garlic-herb-skillet-flatbread-dry-mix",
+    "quantity": 269,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "flatbread"
+  }
+];
+for (const expected of wave35) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(i=>i.unit==='gram'));
+ assert.equal(recipe.ingredients.reduce((sum,i)=>sum+i.quantity,0),expected.quantity);
+ assert(recipe.instructions.some(s=>s.includes('not a tested shelf life')));
+ assert(recipe.instructions.some(s=>s.includes('separate from dry-mix nutrition and Pantry deductions')));
+ const tags=canonical.get(expected.slug).tags;
+ assert(tags.includes('Contains Wheat'));
+ if(expected.allergens.includes('dairy')) {assert(tags.includes('Contains Dairy'));assert(!recipe.tags.includes('Vegan'));}
+ assert(recipe.instructions.some(s=>s.includes('Do not taste raw')));
+ assert(!recipe.allergens.includes('eggs'));
+ if(expected.type==='cobbler') {
+  assert(recipe.instructions.some(s=>s.includes('Refrigerate prepared cobbler')));
+  assert(recipe.instructions.some(s=>s.includes('fruit filling are separate')));
+ }
+}
+for(const id of ['homemade-cinnamon-roll-dough-dry-mix','homemade-naan-flatbread-dry-mix']) {
+ const recipe=recipes.find(r=>r.id===id);
+ assert(!recipe.ingredients.some(i=>i.token==='baking-yeast-active-dry'));
+ assert(recipe.instructions.some(s=>/Yeast (and filling are|is a) separate addition/.test(s)));
+}
+console.log('Verified all 357 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

@@ -3264,4 +3264,101 @@ window.BLISSFUL_INGREDIENTS = [
       "Sesame"
     ]
   },
+  {
+    "slug": "baking-buttermilk-cake-doughnut-dry-mix",
+    "admissionVersion": 1,
+    "name": "Buttermilk Cake Doughnut Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-cake-doughnut-dry-mix",
+    "admissionVersion": 1,
+    "name": "Chocolate Cake Doughnut Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-sweet-tart-shell-dry-mix",
+    "admissionVersion": 1,
+    "name": "Sweet Tart Shell Dry Mix (Pâte Sucrée)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-cinnamon-roll-dough-dry-mix",
+    "admissionVersion": 1,
+    "name": "Cinnamon Roll Dough Dry Mix (Add Yeast)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-biscuit-cobbler-topping-dry-mix",
+    "admissionVersion": 1,
+    "name": "Sweet Biscuit Cobbler Topping Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-cake-cobbler-topping-dry-mix",
+    "admissionVersion": 1,
+    "name": "Brown Sugar Cake-Style Cobbler Topping Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-naan-flatbread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Naan-Style Flatbread Dry Mix (Add Yeast)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-garlic-herb-skillet-flatbread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Garlic Herb Skillet Flatbread Dry Mix (No Yeast)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Allium"
+    ]
+  },
 ];
