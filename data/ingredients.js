@@ -2387,4 +2387,122 @@ window.BLISSFUL_INGREDIENTS = [
       "Vegan"
     ]
   },
+  {
+    "slug": "spice-caraway-cabbage-seasoning",
+    "admissionVersion": 1,
+    "name": "Caraway Cabbage Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium"
+    ]
+  },
+  {
+    "slug": "spice-sumac-onion-finishing-seasoning",
+    "admissionVersion": 1,
+    "name": "Sumac Onion Finishing Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "spice-mustard-dill-potato-salad-seasoning",
+    "admissionVersion": 1,
+    "name": "Mustard Dill Potato Salad Seasoning",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Allium",
+      "Contains Mustard",
+      "Contains Celery"
+    ]
+  },
+  {
+    "slug": "dairy-chive-onion-cream-cheese-spread",
+    "admissionVersion": 1,
+    "name": "Chive Onion Cream Cheese Spread",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "dairy-everything-bagel-cream-cheese-spread",
+    "admissionVersion": 1,
+    "name": "Everything Bagel Cream Cheese Spread",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Allium",
+      "Contains Dairy",
+      "Sesame"
+    ]
+  },
+  {
+    "slug": "dairy-cranberry-walnut-cream-cheese-spread",
+    "admissionVersion": 1,
+    "name": "Cranberry Walnut Cream Cheese Spread",
+    "category": "Dairy",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-maple-tahini-dessert-drizzle",
+    "admissionVersion": 1,
+    "name": "Maple Tahini Dessert Drizzle",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Sesame"
+    ]
+  },
+  {
+    "slug": "baking-pistachio-cream-dessert-drizzle",
+    "admissionVersion": 1,
+    "name": "Pistachio Cream Dessert Drizzle",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-maple-candied-pecans",
+    "admissionVersion": 1,
+    "name": "Maple Candied Pecans",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-cranberry-pistachio-chocolate-bark",
+    "admissionVersion": 1,
+    "name": "Cranberry Pistachio Dark Chocolate Bark",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
 ];
