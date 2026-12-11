@@ -3169,4 +3169,99 @@ window.BLISSFUL_INGREDIENTS = [
       "Allium"
     ]
   },
+  {
+    "slug": "baking-snickerdoodle-dry-mix",
+    "admissionVersion": 1,
+    "name": "Snickerdoodle Cookie Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-oatmeal-raisin-cookie-dry-mix",
+    "admissionVersion": 1,
+    "name": "Oatmeal Raisin Cookie Dry Mix (Add Raisins)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-brown-sugar-blondie-dry-mix",
+    "admissionVersion": 1,
+    "name": "Brown Sugar Blondie Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-lemon-bar-shortbread-crust-dry-mix",
+    "admissionVersion": 1,
+    "name": "Lemon Bar Shortbread Crust Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-sweet-crepe-dry-mix",
+    "admissionVersion": 1,
+    "name": "Sweet Breakfast Crepe Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-apple-cinnamon-baked-oatmeal-dry-mix",
+    "admissionVersion": 1,
+    "name": "Apple Cinnamon Baked Oatmeal Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-rosemary-cracker-dry-mix",
+    "admissionVersion": 1,
+    "name": "Rosemary Olive Oil Cracker Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-sesame-cracker-dry-mix",
+    "admissionVersion": 1,
+    "name": "Sesame Seed Cracker Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Sesame"
+    ]
+  },
 ];

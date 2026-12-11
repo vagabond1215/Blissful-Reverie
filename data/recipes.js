@@ -63220,5 +63220,621 @@ window.BLISSFUL_RECIPES = [
       "wheat"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/herbed-cream-cheese-biscuits-recipe"
+  },
+  {
+    "id": "homemade-snickerdoodle-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Snickerdoodle Cookie Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 401 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-snickerdoodle-dry-mix",
+      "slug": "baking-snickerdoodle-dry-mix",
+      "quantity": 401,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 240,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cream-of-tartar",
+        "item": "Cream of Tartar",
+        "quantity": 6,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "Baking Soda",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Cream 115 g softened butter with one egg and 5 g vanilla extract; mix in the dry batch until a dough forms. Roll small balls in a separate mixture of 25 g sugar and 3 g cinnamon. Bake at 375°F/191°C for 9–12 minutes until the edges and centers are set. Added butter and egg contain dairy and egg allergens.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1474,
+      "protein": 25,
+      "carbs": 333,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/snickerdoodle-cookies-recipe"
+  },
+  {
+    "id": "homemade-oatmeal-raisin-cookie-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Oatmeal Raisin Cookie Dry Mix (Add Raisins)",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 428 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-oatmeal-raisin-cookie-dry-mix",
+      "slug": "baking-oatmeal-raisin-cookie-dry-mix",
+      "quantity": 428,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "grain-oats-gf",
+        "item": "Oats (Certified GF)",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "Brown Sugar",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 50,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-soda",
+        "item": "Baking Soda",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Use plain rolled oats. Beat 115 g softened butter, one egg and 5 g vanilla extract, then stir in the dry batch and 100 g raisins. Portion onto lined trays and bake at 350°F/177°C for 12–16 minutes until golden and set. Raisins are added separately to keep the stored mix dry. Added butter and egg contain dairy and egg allergens.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1595,
+      "protein": 31,
+      "carbs": 331,
+      "fat": 10
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/oatmeal-cookies-recipe"
+  },
+  {
+    "id": "homemade-brown-sugar-blondie-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Brown Sugar Blondie Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 355 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-brown-sugar-blondie-dry-mix",
+      "slug": "baking-brown-sugar-blondie-dry-mix",
+      "quantity": 355,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 160,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "Brown Sugar",
+        "quantity": 190,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk 115 g melted butter, one egg and 5 g vanilla extract; stir in the full dry mix, breaking up ordinary brown sugar lumps. Spread in a lined 8-inch square pan and bake at 350°F/177°C for 22–30 minutes until edges are set and a tester shows moist crumbs but no wet batter. Cool before cutting. Added egg and butter contain egg and dairy allergens.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1308,
+      "protein": 17,
+      "carbs": 305,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/blondies-recipe"
+  },
+  {
+    "id": "homemade-lemon-bar-shortbread-crust-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Lemon Bar Shortbread Crust Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 201 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-lemon-bar-shortbread-crust-dry-mix",
+      "slug": "baking-lemon-bar-shortbread-crust-dry-mix",
+      "quantity": 201,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "Powdered Sugar",
+        "quantity": 50,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Work 115 g cold butter into the batch until crumbly. Press evenly into a lined 8-inch square pan and bake at 350°F/177°C for 15–20 minutes until lightly golden. Add a separately prepared lemon filling and finish baking according to its recipe. This is the crust only, not a complete lemon bar mix; added butter contains dairy, and fillings may contain eggs or other allergens.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 738,
+      "protein": 16,
+      "carbs": 164,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/lemon-squares-recipe"
+  },
+  {
+    "id": "homemade-sweet-crepe-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Sweet Breakfast Crepe Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 167 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sweet-crepe-dry-mix",
+      "slug": "baking-sweet-crepe-dry-mix",
+      "quantity": 167,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 150,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 15,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk two eggs, 300 g milk, 15 g melted butter and 5 g vanilla extract; gradually whisk in the dry mix. Rest covered in the refrigerator for 20 minutes. Thin with a little water if needed. Swirl a thin layer in a lightly greased skillet and cook both sides until fully set. Added milk, butter and eggs contain dairy and egg allergens.",
+      "Do not taste raw batter. Refrigerate prepared food in covered portions within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 days. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 606,
+      "protein": 16,
+      "carbs": 129,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/parisian-street-vendor-crepes-recipe"
+  },
+  {
+    "id": "homemade-apple-cinnamon-baked-oatmeal-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Apple Cinnamon Baked Oatmeal Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 230 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-apple-cinnamon-baked-oatmeal-dry-mix",
+      "slug": "baking-apple-cinnamon-baked-oatmeal-dry-mix",
+      "quantity": 230,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-oats-gf",
+        "item": "Oats (Certified GF)",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "Brown Sugar",
+        "quantity": 40,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 5,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Use certified gluten-free rolled oats. Combine the dry batch with 300 g milk, one beaten egg, 30 g melted butter and 180 g chopped apple. Bake in a greased 8-inch square dish at 350°F/177°C for 30–40 minutes until set and the center reaches 160°F/71°C. Added egg and dairy are allergens. Verify all product labels for cross-contact when necessary.",
+      "Do not taste raw batter. Refrigerate prepared food in covered portions within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 days. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 847,
+      "protein": 24,
+      "carbs": 163,
+      "fat": 12
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/apple-cinnamon-baked-oatmeal-recipe"
+  },
+  {
+    "id": "homemade-rosemary-cracker-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Rosemary Olive Oil Cracker Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 208 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-rosemary-cracker-dry-mix",
+      "slug": "baking-rosemary-cracker-dry-mix",
+      "quantity": 208,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 200,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-rosemary",
+        "item": "Rosemary (Dried)",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Stir in 40 g olive oil and 85–100 g water to make a workable dough. Roll thinly on parchment, cut into small squares and prick with a fork. Bake at 400°F/204°C for about 10–16 minutes until golden and crisp throughout, checking thin edges frequently. Cool completely.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 739,
+      "protein": 21,
+      "carbs": 154,
+      "fat": 2
+    },
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.crowdedkitchen.com/homemade-rosemary-olive-oil-crackers/"
+  },
+  {
+    "id": "homemade-sesame-cracker-dry-mix",
+    "admissionVersion": 1,
+    "name": "Homemade Sesame Seed Cracker Dry Mix",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 220 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-sesame-cracker-dry-mix",
+      "slug": "baking-sesame-cracker-dry-mix",
+      "quantity": 220,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 180,
+        "unit": "gram"
+      },
+      {
+        "token": "seed-sesame",
+        "item": "Sesame Seeds",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 3,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-baking-powder",
+        "item": "Baking Powder",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use products consistent with the listed ingredients.",
+      "Whisk thoroughly and label the dry batch. Suggested untested preparation: Mix with 30 g neutral oil and 85–100 g water until a workable dough forms. Roll very thin on parchment, cut into squares and prick with a fork. Bake at 400°F/204°C for about 10–16 minutes until golden and crisp, watching closely to prevent scorching. Cool completely. Contains sesame.",
+      "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+      "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "whisk"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 858,
+      "protein": 25,
+      "carbs": 146,
+      "fat": 19
+    },
+    "allergens": [
+      "gluten",
+      "wheat",
+      "sesame"
+    ],
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/sesame-crisps-recipe"
   }
 ];
