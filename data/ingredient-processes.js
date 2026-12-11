@@ -9350,6 +9350,254 @@
         "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
       ]
     },
+    {
+      "id": "homemade-chicken-roux-gravy",
+      "name": "Homemade Chicken Stock Roux Gravy",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sauce-classic-roux",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "slug": "bev-chicken-stock",
+          "quantity": 2,
+          "unit": "cup"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "sauce-chicken-roux-gravy",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Liquid Measuring Cups",
+        "Measuring Spoons",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Warm the stock in a saucepan. In a second saucepan soften the prepared roux over low heat, stirring until smooth. Whisk in the stock gradually to avoid lumps.",
+        "Add thyme and pepper; simmer gently while stirring for 5 to 8 minutes until smooth and thickened. Taste before adding salt; stock seasoning varies.",
+        "Measure the cooked gravy. Reduce gently if above 2 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-beef-roux-gravy",
+      "name": "Homemade Beef Stock Roux Gravy",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sauce-classic-roux",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "slug": "bev-beef-stock",
+          "quantity": 2,
+          "unit": "cup"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "sauce-beef-roux-gravy",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Liquid Measuring Cups",
+        "Measuring Spoons",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Warm the stock in a saucepan. In a second saucepan soften the prepared roux over low heat, stirring until smooth. Whisk in the stock gradually to avoid lumps.",
+        "Add thyme and pepper; simmer gently while stirring for 5 to 8 minutes until smooth and thickened. Taste before adding salt; stock seasoning varies.",
+        "Measure the cooked gravy. Reduce gently if above 2 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-turkey-roux-gravy",
+      "name": "Homemade Turkey Stock Roux Gravy",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sauce-classic-roux",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "slug": "bev-turkey-stock",
+          "quantity": 2,
+          "unit": "cup"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "sauce-turkey-roux-gravy",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Liquid Measuring Cups",
+        "Measuring Spoons",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Warm the stock in a saucepan. In a second saucepan soften the prepared roux over low heat, stirring until smooth. Whisk in the stock gradually to avoid lumps.",
+        "Add thyme and pepper; simmer gently while stirring for 5 to 8 minutes until smooth and thickened. Taste before adding salt; stock seasoning varies.",
+        "Measure the cooked gravy. Reduce gently if above 2 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-mushroom-roux-gravy",
+      "name": "Homemade Fresh Mushroom Roux Gravy",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sauce-classic-roux",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "slug": "bev-mushroom-stock",
+          "quantity": 2,
+          "unit": "cup"
+        },
+        {
+          "slug": "veg-mushroom-button",
+          "quantity": 4,
+          "unit": "oz"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "sauce-mushroom-roux-gravy",
+        "quantity": 2.5,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Liquid Measuring Cups",
+        "Measuring Spoons",
+        "Instant-Read Thermometer",
+        "Skillet",
+        "Chef's Knife",
+        "Cutting Board"
+      ],
+      "instructions": [
+        "Brown sliced mushrooms in butter in a skillet until their released moisture evaporates.",
+        "Soften the prepared roux in a saucepan, gradually whisk in mushroom stock, then stir in mushrooms, thyme and pepper. Simmer 5 to 8 minutes until thickened. Check stock labels for allergens.",
+        "Measure the cooked gravy. Reduce gently if above 2.5 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-southern-sausage-gravy",
+      "name": "Homemade Southern Sausage Gravy",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "meat-pork-breakfast-sausage",
+          "quantity": 8,
+          "unit": "oz"
+        },
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "slug": "dairy-milk-whole",
+          "quantity": 2,
+          "unit": "cup"
+        },
+        {
+          "slug": "dairy-butter-unsalted",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "sauce-southern-sausage-gravy",
+        "quantity": 2.5,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Whisk",
+        "Liquid Measuring Cups",
+        "Measuring Spoons",
+        "Instant-Read Thermometer",
+        "Skillet"
+      ],
+      "instructions": [
+        "Brown and crumble the sausage in a skillet until it reaches 160°F/71°C. Remove excess rendered fat, leaving about 1 tablespoon in the skillet with the sausage.",
+        "Add the measured butter and sprinkle in flour. Stir and cook about 2 minutes, then gradually whisk in milk. Add black pepper. Simmer while stirring for 5 to 8 minutes until thickened and the flour is fully cooked. Do not taste uncooked flour mixture.",
+        "Measure the cooked gravy. Reduce gently if above 2.5 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
