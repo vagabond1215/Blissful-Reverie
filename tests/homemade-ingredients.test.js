@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 274);
+assert.equal(recipes.length, 284);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -2637,4 +2637,136 @@ for(const [baseId,finalId] of [
  assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
  assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
 }
-console.log('Verified all 274 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 26: specialty blends, cream cheese spreads, dessert drizzles and crunchy toppings.
+const wave26 = [
+  {
+    "id": "homemade-caraway-cabbage-seasoning",
+    "slug": "spice-caraway-cabbage-seasoning",
+    "quantity": 35,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-sumac-onion-finishing-seasoning",
+    "slug": "spice-sumac-onion-finishing-seasoning",
+    "quantity": 36,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-mustard-dill-potato-salad-seasoning",
+    "slug": "spice-mustard-dill-potato-salad-seasoning",
+    "quantity": 32,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "mustard",
+      "celery"
+    ]
+  },
+  {
+    "id": "homemade-chive-onion-cream-cheese-spread",
+    "slug": "dairy-chive-onion-cream-cheese-spread",
+    "quantity": 207,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-everything-bagel-cream-cheese-spread",
+    "slug": "dairy-everything-bagel-cream-cheese-spread",
+    "quantity": 206,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy",
+      "sesame"
+    ]
+  },
+  {
+    "id": "homemade-cranberry-walnut-cream-cheese-spread",
+    "slug": "dairy-cranberry-walnut-cream-cheese-spread",
+    "quantity": 256,
+    "category": "Homemade Sauces",
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-maple-tahini-dessert-drizzle",
+    "slug": "baking-maple-tahini-dessert-drizzle",
+    "quantity": 110,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "sesame"
+    ]
+  },
+  {
+    "id": "homemade-pistachio-cream-dessert-drizzle",
+    "slug": "baking-pistachio-cream-dessert-drizzle",
+    "quantity": 285,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy",
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-maple-candied-pecans",
+    "slug": "baking-maple-candied-pecans",
+    "quantity": 136,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-cranberry-pistachio-chocolate-bark",
+    "slug": "baking-cranberry-pistachio-chocolate-bark",
+    "quantity": 218,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ]
+  }
+];
+for (const expected of wave26) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ if(recipe.ingredients.every(line=>line.unit==='gram')) {
+  const mass=recipe.ingredients.reduce((sum,line)=>sum+line.quantity,0);
+  assert(recipe.makes.quantity<=mass);
+  if(recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,mass);
+ }
+ assert(recipe.instructions.some(step=>step.includes(recipe.category==='Seasoning Mixes'?'not a tested shelf life':'Not shelf-stable')));
+}
+assert(canonical.get('spice-mustard-dill-potato-salad-seasoning').tags.includes('Contains Mustard'));
+assert(canonical.get('spice-mustard-dill-potato-salad-seasoning').tags.includes('Contains Celery'));
+assert(canonical.get('dairy-cranberry-walnut-cream-cheese-spread').tags.includes('Contains Tree Nuts'));
+assert(canonical.get('dairy-everything-bagel-cream-cheese-spread').tags.includes('Sesame'));
+for(const [baseId,finalId] of [
+ ['homemade-everything-bagel-seasoning','homemade-everything-bagel-cream-cheese-spread'],
+ ['homemade-tahini','homemade-maple-tahini-dessert-drizzle'],
+ ['homemade-vanilla-bean-dessert-sauce','homemade-pistachio-cream-dessert-drizzle']
+]) {
+ const base=processById.get(baseId),final=processById.get(finalId);
+ const consumed=final.inputs.find(i=>i.slug===base.output.slug);
+ assert(consumed && consumed.unit===base.output.unit && consumed.quantity<=base.output.quantity,finalId);
+ const stock={};
+ for(const input of [...base.inputs,...final.inputs.filter(i=>i.slug!==base.output.slug)]) {
+  if(stock[input.slug]) {assert.equal(stock[input.slug].unit,input.unit);stock[input.slug].quantity+=input.quantity;}
+  else stock[input.slug]={quantity:input.quantity,unit:input.unit};
+ }
+ const first=inventoryUnits.executeProcess({inventory:stock,process:base});assert(first.ok,baseId);
+ const next=inventoryUnits.executeProcess({inventory:first.inventory,process:final});assert(next.ok,finalId);
+ assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
+ assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
+}
+console.log('Verified all 284 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

@@ -13964,6 +13964,455 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-caraway-cabbage-seasoning",
+      "name": "Homemade Caraway Cabbage Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-caraway-seed",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-onion-flakes",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-caraway-cabbage-seasoning",
+        "quantity": 35,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix well; check labels for allergens and storage requirements.",
+        "Mix whole caraway seeds with the dried aromatics. Start with 3 to 4 g per pound of cabbage; briefly warm in cooking oil, add cabbage and cook until tender. Adjust salt to taste.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-sumac-onion-finishing-seasoning",
+      "name": "Homemade Sumac Onion Finishing Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-sumac",
+          "quantity": 18,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-onion-flakes",
+          "quantity": 9,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-aleppo-flakes",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-sumac-onion-finishing-seasoning",
+        "quantity": 36,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix well; check labels for allergens and storage requirements.",
+        "Use pure unsalted ground sumac and commercially dried onion. Sprinkle 2 to 4 g over roasted vegetables or stir into fresh sliced onions with oil and lemon juice separately. The dry mix is inspired by sumac-onion preparations, not a pickling mix or traditional za'atar.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-mustard-dill-potato-salad-seasoning",
+      "name": "Homemade Mustard Dill Potato Salad Seasoning",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-mustard-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-dill",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-celery-seed-ground",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-mustard-dill-potato-salad-seasoning",
+        "quantity": 32,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh commercially dried, shelf-stable ingredients into a clean and completely dry mixing bowl. Mix well; check labels for allergens and storage requirements.",
+        "Whisk 3 to 5 g into mayonnaise or a vinegar-and-oil dressing before tossing with one pound of cooked potatoes. Adjust to taste; prepared dressing and potatoes must be refrigerated promptly. The dry mix contains no mayonnaise.",
+        "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chive-onion-cream-cheese-spread",
+      "name": "Homemade Chive Onion Cream Cheese Spread",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-chives",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-chive-onion-cream-cheese-spread",
+        "quantity": 207,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator"
+      ],
+      "instructions": [
+        "Stir dried chives, onion powder and pepper into softened cream cheese until smooth. Cover and refrigerate immediately; allow flavors to develop in the refrigerator before serving. This is a savory spread, not cream cheese frosting.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-everything-bagel-cream-cheese-spread",
+      "name": "Homemade Everything Bagel Cream Cheese Spread",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-everything-bagel-seasoning",
+          "quantity": 2,
+          "unit": "tsp"
+        }
+      ],
+      "output": {
+        "slug": "dairy-everything-bagel-cream-cheese-spread",
+        "quantity": 206,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Measuring Spoons"
+      ],
+      "instructions": [
+        "Fold measured prepared everything bagel seasoning into softened cream cheese. Cover and chill promptly. The recovered mass is estimated because the seasoning is measured by volume.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cranberry-walnut-cream-cheese-spread",
+      "name": "Homemade Cranberry Walnut Cream Cheese Spread",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-cream-cheese",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-dried-cranberries",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "nut-walnut",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "dairy-cranberry-walnut-cream-cheese-spread",
+        "quantity": 256,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Chef's Knife",
+        "Cutting Board"
+      ],
+      "instructions": [
+        "Finely chop dried cranberries and walnuts. Fold into softened cream cheese with cinnamon, then transfer to a clean covered container and refrigerate. Serve with bagels or crackers.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-maple-tahini-dessert-drizzle",
+      "name": "Homemade Maple Tahini Dessert Drizzle",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "condiment-tahini",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "slug": "sweetener-maple-syrup",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-maple-tahini-dessert-drizzle",
+        "quantity": 110,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Measuring Cups",
+        "Saucepan",
+        "Stovetop",
+        "Whisk"
+      ],
+      "instructions": [
+        "Whisk well-stirred tahini with maple syrup and salt until smooth. If needed, gently warm the covered mixture in a warm water bath, avoiding water entering the sauce. Drizzle over fruit or ice cream. Yield varies with tahini density.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-pistachio-cream-dessert-drizzle",
+      "name": "Homemade Pistachio Cream Dessert Drizzle",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-vanilla-bean-dessert-sauce",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-pistachio-paste-pure",
+          "quantity": 40,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-pistachio-cream-dessert-drizzle",
+        "quantity": 285,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Saucepan",
+        "Stovetop",
+        "Whisk"
+      ],
+      "instructions": [
+        "Warm prepared vanilla sauce gently, whisk in pure unsweetened pistachio paste until smooth and remove from heat. Do not boil. Serve warm or chill promptly; use within the remaining refrigerated life of the base. A pourable sauce, not pistachio pastry cream.",
+        "Refrigerate in a clean covered container within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Cool warmed mixtures promptly in a shallow container. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-maple-candied-pecans",
+      "name": "Homemade Maple Candied Pecans",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "nut-pecan",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-maple-syrup",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-cinnamon",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-maple-candied-pecans",
+        "quantity": 136,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Oven",
+        "Baking Sheet",
+        "Oven Mitts",
+        "Spatula"
+      ],
+      "instructions": [
+        "Heat oven to 325°F/163°C. Toss pecans with maple syrup, cinnamon and salt. Spread on a parchment-lined baking sheet and bake for about 12 to 18 minutes, stirring halfway and checking frequently to avoid scorching. Cool fully on the tray before separating; the hot coating can burn.",
+        "Cool completely and refrigerate airtight within 2 hours at 40°F/4°C or below. Use within 3 days for this conservative catalog storage guidance or sooner if an ingredient label requires it. Not shelf-stable by a tested process; discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cranberry-pistachio-chocolate-bark",
+      "name": "Homemade Cranberry Pistachio Dark Chocolate Bark",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-dark-chocolate-70-milk-soy-free",
+          "quantity": 160,
+          "unit": "gram"
+        },
+        {
+          "slug": "fruit-dried-cranberries",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "nut-pistachio",
+          "quantity": 30,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cranberry-pistachio-chocolate-bark",
+        "quantity": 218,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Mixing Spoon",
+        "Refrigerator",
+        "Microwave",
+        "Baking Sheet",
+        "Spatula",
+        "Chef's Knife",
+        "Cutting Board"
+      ],
+      "instructions": [
+        "Finely chop chocolate and melt gently in a microwave-safe bowl in short intervals, stirring between each. Spread over a parchment-lined tray, scatter chopped pistachios and dried cranberries, then chill until set. Break into pieces. This untempered home version may soften or bloom at room temperature; verify chocolate labels for milk and soy cross-contact.",
+        "Cool completely and refrigerate airtight within 2 hours at 40°F/4°C or below. Use within 3 days for this conservative catalog storage guidance or sooner if an ingredient label requires it. Not shelf-stable by a tested process; discard if moisture enters or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
