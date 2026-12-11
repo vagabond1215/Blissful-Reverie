@@ -1,4 +1,4 @@
-// UIR-02B diagnostic collector. Test tooling only; never touches a live household.
+// UIR-02C corrected diagnostic collector. Test tooling only; never touches a live household.
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
@@ -26,7 +26,8 @@ const pause = async page => {
   await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
 };
 const nav = async (page, name) => {
-  await page.locator('#primary-nav [data-view-target="' + name + '"]').click();
+  const target = page.locator('#primary-nav [data-view-target="' + name + '"]');
+  if (await target.getAttribute('aria-current') !== 'page') await target.click();
   await page.locator(viewId(name)).waitFor({ state: 'visible' });
   await pause(page);
 };
@@ -74,17 +75,33 @@ const theme = async (page, target) => {
   if (await settings.evaluate(e => e.open)) await settings.locator('summary').first().click();
   await pause(page);
 };
+// The source input is hidden in Recipes; operate the real top-bar mirror.
+// In Pantry the original input is relocated into the visible search container.
 const search = async (page, value) => {
-  const input = page.locator('#filter-search');
+  const pantry = await page.locator('#pantry-view').isVisible();
+  const input = page.locator(pantry ? '#pantry-topbar-search #filter-search' : '#recipe-topbar-search-input');
+  await input.waitFor({state:'visible'});
   await input.fill(value);
+  await page.waitForFunction(value => document.getElementById('filter-search')?.value === value, value);
   await pause(page);
+  const state = await page.evaluate(() => JSON.parse(localStorage.getItem('blissful-app-state')));
+  if ((pantry ? state.pantryFilters?.search : state.mealFilters?.search) !== value) throw new Error('Search did not reach persisted owning filter');
 };
-const schedule = async (page, card, date) => {
-  await card.getByRole('button', { name: /add .* to calendar/i }).click();
+const schedule = async (page, card, date, guests = 0) => {
+  await card.waitFor({state:'visible'});
+  const button = card.locator('.meal-card__schedule-button');
+  await button.waitFor({state:'visible'});
+  await button.click();
   const dialog = page.getByRole('dialog', { name: 'Add to calendar' });
+  await dialog.waitFor({state:'visible'});
   await dialog.getByLabel('Date', { exact: true }).fill(date);
-  await dialog.getByRole('button', { name: 'Add to calendar', exact: true }).click();
+  await dialog.locator('#schedule-dialog-guests').fill(String(guests));
+  const submit = dialog.getByRole('button', { name: 'Add to calendar', exact: true });
+  if (!(await submit.isEnabled())) throw new Error('Schedule submit disabled: ' + (await dialog.innerText()).slice(0,1000));
+  await submit.click();
   await dialog.waitFor({ state: 'hidden' });
+  const plan = await page.evaluate(() => JSON.parse(localStorage.getItem('blissful-meal-plan') || '{}'));
+  if (!JSON.stringify(plan).includes(date)) throw new Error('Scheduled date missing in persisted plan: ' + date);
 };
 const openShopping = async page => {
   const list = page.getByRole('button', { name: 'Lists', exact: true });
@@ -98,11 +115,12 @@ const openShopping = async page => {
 const seed = {
   'blissful-onboarding-dismissed': 'true',
   'blissful-measurement': 'metric',
+  'blissful-favorites': JSON.stringify(['crispy-smashed-potatoes-herb-butter']),
   'blissful-app-state': JSON.stringify({
     activeView: 'meals',
-    familyMembers: [{ id: 'synthetic-sam', name: 'Synthetic Sam', diets: ['Vegan'], birthday: '02-29' },
+    familyMembers: [{ id: 'synthetic-sam', name: 'Synthetic Sam', diets: ['Vegan'], birthday: '2000-02-29' },
       { id: 'synthetic-lee', name: 'Synthetic Lee', preferences: 'Dislikes: Cauliflower' }],
-    pantryInventory: { 'dairy-butter-unsalted': { quantity: 2, unit: 'cup' }, 'alt-butter-vegan': { quantity: 1, unit: 'cup' }, 'veg-cauliflower': { quantity: 0, unit: 'cup' } },
+    pantryInventory: { 'dairy-butter-unsalted': { quantity: 2, unit: 'cup' }, 'alt-butter-vegan': { quantity: 0.25, unit: 'cup' }, 'veg-cauliflower': { quantity: 0, unit: 'cup' } },
     mealFilters: { search: 'Crispy Smashed Potatoes with Herb Butter', familyMembers: ['synthetic-sam'], familyDietMode: 'with-swaps' }
   })
 };
@@ -118,8 +136,10 @@ async function context(viewport, data, mobile = false) {
   await page.clock.setFixedTime(new Date(report.fixedDate));
   page.on('pageerror', error => note('pageerror', error));
   await page.goto(baseURL, { waitUntil: 'networkidle' });
-  await page.locator('#meal-grid').waitFor({ state: 'visible' });
-  await page.waitForFunction(() => !!window.BlissfulApp && !!document.querySelector('#meal-grid')?.dataset.totalResults);
+  await page.waitForFunction(() => !!window.BlissfulApp && !!window.BlissfulProductivity);
+  // Backups can intentionally restore any active destination.
+  await nav(page,'meals');
+  await page.waitForFunction(() => document.querySelector('#meal-grid')?.dataset.totalResults !== undefined);
   return { ctx, page };
 }
 async function measure(label, repetitions, action, reset) {
@@ -150,27 +170,48 @@ async function run() {
   const fixtureContext = await context(desktop, seed);
   try {
     const page = fixtureContext.page;
-    await tryStep('fixture schedule reviewed recipe', async () => {
-      const card = page.locator('#meal-grid [data-recipe-id="crispy-smashed-potatoes-herb-butter"]');
-      await card.waitFor({ state: 'visible' });
-      await card.getByRole('button', { name: 'Add to favorites', exact: true }).click();
-      await schedule(page, card, '2026-12-07');
-      await schedule(page, card, '2026-12-08');
-      // Past date may be restricted; capture actual behavior, do not fabricate.
-      await tryStep('fixture past schedule', () => schedule(page, card, '2026-12-06'));
-    });
+    const reviewedCard = page.locator('#meal-grid [data-recipe-id="crispy-smashed-potatoes-herb-butter"]');
+    // Avoid an unnecessary favorite-induced rerender immediately before scheduling.
+    // A real saved favorite is already present in the seed.
+    for (const [date, guests] of [['2026-12-07',0],['2026-12-08',1],['2026-12-06',0]]) {
+      await tryStep('fixture schedule '+date, async () => {
+        const dialog = page.getByRole('dialog', {name:'Add to calendar'});
+        if (await dialog.isVisible()) { await page.keyboard.press('Escape'); await dialog.waitFor({state:'hidden'}); }
+        await schedule(page, reviewedCard, date, guests);
+      });
+    }
     await tryStep('fixture owned equipment', async () => {
       await nav(page, 'kitchen');
       const checkbox = page.locator('#kitchen-view input[type="checkbox"]:visible').first();
       await checkbox.check();
       await nav(page, 'meals');
     });
+    await tryStep('fixture list membership', async () => {
+      await nav(page,'pantry');
+      const select = page.locator('#pantry-grid .pantry-list-selector:visible').first();
+      await select.waitFor({state:'visible'});
+      const listValue = await select.locator('option').evaluateAll(opts => opts.find(o => o.value)?.value);
+      if (!listValue) throw new Error('No usable list option');
+      await select.selectOption(listValue);
+      await pause(page);
+    });
+    await tryStep('fixture return to recipes', () => nav(page,'meals'));
+    await tryStep('fixture clear browse filters', async () => {
+      await page.locator('#reset-filters').click();
+      await pause(page);
+      await search(page,'');
+    });
+    await tryStep('fixture dark appearance', () => theme(page,'dark'));
+    // Export independently so a search/theme/fixture action failure never destroys evidence.
     await tryStep('fixture backup export', async () => {
-      await search(page, '');
-      await theme(page, 'dark');
       backup = await page.evaluate(() => window.BlissfulProductivity.createBackup(localStorage));
       fs.writeFileSync(path.join(out, 'synthetic-current-backup.json'), JSON.stringify(backup, null, 2));
       report.fixture.keys = Object.keys(backup.data);
+      const plan = JSON.parse(backup.data['blissful-meal-plan'] || '{}');
+      const planText = JSON.stringify(plan);
+      report.fixture.planDates = ['2026-12-06','2026-12-07','2026-12-08'].filter(date => planText.includes(date));
+      report.fixture.reviewedRecipePresent = planText.includes('crispy-smashed-potatoes-herb-butter');
+      report.fixture.plan = plan;
       report.fixture.origin = 'Current checked-out SHA; synthetic seed plus actual UI actions; not an older-version export';
     });
     if (backup) await tryStep('backup round trip', async () => {
@@ -191,6 +232,12 @@ async function run() {
         await restored.page.reload({ waitUntil: 'networkidle' });
         const after = await restored.page.evaluate(() => window.BlissfulProductivity.createBackup(localStorage));
         report.persistence.changedKeysAfterReload = Object.keys(backup.data).filter(k => backup.data[k] !== after.data[k]);
+        report.persistence.mealPlanAfterReloadEqual = backup.data['blissful-meal-plan'] === after.data['blissful-meal-plan'];
+        report.persistence.favoritesAfterReloadEqual = backup.data['blissful-favorites'] === after.data['blissful-favorites'];
+        await nav(restored.page,'pantry');
+        const lists = await openShopping(restored.page);
+        report.persistence.restoredShoppingText = await lists.getByRole('region',{name:'Missing or Low Meal Plan Ingredients'}).innerText();
+        await lists.getByRole('button',{name:'Close Lists'}).click();
         fs.writeFileSync(path.join(out,'synthetic-restored-backup.json'), JSON.stringify(after,null,2));
       } finally { await restored.ctx.close(); }
     });
@@ -239,37 +286,40 @@ async function run() {
   await tryStep('desktop performance and lifecycle', async () => {
     const {ctx,page} = await context(desktop,backup?.data || fresh);
     try {
-      await theme(page,'light');
-      await nav(page,'meals');
-      await search(page,'');
+      await tryStep('performance theme',()=>theme(page,'light'));
+      await tryStep('performance recipe reset',async()=>{await nav(page,'meals');await page.locator('#reset-filters').click();await pause(page);await search(page,'');});
       await tryStep('search timings',()=>measure('recipe-search',10,async()=>{await search(page,'quinoa');},async()=>{await search(page,'');}));
-      await search(page,'');
+      await tryStep('search clear',()=>search(page,''));
       const fav = page.locator('#favorite-filter');
       await tryStep('filter timings',()=>measure('favorite-filter-toggle',10,async()=>{await fav.click();await pause(page);}));
-      if (await fav.getAttribute('aria-pressed')==='true') await fav.click();
+      await tryStep('filter reset',async()=>{if(await fav.getAttribute('aria-pressed')==='true')await fav.click();await pause(page);});
       await tryStep('pagination timings',()=>measure('recipe-next-page',10,async()=>{await page.locator('[data-recipe-page-action="next"]').click();await pause(page);},async()=>{const prev=page.locator('[data-recipe-page-action="previous"]');if(await prev.isEnabled())await prev.click();}));
-      await tryStep('recipe detail timings',()=>measure('recipe-detail-toggle',10,async()=>{await page.locator('#meal-grid .meal-card summary').first().click();await pause(page);}));
-      await tryStep('initial usable render timings',()=>measure('reload-to-meal-grid',10,async()=>{await page.reload({waitUntil:'domcontentloaded'});await page.waitForFunction(()=>!!document.querySelector('#meal-grid')?.dataset.totalResults);await pause(page);}));
-      await nav(page,'pantry');
-      await tryStep('pantry search timings',()=>measure('pantry-search',10,async()=>{await search(page,'butter');},async()=>{await search(page,'');}));
-      await search(page,'');
-      for(let i=0;i<10;i++){
-        for(const view of viewNames) await nav(page,view);
-        await nav(page,'pantry');
+      await tryStep('recipe detail timings',()=>measure('recipe-detail-open',10,async()=>{const summary=page.locator('#meal-grid .meal-card summary').first();await summary.click();await summary.locator('..').locator('[data-recipe-details-built="true"]').waitFor({state:'visible'});await pause(page);},async()=>{const summary=page.locator('#meal-grid .meal-card summary').first();if(await summary.evaluate(e=>e.parentElement.open))await summary.click();}));
+      await tryStep('initial usable render timings',()=>measure('reload-to-meal-grid',10,async()=>{await page.reload({waitUntil:'domcontentloaded'});await page.waitForFunction(()=>document.querySelector('#meal-grid')?.dataset.totalResults!==undefined);await pause(page);}));
+      await tryStep('pantry search timings',async()=>{await nav(page,'pantry');await measure('pantry-search',10,async()=>{await search(page,'butter');},async()=>{await search(page,'');});});
+      await tryStep('pantry search clear',()=>search(page,''));
+      const cdp=await ctx.newCDPSession(page);
+      for(let i=0;i<13;i++){
         await tryStep('shopping cycle '+i,async()=>{
+          for(const view of viewNames) await nav(page,view);
+          await nav(page,'pantry');
           const start=performance.now();
           const lists=await openShopping(page);
           const duration=performance.now()-start;
           if(i===0) await snap(page,'desktop-smart-shopping');
+          const trigger=page.getByRole('button',{name:'Lists',exact:true});
           await page.keyboard.press('Escape');
-          if(await lists.isVisible()) {
-            const close=lists.getByRole('button',{name:/close/i}).first();
-            await close.click();
-          }
+          if(await lists.isVisible()) await lists.getByRole('button',{name:'Close Lists'}).click();
           await lists.waitFor({state:'hidden'});
-          report.lifecycle.push({cycle:i,shoppingOpenMs:duration,...await metrics(page)});
+          const returnedFocus=await trigger.evaluate(e=>e===document.activeElement);
+          const counters=await cdp.send('Memory.getDOMCounters');
+          report.lifecycle.push({cycle:i,warmup:i<3,shoppingOpenMs:duration,returnedFocus,cdpDOM:counters,...await metrics(page)});
+          save();
         });
       }
+      const shoppingTimes=report.lifecycle.filter(x=>!x.warmup).map(x=>x.shoppingOpenMs).sort((a,b)=>a-b);
+      if(shoppingTimes.length===10)report.samples['smart-shopping-open']={unit:'ms',warmups:3,n:10,samples:shoppingTimes,median:(shoppingTimes[4]+shoppingTimes[5])/2,min:shoppingTimes[0],max:shoppingTimes[9]};
+      await cdp.detach();
     } finally { await ctx.close(); }
   });
   report.historicalCompatibility = 'No genuine earlier-version exported fixture generated by this collector. Current-version round trip only.';
@@ -280,5 +330,5 @@ run().catch(e=>note('fatal',e)).finally(async()=>{
   if(server)server.kill();
   save();
   console.log('UIR_BASELINE_SUMMARY '+JSON.stringify({sha:report.sha,node:report.node,chromium:report.chromium,screenshots:report.screenshots.length,matrix:report.matrix.length,samples:Object.fromEntries(Object.entries(report.samples).map(([k,v])=>[k,{n:v.n,median:v.median,min:v.min,max:v.max}])),persistence:report.persistence,overflow:report.overflow,lifecycle:report.lifecycle,errors:report.errors}));
-  if(report.errors.length || report.matrix.length!==80 || !report.persistence.equalBeforeReload || !report.persistence.rejected || !report.persistence.invalidUnchanged || !report.persistence.unknownExcluded) process.exitCode=1;
+  if(report.errors.length || report.matrix.length!==80 || report.fixture.planDates?.length!==3 || !report.fixture.reviewedRecipePresent || !report.persistence.equalBeforeReload || !report.persistence.rejected || !report.persistence.invalidUnchanged || !report.persistence.unknownExcluded || !report.persistence.mealPlanAfterReloadEqual || !report.persistence.favoritesAfterReloadEqual || Object.keys(report.samples).length!==7 || report.lifecycle.length!==13) process.exitCode=1;
 });
