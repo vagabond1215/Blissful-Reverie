@@ -9164,6 +9164,192 @@
         "Weigh the recovered batch. Use Make & add to Pantry for the measured 92 g dry batch; record actual quantities manually if recovered weight or ingredients differ materially."
       ]
     },
+    {
+      "id": "homemade-prepared-brown-gravy",
+      "name": "Prepared Brown (Beef) Gravy (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-brown-gravy-mix",
+          "quantity": 18,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-brown-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 18 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels, including the dry mix, for allergens and cross-contact; do not substitute another mix by volume.",
+        "Bring to a gentle boil over medium heat while whisking; cook about 1 minute until thickened.",
+        "Measure the finished gravy. Adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if the actual yield or ingredients differ materially, record the actual amount manually rather than using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-chicken-gravy",
+      "name": "Prepared Chicken Gravy (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-chicken-gravy-mix",
+          "quantity": 18,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-chicken-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 18 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels, including the dry mix, for allergens and cross-contact; do not substitute another mix by volume.",
+        "Bring to a gentle boil over medium heat while whisking; cook about 1 minute until thickened.",
+        "Measure the finished gravy. Adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if the actual yield or ingredients differ materially, record the actual amount manually rather than using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-turkey-gravy",
+      "name": "Prepared Turkey Gravy (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-turkey-gravy-mix",
+          "quantity": 18,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-turkey-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 18 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels, including the dry mix, for allergens and cross-contact; do not substitute another mix by volume.",
+        "Bring to a gentle boil over medium heat while whisking; cook about 1 minute until thickened.",
+        "Measure the finished gravy. Adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if the actual yield or ingredients differ materially, record the actual amount manually rather than using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-pork-gravy",
+      "name": "Prepared Pork Gravy (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-pork-gravy-mix",
+          "quantity": 18,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-pork-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 18 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels, including the dry mix, for allergens and cross-contact; do not substitute another mix by volume.",
+        "Bring to a gentle boil over medium heat while whisking; cook about 1 minute until thickened.",
+        "Measure the finished gravy. Adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if the actual yield or ingredients differ materially, record the actual amount manually rather than using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-country-white-gravy",
+      "name": "Prepared Country White Gravy (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-country-white-gravy-mix",
+          "quantity": 32,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-country-white-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 32 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels, including the dry mix, for allergens and cross-contact; do not substitute another mix by volume.",
+        "Heat over medium heat, whisking until bubbling, then simmer 5 to 7 minutes, stirring, to cook the raw wheat flour fully. Do not taste uncooked flour mixture.",
+        "Measure the finished gravy. Adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if the actual yield or ingredients differ materially, record the actual amount manually rather than using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
+    {
+      "id": "homemade-prepared-peppered-country-gravy",
+      "name": "Prepared Peppered Country Gravy (From Dry Mix)",
+      "kind": "cook",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "spice-peppered-country-gravy-mix",
+          "quantity": 32,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "sauce-peppered-country-gravy",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      "equipment": [
+        "Saucepan",
+        "Whisk",
+        "Kitchen Scale",
+        "Liquid Measuring Cups",
+        "Instant-Read Thermometer"
+      ],
+      "instructions": [
+        "Weigh 32 g of the specified dry mix and whisk into 1 cup cold tap water in a saucepan until smooth. Check all ingredient labels, including the dry mix, for allergens and cross-contact; do not substitute another mix by volume.",
+        "Heat over medium heat, whisking until bubbling, then simmer 5 to 7 minutes, stirring, to cook the raw wheat flour fully. Do not taste uncooked flour mixture.",
+        "Measure the finished gravy. Adjust to approximately 1 cup with a little boiling water if slightly short, or reduce gently if slightly over. Taste before adding salt. The recorded batch contains only the measured mix and water; if the actual yield or ingredients differ materially, record the actual amount manually rather than using the fixed-yield Pantry action.",
+        "Cool promptly in shallow containers; refrigerate within 2 hours (1 hour above 90°F/32°C), use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;

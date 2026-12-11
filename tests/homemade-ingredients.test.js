@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 170);
+assert.equal(recipes.length, 176);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -1402,4 +1402,37 @@ assert(unsaltedCF03B.ingredients.some(i=>i.token==='spice-nutritional-yeast-unsa
 assert(unsaltedCF03B.description.includes('not a verified low-sodium claim'));
 assert(!unsaltedCF03B.tags.includes('Low Sodium'));
 
-console.log('Verified all 170 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// CF-04A: exact dry-mix -> prepared gravy chains; water is measured but not deducted.
+for (const [key,dose] of [["brown",18],["chicken",18],["turkey",18],["pork",18],["country-white",32],["peppered-country",32]]) {
+  const dry=processById.get('homemade-'+key+'-gravy-mix');
+  const id='homemade-prepared-'+key+'-gravy', recipe=recipes.find(r=>r.id===id), cooked=processById.get(id);
+  assert(dry && recipe && cooked,id);
+  assert.equal(recipe.category,'Homemade Sauces');
+  assert.deepEqual(cooked.inputs,[{slug:dry.output.slug,quantity:dose,unit:'gram'}]);
+  assert.deepEqual(recipe.ingredients.filter(i=>i.pantryExempt),[{token:'recipe-ingredient-water',item:'cold tap water',quantity:1,unit:'cup',pantryExempt:true}]);
+  assert.deepEqual(cooked.output,{slug:'sauce-'+key+'-gravy',quantity:1,unit:'cup'});
+  assert.equal(dry.output.quantity,dose*4);
+  assert.notEqual(cooked.output.slug,dry.output.slug);
+  assert(recipe.instructions.some(s=>s.includes('not shelf-stable')));
+  assert(recipe.instructions.some(s=>s.includes('165°F')));
+  if(key.includes('country')) {
+    assert(recipe.allergens.includes('wheat') && recipe.allergens.includes('dairy') && recipe.allergens.includes('gluten'));
+    assert(canonical.get(cooked.output.slug).tags.includes('Contains Wheat'));
+    assert(recipe.instructions.some(s=>s.includes('cook the raw wheat flour fully')));
+  } else assert.deepEqual(recipe.allergens,['celery']);
+  const raw=Object.fromEntries(dry.inputs.map(({slug,quantity,unit})=>[slug,{quantity,unit}]));
+  const blended=inventoryUnits.executeProcess({inventory:raw,process:dry}); assert(blended.ok,id);
+  const snapshot=structuredClone(blended.inventory);
+  let current=blended;
+  for(let n=1;n<=4;n++){
+    current=inventoryUnits.executeProcess({inventory:current.inventory,process:cooked}); assert(current.ok,id);
+    assert.deepEqual(current.inventory[cooked.output.slug],{quantity:n,unit:'cup'});
+    assert.equal(current.inventory[dry.output.slug]?.quantity||0,(4-n)*dose);
+    assert(!current.inventory['recipe-ingredient-water']);
+  }
+  assert.deepEqual(blended.inventory,snapshot);
+  const failed=inventoryUnits.executeProcess({inventory:current.inventory,process:cooked}); assert(!failed.ok,id);
+  assert.deepEqual(failed.inventory,current.inventory);
+}
+
+console.log('Verified all 176 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
