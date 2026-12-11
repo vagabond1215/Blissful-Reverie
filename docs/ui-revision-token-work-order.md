@@ -36,3 +36,67 @@ Subtle borders are decorative only, not sufficient interactive boundaries. Verif
 5. On successful review, update handoff and prepare UIR-04 shared components separately. If custom theme behavior cannot be preserved without broad changes, split a tightly bounded compatibility pass and keep UIR-03 open.
 
 GitHub connector handles source inspection, this work order and documentation/PR administration. Codex or hosted runner is reserved for execution-dependent token implementation and browser verification. No direct Codex task launch available from this chat.
+
+
+## UIR-03P — source-only compatibility contract
+
+Source inspected at `2873230fd57aad3b0cb3c7ac2efdae480a295cd7`; runtime baseline is main `86ac2ca40a6b6345eb3746218e587fc6d9e9613b`. This section is a proposed implementation contract, not evidence of a runtime fix.
+
+### Exact palette inputs and ownership
+
+| Existing persisted field | Accepted legacy input names (in priority order) | Existing generated inline CSS | Existing canonical CSS target through alias |
+| --- | --- | --- | --- |
+| brand | brand, primary, main | --brand | --brand-primary |
+| neutral | neutral, background | --neutral | --surface-page |
+| accent1 | accent1, accent | --accent-1 | --brand-success-soft |
+| accent2 | accent2, accentSecondary | --accent-2 | --brand-accent-soft |
+
+`sanitizeThemePalette` accepts normalized three/six-digit hex and resolvable CSS variable references; defaults supply absent/invalid values. `readPaletteFromTokens` temporarily switches root data-theme to read the four aliases, and `ensureDefaultPalettes` caches both modes. `generateThemeTokens` writes only these four alias properties; `applyThemeTokens` sets them without inline priority. Canonical CSS declares these aliases with !important. Thus saved control values, inline values and actual computed values can diverge. Do not merely remove every !important or increase inline priority: both approaches risk inconsistent canonical and legacy consumers. Test the actual cascade and define one effective palette source of truth.
+
+The Settings inputs retain data-color-role background/main/accent1/accent2; color input events and text change events update the same mode palette; the latter rejects invalid values through normalization. Preserve label and event contracts. Mode buttons retain data-theme, aria-pressed and visible active state. Theme serialization stores `{mode,palettes:{light:{brand,accent1,accent2,neutral},dark:{...}}}` under blissful-theme. A mode change can persist a fully populated palette for both modes, even without a custom color edit. The storage shape contains no provenance flag distinguishing saved defaults from deliberate user choices.
+
+**Conservative compatibility decision proposed:** treat valid existing saved colors as user-owned, including values that happen to match a historical default. Do not rewrite them merely because the new default changes. New or missing values may use new defaults. Document any migration or explicit reset-to-new-default affordance for separate approval; do not infer intent from a hex match. Keep light/dark palettes independent and the existing backup keys/version. Avoid altering storage simply by reading or rendering a theme.
+
+### Token translation specification
+
+| Existing canonical role | Proposed light | Proposed dark | Notes |
+| --- | --- | --- | --- |
+| --surface-page | #FAF9F6 | #181C18 | Default neutral |
+| --surface-card | #FFFFFF | #222722 | Primary surface |
+| --surface-panel | #F4F3ED | #2C332B | Secondary surface |
+| --surface-raised | #F4F3ED | #2C332B | Initial candidate; validate against overlays and existing raised-card usage |
+| --brand-primary | #46613A | #9CB58A | Default primary accent |
+| --brand-soft | #E6EDDF | #354332 | Initial selected/tinted surface candidate; check chips as well |
+| proposed strong accent role | #30472B | #ADC69A | Introduce only if needed by actual consumers |
+| --text-primary | #242822 | #E9EDE5 | Primary text |
+| --text-secondary | #666D63 | #B7C3AE | Secondary text |
+| --border-subtle | #DEDFD6 | #3D483A | Decorative separation only |
+| --main-contrast | #FFFFFF | #182018 | Text on primary filled accent, not generic inverse text |
+
+The remaining existing roles (text-muted, text-inverse, panel-strong, brand accent and its soft counterpart, success/warning/danger, border-strong, focus, overlays and shadows) need explicit paired contrast evaluation; no unapproved hex value is locked here. Preserve their semantics and alias destinations initially. In particular, accent1 currently aliases a success-soft surface; translating user accent1 into success meaning or overriding semantic status colors requires deliberate compatibility review. Do not silently use custom palette choices as success/error colors. Map all existing clean/base/color/layer/glass aliases to the same canonical owner, keeping token names intact. Keep radius/spacing and selector migrations separate unless necessary to establish the token contract.
+
+### Holiday semantics and special cases
+
+`blissful-holiday-themes` stores enabled and an allowlisted array of stable holiday IDs. `getActiveHolidayThemeOverride` selects the first applicable enabled holiday for the current local date, mode and allowlist. `resolveHolidayPalette` accepts per-mode/default objects or shared preset names. Current calm/sunset/forest presets all clone defaults at initialization; do not invent distinct holiday palettes or assert existing distinct colors. Root data-holiday-theme and data-holiday-theme-label are presentation metadata; remove when override inactive. Preserve allowlist, date matching, enable/disable, base palette controls and base palette persistence. Holiday effective values must not overwrite the saved base colors. If a holiday preset is intentionally equivalent to default, validate behavior by state and computed values rather than requiring a visible color change.
+
+### Required execution matrix (before and after implementation)
+
+Use isolated loopback storage, fixed UTC date for holiday checks, record SHA/browser/viewport and actual expected/observed values. Use a genuine historical backup generated by the earlier app revision already identified in the baseline audit; do not fabricate one. Run the following scenarios before changing the owning palette code to identify existing defects, then repeat after narrowly scoped implementation.
+
+| Case | Seed / user action | Required observation |
+| --- | --- | --- |
+| Fresh light and dark | No theme storage; switch mode through Settings | Computed defaults, canonical/alias agreement, controls, document data-theme/color-scheme; persist only when expected |
+| Saved mode only / incomplete palettes | Valid mode with missing colors | Missing colors fallback without overwriting valid inputs; independent modes |
+| Legacy names | primary/main/background/accent/accentSecondary, normalized short hex | Existing sanitization priority; preserve valid values and compatible normalized serialization |
+| Invalid fields | Malformed theme JSON, invalid hex, unsupported mode | Safe documented fallback; no app crash or unrelated storage change |
+| Explicit custom palette | Four distinct valid hex colors per mode | Settings edit, inline and computed roles, actual foreground/background pairs, reload and backup restore; do not treat control value alone as success |
+| Legacy saved default-looking colors | Fully populated old palette | Preserve data; no automatic adoption based on equality; document explicit reset decision if needed |
+| Holiday enabled / allowed | Fixed 2026-12-25 UTC, christmas-day allowed | Holiday metadata and effective preset; saved base unchanged; mode switch retains state |
+| Holiday disabled / excluded / ordinary day | Same date with disabled or excluded holiday; nonholiday date | No active holiday metadata; base effective palette restored; settings persisted correctly |
+| First paint | Fresh and stored dark/custom in clean contexts | Record pre/post script/theme visual state, paint timing when available; no claim from empty resource arrays |
+| Representative controls | Both modes and custom values | Real computed text, filled button, selected, focus, borders, status badges, settings/overlays; contrast and keyboard checks |
+| Persistence | Export/reload/import in new isolated context | Registered keys, theme/holiday values, unrelated family/plan/pantry data preserved |
+
+Use desktop 1440x900 and mobile 375x812; 412px Pantry known issue remains documented, no production fix in token pass. Record computed style winners with CDP or equivalent; actual resource timing requires instrumentation that demonstrably returns entries. Include first-run, discovery, Restock, item settings, Family and backup overlay checks outstanding from UIR-02. Preserve the measured archive, keep fixture/test tooling isolated, and do not run token implementation ahead of those gates.
+
+**Next execution work order:** UIR-02F targeted evidence completion (historical export/restore, first-paint, custom/holiday behavior, missing overlays). Source planning for UIR-03 is now sufficient; further connector-only speculative design passes are not a substitute for these results. After successful review or explicit owner-approved deferrals, use a repository-capable environment for the first actual token implementation. No runtime source, test tooling or workflow altered by UIR-03P.
