@@ -2505,4 +2505,105 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Tree Nuts"
     ]
   },
+  {
+    "slug": "spice-celery-salt",
+    "admissionVersion": 1,
+    "name": "Celery Salt",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Celery"
+    ]
+  },
+  {
+    "slug": "spice-rosemary-lemon-finishing-salt",
+    "admissionVersion": 1,
+    "name": "Rosemary Lemon Finishing Salt",
+    "category": "Spice",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-coconut-candy-center",
+    "admissionVersion": 1,
+    "name": "Coconut Condensed Milk Candy Center",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Coconut",
+      "Contains Dairy"
+    ]
+  },
+  {
+    "slug": "baking-peanut-butter-candy-center",
+    "admissionVersion": 1,
+    "name": "Peanut Butter Candy Center",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Peanuts"
+    ]
+  },
+  {
+    "slug": "baking-hazelnut-praline-paste",
+    "admissionVersion": 1,
+    "name": "Hazelnut Praline Paste",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-hazelnut-praline-filling",
+    "admissionVersion": 1,
+    "name": "Chocolate Hazelnut Praline Candy Filling",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Nuts",
+      "Contains Tree Nuts"
+    ]
+  },
+  {
+    "slug": "baking-baked-cinnamon-streusel",
+    "admissionVersion": 1,
+    "name": "Baked Cinnamon Streusel Crumbs",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-baked-chocolate-crumbs",
+    "admissionVersion": 1,
+    "name": "Baked Chocolate Dessert Crumbs",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-baked-oat-crumble",
+    "admissionVersion": 1,
+    "name": "Baked Oat Maple Crumble Topping",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Contains Dairy"
+    ]
+  },
 ];

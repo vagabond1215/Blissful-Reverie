@@ -58825,5 +58825,694 @@ window.BLISSFUL_RECIPES = [
       "tree nuts"
     ],
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/cranberry-nut-chocolate-bark-recipe"
+  },
+  {
+    "id": "homemade-celery-salt",
+    "admissionVersion": 1,
+    "name": "Homemade Celery Salt",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of celery salt; estimated 32 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-celery-salt",
+      "slug": "spice-celery-salt",
+      "quantity": 32,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 24,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-celery-seed-ground",
+        "item": "Ground Celery Seed",
+        "quantity": 8,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Check all ingredient labels for allergens and storage requirements.",
+      "Stir fine salt and ground celery seed until evenly distributed. Use in small pinches in soups, potato salads or tomato juice; substitute for part of the salt rather than adding to an already salted dish.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 32,
+      "protein": 1,
+      "carbs": 3,
+      "fat": 2
+    },
+    "allergens": [
+      "celery"
+    ],
+    "sourceUrl": "https://www.delicioustable.com/flavored-infused-finishing-salts-house-seasoning/"
+  },
+  {
+    "id": "homemade-rosemary-lemon-finishing-salt",
+    "admissionVersion": 1,
+    "name": "Homemade Rosemary Lemon Finishing Salt",
+    "category": "Seasoning Mixes",
+    "description": "Original home-kitchen adaptation of rosemary lemon finishing salt; estimated 40 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-rosemary-lemon-finishing-salt",
+      "slug": "spice-rosemary-lemon-finishing-salt",
+      "quantity": 40,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 30,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-dried-rosemary",
+        "item": "Rosemary (Dried)",
+        "quantity": 4,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-lemon-peel-dried",
+        "item": "Lemon Peel (Dried)",
+        "quantity": 6,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Weigh commercially dried, shelf-stable ingredients into a clean, completely dry bowl. Check all ingredient labels for allergens and storage requirements.",
+      "Crush the commercially dried rosemary and lemon peel finely in a dry mortar. Mix with fine salt and use sparingly as a finishing salt for vegetables or roasted potatoes. Do not substitute fresh zest or herbs for the dried ingredients in the stored batch.",
+      "Store airtight in a cool dry cupboard; use a clean dry spoon. Use within 3 months for best quality or earlier if any component label requires it. This is not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "mortar-and-pestle"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Seasoning Mixes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 30,
+      "protein": 1,
+      "carbs": 6,
+      "fat": 1
+    },
+    "allergens": [],
+    "sourceUrl": "https://www.latimes.com/recipe/rosemary-lemon-salt"
+  },
+  {
+    "id": "homemade-coconut-candy-center",
+    "admissionVersion": 1,
+    "name": "Homemade Coconut Condensed Milk Candy Center",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of coconut condensed milk candy center; estimated 237 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-coconut-candy-center",
+      "slug": "baking-coconut-candy-center",
+      "quantity": 237,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-coconut-flakes-unsweetened",
+        "item": "Unsweetened Dried Coconut Flakes",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-sweetened-condensed-milk",
+        "item": "Sweetened Condensed Milk",
+        "quantity": 115,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "Powdered Sugar",
+        "quantity": 20,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-vanilla-extract",
+        "item": "Vanilla Extract",
+        "quantity": 2,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Stir unsweetened dried coconut, condensed milk, powdered sugar and vanilla until evenly combined and cohesive. Chill until firm enough to shape, then use as the center of chocolate-coated candies. This unbaked candy center is firmer than toasted coconut pastry filling.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1105,
+      "protein": 14,
+      "carbs": 99,
+      "fat": 78
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://iambaker.net/almond-joy-truffles/"
+  },
+  {
+    "id": "homemade-peanut-butter-candy-center",
+    "admissionVersion": 1,
+    "name": "Homemade Peanut Butter Candy Center",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of peanut butter candy center; estimated 166 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-peanut-butter-candy-center",
+      "slug": "baking-peanut-butter-candy-center",
+      "quantity": 166,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "condiment-peanut-butter-smooth",
+        "item": "Smooth Peanut Butter",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-powdered-sugar",
+        "item": "Powdered Sugar",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Stir smooth peanut butter, powdered sugar and salt until a soft dough forms. Chill until firm enough to portion into candy shells. Use a clean utensil and verify peanut butter labels; this center is a firm confectionery filling, not a frosting or pourable sauce.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "mixing-spoon"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 887,
+      "protein": 30,
+      "carbs": 70,
+      "fat": 60
+    },
+    "allergens": [
+      "peanuts"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/chocolate-peanut-butter-cups-recipe3-2203456"
+  },
+  {
+    "id": "homemade-hazelnut-praline-paste",
+    "admissionVersion": 1,
+    "name": "Homemade Hazelnut Praline Paste",
+    "category": "Baking Basics",
+    "description": "Original home-kitchen adaptation of hazelnut praline paste; estimated 200 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-hazelnut-praline-paste",
+      "slug": "baking-hazelnut-praline-paste",
+      "quantity": 200,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "nut-hazelnut",
+        "item": "Hazelnuts",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 90,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Use commercially roasted unsalted hazelnuts. Prepare a parchment-lined metal tray. Melt sugar gradually in a heavy dry saucepan over medium-low heat until amber, swirling carefully; avoid splashes and never touch hot caramel. Remove from heat, stir in nuts with a heat-resistant spatula and carefully spread on the tray. Let cool fully. Break into small pieces and process in a food processor rated for nuts and hard ingredients until a paste forms, pausing if the motor heats. This sweet caramelized paste is distinct from unsweetened hazelnut butter.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "stovetop"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "spatula"
+      },
+      {
+        "token": "food-processor"
+      },
+      {
+        "token": "oven-mitts"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Baking Basics",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1098,
+      "protein": 18,
+      "carbs": 110,
+      "fat": 73
+    },
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://userealbutter.com/2019/02/07/hazelnut-praline-paste-recipe/"
+  },
+  {
+    "id": "homemade-chocolate-hazelnut-praline-filling",
+    "admissionVersion": 1,
+    "name": "Homemade Chocolate Hazelnut Praline Candy Filling",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of chocolate hazelnut praline candy filling; estimated 177 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chocolate-hazelnut-praline-filling",
+      "slug": "baking-chocolate-hazelnut-praline-filling",
+      "quantity": 177,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "baking-hazelnut-praline-paste",
+        "item": "Hazelnut Praline Paste",
+        "quantity": 120,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-dark-chocolate-70-milk-soy-free",
+        "item": "Dark Baking Chocolate (70%, Milk- and Soy-Free)",
+        "quantity": 60,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Melt finely chopped dark chocolate gently in a microwave-safe bowl using short intervals. Stir in the prepared hazelnut praline paste until smooth. Cool until pipeable or scoopable, then use as a confectionery center. This cream-free filling is not chocolate hazelnut ganache; check chocolate labels for milk and soy cross-contact.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "microwave"
+      },
+      {
+        "token": "spatula"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "nutritionPerServing": {
+      "calories": 1018,
+      "protein": 16,
+      "carbs": 90,
+      "fat": 69
+    },
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ],
+    "sourceUrl": "https://www.barry-callebaut.com/en/manufacturers/barrycallebaut/recipes/delightful-filled-cookies"
+  },
+  {
+    "id": "homemade-baked-cinnamon-streusel",
+    "admissionVersion": 1,
+    "name": "Homemade Baked Cinnamon Streusel Crumbs",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of baked cinnamon streusel crumbs; estimated 210 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-baked-cinnamon-streusel",
+      "slug": "baking-baked-cinnamon-streusel",
+      "quantity": 210,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-brown-sugar",
+        "item": "Brown Sugar",
+        "quantity": 60,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 65,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Heat the oven to 350°F/177°C. Rub cold cubed butter into flour, brown sugar, cinnamon and salt until irregular crumbs form. Spread on a parchment-lined tray and bake 18 to 25 minutes, stirring once, until golden and thoroughly baked. Cool completely; never taste raw flour mixture. Use as a ready-to-eat topping rather than unbaked streusel.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "oven-mitts"
+      },
+      {
+        "token": "spatula"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1069,
+      "protein": 11,
+      "carbs": 140,
+      "fat": 53
+    },
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://bakerbettie.com/classic-streusel-topping"
+  },
+  {
+    "id": "homemade-baked-chocolate-crumbs",
+    "admissionVersion": 1,
+    "name": "Homemade Baked Chocolate Dessert Crumbs",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of baked chocolate dessert crumbs; estimated 225 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-baked-chocolate-crumbs",
+      "slug": "baking-baked-chocolate-crumbs",
+      "quantity": 225,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "Wheat Flour (All-Purpose)",
+        "quantity": 90,
+        "unit": "gram"
+      },
+      {
+        "token": "baking-cocoa-powder",
+        "item": "Cocoa Powder",
+        "quantity": 25,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-white-sugar",
+        "item": "White Sugar",
+        "quantity": 65,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 65,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 325°F/163°C. Mix flour, cocoa, sugar and salt; stir in melted butter to make small clusters. Spread on a parchment-lined tray and bake for 20 to 25 minutes, stirring halfway, until the crumbs are cooked and set. Cool completely before serving; do not taste raw flour mixture. Use as a crunchy topping for cakes or ice cream.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "oven-mitts"
+      },
+      {
+        "token": "spatula"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 1111,
+      "protein": 14,
+      "carbs": 151,
+      "fat": 57
+    },
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ],
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/chocolate-crumb-382324"
+  },
+  {
+    "id": "homemade-baked-oat-crumble",
+    "admissionVersion": 1,
+    "name": "Homemade Baked Oat Maple Crumble Topping",
+    "category": "Frostings & Glazes",
+    "description": "Original home-kitchen adaptation of baked oat maple crumble topping; estimated 175 g recovered batch and whole-batch nutrition, not physically tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-baked-oat-crumble",
+      "slug": "baking-baked-oat-crumble",
+      "quantity": 175,
+      "unit": "gram"
+    },
+    "ingredients": [
+      {
+        "token": "grain-oats-gf",
+        "item": "Oats (Certified GF)",
+        "quantity": 100,
+        "unit": "gram"
+      },
+      {
+        "token": "sweetener-maple-syrup",
+        "item": "Maple Syrup",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "Butter (Unsalted)",
+        "quantity": 45,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-cinnamon",
+        "item": "Cinnamon",
+        "quantity": 2,
+        "unit": "gram"
+      },
+      {
+        "token": "spice-table-salt",
+        "item": "Fine Table Salt",
+        "quantity": 1,
+        "unit": "gram"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 325°F/163°C. Toss certified gluten-free oats with melted butter, maple syrup, cinnamon and salt. Spread thinly on a parchment-lined tray and bake 20 to 25 minutes, stirring halfway, until evenly toasted. Cool fully to crisp. Use certified gluten-free oats and check cross-contact on all labels if gluten avoidance is needed.",
+      "Transfer to a clean covered container; refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below. Use within 3 days or the shortest remaining storage life of any prepared ingredient. Not shelf-stable; not a tested home-canning recipe.",
+      "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+    ],
+    "equipment": [
+      {
+        "token": "mixing-bowls"
+      },
+      {
+        "token": "kitchen-scale"
+      },
+      {
+        "token": "refrigerator"
+      },
+      {
+        "token": "oven"
+      },
+      {
+        "token": "baking-sheet"
+      },
+      {
+        "token": "oven-mitts"
+      },
+      {
+        "token": "spatula"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Frostings & Glazes",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 820,
+      "protein": 13,
+      "carbs": 102,
+      "fat": 43
+    },
+    "allergens": [
+      "dairy"
+    ],
+    "sourceUrl": "https://www.bakinglikeachef.com/streusel-topping-recipe/"
   }
 ];
