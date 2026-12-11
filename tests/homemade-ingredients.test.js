@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 284);
+assert.equal(recipes.length, 293);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -2769,4 +2769,128 @@ for(const [baseId,finalId] of [
  assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
  assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
 }
-console.log('Verified all 284 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 27: finishing salts, candy centers, praline paste and baked crumbs.
+const wave27 = [
+  {
+    "id": "homemade-celery-salt",
+    "slug": "spice-celery-salt",
+    "quantity": 32,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "celery"
+    ]
+  },
+  {
+    "id": "homemade-rosemary-lemon-finishing-salt",
+    "slug": "spice-rosemary-lemon-finishing-salt",
+    "quantity": 40,
+    "category": "Seasoning Mixes",
+    "allergens": []
+  },
+  {
+    "id": "homemade-coconut-candy-center",
+    "slug": "baking-coconut-candy-center",
+    "quantity": 237,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "homemade-peanut-butter-candy-center",
+    "slug": "baking-peanut-butter-candy-center",
+    "quantity": 166,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "peanuts"
+    ]
+  },
+  {
+    "id": "homemade-hazelnut-praline-paste",
+    "slug": "baking-hazelnut-praline-paste",
+    "quantity": 200,
+    "category": "Baking Basics",
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-chocolate-hazelnut-praline-filling",
+    "slug": "baking-chocolate-hazelnut-praline-filling",
+    "quantity": 177,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "nuts",
+      "tree nuts"
+    ]
+  },
+  {
+    "id": "homemade-baked-cinnamon-streusel",
+    "slug": "baking-baked-cinnamon-streusel",
+    "quantity": 210,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ]
+  },
+  {
+    "id": "homemade-baked-chocolate-crumbs",
+    "slug": "baking-baked-chocolate-crumbs",
+    "quantity": 225,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy",
+      "gluten",
+      "wheat"
+    ]
+  },
+  {
+    "id": "homemade-baked-oat-crumble",
+    "slug": "baking-baked-oat-crumble",
+    "quantity": 175,
+    "category": "Frostings & Glazes",
+    "allergens": [
+      "dairy"
+    ]
+  }
+];
+for (const expected of wave27) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(line=>line.unit==='gram'));
+ const mass=recipe.ingredients.reduce((sum,line)=>sum+line.quantity,0);
+ assert(recipe.makes.quantity<=mass);
+ if(recipe.category==='Seasoning Mixes') assert.equal(recipe.makes.quantity,mass);
+ assert(recipe.instructions.some(step=>step.includes(recipe.category==='Seasoning Mixes'?'not a tested shelf life':'Not shelf-stable')));
+}
+assert(canonical.get('spice-celery-salt').tags.includes('Contains Celery'));
+assert(canonical.get('baking-peanut-butter-candy-center').tags.includes('Contains Peanuts'));
+assert(canonical.get('baking-hazelnut-praline-paste').tags.includes('Contains Tree Nuts'));
+assert(canonical.get('baking-coconut-candy-center').tags.includes('Contains Coconut'));
+for(const id of ['homemade-baked-cinnamon-streusel','homemade-baked-chocolate-crumbs']) {
+ const recipe=recipes.find(r=>r.id===id);
+ assert(recipe.equipment.some(e=>e.token==='oven'));
+ assert(recipe.instructions.some(step=>/raw flour/i.test(step)));
+ assert(canonical.get(recipe.makes.slug).tags.includes('Contains Wheat'));
+}
+{
+ const base=processById.get('homemade-hazelnut-praline-paste'),final=processById.get('homemade-chocolate-hazelnut-praline-filling');
+ const consumed=final.inputs.find(i=>i.slug===base.output.slug);
+ assert(consumed && consumed.unit===base.output.unit && consumed.quantity<=base.output.quantity);
+ const stock={};
+ for(const input of [...base.inputs,...final.inputs.filter(i=>i.slug!==base.output.slug)]) {
+  if(stock[input.slug]) {assert.equal(stock[input.slug].unit,input.unit);stock[input.slug].quantity+=input.quantity;}
+  else stock[input.slug]={quantity:input.quantity,unit:input.unit};
+ }
+ const first=inventoryUnits.executeProcess({inventory:stock,process:base});assert(first.ok);
+ const next=inventoryUnits.executeProcess({inventory:first.inventory,process:final});assert(next.ok);
+ assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
+ assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
+}
+console.log('Verified all 293 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
