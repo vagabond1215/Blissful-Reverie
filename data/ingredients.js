@@ -2698,4 +2698,99 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Tree Nuts"
     ]
   },
+  {
+    "slug": "baking-muffin-dry-mix",
+    "admissionVersion": 1,
+    "name": "Basic Sweet Muffin Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-sugar-cookie-dry-mix",
+    "admissionVersion": 1,
+    "name": "Sugar Cookie Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-cake-dry-mix",
+    "admissionVersion": 1,
+    "name": "Chocolate Cake Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-vanilla-pudding-cook-and-serve-mix",
+    "admissionVersion": 1,
+    "name": "Vanilla Cook-and-Serve Pudding Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-pudding-cook-and-serve-mix",
+    "admissionVersion": 1,
+    "name": "Chocolate Cook-and-Serve Pudding Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-cornmeal-fish-fry-coating",
+    "admissionVersion": 1,
+    "name": "Cornmeal Fish Fry Dry Coating",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Allium",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-tempura-batter-dry-mix",
+    "admissionVersion": 1,
+    "name": "Tempura Batter Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-italian-herb-panko-coating",
+    "admissionVersion": 1,
+    "name": "Italian Herb Panko Dry Coating",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat",
+      "Allium"
+    ]
+  },
 ];

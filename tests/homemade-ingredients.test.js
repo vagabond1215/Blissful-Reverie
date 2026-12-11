@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 301);
+assert.equal(recipes.length, 309);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -3015,4 +3015,114 @@ assert(canonical.get('baking-eggless-marzipan').tags.includes('Contains Tree Nut
  assert.deepEqual(next.inventory[final.output.slug],{quantity:final.output.quantity,unit:final.output.unit});
  assert.equal(next.inventory[base.output.slug]?.quantity||0,base.output.quantity-consumed.quantity);
 }
-console.log('Verified all 301 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// Wave 29: convenience baking, cook-and-serve desserts and savory coatings.
+const wave29 = [
+  {
+    "id": "homemade-muffin-dry-mix",
+    "slug": "baking-muffin-dry-mix",
+    "quantity": 353,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bake"
+  },
+  {
+    "id": "homemade-sugar-cookie-dry-mix",
+    "slug": "baking-sugar-cookie-dry-mix",
+    "quantity": 406,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bake"
+  },
+  {
+    "id": "homemade-chocolate-cake-dry-mix",
+    "slug": "baking-chocolate-cake-dry-mix",
+    "quantity": 434,
+    "category": "Baking Basics",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "bake"
+  },
+  {
+    "id": "homemade-vanilla-pudding-cook-and-serve-mix",
+    "slug": "baking-vanilla-pudding-cook-and-serve-mix",
+    "quantity": 96,
+    "category": "Baking Basics",
+    "allergens": [],
+    "type": "pudding"
+  },
+  {
+    "id": "homemade-chocolate-pudding-cook-and-serve-mix",
+    "slug": "baking-chocolate-pudding-cook-and-serve-mix",
+    "quantity": 131,
+    "category": "Baking Basics",
+    "allergens": [],
+    "type": "pudding"
+  },
+  {
+    "id": "homemade-cornmeal-fish-fry-coating",
+    "slug": "baking-cornmeal-fish-fry-coating",
+    "quantity": 194,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "coat"
+  },
+  {
+    "id": "homemade-tempura-batter-dry-mix",
+    "slug": "baking-tempura-batter-dry-mix",
+    "quantity": 132,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "coat"
+  },
+  {
+    "id": "homemade-italian-herb-panko-coating",
+    "slug": "baking-italian-herb-panko-coating",
+    "quantity": 115,
+    "category": "Seasoning Mixes",
+    "allergens": [
+      "gluten",
+      "wheat"
+    ],
+    "type": "coat"
+  }
+];
+for (const expected of wave29) {
+ const recipe=recipes.find(r=>r.id===expected.id);
+ assert(recipe,expected.id);
+ assert.deepEqual(recipe.makes,{processId:expected.id,slug:expected.slug,quantity:expected.quantity,unit:'gram'});
+ assert.equal(recipe.category,expected.category);
+ assert.deepEqual(recipe.allergens,expected.allergens);
+ assert(recipe.ingredients.every(i=>i.unit==='gram'));
+ assert.equal(recipe.ingredients.reduce((sum,i)=>sum+i.quantity,0),expected.quantity);
+ assert(recipe.instructions.some(s=>s.includes('not a tested shelf life')));
+ assert(recipe.instructions.some(s=>s.includes('separate from dry-mix nutrition and Pantry deductions')));
+ if(expected.allergens.includes('wheat')) assert(canonical.get(expected.slug).tags.includes('Contains Wheat'));
+ if(expected.type==='bake') {
+  assert(recipe.instructions.some(s=>s.includes('Do not taste raw dough or batter')));
+  assert(recipe.instructions.some(s=>s.includes('egg and dairy')));
+ }
+ if(expected.type==='pudding') {
+  assert(recipe.instructions.some(s=>s.includes('not instant pudding')));
+  assert(recipe.instructions.some(s=>s.includes('Refrigerate prepared pudding')));
+  assert(!recipe.allergens.includes('dairy'));
+ }
+ if(expected.type==='coat') {
+  assert(recipe.instructions.some(s=>s.includes('Discard any mix that has contacted raw')));
+  assert(!recipe.allergens.includes('fish'));
+ }
+}
+console.log('Verified all 309 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');

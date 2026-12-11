@@ -15144,6 +15144,386 @@
         "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
       ]
     },
+    {
+      "id": "homemade-muffin-dry-mix",
+      "name": "Homemade Basic Sweet Muffin Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 240,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-muffin-dry-mix",
+        "quantity": 353,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use only products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Combine the whole batch with 2 eggs, 180 g milk, 75 g neutral oil and 5 g vanilla. Fold gently, divide among 12 lined muffin cups and bake at 375°F/191°C for 18–23 minutes until a tester comes out clean. Added ingredients contain egg and dairy.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-sugar-cookie-dry-mix",
+      "name": "Homemade Sugar Cookie Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-sugar-cookie-dry-mix",
+        "quantity": 406,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use only products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Beat 115 g softened butter with one egg and 5 g vanilla, then mix in the whole dry batch; chill until firm. Roll into small balls, flatten slightly and bake at 350°F/177°C for 10–14 minutes until edges are lightly golden and centers set. Added ingredients contain egg and dairy.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-cake-dry-mix",
+      "name": "Homemade Chocolate Cake Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 180,
+          "unit": "gram"
+        },
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 45,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-baking-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 3,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-cake-dry-mix",
+        "quantity": 434,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use only products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk the full batch with 2 eggs, 180 g milk, 80 g neutral oil and 5 g vanilla. Pour into a greased 9-inch round pan and bake at 350°F/177°C for 30–40 minutes until a tester comes out clean. Added ingredients contain egg and dairy.",
+        "Do not taste raw dough or batter. Preparation additions are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-vanilla-pudding-cook-and-serve-mix",
+      "name": "Homemade Vanilla Cook-and-Serve Pudding Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 65,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-vanilla-pudding-cook-and-serve-mix",
+        "quantity": 96,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use only products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk the whole batch into 500 g cold milk in a saucepan. Heat over medium, stirring until gently bubbling and thickened; cook about 1 minute, stirring constantly. Remove from heat and add 5 g vanilla extract. Added milk contains dairy. This is a cook-and-serve base, not instant pudding.",
+        "Refrigerate prepared pudding in shallow covered portions within 2 hours (1 hour above 90°F/32°C), at 40°F/4°C or below; use within 3 days. Added milk and flavorings are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-chocolate-pudding-cook-and-serve-mix",
+      "name": "Homemade Chocolate Cook-and-Serve Pudding Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "sweetener-white-sugar",
+          "quantity": 80,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cocoa-powder",
+          "quantity": 25,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-chocolate-pudding-cook-and-serve-mix",
+        "quantity": 131,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use only products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Whisk the whole batch into 500 g cold milk, heat while stirring until gently bubbling and thickened, then cook about 1 minute, stirring constantly. Remove from heat; add 5 g vanilla if desired. Added milk contains dairy. This is a cook-and-serve base, not instant pudding.",
+        "Refrigerate prepared pudding in shallow covered portions within 2 hours (1 hour above 90°F/32°C), at 40°F/4°C or below; use within 3 days. Added milk and flavorings are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-cornmeal-fish-fry-coating",
+      "name": "Homemade Cornmeal Fish Fry Dry Coating",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-cornmeal",
+          "quantity": 120,
+          "unit": "gram"
+        },
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 60,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-paprika",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 4,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-cornmeal-fish-fry-coating",
+        "quantity": 194,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use only products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Portion out the coating needed, dredge fish fillets and fry in neutral oil until the coating is cooked and fish reaches 145°F/63°C. Fish is a separate allergen; the dry coating contains no fish ingredient.",
+        "Do not taste raw coating or batter. Discard any mix that has contacted raw meat, seafood, eggs or contaminated utensils; never return used coating to the stored batch. Preparation additions and oil are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-tempura-batter-dry-mix",
+      "name": "Homemade Tempura Batter Dry Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-tempura-batter-dry-mix",
+        "quantity": 132,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use only products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Lightly stir the full mix into about 160 g ice-cold water and one beaten egg, adding cold water if needed; use immediately. Dip dry vegetables or seafood and fry in small batches until coating is cooked; fish must reach 145°F/63°C, and shellfish flesh should be pearly and opaque. Egg and seafood are separate allergens.",
+        "Do not taste raw coating or batter. Discard any mix that has contacted raw meat, seafood, eggs or contaminated utensils; never return used coating to the stored batch. Preparation additions and oil are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
+    {
+      "id": "homemade-italian-herb-panko-coating",
+      "name": "Homemade Italian Herb Panko Dry Coating",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-panko-breadcrumbs",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-parsley",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-oregano",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 3,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-table-salt",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "baking-italian-herb-panko-coating",
+        "quantity": 115,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Digital Kitchen Scale",
+        "Whisk"
+      ],
+      "instructions": [
+        "Weigh commercially dried ingredients into a clean, completely dry bowl. Check component labels for allergens and storage requirements; use only products consistent with the listed ingredients.",
+        "Whisk thoroughly and label the dry batch. Suggested untested preparation: Use plain dry panko confirmed by its label to contain wheat but no additional allergen ingredients or animal-derived ingredients. Portion out coating, dip chicken or vegetables in beaten egg, press into crumbs and bake or fry until cooked through; chicken must reach 165°F/74°C. Added egg is an allergen.",
+        "Do not taste raw coating or batter. Discard any mix that has contacted raw meat, seafood, eggs or contaminated utensils; never return used coating to the stored batch. Preparation additions and oil are separate from dry-mix nutrition and Pantry deductions.",
+        "Store unused dry mix airtight in a cool dry cupboard using a clean dry spoon. Use within 1 month for best quality or earlier according to the shortest component label; follow any component refrigeration requirement. This is not a tested shelf life. Discard if damp or spoilage is suspected.",
+        "Weigh the recovered batch. If yield differs materially or ingredients were changed, record actual quantities manually rather than using the fixed-yield Pantry action."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
