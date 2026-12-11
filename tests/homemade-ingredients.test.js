@@ -3210,8 +3210,7 @@ const wave30 = [
     "category": "Seasoning Mixes",
     "allergens": [
       "gluten",
-      "wheat",
-      "coconut"
+      "wheat"
     ],
     "type": "coat"
   }
@@ -3230,7 +3229,7 @@ for (const expected of wave30) {
  if(expected.allergens.includes('wheat')) assert(tags.includes('Contains Wheat'));
  if(expected.allergens.includes('dairy')) {assert(tags.includes('Contains Dairy'));assert(!recipe.tags.includes('Vegan'));}
  if(expected.allergens.includes('sesame')) assert(tags.includes('Sesame'));
- if(expected.allergens.includes('coconut')) assert(tags.includes('Contains Coconut'));
+ if(expected.id==='homemade-coconut-panko-coating') {assert(tags.includes('Contains Coconut'));assert(recipe.description.includes('Contains coconut'));}
  if(expected.type==='bake') assert(recipe.instructions.some(s=>s.includes('Do not taste raw dough or batter')));
  if(expected.type==='coat') {
   assert(recipe.instructions.some(s=>s.includes('Discard any portion that has contacted raw')));

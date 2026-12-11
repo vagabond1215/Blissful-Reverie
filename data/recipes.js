@@ -61274,7 +61274,7 @@ window.BLISSFUL_RECIPES = [
     "admissionVersion": 1,
     "name": "Homemade Coconut Panko Dry Coating",
     "category": "Seasoning Mixes",
-    "description": "Original home-kitchen dry-mix adaptation; estimated 143 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included.",
+    "description": "Original home-kitchen dry-mix adaptation; estimated 143 g recovered batch and whole-batch nutrition, not physically tested. Preparation additions are not included. Contains coconut; coconut is not separately tracked by the canonical allergy vocabulary.",
     "baseServings": 1,
     "makes": {
       "processId": "homemade-coconut-panko-coating",
@@ -61340,8 +61340,7 @@ window.BLISSFUL_RECIPES = [
     },
     "allergens": [
       "gluten",
-      "wheat",
-      "coconut"
+      "wheat"
     ],
     "sourceUrl": "https://sallysbakingaddiction.com/crispy-coconut-chicken-with-spicy-honey-orange-sauce/"
   }
