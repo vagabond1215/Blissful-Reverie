@@ -26,6 +26,28 @@ the deployed app, catalogs, and storage schema are unchanged. See the README for
 commands. Keep the existing manual smoke checklist for backup/restore, both themes,
 and the other flows not covered by this first automated pass.
 
+## UI Revision 2.0 (UIR series)
+
+The owner approved the widescreen Recipes mockup on December 11, 2026: warm ivory,
+botanical green, editorial headings, persistent five-destination navigation, a
+collapsible filter rail, compact recipe library and contextual selected-recipe
+details. UIR-01 documents the design; it does not change the running app.
+
+- [UI revision roadmap](ui-revision-roadmap.md) — scope, sequencing and next pass.
+- [Design system](ui-design-system.md) — proposed tokens, shared controls and layout.
+- [Workspace specifications](ui-workspace-specifications.md) — functional parity and interactions.
+- [Acceptance criteria](ui-revision-acceptance.md) — regression and browser gates.
+- [Desktop reference reconstruction](design/blissful-reverie-desktop-reference.svg) — documentation-only wireframe of the approved composition; not the original generated screenshot.
+
+Next UIR pass: **UIR-02 — baseline and dependency audit**, using a repository-capable
+local browser/runtime environment. Record a fresh main SHA, screenshots, owning
+renderers, stylesheet/script dependencies, historical backup fixture and repeatable
+performance baselines before changing presentation. Retain the existing Pantry
+overflow issue and generated-recipe separation follow-up below; UIR-01 does not
+resolve either. Catalog CF and seasonings/dessert waves remain independent; check
+live main/open PRs/Validate before each continuation. No catalog PRs were merged,
+rebased or renumbered as part of UIR-01.
+
 ## Primary application destinations
 
 The live primary navigation remains:
