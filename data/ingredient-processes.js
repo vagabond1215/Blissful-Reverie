@@ -8514,6 +8514,401 @@
         "Cool promptly in shallow containers, using an ice-water bath if needed. Refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below and use within 3 to 4 days, or freeze in measured portions. Reheat to 165°F/74°C and bring to a boil. This broth is not shelf-stable."
       ]
     },
+    {
+      "id": "homemade-turkey-gravy-mix",
+      "name": "Homemade Turkey Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "bev-turkey-bouillon",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-sage",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-turkey-gravy-mix",
+        "quantity": 72,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Use the specified bouillon dilution and allergen profile; other formulas change seasoning and allergen content. Check all ingredient labels for allergens, dates and storage directions.",
+        "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "To prepare approximately 1 cup gravy, whisk 18 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and cook about 1 minute until the starch thickens. Adjust consistency with water as needed. Taste before adding salt. The 72 g batch makes approximately 4 cups.",
+        "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+        "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 72 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
+    {
+      "id": "homemade-pork-gravy-mix",
+      "name": "Homemade Pork Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "bev-pork-bouillon",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-pork-gravy-mix",
+        "quantity": 72,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Use the specified bouillon dilution and allergen profile; other formulas change seasoning and allergen content. Check all ingredient labels for allergens, dates and storage directions.",
+        "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "To prepare approximately 1 cup gravy, whisk 18 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and cook about 1 minute until the starch thickens. Adjust consistency with water as needed. Taste before adding salt. The 72 g batch makes approximately 4 cups.",
+        "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+        "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 72 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
+    {
+      "id": "homemade-country-white-gravy-mix",
+      "name": "Homemade Country White Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-powdered-milk",
+          "quantity": 64,
+          "unit": "gram"
+        },
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-country-white-gravy-mix",
+        "quantity": 128,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Check all ingredient labels for allergens, dates and storage directions.",
+        "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "To prepare approximately 1 cup gravy, whisk 32 g of mix into 1 cup cold water until smooth. Heat over medium heat while whisking until bubbling, then simmer for 5 to 7 minutes, stirring, to cook the raw flour fully. For richer gravy, stir in 1 tablespoon butter after cooking (optional; not included in dry mix or nutrition). Do not taste uncooked flour mixture. Adjust consistency with water and taste before adding salt. The 128 g batch makes approximately 4 cups.",
+        "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+        "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 128 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
+    {
+      "id": "homemade-peppered-country-gravy-mix",
+      "name": "Homemade Peppered Country Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "dairy-powdered-milk",
+          "quantity": 60,
+          "unit": "gram"
+        },
+        {
+          "slug": "grain-wheat-flour-ap",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-peppered-country-gravy-mix",
+        "quantity": 128,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Check all ingredient labels for allergens, dates and storage directions.",
+        "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "To prepare approximately 1 cup gravy, whisk 32 g of mix into 1 cup cold water until smooth. Heat over medium heat while whisking until bubbling, then simmer for 5 to 7 minutes, stirring, to cook the raw flour fully. For richer gravy, stir in 1 tablespoon butter after cooking (optional; not included in dry mix or nutrition). Do not taste uncooked flour mixture. Adjust consistency with water and taste before adding salt. The 128 g batch makes approximately 4 cups.",
+        "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+        "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 128 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
+    {
+      "id": "homemade-mushroom-gravy-mix",
+      "name": "Homemade Mushroom Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-mushroom-powder",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-mushroom-gravy-mix",
+        "quantity": 80,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Check all ingredient labels for allergens, dates and storage directions.",
+        "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "To prepare approximately 1 cup gravy, whisk 20 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and cook about 1 minute until the starch thickens. Adjust consistency with water as needed. Taste before adding salt. The 80 g batch makes approximately 4 cups.",
+        "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+        "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 80 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
+    {
+      "id": "homemade-onion-gravy-mix",
+      "name": "Homemade Onion Gravy Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 48,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-onion-flakes",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-kosher-salt",
+          "quantity": 4,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 1,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 1,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-onion-gravy-mix",
+        "quantity": 80,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Check all ingredient labels for allergens, dates and storage directions.",
+        "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "To prepare approximately 1 cup gravy, whisk 20 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and simmer for 5 to 8 minutes to soften onion flakes. Adjust consistency with water as needed. Taste before adding salt. The 80 g batch makes approximately 4 cups.",
+        "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+        "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 80 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
+    {
+      "id": "homemade-au-jus-mix",
+      "name": "Homemade Au Jus Mix",
+      "kind": "process",
+      "buyable": true,
+      "inputs": [
+        {
+          "slug": "bev-beef-bouillon",
+          "quantity": 16,
+          "unit": "gram"
+        },
+        {
+          "slug": "baking-cornstarch",
+          "quantity": 8,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-onion-powder",
+          "quantity": 6,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-garlic-powder",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-black-pepper",
+          "quantity": 2,
+          "unit": "gram"
+        },
+        {
+          "slug": "spice-dried-thyme",
+          "quantity": 2,
+          "unit": "gram"
+        }
+      ],
+      "output": {
+        "slug": "spice-au-jus-mix",
+        "quantity": 36,
+        "unit": "gram"
+      },
+      "equipment": [
+        "Mixing Bowls",
+        "Kitchen Scale",
+        "Mixing Spoon"
+      ],
+      "instructions": [
+        "Weigh the commercially dried ingredients into a clean, completely dry mixing bowl. Stir until evenly combined, breaking up clumps. Use only dry, shelf-stable components; do not add liquid, fresh ingredients, drippings or fat to the stored mix. Use the specified bouillon dilution and allergen profile; other formulas change seasoning and allergen content. Check all ingredient labels for allergens, dates and storage directions.",
+        "Transfer to a clean, dry airtight container. Label the contents, date and allergens; store cool, dark and dry, use a dry spoon and stir before weighing. Use within 3 months for best quality or sooner if any component label requires it. This is a conservative quality target, not a tested shelf life. Discard if moisture enters or spoilage is suspected.",
+        "To prepare approximately 1 cup dipping jus, whisk 9 g of mix into 1 cup cold water in a saucepan. Bring to a gentle boil, whisking, and cook about 1 minute until the starch thickens. Keep it pourable and thin; add water if necessary. Taste before adding salt. The 36 g batch makes approximately 4 cups.",
+        "Cool cooked gravy or jus promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C); use within 3 to 4 days at 40°F/4°C or below, or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy or jus is not shelf-stable.",
+        "Weigh the recovered dry batch. Use Make & add to Pantry for the measured 36 g batch; record actual quantities manually if recovered weight or ingredients differ materially."
+      ]
+    },
   ];
 
   global.BLISSFUL_INGREDIENT_PROCESSES = processes;
