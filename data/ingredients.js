@@ -2890,4 +2890,95 @@ window.BLISSFUL_INGREDIENTS = [
       "Contains Coconut"
     ]
   },
+  {
+    "slug": "baking-pizza-crust-dry-mix",
+    "admissionVersion": 1,
+    "name": "Pizza Crust Dry Mix (Add Yeast)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-rosemary-focaccia-dry-mix",
+    "admissionVersion": 1,
+    "name": "Rosemary Focaccia Dry Mix (Add Yeast)",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-irish-style-soda-bread-dry-mix",
+    "admissionVersion": 1,
+    "name": "Irish-Style Soda Bread Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-chocolate-syrup-dry-base",
+    "admissionVersion": 1,
+    "name": "Chocolate Syrup Dry Base",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-brown-sugar-dessert-sauce-dry-base",
+    "admissionVersion": 1,
+    "name": "Brown Sugar Dessert Sauce Dry Base",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  {
+    "slug": "baking-pakora-batter-dry-mix",
+    "admissionVersion": 1,
+    "name": "Pakora Chickpea Batter Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Nightshade"
+    ]
+  },
+  {
+    "slug": "baking-hush-puppy-dry-mix",
+    "admissionVersion": 1,
+    "name": "Southern Hush Puppy Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
+  {
+    "slug": "baking-pajeon-batter-dry-mix",
+    "admissionVersion": 1,
+    "name": "Korean Pajeon Scallion Pancake Dry Mix",
+    "category": "Baking",
+    "tags": [
+      "Vegetarian",
+      "Vegan",
+      "Contains Gluten",
+      "Contains Wheat"
+    ]
+  },
 ];
