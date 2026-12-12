@@ -1383,127 +1383,21 @@
     return;
   }
 
-  const THEME_STORAGE_KEY = 'blissful-theme';
-  const HOLIDAY_THEME_STORAGE_KEY = 'blissful-holiday-themes';
-  let lastPersistedHolidayThemes = null;
-  const DEFAULT_THEME_PALETTES = { light: null, dark: null };
-
-  const DEFAULT_MODE = 'light';
-  const AVAILABLE_MODES = ['light', 'dark'];
-  let lastPersistedTheme = null;
+  const {
+    THEME_STORAGE_KEY, HOLIDAY_THEME_STORAGE_KEY, AVAILABLE_MODES, resolveFallbackMode,
+    normalizeHexColor, resolveThemeColor, hexToRgb, contrastRatio, sanitizeThemePalette, sanitizeThemePalettes,
+    themePreferences, holidayThemePreferences, HOLIDAY_DEFINITIONS, holidayDefinitionLookup,
+    getHolidaysForDate, resolveHolidayOverride, applyAppearance,
+  } = window.BlissfulTheme;
+  let lastPersistedTheme = JSON.stringify(themePreferences);
+  let lastPersistedHolidayThemes = JSON.stringify(holidayThemePreferences);
 
   const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
   const clamp01 = (value) => clamp(value, 0, 1);
 
-  const normalizeHexColor = (value) => {
-    if (typeof value !== 'string') {
-      return null;
-    }
-    let hex = value.trim();
-    if (!hex) {
-      return null;
-    }
-    if (!hex.startsWith('#')) {
-      hex = `#${hex}`;
-    }
-    const match = hex.match(/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/);
-    if (!match) {
-      return null;
-    }
-    if (hex.length === 4) {
-      hex = `#${hex[1]}${hex[1]}${hex[2]}${hex[2]}${hex[3]}${hex[3]}`;
-    }
-    return hex.toUpperCase();
-  };
-
   const componentToHex = (component) => Math.round(clamp(component, 0, 255)).toString(16).padStart(2, '0');
 
   const rgbToHex = ({ r, g, b }) => `#${componentToHex(r)}${componentToHex(g)}${componentToHex(b)}`.toUpperCase();
-
-  const hexToRgb = (value) => {
-    const normalized = normalizeHexColor(value);
-    if (!normalized) {
-      return null;
-    }
-    const r = parseInt(normalized.slice(1, 3), 16);
-    const g = parseInt(normalized.slice(3, 5), 16);
-    const b = parseInt(normalized.slice(5, 7), 16);
-    return { r, g, b, hex: normalized };
-  };
-
-  const resolveThemeColor = (value, fallbackToken) => {
-    const normalized = normalizeHexColor(value);
-    if (normalized) {
-      return normalized;
-    }
-    if (typeof document !== 'undefined') {
-      const root = document.documentElement;
-      if (root) {
-        const style = getComputedStyle(root);
-        if (typeof value === 'string') {
-          const tokenMatch = value.trim().match(/^var\((--[\w-]+)\)$/);
-          if (tokenMatch) {
-            const tokenValue = style.getPropertyValue(tokenMatch[1]).trim();
-            const tokenHex = normalizeHexColor(tokenValue);
-            if (tokenHex) {
-              return tokenHex;
-            }
-          }
-        }
-        if (fallbackToken) {
-          const fallbackValue = style.getPropertyValue(fallbackToken).trim();
-          const fallbackHex = normalizeHexColor(fallbackValue);
-          if (fallbackHex) {
-            return fallbackHex;
-          }
-        }
-      }
-    }
-    return null;
-  };
-
-  const readPaletteFromTokens = (mode) => {
-    if (typeof document === 'undefined') {
-      return null;
-    }
-    const root = document.documentElement;
-    if (!root) {
-      return null;
-    }
-    const initialTheme = root.getAttribute('data-theme');
-    const targetTheme = mode === 'dark' ? 'dark' : 'light';
-    if (initialTheme !== targetTheme) {
-      if (targetTheme) {
-        root.setAttribute('data-theme', targetTheme);
-      } else {
-        root.removeAttribute('data-theme');
-      }
-    }
-    const style = getComputedStyle(root);
-    const palette = {
-      brand: normalizeHexColor(style.getPropertyValue('--brand')) || undefined,
-      accent1: normalizeHexColor(style.getPropertyValue('--accent-1')) || undefined,
-      accent2: normalizeHexColor(style.getPropertyValue('--accent-2')) || undefined,
-      neutral: normalizeHexColor(style.getPropertyValue('--neutral')) || undefined,
-    };
-    if (initialTheme !== targetTheme) {
-      if (initialTheme) {
-        root.setAttribute('data-theme', initialTheme);
-      } else {
-        root.removeAttribute('data-theme');
-      }
-    }
-    return palette;
-  };
-
-  const ensureDefaultPalettes = () => {
-    if (!DEFAULT_THEME_PALETTES.light) {
-      DEFAULT_THEME_PALETTES.light = readPaletteFromTokens('light');
-    }
-    if (!DEFAULT_THEME_PALETTES.dark) {
-      DEFAULT_THEME_PALETTES.dark = readPaletteFromTokens('dark');
-    }
-  };
 
   const rgbToHsl = ({ r, g, b }) => {
     const rNorm = r / 255;
@@ -1579,25 +1473,6 @@
 
   const toRgba = (rgb, alpha) => `rgba(${rgb.r}, ${rgb.g}, ${rgb.b}, ${Math.round(clamp01(alpha) * 1000) / 1000})`;
 
-  const relativeLuminance = ({ r, g, b }) => {
-    const transform = (channel) => {
-      const value = channel / 255;
-      return value <= 0.03928 ? value / 12.92 : Math.pow((value + 0.055) / 1.055, 2.4);
-    };
-    const rLin = transform(r);
-    const gLin = transform(g);
-    const bLin = transform(b);
-    return 0.2126 * rLin + 0.7152 * gLin + 0.0722 * bLin;
-  };
-
-  const contrastRatio = (foreground, background) => {
-    const lumA = relativeLuminance(foreground);
-    const lumB = relativeLuminance(background);
-    const light = Math.max(lumA, lumB);
-    const dark = Math.min(lumA, lumB);
-    return (light + 0.05) / (dark + 0.05);
-  };
-
   const getReadableTextColor = (background, candidates) => {
     const palette = Array.isArray(candidates) && candidates.length
       ? candidates
@@ -1637,41 +1512,6 @@
       return toRgba(fallbackRgb, alpha);
     }
     return toRgba(rgb, alpha);
-  };
-
-  const sanitizeThemePalette = (palette, mode) => {
-    ensureDefaultPalettes();
-    const defaults = DEFAULT_THEME_PALETTES[mode] || DEFAULT_THEME_PALETTES.light || {};
-    const brand =
-      resolveThemeColor(palette?.brand)
-      || resolveThemeColor(palette?.primary)
-      || resolveThemeColor(palette?.main)
-      || defaults.brand
-      || resolveThemeColor('var(--brand)', '--brand');
-    const accent1 =
-      resolveThemeColor(palette?.accent1)
-      || resolveThemeColor(palette?.accent)
-      || defaults.accent1
-      || resolveThemeColor('var(--accent-1)', '--accent-1');
-    const accent2 =
-      resolveThemeColor(palette?.accent2)
-      || resolveThemeColor(palette?.accentSecondary)
-      || defaults.accent2
-      || resolveThemeColor('var(--accent-2)', '--accent-2');
-    const neutral =
-      resolveThemeColor(palette?.neutral)
-      || resolveThemeColor(palette?.background)
-      || defaults.neutral
-      || resolveThemeColor('var(--neutral)', '--neutral');
-    return { brand, accent1, accent2, neutral };
-  };
-
-  const sanitizeThemePalettes = (palettes) => {
-    const result = {};
-    AVAILABLE_MODES.forEach((mode) => {
-      result[mode] = sanitizeThemePalette(palettes?.[mode], mode);
-    });
-    return result;
   };
 
   const resolvePaletteRoleKey = (role) => {
@@ -1860,38 +1700,6 @@
     'Saturday',
   ];
 
-  const resolveFallbackMode = () =>
-    AVAILABLE_MODES.includes(DEFAULT_MODE) ? DEFAULT_MODE : AVAILABLE_MODES[0];
-
-  const loadThemePreferences = () => {
-    const fallbackMode = resolveFallbackMode();
-    ensureDefaultPalettes();
-    const fallbackPalettes = sanitizeThemePalettes(DEFAULT_THEME_PALETTES);
-    const fallback = { mode: fallbackMode, palettes: fallbackPalettes };
-    try {
-      const storedRaw = localStorage.getItem(THEME_STORAGE_KEY);
-      if (!storedRaw) {
-        lastPersistedTheme = null;
-        return fallback;
-      }
-      const stored = JSON.parse(storedRaw);
-      if (!stored || typeof stored !== 'object') {
-        lastPersistedTheme = null;
-        return fallback;
-      }
-      const mode = AVAILABLE_MODES.includes(stored.mode) ? stored.mode : fallbackMode;
-      const palettes = sanitizeThemePalettes(stored.palettes);
-      lastPersistedTheme = JSON.stringify({ mode, palettes });
-      return { mode, palettes };
-    } catch (error) {
-      console.warn('Unable to read saved theme preferences.', error);
-      lastPersistedTheme = null;
-      return fallback;
-    }
-  };
-
-  const themePreferences = loadThemePreferences();
-
   const loadMeasurementPreference = () => {
     try {
       const stored = localStorage.getItem(MEASUREMENT_STORAGE_KEY);
@@ -1953,173 +1761,6 @@
     const result = new Date(date);
     result.setMonth(result.getMonth() + months);
     return result;
-  };
-
-  const getNthWeekdayOfMonth = (year, monthIndex, weekday, occurrence) => {
-    if (
-      !Number.isFinite(year)
-      || !Number.isFinite(monthIndex)
-      || !Number.isFinite(weekday)
-      || !Number.isFinite(occurrence)
-    ) {
-      return null;
-    }
-    const firstDay = new Date(year, monthIndex, 1);
-    const offset = (weekday - firstDay.getDay() + 7) % 7;
-    const day = 1 + offset + (occurrence - 1) * 7;
-    return new Date(year, monthIndex, day);
-  };
-
-  const getLastWeekdayOfMonth = (year, monthIndex, weekday) => {
-    if (!Number.isFinite(year) || !Number.isFinite(monthIndex) || !Number.isFinite(weekday)) {
-      return null;
-    }
-    const lastDay = new Date(year, monthIndex + 1, 0);
-    const diff = (lastDay.getDay() - weekday + 7) % 7;
-    const day = lastDay.getDate() - diff;
-    return new Date(year, monthIndex, day);
-  };
-
-  const HOLIDAY_DEFINITIONS = [
-    { id: 'new-years-day', label: "New Year's Day", getDate: (year) => new Date(year, 0, 1) },
-    {
-      id: 'martin-luther-king-jr-day',
-      label: 'Martin Luther King Jr. Day',
-      getDate: (year) => getNthWeekdayOfMonth(year, 0, 1, 3),
-    },
-    { id: 'valentines-day', label: "Valentine's Day", getDate: (year) => new Date(year, 1, 14) },
-    {
-      id: 'presidents-day',
-      label: "Presidents' Day",
-      getDate: (year) => getNthWeekdayOfMonth(year, 1, 1, 3),
-    },
-    { id: 'st-patricks-day', label: "St. Patrick's Day", getDate: (year) => new Date(year, 2, 17) },
-    {
-      id: 'mothers-day',
-      label: "Mother's Day",
-      getDate: (year) => getNthWeekdayOfMonth(year, 4, 0, 2),
-    },
-    {
-      id: 'memorial-day',
-      label: 'Memorial Day',
-      getDate: (year) => getLastWeekdayOfMonth(year, 4, 1),
-    },
-    { id: 'juneteenth', label: 'Juneteenth', getDate: (year) => new Date(year, 5, 19) },
-    {
-      id: 'independence-day',
-      label: 'Independence Day',
-      getDate: (year) => new Date(year, 6, 4),
-    },
-    {
-      id: 'labor-day',
-      label: 'Labor Day',
-      getDate: (year) => getNthWeekdayOfMonth(year, 8, 1, 1),
-    },
-    { id: 'halloween', label: 'Halloween', getDate: (year) => new Date(year, 9, 31) },
-    {
-      id: 'thanksgiving-day',
-      label: 'Thanksgiving',
-      getDate: (year) => getNthWeekdayOfMonth(year, 10, 4, 4),
-    },
-    { id: 'christmas-eve', label: 'Christmas Eve', getDate: (year) => new Date(year, 11, 24) },
-    { id: 'christmas-day', label: 'Christmas Day', getDate: (year) => new Date(year, 11, 25) },
-    { id: 'new-years-eve', label: "New Year's Eve", getDate: (year) => new Date(year, 11, 31) },
-  ];
-
-  const holidayDefinitionLookup = new Map(
-    HOLIDAY_DEFINITIONS.map((definition) => [definition.id, definition]),
-  );
-  const HOLIDAY_DEFAULT_SELECTIONS = HOLIDAY_DEFINITIONS.map((definition) => definition.id);
-
-  const loadHolidayThemePreferences = () => {
-    const fallback = { enabled: false, holidays: HOLIDAY_DEFAULT_SELECTIONS.slice() };
-    try {
-      const storedRaw = localStorage.getItem(HOLIDAY_THEME_STORAGE_KEY);
-      if (!storedRaw) {
-        lastPersistedHolidayThemes = null;
-        return fallback;
-      }
-      const stored = JSON.parse(storedRaw);
-      if (!stored || typeof stored !== 'object') {
-        return fallback;
-      }
-      const enabled = stored.enabled === true;
-      const holidays = Array.isArray(stored.holidays)
-        ? stored.holidays.filter((id) => holidayDefinitionLookup.has(id))
-        : fallback.holidays.slice();
-      lastPersistedHolidayThemes = storedRaw;
-      return { enabled, holidays };
-    } catch (error) {
-      console.warn('Unable to read holiday theme preferences.', error);
-      return fallback;
-    }
-  };
-
-  const holidayThemePreferences = loadHolidayThemePreferences();
-
-  const clonePalette = (palette) => (palette ? { ...palette } : null);
-  const createPresetFromDefaults = () => {
-    ensureDefaultPalettes();
-    return {
-      light: clonePalette(DEFAULT_THEME_PALETTES.light),
-      dark: clonePalette(DEFAULT_THEME_PALETTES.dark),
-    };
-  };
-
-  const SHARED_THEME_PRESETS = {
-    calm: createPresetFromDefaults(),
-    sunset: createPresetFromDefaults(),
-    forest: createPresetFromDefaults(),
-  };
-
-  const HOLIDAY_THEME_OVERRIDES = {
-    'new-years-day': 'calm',
-    'martin-luther-king-jr-day': 'calm',
-    'valentines-day': 'sunset',
-    'presidents-day': 'calm',
-    'st-patricks-day': 'forest',
-    'mothers-day': 'sunset',
-    'memorial-day': 'calm',
-    'juneteenth': 'sunset',
-    'independence-day': 'calm',
-    'labor-day': 'forest',
-    halloween: 'sunset',
-    'thanksgiving-day': 'forest',
-    'christmas-eve': 'calm',
-    'christmas-day': 'calm',
-    'new-years-eve': 'calm',
-  };
-
-  const holidayCache = new Map();
-
-  const getHolidaysForDate = (date) => {
-    if (!(date instanceof Date)) {
-      return [];
-    }
-    const year = date.getFullYear();
-    if (!holidayCache.has(year)) {
-      const yearMap = new Map();
-      HOLIDAY_DEFINITIONS.forEach((definition) => {
-        if (!definition || typeof definition.getDate !== 'function') {
-          return;
-        }
-        const resolved = definition.getDate(year);
-        if (!(resolved instanceof Date) || Number.isNaN(resolved.getTime())) {
-          return;
-        }
-        const iso = toISODateString(resolved);
-        if (!iso) {
-          return;
-        }
-        const entries = yearMap.get(iso) || [];
-        entries.push(definition);
-        yearMap.set(iso, entries);
-      });
-      holidayCache.set(year, yearMap);
-    }
-    const iso = toISODateString(date);
-    const entries = holidayCache.get(year).get(iso);
-    return Array.isArray(entries) ? entries.slice() : [];
   };
 
   const getHolidayLabelsForDate = (date) =>
@@ -4641,14 +4282,6 @@
     return null;
   };
 
-  const setDocumentThemeAttributes = (mode) => {
-    const theme = AVAILABLE_MODES.includes(mode) ? mode : DEFAULT_MODE;
-    if (document.documentElement.dataset.theme !== theme) {
-      document.documentElement.dataset.theme = theme;
-    }
-    delete document.documentElement.dataset.mode;
-  };
-
   const ensureHolidayThemeAllowList = () => {
     if (state.holidayThemeAllowList instanceof Set) {
       return state.holidayThemeAllowList;
@@ -4661,66 +4294,8 @@
     return list;
   };
 
-  const resolveHolidayPalette = (holidayId, mode) => {
-    const override = HOLIDAY_THEME_OVERRIDES[holidayId];
-    if (!override) {
-      return null;
-    }
-    if (typeof override === 'object' && !Array.isArray(override)) {
-      if (override[mode]) {
-        return sanitizeThemePalette(override[mode], mode);
-      }
-      if (override.default) {
-        return sanitizeThemePalette(override.default, mode);
-      }
-    }
-    if (typeof override === 'string') {
-      const preset = SHARED_THEME_PRESETS[override];
-      if (preset) {
-        const palette = preset[mode] || preset.default;
-        if (palette) {
-          return sanitizeThemePalette(palette, mode);
-        }
-      }
-    }
-    return null;
-  };
-
-  const getActiveHolidayThemeOverride = (date = new Date()) => {
-    if (!state.holidayThemesEnabled) {
-      return null;
-    }
-    const allowList = ensureHolidayThemeAllowList();
-    if (!(allowList instanceof Set) || allowList.size === 0) {
-      return null;
-    }
-    const holidaysToday = getHolidaysForDate(date);
-    if (!holidaysToday.length) {
-      return null;
-    }
-    const activeHoliday = holidaysToday.find((holiday) => allowList.has(holiday.id));
-    if (!activeHoliday) {
-      return null;
-    }
-    const palette = resolveHolidayPalette(activeHoliday.id, state.themeMode);
-    if (!palette) {
-      return null;
-    }
-    return { id: activeHoliday.id, label: activeHoliday.label, palette };
-  };
-
-  const applyHolidayThemeDataset = (override) => {
-    if (override && override.id) {
-      document.documentElement.dataset.holidayTheme = override.id;
-      document.documentElement.setAttribute(
-        'data-holiday-theme-label',
-        override.label || '',
-      );
-    } else {
-      delete document.documentElement.dataset.holidayTheme;
-      document.documentElement.removeAttribute('data-holiday-theme-label');
-    }
-  };
+  const getActiveHolidayThemeOverride = () =>
+    resolveHolidayOverride(state.themeMode, state.holidayThemesEnabled, ensureHolidayThemeAllowList());
 
   const renderHolidayThemeStatus = () => {
     if (!elements.holidayThemeStatus) {
@@ -5000,7 +4575,7 @@
       const filtered = selected.filter((id) => holidayDefinitionLookup.has(id));
       state.holidayThemeAllowList = new Set(filtered);
       persistHolidayThemePreferences();
-      applyColorTheme();
+      applyColorTheme(false);
       updateHolidayThemeToggle();
       closeHolidayThemeDialog({ restoreFocus: true });
     });
@@ -5220,23 +4795,6 @@
     return sanitized;
   };
 
-  const generateThemeTokens = (mode, palette) => {
-    const sanitized = sanitizeThemePalette(palette, mode);
-    const { brand, accent1, accent2, neutral } = sanitized;
-    return {
-      '--brand': brand,
-      '--accent-1': accent1,
-      '--accent-2': accent2,
-      '--neutral': neutral,
-    };
-  };
-
-  const applyThemeTokens = (tokens) => {
-    const root = document.documentElement;
-    Object.entries(tokens).forEach(([property, value]) => {
-      root.style.setProperty(property, value);
-    });
-  };
 
   const getSerializedThemeState = () =>
     JSON.stringify({ mode: state.themeMode, palettes: sanitizeThemePalettes(state.themePalettes) });
@@ -5248,13 +4806,7 @@
     }
     const basePalette = getThemePaletteForMode(mode);
     const holidayOverride = getActiveHolidayThemeOverride();
-    const paletteToApply = holidayOverride?.palette
-      ? sanitizeThemePalette(holidayOverride.palette, mode)
-      : basePalette;
-    const tokens = generateThemeTokens(mode, paletteToApply);
-    applyThemeTokens(tokens);
-    setDocumentThemeAttributes(mode);
-    applyHolidayThemeDataset(holidayOverride);
+    applyAppearance(mode, basePalette, holidayOverride);
     renderHolidayThemeStatus();
     if (!shouldPersist) {
       return;
@@ -9224,7 +8776,7 @@
         state.holidayThemesEnabled = Boolean(target.checked);
         persistHolidayThemePreferences();
         updateHolidayThemeToggle();
-        applyColorTheme();
+        applyColorTheme(false);
       });
     }
 

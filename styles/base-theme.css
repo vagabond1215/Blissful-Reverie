@@ -195,7 +195,7 @@ body,
 .productivity-onboarding__submit {
   background: var(--base-surface) !important;
   color: var(--base-text) !important;
-  border: 1px solid var(--base-border) !important;
+  border: 1px solid var(--base-border-strong) !important;
   box-shadow: none !important;
 }
 
@@ -305,18 +305,16 @@ body,
   box-shadow: none !important;
 }
 
-.meal-card__schedule-button,
 .meal-card__favorite-button,
 .filter-action-button,
 .pantry-only-filter,
 .substitution-toggle {
   background: var(--base-surface) !important;
   color: var(--base-text) !important;
-  border: 1px solid var(--base-border) !important;
+  border: 1px solid var(--base-border-strong) !important;
   box-shadow: none !important;
 }
 
-.meal-card__schedule-button:hover,
 .meal-card__favorite-button:hover,
 .filter-action-button:hover,
 .pantry-only-filter:hover,
@@ -335,7 +333,7 @@ body,
 .substitution-toggle[aria-pressed='true'],
 .filter-toggle[data-filter-state='include'] .filter-toggle__icon {
   background: var(--base-accent) !important;
-  color: var(--base-surface) !important;
+  color: var(--main-contrast) !important;
   border-color: var(--base-accent) !important;
 }
 
@@ -345,13 +343,24 @@ body,
   color: var(--base-surface) !important;
 }
 
+.meal-card__schedule-button {
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: none !important;
+}
+
+.meal-card__schedule-button,
 .button.primary,
 .btn-primary,
 .pantry-form button,
 .meal-card__footer button {
-  background: var(--base-text) !important;
-  color: var(--base-surface) !important;
-  border-color: var(--base-text) !important;
+  background: var(--btn-primary-bg) !important;
+  color: var(--btn-primary-fg) !important;
+  border-color: var(--base-border-strong) !important;
+}
+
+.meal-card__schedule-button:hover {
+  background: var(--brand-strong) !important;
+  color: var(--text-inverse) !important;
 }
 
 .button.secondary,
@@ -418,23 +427,21 @@ select,
   fill: var(--base-surface) !important;
 }
 
-.productivity-settings-advanced,
-.theme-toolbar__group:has(#theme-palette),
-.theme-toolbar__group--holiday {
-  display: none !important;
+#recipes-page .nav-chip__settings[open] > .settings-menu {
+  background: var(--surface-card) !important;
 }
 
-.settings-panel__content::before {
-  content: 'Theme customization is temporarily paused during the visual reset.';
-  display: block;
-  color: var(--base-text-muted);
-  font-size: 0.85rem;
-  line-height: 1.35;
-  margin-bottom: 0.75rem;
+/* Keep the native disclosure's color fields within the Settings scroll area. */
+.theme-color-control__value,
+.productivity-settings-advanced__body {
+  min-width: 0;
 }
 
-@supports not selector(:has(*)) {
-  #theme-palette {
-    display: none !important;
-  }
+#mode-toggle .mode-toggle__button:focus-visible {
+  outline: 2px solid var(--focus-ring) !important;
+  outline-offset: 2px !important;
+}
+
+.meal-card__schedule-button .meal-plan-affordance__schedule-text {
+  color: inherit !important;
 }
