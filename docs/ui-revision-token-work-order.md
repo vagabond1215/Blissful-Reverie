@@ -102,3 +102,8 @@ Use desktop 1440x900 and mobile 375x812; 412px Pantry known issue remains docume
 ### UIR-02F observations before implementation
 
 [Measured results](ui-revision-baseline-audit.md#uir-02f-results) confirm two independent barriers. Advanced appearance has computed `display: none` in both modes. Dispatching change on its hidden fields updates saved and inline colors, but all four computed aliases still follow important declarations in theme-foundation.css. Test keyboard access separately from persistence and rendered color. Preserve the saved base when Christmas supplies a preset. Include the initial light document and late dark switch in first-paint comparisons. Treat these as existing defects pending review. No runtime changes are authorized here.
+
+
+### UIR-02G disposition and UIR-03 launch gate
+
+See [baseline acceptance](ui-revision-baseline-audit.md#uir-02g-baseline-acceptance-and-defect-disposition). The UIR-03 execution scope specifically includes restoring visible Advanced appearance, resolving all four effective color inputs through canonical and compatibility aliases, and preventing incorrect first-paint theme. Preserve explicit stored palettes and existing holiday behavior. Use UIR-02F's native/held paint and palette cases as comparison, not a timing threshold. Do not redesign Settings beyond required appearance access. Separate #255 handles historical package metadata; no shopping/profile migration in UIR-03. Other modal defects remain assigned to their owning passes. Start only after final PR #254 Validate/merge and main validation; use a separate bounded feature branch and actual browser execution. No production changes in this acceptance pass.

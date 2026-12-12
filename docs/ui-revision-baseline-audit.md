@@ -1,6 +1,6 @@
 # UIR-02 — baseline and dependency audit
 
-**UIR-02F, December 11, 2026 — execution recorded, acceptance on hold.** See [current results](#uir-02f-results) for the decision and evidence. Earlier checklists and environment limitations below describe their respective passes.
+**UIR-02G, December 11, 2026 — baseline evidence accepted for staged implementation, PR validation/merge pending.** See [execution results](#uir-02f-results) and [defect disposition](#uir-02g-baseline-acceptance-and-defect-disposition). Earlier checklists and environment limitations below describe their respective passes.
 
 ## Initial evidence and repository state
 
@@ -231,3 +231,30 @@ The delivered UIR-02F.zip (SHA-256 `dc8eb0543c6f207f7961c112b93d756d1c80ae84ab57
 - historical-backup, origin, restore, historical-checks and historical-*.png cover provenance, immediate and re-exported storage, negative tests, attendance and shopping. The initial historical-run timeout is superseded by verifyHistorical-run for the same file.
 - Width-prefixed themes and direct JSON files cover palette states and immediate Escape. The before/released pairs are controlled captures. Native files contain independent unblocked timings. Width-mode-surface files record repeated keyboard cycles and screenshots. The 69 new images exclude the earlier archive.
 - Retain the palette, initial paint, shopping metadata and keyboard findings for explicit owner disposition. The baseline is ready for connector review. UIR-03 implementation remains gated. No changes to the expansion pipelines or unrelated PRs.
+
+
+## UIR-02G baseline acceptance and defect disposition
+
+Connector review completed following the owner's instruction to continue the proposed final baseline/defect-disposition pass. Acceptance is of the measured comparison baseline, **not** a claim that existing defects are repaired or that all product acceptance criteria pass. No production functionality changes or blanket compatibility/accessibility waiver. UIR-02F evidence at `4c2fbf7b6689dbcf8d62ee0aa7854772c2fc0908` reviewed from the committed detailed report and genuine historical fixture. Latest [Validate 563](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48900184118) succeeded under Node 24.22.3, npm ci, npm test and 36/36 browser tests (5.4m). Diff against unchanged main contains only documentation and diagnostic tooling/fixture; temporary diagnostic workflow has been removed. The original baseline archive was independently inspected during UIR-02E; the UIR-02F external ZIP was not independently available for pixel-level or checksum inspection in this connector session. Retain both archives as handoff evidence. UIR-02F reported 69 additional screenshots and 60 JSON files, 40 dialog cycles and actual resource/paint entries.
+
+### Bounded defect work orders
+
+| Finding | Owning pass | Required exit criterion |
+| --- | --- | --- |
+| Hidden Advanced appearance; four aliases ignore saved custom colors; holiday effective palette conflict | UIR-03 | Visible keyboard-operable settings, canonical effective computed colors agree with intended palette/aliases, base values preserved across reload/import and holiday mode |
+| Saved dark/custom light-first risk | UIR-03 | Correct intended theme at first paint, observed before/after under comparable native loading; retain mode and storage |
+| Weak meaningful control boundaries | UIR-03 token roles, UIR-04 controls, UIR-23 final review | Actual relevant control/focus contrast and state recognition, no reliance on decorative borders alone |
+| Historical package metadata removed on reload | Independent [UIR-P01 #255](https://github.com/vagabond1215/Blissful-Reverie/issues/255) | Preserve or losslessly migrate historical purchase preferences, or obtain an explicit compatibility decision; resolve before UIR-16 acceptance/final integration |
+| Historical as-written recipe with Vegan attendee; no conflict message observed | UIR-19, confirm during UIR-10 | Verify existing intended constraint policy, distinguish old as-written plans from reviewed swaps; preserve stored plan, surface applicable conflicts without silently substituting or dropping attendees |
+| Discovery modal focus escapes, loses trigger, scroll jumps | UIR-04 shared modal contract, UIR-12 integration | Contained modal focus, Escape and correct original trigger return/scroll, repeat navigation without duplicate roots/listeners |
+| Restock focus escapes, wrong trigger return, extreme scroll jump; 412px overflow | UIR-04 contract, UIR-17 application | Both entry routes, keyboard/touch reachability, modal focus/scroll restoration; preserve Lists workaround until verified fix |
+| Manage Family focus escapes / scroll jumps | UIR-04 contract, UIR-20 | Modal containment and correct return without scroll jump; preserve dislike-picker native behavior |
+| Item settings and dislike picker generally restore focus; native picker browser-chrome transition | UIR-15, UIR-20, UIR-23 | No regressions; distinguish browser chrome from underlying interactive page access |
+| Settings/backup disclosure and onboarding focus landing | UIR-21 | Preserve native nonmodal disclosure semantics; sensible focus after dismissal/save/reload, successful backup, no forced modal behavior |
+| Pantry search and Smart Shopping measured slow; CDP retention fluctuates | UIR-14/16 and UIR-24 | Repeat equivalent measurements and profile owners; no unproven leak claim or arbitrary timing threshold |
+
+Source finding for #255: pantry-lists.js migrateProfilesToUnitMode deliberately maps each profile to store only and executes on start; tests/pantry-lists.test.js covers the migration. Do not assume a one-line deletion is a valid compatibility fix. Determine whether inventory-unit/package semantics already replace these fields; prove equivalence or preserve/migrate explicitly. Existing fixture is pinned; keep independent of theme changes.
+
+### Exit and routing
+
+UIR-02 evidence collection is complete; actual product defects are assigned, not closed. PR #254 may be merged once its final docs head passes Validate and remains scoped/mergeable. Require main validation after adoption. Then begin UIR-03 in a repository-capable execution environment as a narrow theme/token PR; use [token work order](ui-revision-token-work-order.md) and the measured UIR-02F findings. Keep #255 independently tracked, do not merge catalog PRs or implement other workspace changes. Future pass acceptance must test owned defects; do not defer them again implicitly. Connector for documentation, source review and PR administration; Codex/hosted execution for runtime implementation and browser gates.
