@@ -46,10 +46,10 @@
   ];
 
   const hasExistingAppState = () => {
-    if (typeof tools.hasMeaningfulStoredState === 'function') {
-      return tools.hasMeaningfulStoredState(global.localStorage);
-    }
     try {
+      if (typeof tools.hasMeaningfulStoredState === 'function') {
+        return tools.hasMeaningfulStoredState(global.localStorage);
+      }
       const raw = global.localStorage?.getItem?.(APP_STATE_STORAGE_KEY);
       if (!raw) return false;
       const stored = JSON.parse(raw);

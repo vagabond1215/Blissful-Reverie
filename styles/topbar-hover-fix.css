@@ -37,7 +37,7 @@
   block-size: 2.55rem !important;
   margin-block: 0 !important;
   margin-inline: -1px 0 !important;
-  border: 1px solid var(--clean-border, #d1d5db) !important;
+  border: 1px solid var(--clean-border-strong, #9ca3af) !important;
   border-radius: 0 !important;
   background: var(--clean-button, #f9fafb) !important;
   color: var(--clean-text, #111827) !important;
@@ -118,4 +118,11 @@
 #recipes-page .topbar .nav-chip--tabs:not(.nav-chip--open) .tab:last-child[aria-pressed='true']:hover {
   border-start-end-radius: 999px !important;
   border-end-end-radius: 999px !important;
+}
+
+/* Keep keyboard focus distinct from selection inside the scrolling rail. */
+#recipes-page .topbar .nav-chip--tabs .tab:focus-visible,
+#recipes-page .topbar .nav-chip--tabs:not(.nav-chip--open) .tab:focus-visible {
+  outline: 2px solid var(--focus-ring) !important;
+  outline-offset: -4px !important;
 }

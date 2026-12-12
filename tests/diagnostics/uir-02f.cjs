@@ -63,7 +63,11 @@ async function visit(data, fn, { viewport = desktop, url = current, date = day, 
     let release;
     if (hold) {
       const gate = new Promise(resolve => { release = resolve; });
-      await p.route('**/*.js*', async route => { await gate; await route.continue(); });
+      // Allow the parser-blocking appearance bootstrap, hold all deferred application work.
+      await p.route('**/*.js*', async route => {
+        if (!route.request().url().endsWith('/theme-startup.js')) await gate;
+        await route.continue();
+      });
     }
     const loading = p.goto(url,{waitUntil:'networkidle'});
     if (hold) {
@@ -139,7 +143,7 @@ async function snapshot(p) {
   return p.evaluate(() => {
     const root = document.documentElement, css = getComputedStyle(root);
     const aliases = ['--brand','--neutral','--accent-1','--accent-2'];
-    const roles = [...aliases,'--brand-primary','--surface-page','--brand-success-soft','--brand-accent-soft','--text-primary','--focus-ring'];
+    const roles = [...aliases,'--brand-tint','--palette-brand','--palette-page','--palette-accent-1','--palette-accent-2','--brand-primary','--surface-page','--brand-success-soft','--brand-accent-soft','--text-primary','--focus-ring'];
     const values = s => Object.fromEntries(roles.map(k=>[k,s.getPropertyValue(k).trim()]));
     const controls = {};
     for (const selector of ['body','#primary-nav [aria-current=page]','.meal-card__schedule-button','.productivity-badge',
