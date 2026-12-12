@@ -1,4 +1,56 @@
-# UIR-03 preparation — canonical token ownership work order
+# UIR-03 — canonical token ownership work order
+
+## UIR-03 implementation and measurements
+
+December 12, 2026 · [Issue #256](https://github.com/vagabond1215/Blissful-Reverie/issues/256) · branch `feature/uir-03-canonical-theme-foundation`. PRs #253 and #254 merged. Base `ecb487a2a2650a35f23ade7750f8041b4be8c91f` passed [Validate #565](https://github.com/vagabond1215/Blissful-Reverie/actions/runs/48925763347). Open catalog work remained separate. Earlier planning sections below describe the pre-change state.
+
+### Ownership and compatibility
+
+- `index.html` links `styles/theme-foundation.css` statically and runs `scripts/theme-startup.js` before parsing the body. The existing dynamic loader recognizes the link. The foundation's scoped root declarations outrank the later reset copies. Both sets of ten approved [palette roles](ui-design-system.md#palette) matched Chromium computed values. No geometry token changes.
+- The bootstrap reads two preference keys and samples CSS defaults for each mode before applying custom inputs. It shares normalization, local holiday dates, presets and application with `scripts/app.js`. The app retains persistence, events and controls. Canonical roles consume four input variables. Brand, page and second accent feed `--brand-primary`, `--surface-page` and `--brand-accent-soft`. First accent feeds `--brand-tint` and `--accent-1`, leaving success and its soft surface independent. Custom filled buttons use a contrasting foreground. Arbitrary custom pairs cannot guarantee accessible contrast everywhere.
+- `styles/base-theme.css` restores the native disclosure, removes the pause notice and wires control colors. `styles/topbar-hover-fix.css` restores a visible keyboard outline. A denied storage getter originally stopped onboarding and recipe rendering. The guarded reads in `scripts/productivity-onboarding.js` and `scripts/app.js` yielded light mode, 24 cards and zero page errors on retest. No persistence schema, package migration, workspace or modal changes.
+
+### Reproduction
+
+Windows 10.0.26300, Node 24.14.1, locked Playwright 1.65.2 and Chromium 159.0.8154.6. Isolated loopback contexts, synthetic data only. UTC December 7 and 25, 2026. Compared base to `d40c699` with storage and gear focus follow-up `f8256a3`. Keep baseline files separate before rerunning collectors. Run `npm ci`, `npx playwright install --with-deps chromium`, `npm test`, `npx playwright test theme.spec.js` and `npm run test:browser`. Run `node tests/diagnostics/uir-02f.cjs SECTION` for each of `themes`, `verifyHistorical`, `historicalChecks` and `overlays`. The held probe now lets only the head bootstrap through. The supplementary local capture added prior saved defaults, more computed roles, 1920px views and the UIR-02B overflow hit test. The delivered evidence archive stores before/after PNGs, CSSOM matches, native resource and paint JSON, storage results and logs outside Git.
+
+### Results
+
+- At 1440×900 and 375×812, 24 baseline observations and 25 after per width. Advanced changed from hidden to grid. Both modes' four fields were visible. All 50 after states agreed across aliases, canonical values, mode, pressed selection and color scheme. Previously ignored light edits now compute as `#13579B #FEAABC #127755 #BC2356` and dark as `#ABD123 #154365 #987654 #ACDEFF` in brand/page/first/second accent order. Mode only, partial, short hex, legacy priority, invalid fields and broken JSON passed. Explicit historical default-looking colors remained intact. No reset or provenance inference.
+- Christmas used mode defaults with active metadata. Switching mode preserved both custom bases. Disabled, excluded and ordinary dates showed base colors without holiday metadata. Reload and new-context import had no synthetic backup differences. The genuine [73ab0c9 export](../tests/diagnostics/fixtures/73ab0c9-backup.json) matched all ten strings immediately, retained theme and holiday preferences after reload, and showed the same normalized keys as before. Invalid restore made zero changes. [#255](https://github.com/vagabond1215/Blissful-Reverie/issues/255) remains open separately.
+- Fresh, saved dark and custom dark had matching held and released body backgrounds of `#FAF9F6`, `#181C18` and `#154365`. Previously all held documents were `#F3F4F6`. Each native load returned 44 CSS entries and 58 scripts (previously 57). One cold context per cell, no warm-up. Observed ordering matters here. Concurrent diagnostics make elapsed times unsuitable as a performance comparison.
+
+| Width and seed | Before theme / FP ms | After theme / FP ms |
+| --- | ---: | ---: |
+| 1440 fresh | 257 / 112 | 56 / 132 |
+| 1440 dark | 200 / 104 | 37 / 112 |
+| 1440 custom dark | 234 / 108 | 38 / 112 |
+| 375 fresh | 247 / 124 | 45 / 120 |
+| 375 dark | 205 / 108 | 38 / 100 |
+| 375 custom dark | 209 / 112 | 46 / 120 |
+
+FP and FCP coincided in each sample. The [browser regression](../tests/browser/theme.spec.js) also observes native FCP with app.js held and checks the rendered body before release.
+
+| Computed solid-color pair | Light ratio | Dark ratio |
+| --- | ---: | ---: |
+| Body text on page | 14.23 | 14.54 |
+| Selected Recipes border on selection, before → after | 2.70 → 3.59 | 2.42 → 3.75 |
+| Selected text and source badge text | 12.52 | 8.85 |
+| Plan & shop label on fill, normal / hover | 6.93 / 10.19 | 7.46 / 9.29 |
+| Plan & shop label with sampled custom fill | 7.33 | 11.88 |
+| Palette field border on card | 4.30 | 5.43 |
+| Focus on card / selection | 6.75 / 5.64 | 7.68 / 5.30 |
+| Settings, holiday and item settings text | 14.98 | 12.82 |
+
+The filled action is distinguishable against the header by its fill and outer boundary. Decorative separators and disabled pagination retain subdued styling. These samples do not certify every control. Tab reached all eight color fields, holiday toggle and gear with 2px rings. Escape returned from the holiday dialog. Three disclosure cycles left one instance. No horizontal Settings scroll at 1920×1080, 1440×900 or 375×812 in either mode. At 412×915 all four fresh/populated light/dark cases still hit `pantry-topbar-search` at the trigger center. Identical 38×35 rect at (270.8125, 83.25), document width 412, pointer clicks still intercepted. Retain the Lists route and UIR-17 assignment.
+
+All eight first-run Skip/Save trials stayed dismissed after reload. Eight keyboard exports and imports had zero backup differences. All 40 keyboard dialog cycles opened one instance, closed on Escape and left zero visible dialogs. Item Settings contained Tab in both directions and returned focus. Discovery and Restock lost trigger return. Manage Family allowed focus escape. Retain the [UIR-02G assignments](ui-revision-baseline-audit.md#uir-02g-baseline-acceptance-and-defect-disposition), including native picker behavior and disclosure focus.
+
+### Validation and handoff
+
+Node aggregate passed (794 ingredients, 502 curated recipes, existing 418 unused-ingredient warning). Focused tests passed 10/10. The first concurrent browser run timed out once in desktop Smart Shopping. The final isolated suite passed 46/46 with unchanged timeouts. Require successful Validate on the final PR head. Connector review, integration and merged-main Validate remain separate gates before UIR-04.
+
+## Original preparation and acceptance contract
 
 Scope: Blissful Reverie only. Planning only; do not begin runtime edits before UIR-02 acceptance or explicit deferrals. Follow AGENTS.md, PROJECT_PROFILE.yaml, [handoff](current-project-handoff.md), [quality gates](QUALITY_GATES.md) and [baseline audit](ui-revision-baseline-audit.md).
 
