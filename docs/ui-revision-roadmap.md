@@ -2,7 +2,7 @@
 
 > Scope: `vagabond1215/Blissful-Reverie` only. Follow [repository instructions](../AGENTS.md), [project profile](../PROJECT_PROFILE.yaml), and the [current handoff](current-project-handoff.md). This is a design target, not a claim of implemented or validated behavior.
 
-**Status:** UIR-01 documentation prepared December 11, 2026. Next: UIR-02, after adoption of this documentation. The approved desktop concept is reconstructed in [the reference wireframe](design/blissful-reverie-desktop-reference.svg); the original generated screenshot remains in the design conversation, not committed as a binary. The design system, workspace specifications and acceptance criteria are [here](ui-design-system.md), [here](ui-workspace-specifications.md) and [here](ui-revision-acceptance.md).
+**Status:** UIR-01 merged via PR #253. UIR-02G accepted the measured baseline for staged implementation and assigned [existing defects to owning passes](ui-revision-baseline-audit.md#uir-02g-baseline-acceptance-and-defect-disposition) on PR #254. Final Validate/merge and main Validate precede [UIR-03](ui-revision-token-work-order.md). UIR-P01 (#255) independently tracks historical package preference compatibility before UIR-16/final integration; no defect is waived. The approved desktop concept is reconstructed in [the reference wireframe](design/blissful-reverie-desktop-reference.svg); the original generated screenshot remains in the design conversation, not committed as a binary. The design system, workspace specifications and acceptance criteria are [here](ui-design-system.md), [here](ui-workspace-specifications.md) and [here](ui-revision-acceptance.md).
 
 ## Goal and non-goals
 

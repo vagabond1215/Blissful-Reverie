@@ -39,14 +39,7 @@ details. UIR-01 documents the design; it does not change the running app.
 - [Acceptance criteria](ui-revision-acceptance.md) — regression and browser gates.
 - [Desktop reference reconstruction](design/blissful-reverie-desktop-reference.svg) — documentation-only wireframe of the approved composition; not the original generated screenshot.
 
-Next UIR pass: **UIR-02 — baseline and dependency audit**, using a repository-capable
-local browser/runtime environment. Record a fresh main SHA, screenshots, owning
-renderers, stylesheet/script dependencies, historical backup fixture and repeatable
-performance baselines before changing presentation. Retain the existing Pantry
-overflow issue and generated-recipe separation follow-up below; UIR-01 does not
-resolve either. Catalog CF and seasonings/dessert waves remain independent; check
-live main/open PRs/Validate before each continuation. No catalog PRs were merged,
-rebased or renumbered as part of UIR-01.
+Current UIR pass: **UIR-02G — measured baseline accepted for staged implementation, final PR validation/merge pending**. See [baseline defect disposition](ui-revision-baseline-audit.md#uir-02g-baseline-acceptance-and-defect-disposition). UIR-01 merged (#253); PR #254 contains successful measured diagnostics, 36/36 browser tests and genuine historical backup evidence. UIR-03 owns hidden custom appearance, effective palette precedence and first-paint correction. Separate [UIR-P01 #255](https://github.com/vagabond1215/Blissful-Reverie/issues/255) tracks historical package preference compatibility before UIR-16/final integration. Modal/keyboard defects are explicitly assigned to UIR-04 and affected workspace passes; historical attendance conflict behavior to UIR-10/19, mobile Pantry overflow to UIR-17. Acceptance of evidence is not a repair or waiver of these defects. Next: verify final PR Validate, merge only #254, confirm main Validate, then execute the [UIR-03 work order](ui-revision-token-work-order.md) using Codex or a repository-capable runner. Both catalog pipelines and generated-recipe separation remain independent.
 
 ## Primary application destinations
 
@@ -182,12 +175,10 @@ The final 1440/375 light/dark matrix was completed on the integrated branch:
 
 ## Immediate next step
 
-Require the stabilization PR's `Validate` check before merging. The mobile Chromium
+The mobile Chromium
 pass found the sticky top bar can intercept the Pantry overflow trigger at 412 CSS
 px; use the separate Lists button in the top bar for Smart Shopping. The new tests
-cover that route, not the overflow defect. Triage the layout separately, and add a
-populated historical backup/restore fixture before extracting planner or shopping
-logic. Re-run the browser smoke matrix after any UI change.
+cover that route, not the overflow defect. Triage the layout separately. Reuse the [historical fixture](../tests/diagnostics/fixtures/73ab0c9-backup.json) and resolve the package metadata finding before extracting planner or shopping logic. Re-run the browser smoke matrix after any UI change.
 
 Generated `Ingredient Spotlight` / `Spotlight Skillet` entries still share the runtime recipe catalog path. Separating generated ideas from the trusted curated catalog remains a follow-up because that change affects planning, matching, and shopping behavior beyond this render-scale integration.
 
