@@ -3115,7 +3115,12 @@
 
   const familyDislikes = window.BlissfulFamilyDislikes;
   const dislikeCatalog = familyDislikes.buildDislikeCatalog(ingredients, recipes);
-  const readFamilyDislikes = () => familyDislikes.readState(window.localStorage);
+  const readFamilyDislikes = () => {
+    // The storage getter itself can throw before readState gets control.
+    let storage;
+    try { storage = window.localStorage; } catch { storage = null; }
+    return familyDislikes.readState(storage);
+  };
   const getMemberDislikes = (member, dislikes = readFamilyDislikes()) =>
     familyDislikes.tokensForMember(dislikes, member, dislikeCatalog);
   const recipeConflictsWithDislikes = (recipe, tokens) =>

@@ -54,6 +54,13 @@ test('keyboard appearance edits are independent and survive reload', async ({ pa
   await advanced.press('Space');
   await page.keyboard.press('Tab');
   await expect(page.locator('#theme-palette input[type=color]').first()).toBeFocused();
+  for (let i = 0; i < 9; i++) await page.keyboard.press('Tab');
+  const gear = page.locator('#holiday-theme-settings');
+  await expect(gear).toBeFocused();
+  await expect(gear).toHaveCSS('outline-style', 'solid');
+  await gear.press('Enter');
+  await page.keyboard.press('Escape');
+  await expect(gear).toBeFocused();
   const field = page.locator('#theme-palette input[type=text][data-color-role=main]');
   await field.fill('#135');
   await field.press('Tab');
@@ -118,4 +125,16 @@ test('Christmas uses mode defaults without replacing custom base colors in backu
   await page.clock.setFixedTime(new Date('2026-12-27T12:00:00Z'));
   await page.reload();
   await checkPalette(page, 'dark', custom);
+});
+
+test('blocked storage still paints the default theme and renders Recipes', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.addInitScript(() => Object.defineProperty(window, 'localStorage', {
+    get() { throw new DOMException('Storage unavailable', 'SecurityError'); },
+  }));
+  await page.goto('/');
+  await checkPalette(page, 'light', light);
+  await expect(page.locator('#meal-grid .meal-card').first()).toBeVisible();
+  expect(errors).toEqual([]);
 });
