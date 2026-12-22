@@ -49198,7 +49198,8 @@ window.BLISSFUL_RECIPES = [
     },
     "allergens": [
       "gluten",
-      "dairy"
+      "dairy",
+      "wheat"
     ],
     "sourceUrl": "https://cookingwithcarlee.com/homemade-white-gravy-mix/"
   },
@@ -49286,7 +49287,8 @@ window.BLISSFUL_RECIPES = [
     },
     "allergens": [
       "gluten",
-      "dairy"
+      "dairy",
+      "wheat"
     ],
     "sourceUrl": "https://thisoldbaker.com/country-gravy-mix/"
   },
@@ -49662,7 +49664,8 @@ window.BLISSFUL_RECIPES = [
     },
     "allergens": [
       "gluten",
-      "dairy"
+      "dairy",
+      "wheat"
     ],
     "sourceUrl": "https://thisoldbaker.com/country-gravy-mix/"
   },
@@ -50361,5 +50364,441 @@ window.BLISSFUL_RECIPES = [
       "wheat"
     ],
     "sourceUrl": "https://thisoldbaker.com/country-gravy-mix/"
+  },
+  {
+    "id": "homemade-chicken-roux-gravy",
+    "admissionVersion": 1,
+    "name": "Homemade Chicken Stock Roux Gravy",
+    "category": "Homemade Sauces",
+    "description": "Traditional butter-and-wheat roux gravy made with chicken stock; distinct from the corresponding starch-based dry-mix gravy. Estimated 2 cups; nutrition estimated for the entire batch, not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-chicken-roux-gravy",
+      "slug": "sauce-chicken-roux-gravy",
+      "quantity": 2,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "sauce-classic-roux",
+        "item": "prepared classic butter and wheat-flour roux",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "bev-chicken-stock",
+        "item": "plain chicken stock",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Warm the stock in a saucepan. In a second saucepan soften the prepared roux over low heat, stirring until smooth. Whisk in the stock gradually to avoid lumps.",
+      "Add thyme and pepper; simmer gently while stirring for 5 to 8 minutes until smooth and thickened. Taste before adding salt; stock seasoning varies.",
+      "Measure the cooked gravy. Reduce gently if above 2 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy"
+    ],
+    "nutritionPerServing": {
+      "calories": 290,
+      "protein": 7,
+      "carbs": 16,
+      "fat": 22
+    },
+    "allergens": [
+      "gluten",
+      "wheat",
+      "dairy",
+      "celery"
+    ],
+    "sourceUrl": "https://www.inspiredtaste.net/36231/easy-gravy-recipe/"
+  },
+  {
+    "id": "homemade-beef-roux-gravy",
+    "admissionVersion": 1,
+    "name": "Homemade Beef Stock Roux Gravy",
+    "category": "Homemade Sauces",
+    "description": "Traditional butter-and-wheat roux gravy made with beef stock; distinct from the corresponding starch-based dry-mix gravy. Estimated 2 cups; nutrition estimated for the entire batch, not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-beef-roux-gravy",
+      "slug": "sauce-beef-roux-gravy",
+      "quantity": 2,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "sauce-classic-roux",
+        "item": "prepared classic butter and wheat-flour roux",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "bev-beef-stock",
+        "item": "plain beef stock",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Warm the stock in a saucepan. In a second saucepan soften the prepared roux over low heat, stirring until smooth. Whisk in the stock gradually to avoid lumps.",
+      "Add thyme and pepper; simmer gently while stirring for 5 to 8 minutes until smooth and thickened. Taste before adding salt; stock seasoning varies.",
+      "Measure the cooked gravy. Reduce gently if above 2 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy"
+    ],
+    "nutritionPerServing": {
+      "calories": 290,
+      "protein": 7,
+      "carbs": 16,
+      "fat": 22
+    },
+    "allergens": [
+      "gluten",
+      "wheat",
+      "dairy",
+      "celery"
+    ],
+    "sourceUrl": "https://www.inspiredtaste.net/36231/easy-gravy-recipe/"
+  },
+  {
+    "id": "homemade-turkey-roux-gravy",
+    "admissionVersion": 1,
+    "name": "Homemade Turkey Stock Roux Gravy",
+    "category": "Homemade Sauces",
+    "description": "Traditional butter-and-wheat roux gravy made with turkey stock; distinct from the corresponding starch-based dry-mix gravy. Estimated 2 cups; nutrition estimated for the entire batch, not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-turkey-roux-gravy",
+      "slug": "sauce-turkey-roux-gravy",
+      "quantity": 2,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "sauce-classic-roux",
+        "item": "prepared classic butter and wheat-flour roux",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "bev-turkey-stock",
+        "item": "plain turkey stock",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Warm the stock in a saucepan. In a second saucepan soften the prepared roux over low heat, stirring until smooth. Whisk in the stock gradually to avoid lumps.",
+      "Add thyme and pepper; simmer gently while stirring for 5 to 8 minutes until smooth and thickened. Taste before adding salt; stock seasoning varies.",
+      "Measure the cooked gravy. Reduce gently if above 2 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy"
+    ],
+    "nutritionPerServing": {
+      "calories": 290,
+      "protein": 7,
+      "carbs": 16,
+      "fat": 22
+    },
+    "allergens": [
+      "gluten",
+      "wheat",
+      "dairy",
+      "celery"
+    ],
+    "sourceUrl": "https://www.inspiredtaste.net/36231/easy-gravy-recipe/"
+  },
+  {
+    "id": "homemade-mushroom-roux-gravy",
+    "admissionVersion": 1,
+    "name": "Homemade Fresh Mushroom Roux Gravy",
+    "category": "Homemade Sauces",
+    "description": "Vegetarian gravy with fresh sautéed mushrooms, mushroom stock and butter-and-wheat roux; not interchangeable with plant-based dry mix gravy for dairy or wheat avoidance. Estimated 2.5 cups; nutrition estimated for the entire batch, not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-mushroom-roux-gravy",
+      "slug": "sauce-mushroom-roux-gravy",
+      "quantity": 2.5,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "sauce-classic-roux",
+        "item": "prepared classic butter and wheat-flour roux",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "token": "bev-mushroom-stock",
+        "item": "plain mushroom stock",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      {
+        "token": "veg-mushroom-button",
+        "item": "sliced button mushrooms",
+        "quantity": 4,
+        "unit": "oz"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "token": "spice-dried-thyme",
+        "item": "dried thyme",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Brown sliced mushrooms in butter in a skillet until their released moisture evaporates.",
+      "Soften the prepared roux in a saucepan, gradually whisk in mushroom stock, then stir in mushrooms, thyme and pepper. Simmer 5 to 8 minutes until thickened. Check stock labels for allergens.",
+      "Measure the cooked gravy. Reduce gently if above 2.5 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "saucepan"
+      },
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "skillet"
+      },
+      {
+        "token": "chef-knife"
+      },
+      {
+        "token": "cutting-board"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy",
+      "Vegetarian"
+    ],
+    "nutritionPerServing": {
+      "calories": 370,
+      "protein": 7,
+      "carbs": 20,
+      "fat": 29
+    },
+    "allergens": [
+      "gluten",
+      "wheat",
+      "dairy"
+    ],
+    "sourceUrl": "https://natashaskitchen.com/mushroom-gravy-recipe/"
+  },
+  {
+    "id": "homemade-southern-sausage-gravy",
+    "admissionVersion": 1,
+    "name": "Homemade Southern Sausage Gravy",
+    "category": "Homemade Sauces",
+    "description": "Traditional sausage and milk gravy with browned pork, wheat flour and butter, distinct from a dry sausage gravy base. Estimated 2.5 cups; nutrition estimated for the entire batch, not kitchen-tested.",
+    "baseServings": 1,
+    "makes": {
+      "processId": "homemade-southern-sausage-gravy",
+      "slug": "sauce-southern-sausage-gravy",
+      "quantity": 2.5,
+      "unit": "cup"
+    },
+    "ingredients": [
+      {
+        "token": "meat-pork-breakfast-sausage",
+        "item": "bulk pork breakfast sausage (choose a formulation with no additional declared allergens)",
+        "quantity": 8,
+        "unit": "oz"
+      },
+      {
+        "token": "grain-wheat-flour-ap",
+        "item": "all-purpose wheat flour",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "token": "dairy-milk-whole",
+        "item": "whole milk",
+        "quantity": 2,
+        "unit": "cup"
+      },
+      {
+        "token": "dairy-butter-unsalted",
+        "item": "unsalted butter",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "token": "spice-black-pepper",
+        "item": "ground black pepper",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      "Brown and crumble the sausage in a skillet until it reaches 160°F/71°C. Remove excess rendered fat, leaving about 1 tablespoon in the skillet with the sausage.",
+      "Add the measured butter and sprinkle in flour. Stir and cook about 2 minutes, then gradually whisk in milk. Add black pepper. Simmer while stirring for 5 to 8 minutes until thickened and the flour is fully cooked. Do not taste uncooked flour mixture.",
+      "Measure the cooked gravy. Reduce gently if above 2.5 cups. If yield or ingredients differ materially, record actual quantities manually instead of using the fixed-yield Pantry action.",
+      "Cool promptly in shallow containers and refrigerate within 2 hours (1 hour above 90°F/32°C) at 40°F/4°C or below; use within 3 to 4 days or freeze. Reheat to 165°F/74°C and bring to a rolling boil while stirring. Prepared gravy is not shelf-stable."
+    ],
+    "equipment": [
+      {
+        "token": "whisk"
+      },
+      {
+        "token": "liquid-measuring-cups"
+      },
+      {
+        "token": "measuring-spoons"
+      },
+      {
+        "token": "instant-read-thermometer"
+      },
+      {
+        "token": "skillet"
+      }
+    ],
+    "tags": [
+      "Make It Yourself",
+      "Homemade Sauces",
+      "Sauces & Gravies",
+      "Gravy"
+    ],
+    "nutritionPerServing": {
+      "calories": 1170,
+      "protein": 42,
+      "carbs": 45,
+      "fat": 90
+    },
+    "allergens": [
+      "gluten",
+      "wheat",
+      "dairy"
+    ],
+    "sourceUrl": "https://www.foodnetwork.com/recipes/sausage-gravy-2145820"
   }
 ];

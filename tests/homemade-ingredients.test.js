@@ -16,7 +16,7 @@ const { recipeIngredientMatches } = matching.mapRecipesToIngredientMatches(
   recipes, matching.createIngredientMatcherIndex(global.BLISSFUL_INGREDIENTS),
 );
 const equipmentIndex = equipmentModel.createIndex(equipmentCatalog);
-assert.equal(recipes.length, 176);
+assert.equal(recipes.length, 181);
 assert.deepEqual(new Set(recipes.map(({ category }) => category)), new Set([
   'Baking Basics', 'Homemade Sauces', 'Dressings', 'Seasoning Mixes', 'Stocks & Broths', 'Drink Mixers', 'Frostings & Glazes',
 ]));
@@ -1288,8 +1288,8 @@ for (const [id, slug, bouillon] of [
 for (const [key,grams,dose,allergens] of [
   ['turkey-gravy-mix',72,18,['celery']],
   ['pork-gravy-mix',72,18,['celery']],
-  ['country-white-gravy-mix',128,32,['gluten','dairy']],
-  ['peppered-country-gravy-mix',128,32,['gluten','dairy']],
+  ['country-white-gravy-mix',128,32,['gluten','dairy','wheat']],
+  ['peppered-country-gravy-mix',128,32,['gluten','dairy','wheat']],
   ['mushroom-gravy-mix',80,20,[]],
   ['onion-gravy-mix',80,20,[]],
   ['au-jus-mix',36,9,['celery']],
@@ -1302,7 +1302,7 @@ for (const [key,grams,dose,allergens] of [
   assert.equal(recipe.category,'Seasoning Mixes');
   assert(recipe.tags.includes('Dry Mix') && recipe.tags.includes('Gravy Mix'));
   assert.deepEqual(recipe.allergens,allergens);
-  for(const a of allergens) assert(canonical.get(slug).tags.includes({gluten:'Contains Gluten',dairy:'Contains Dairy',celery:'Contains Celery'}[a]));
+  for(const a of allergens) assert(canonical.get(slug).tags.includes({gluten:'Contains Gluten',dairy:'Contains Dairy',celery:'Contains Celery',wheat:'Contains Wheat'}[a]));
   assert(recipe.ingredients.every(i=>i.unit==='gram' && i.quantity>0 && !i.pantryExempt));
   assert.equal(recipe.ingredients.reduce((n,i)=>n+i.quantity,0),grams);
   assert.equal(dose*4,grams);
@@ -1341,7 +1341,8 @@ for (const [key,grams,dose,allergens] of [
     34,
     [
       "gluten",
-      "dairy"
+      "dairy",
+      "wheat"
     ]
   ],
   [
@@ -1375,7 +1376,7 @@ for (const [key,grams,dose,allergens] of [
   assert.equal(recipe.category,'Seasoning Mixes');
   assert(recipe.tags.includes('Dry Mix') && recipe.tags.includes('Gravy Mix'));
   assert.deepEqual(recipe.allergens,allergens);
-  for(const a of allergens) assert(canonical.get(slug).tags.includes({gluten:'Contains Gluten',dairy:'Contains Dairy',celery:'Contains Celery'}[a]));
+  for(const a of allergens) assert(canonical.get(slug).tags.includes({gluten:'Contains Gluten',dairy:'Contains Dairy',celery:'Contains Celery',wheat:'Contains Wheat'}[a]));
   assert(recipe.ingredients.every(i=>i.unit==='gram' && i.quantity>0 && !i.pantryExempt));
   assert.equal(recipe.ingredients.reduce((n,i)=>n+i.quantity,0),grams);
   assert.equal(dose*4,grams);
@@ -1435,4 +1436,38 @@ for (const [key,dose] of [["brown",18],["chicken",18],["turkey",18],["pork",18],
   assert.deepEqual(failed.inventory,current.inventory);
 }
 
-console.log('Verified all 176 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
+// CF-04B: scratch stock and roux pathways retain distinct dietary identities.
+for (const key of ['chicken','beef','turkey','mushroom']) {
+  const id='homemade-'+key+'-roux-gravy', recipe=recipes.find(r=>r.id===id), gravy=processById.get(id);
+  const roux=processById.get('make-classic-roux');
+  const stock=processById.get('homemade-'+key+'-stock');
+  assert(recipe && gravy && roux && stock,id);
+  assert.deepEqual(gravy.inputs.find(i=>i.slug===roux.output.slug),{slug:'sauce-classic-roux',quantity:0.25,unit:'cup'});
+  assert.deepEqual(gravy.inputs.find(i=>i.slug===stock.output.slug),{slug:stock.output.slug,quantity:2,unit:'cup'});
+  assert(recipe.allergens.includes('wheat') && recipe.allergens.includes('gluten') && recipe.allergens.includes('dairy'));
+  assert(canonical.get(gravy.output.slug).tags.includes('Contains Wheat'));
+  const raw=Object.fromEntries(roux.inputs.map(({slug,quantity,unit})=>[slug,{quantity,unit}]));
+  const made=inventoryUnits.executeProcess({inventory:raw,process:roux}); assert(made.ok,id);
+  const supplied=structuredClone(made.inventory);
+  for(const i of gravy.inputs.filter(i=>i.slug!==roux.output.slug)) {
+    if(supplied[i.slug]){ assert.equal(supplied[i.slug].unit,i.unit); supplied[i.slug].quantity+=i.quantity; }
+    else supplied[i.slug]={quantity:i.quantity,unit:i.unit};
+  }
+  const finished=inventoryUnits.executeProcess({inventory:supplied,process:gravy}); assert(finished.ok,id);
+  assert.deepEqual(finished.inventory[gravy.output.slug],{quantity:gravy.output.quantity,unit:'cup'});
+  assert.deepEqual(finished.inventory[roux.output.slug],{quantity:0.25,unit:'cup'});
+  const insufficient={...supplied}; delete insufficient[stock.output.slug];
+  const failed=inventoryUnits.executeProcess({inventory:insufficient,process:gravy}); assert(!failed.ok,id);
+  assert.deepEqual(failed.inventory,insufficient);
+}
+const sausageCF04B=recipes.find(r=>r.id==='homemade-southern-sausage-gravy');
+assert(sausageCF04B.instructions.some(s=>s.includes('160°F')));
+assert(sausageCF04B.ingredients.some(i=>i.token==='meat-pork-breakfast-sausage'));
+for(const key of ['country-white','peppered-country','sausage-gravy-base']) {
+ const id=key==='sausage-gravy-base'?'homemade-sausage-gravy-base-mix':'homemade-'+key+'-gravy-mix';
+ const recipe=recipes.find(r=>r.id===id);
+ assert(recipe.allergens.includes('wheat'));
+ assert(canonical.get(recipe.makes.slug).tags.includes('Contains Wheat'));
+}
+
+console.log('Verified all 181 homemade recipe cards, canonical inputs, batch yields and atomic Pantry processes.');
